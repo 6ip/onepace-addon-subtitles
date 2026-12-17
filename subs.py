@@ -13,7 +13,7 @@ REPO_API_URL = "https://api.github.com/repos/one-pace/one-pace-public-subtitles/
 #RAW_ASS_BASE_URL = "https://cdn.jsdelivr.net/gh/one-pace/one-pace-public-subtitles@main/"
 RAW_ASS_BASE_URL = "https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/main/"
 
-CDN_SRT_BASE_URL = "https://6ip.github.io/onepace-premium-subs/meta/subs/"
+CDN_SRT_BASE_URL = "https://6ip.github.io/onepace-addon-subtitles/meta/subs/"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
