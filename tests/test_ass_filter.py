@@ -211,3 +211,39 @@ def test_build_resolves_urls_and_survives_a_round_trip():
         assert font_urls_for_file(path) == urls
     finally:
         _os.remove(path)
+
+
+def test_concatenated_script_emits_each_section_once():
+    src = (HEAD
+           + "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,First\n"
+           + "\n[V4+ Styles]\n"
+           + "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour,"
+             " OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut,"
+             " ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow,"
+             " Alignment, MarginL, MarginR, MarginV, Encoding\n"
+           + "Style: Main,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,"
+             "0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1\n"
+           + "\n[Events]\n"
+           + "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV,"
+             " Effect, Text\n"
+           + "Dialogue: 0,0:02:00.00,0:02:02.00,Main,,0,0,0,,Second\n")
+    out, _, _ = filter_ass(src)
+    assert out.count("[Events]") == 1
+    assert out.count("[V4+ Styles]") == 1
+    for line in ("First", "Second"):
+        assert sum(1 for l in out.splitlines()
+                   if l.startswith("Dialogue:") and l.endswith(line)) == 1, line
+    assert sum(1 for l in out.splitlines()
+               if l.startswith("Dialogue:") and ",OnePaceAddon," in l) == 1
+    assert sum(1 for l in out.splitlines() if l.startswith("Style: OnePaceAddon")) == 1
+
+
+def test_a_repeated_section_header_is_not_emitted_twice():
+    src = HEAD.replace("[V4+ Styles]\n", "[V4+ Styles]\n[V4+ Styles]\n", 1) \
+              + "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Only\n"
+    out, _, _ = filter_ass(src)
+    assert out.count("[V4+ Styles]") == 1
+    assert out.count("[Events]") == 1
+    assert sum(1 for l in out.splitlines() if l.startswith("Style: Main,")) == 1
+    assert sum(1 for l in out.splitlines()
+               if l.startswith("Dialogue:") and l.endswith("Only")) == 1

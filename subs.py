@@ -17,6 +17,33 @@ from src.properties import EP_NUMBER, clean_string, episode_token, pad_episode, 
 
         
 # --- Main Logic ---
+def prune_unreferenced(subtitles_dict):
+    """Delete subtitle files the finished index does not point at (dedup drops, old .vtt)."""
+    if len(subtitles_dict) < 400:
+        print("[-] Index looks too small to prune against; skipping.")
+        return
+    keep = set()
+    for tracks in subtitles_dict.values():
+        for e in tracks:
+            if e["url"].startswith(CDN_SRT_BASE_URL):
+                rel = urllib.parse.unquote(e["url"][len(CDN_SRT_BASE_URL):])
+                keep.add(os.path.join(OUTPUT_SUBS_DIR, *rel.split("/")))
+    removed, freed = 0, 0
+    for root, _, files in os.walk(OUTPUT_SUBS_DIR):
+        for name in files:
+            if not name.endswith((".ass", ".vtt")):
+                continue
+            path = os.path.join(root, name)
+            if path in keep:
+                continue
+            try:
+                freed += os.path.getsize(path)
+                os.remove(path)
+                removed += 1
+            except OSError as e:
+                print(f"    [-] could not remove {name}: {e}")
+    if removed:
+        print(f"[+] Pruned {removed} unreferenced file(s), {freed / 2**20:.0f} MiB freed.")
 def published_episode_ids():
     """Every id the four catalogs present, with and without pp_. None if unreadable."""
     ids = set()
@@ -433,6 +460,8 @@ def main():
 
     for ep_id in subtitles_dict:
         subtitles_dict[ep_id].sort(key=subtitle_sort_key)
+
+    prune_unreferenced(subtitles_dict)
 
     os.makedirs(os.path.dirname(OUTPUT_JSON), exist_ok=True)
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:

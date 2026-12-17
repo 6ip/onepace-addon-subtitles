@@ -251,19 +251,27 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     events.insert(0, bline)
     stats["slot"] = slot
 
-    out, section = [], None
+    # Some Final Subs files are two scripts concatenated, so a section can repeat;
+    # the content was merged on the way in and must be emitted exactly once.
+    out, section, done = [], None, set()
     for line in head:
-        out.append(line)
         low = line.strip().lower()
-        if low == "[v4+ styles]":
-            section = "styles"
-        elif low == "[events]":
-            section = "events"
-        elif line.strip().startswith("Format:"):
-            if section == "styles":
-                out.extend(kept_styles)
-            elif section == "events":
-                out.extend(events)
+        if low in ("[v4+ styles]", "[events]"):
+            nxt = "styles" if low == "[v4+ styles]" else "events"
+            if nxt in done:
+                section = "skip"          # a repeat after the section was written
+            elif nxt != section:
+                section = nxt
+                out.append(line)          # a repeat before it keeps the open section
+            continue
+        if section == "skip":
+            if line.strip().startswith("Format:"):
+                section = None
+            continue
+        out.append(line)
+        if line.strip().startswith("Format:") and section in ("styles", "events"):
+            out.extend(kept_styles if section == "styles" else events)
+            done.add(section)
             section = None
 
     result = "".join(out)
