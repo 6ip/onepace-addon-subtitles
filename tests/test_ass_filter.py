@@ -124,3 +124,59 @@ def test_inline_fn_is_collected():
         "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,{\\fnOP_SKULL}Sign\n",
     ])
     assert "OP_SKULL" in families(fonts)
+
+
+OP_MARKER = "Comment: 0,0:00:30.00,0:00:30.05,Main,op,0,0,0,,{OP}\n"
+ED_MARKER = "Comment: 0,0:20:00.00,0:20:00.05,Main,ed,0,0,0,,{ED}\n"
+LYR = [{"start_ms": 0, "end_ms": 2000, "text": "first line"},
+       {"start_ms": 2000, "end_ms": 4000, "text": "second\nline"}]
+
+
+def test_lyrics_need_a_marker():
+    out, _, st = filter_ass(build(["Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
+                            op_dialogues=LYR)
+    assert st["lyrics"] == 0
+    assert "OnePaceLyrics" not in out
+
+
+def test_lyrics_are_offset_from_the_marker():
+    out, _, st = filter_ass(build([OP_MARKER,
+                                   "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
+                            op_dialogues=LYR)
+    assert st["lyrics"] == 2
+    assert "Style: OnePaceLyrics," in out
+    assert "Dialogue: 0,0:00:30.00,0:00:32.00,OnePaceLyrics,,0,0,0,,first line" in out
+
+
+def test_ed_marker_offsets_the_ending():
+    out, _, st = filter_ass(build([ED_MARKER,
+                                   "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
+                            ed_dialogues=LYR)
+    assert st["lyrics"] == 2
+    assert "0:20:00.00,0:20:02.00,OnePaceLyrics" in out
+
+
+def test_lyric_newlines_become_ass_breaks():
+    out, _, _ = filter_ass(build([OP_MARKER,
+                                  "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
+                           op_dialogues=LYR)
+    assert "second\\Nline" in out
+    assert "second\nline" not in out
+
+
+def test_lyric_braces_cannot_become_override_tags():
+    out, _, _ = filter_ass(build([OP_MARKER,
+                                  "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
+                           op_dialogues=[{"start_ms": 0, "end_ms": 1000, "text": "{\\fs200}big"}])
+    assert "{\\fs200}big" not in out
+    assert "(\\fs200)big" in out
+
+
+def test_brand_steps_aside_for_lyrics_in_its_window():
+    early = [{"start_ms": 0, "end_ms": 4000, "text": "sings"}]
+    marker = "Comment: 0,0:00:02.00,0:00:02.05,Main,op,0,0,0,,{OP}\n"
+    _, _, st = filter_ass(build([marker,
+                                 "Dialogue: 0,0:05:00.00,0:05:02.00,Main,,0,0,0,,Hi\n"]),
+                          op_dialogues=early)
+    assert st["lyrics"] == 1
+    assert st["slot"] == 9

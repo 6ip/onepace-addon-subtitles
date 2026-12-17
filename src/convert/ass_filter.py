@@ -27,6 +27,9 @@ BRAND_HOLD   = 6.0
 BRAND_SLOTS  = (8, 9, 7, 6, 4, 3, 1)
 BRAND_TRIES  = (1.0, 7.5, 14.0, 20.5)
 
+LYRICS_STYLE = "OnePaceLyrics"
+ED_NAMES     = ("ed", "ending")
+
 
 def _ms(stamp):
     m = TIME.match(stamp.strip())
@@ -106,12 +109,42 @@ def _brand(events, kept_styles, aligns, play_x, play_y, taken):
     return style, line, slot
 
 
-def filter_ass(src):
+def _dialogue_font(events, kept_styles):
+    counts = {}
+    for e in events:
+        if e.startswith("Dialogue:"):
+            k = e.split(",", 9)[3].strip()
+            counts[k] = counts.get(k, 0) + 1
+    by_name = {st.split(":", 1)[1].split(",")[0].strip(): st for st in kept_styles}
+    for n, _ in sorted(counts.items(), key=lambda kv: -kv[1]):
+        if n in by_name:
+            return by_name[n].split(",")[1].strip()
+    return BRAND_FONT
+
+
+def _lyric_lines(dialogues, offset_ms, style_name):
+    out = []
+    for d in dialogues or ():
+        text = (d.get("text") or "").strip()
+        if not text:
+            continue
+        start, end = d["start_ms"] + offset_ms, d["end_ms"] + offset_ms
+        if end <= start or start < 0:
+            continue
+        text = text.replace("{", "(").replace("}", ")")
+        text = re.sub(r"[\r\n]+", r"\\N", text)
+        out.append("Dialogue: 0,%s,%s,%s,,0,0,0,,%s\n"
+                   % (_stamp(start), _stamp(end), style_name, text))
+    return out
+
+
+def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     """Return (text, font_families, stats). Drops animation bulk, keeps typesetting."""
     head, events, styles = [], [], []
     aligns, section = {}, None
     play_x, play_y = 1920, 1080
-    stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None}
+    op_start_ms = ed_start_ms = None
+    stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None, "lyrics": 0}
     rewritten = 0
 
     for raw in src.splitlines(True):
@@ -136,6 +169,12 @@ def filter_ass(src):
                 events.append(raw)
                 continue
             name, effect, text = f[4].strip().lower(), f[8].strip().lower(), f[9]
+            if s.startswith("Comment:"):
+                style_l = f[3].strip().lower()
+                if name == "op" and op_start_ms is None:
+                    op_start_ms = _ms(f[1])
+                elif (name in ED_NAMES or "ending" in style_l) and ed_start_ms is None:
+                    ed_start_ms = _ms(f[1])
             cat = _classify(name, effect, text)
             if cat:
                 stats["dropped"][cat] = stats["dropped"].get(cat, 0) + 1
@@ -189,6 +228,22 @@ def filter_ass(src):
         events.insert(0, "Dialogue: 0,0:00:00.00,0:00:10.00,%s,,0,0,0,,%s%s\n"
                       % (pick, HIDE_TAGS, WARN_TEXT))
         stats["warning"] = "injected"
+
+    lyrics = []
+    if op_dialogues and op_start_ms is not None:
+        lyrics += _lyric_lines(op_dialogues, op_start_ms, LYRICS_STYLE)
+    if ed_dialogues and ed_start_ms is not None:
+        lyrics += _lyric_lines(ed_dialogues, ed_start_ms, LYRICS_STYLE)
+    if lyrics:
+        size = max(26, int(round(62 * (play_y or 1080) / 1080.0)))
+        marg = max(16, int(round(34 * (play_y or 1080) / 1080.0)))
+        kept_styles.append(
+            "Style: %s,%s,%d,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,"
+            "100,100,0,0,1,3.0,1.6,8,60,60,%d,1\n"
+            % (LYRICS_STYLE, _dialogue_font(events, kept_styles), size, marg))
+        aligns[LYRICS_STYLE.lower()] = 8
+        events.extend(lyrics)
+        stats["lyrics"] = len(lyrics)
 
     taken = {st.split(":", 1)[1].split(",")[0].strip().lower() for st in kept_styles}
     bstyle, bline, slot = _brand(events, kept_styles, aligns, play_x, play_y, taken)

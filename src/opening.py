@@ -9,7 +9,9 @@ from .lang import BIDI_MARKS_RE, RTL_LANGS, RTL_SCRIPT_RE, SCRIPT_RE_FOR_LANG, f
 from .paths import RAW_ASS_BASE_URL
 from .properties import match_rule
 
-def process_op_ed_file(ass_content: str, offset_ms: int, lang_code: str) -> list:
+def process_op_ed_file(ass_content: str, offset_ms: int, lang_code: str,
+                       visual_rtl: bool = True) -> list:
+    # visual_rtl is a VTT-only hack; libass reorders RTL itself.
     # Strip invisible typesetter spacers ({...alphaFF...}word{...alpha00...}) on a SINGLE line.
     # The \n exclusions keep this from crossing line boundaries and eating real title-card
     # text that uses fade-in animations (e.g. \1a&HFF&\t(...,\1a&H00&)).
@@ -181,7 +183,7 @@ def process_op_ed_file(ass_content: str, offset_ms: int, lang_code: str) -> list
                 f["start_ms"] = min(f["start_ms"], d["start_ms"])
                 break
         if not is_dup:
-            if RTL_SCRIPT_RE.search(d["text"]):
+            if visual_rtl and RTL_SCRIPT_RE.search(d["text"]):
                 clean_d_text = BIDI_MARKS_RE.sub('', d["text"]).strip()
                 if lang_code in RTL_LANGS:
                     d["text"] = fix_rtl_visual_typing(clean_d_text)
