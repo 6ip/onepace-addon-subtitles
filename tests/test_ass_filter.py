@@ -30,6 +30,10 @@ def run(events):
     return filter_ass(build(events))
 
 
+def families(fonts):
+    return {f for f, _, _ in fonts}
+
+
 def test_drops_the_bulk_keeps_dialogue():
     out, fonts, st = run([
         "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Real line\n",
@@ -49,14 +53,14 @@ def test_drops_the_bulk_keeps_dialogue():
 def test_prunes_unused_styles_and_their_fonts():
     out, fonts, st = run(["Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hello\n"])
     assert "Style: Unused," not in out
-    assert "Azuki" not in fonts
-    assert "Impress BT Pace" in fonts
+    assert "Azuki" not in families(fonts)
+    assert "Impress BT Pace" in families(fonts)
     assert st["styles_pruned"] >= 2
 
 
 def test_brand_font_is_always_listed():
     _, fonts, _ = run(["Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hello\n"])
-    assert BRAND_FONT in fonts
+    assert BRAND_FONT in families(fonts)
 
 
 def test_brand_takes_top_centre_when_free():
@@ -104,3 +108,19 @@ def test_output_keeps_the_script_header():
     assert "[V4+ Styles]" in out
     assert "[Events]" in out
     assert out.index("[V4+ Styles]") < out.index("[Events]")
+
+
+def test_style_weight_flags_reach_the_font_list():
+    _, fonts, _ = run([
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hello\n",
+    ])
+    byname = {f: (b, i) for f, b, i in fonts}
+    assert byname["Impress BT Pace"] == (False, False)
+    assert byname[BRAND_FONT][0] is True
+
+
+def test_inline_fn_is_collected():
+    _, fonts, _ = run([
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,{\\fnOP_SKULL}Sign\n",
+    ])
+    assert "OP_SKULL" in families(fonts)

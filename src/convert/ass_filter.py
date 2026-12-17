@@ -196,9 +196,15 @@ def filter_ass(src):
     events.insert(0, bline)
     stats["slot"] = slot
 
-    fonts = {st.split(",")[1].strip() for st in kept_styles}
+    fonts = set()
+    for st in kept_styles:
+        p = st.split(":", 1)[1].split(",")
+        bold = len(p) > 7 and p[7].strip() not in ("0", "")
+        ital = len(p) > 8 and p[8].strip() not in ("0", "")
+        fonts.add((p[1].strip(), bold, ital))
     for e in events:
-        fonts.update(x.strip() for x in INLINE_FN.findall(e))
+        for x in INLINE_FN.findall(e):
+            fonts.add((x.strip(), False, False))
 
     out, section = [], None
     for line in head:
