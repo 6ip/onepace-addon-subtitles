@@ -1,7 +1,8 @@
 """Shrink a One Pace .ass to what libass needs, keeping the typesetting."""
+import io
 import re
 
-RAW_BASE = "https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/refs/heads/main/"
+from . import fonts
 
 EFFECT_NAMES = frozenset((
     "lead-in", "hi-light", "lead-out", "verse", "karaoke", "mask", "glow", "shape",
@@ -21,7 +22,6 @@ WARN_TEXT = r'One Pace Addon\NEnable "Style ASS subtitles" in the settings!'
 
 BRAND_TEXT   = "One Pace Addon"
 BRAND_FONT   = "Duality"
-BRAND_URL    = RAW_BASE + "main/Other/Common%20Fonts/Duality.ttf"
 BRAND_COLOUR = "&H00FFD59C"
 BRAND_HOLD   = 6.0
 BRAND_SLOTS  = (8, 9, 7, 6, 4, 3, 1)
@@ -251,16 +251,6 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     events.insert(0, bline)
     stats["slot"] = slot
 
-    fonts = set()
-    for st in kept_styles:
-        p = st.split(":", 1)[1].split(",")
-        bold = len(p) > 7 and p[7].strip() not in ("0", "")
-        ital = len(p) > 8 and p[8].strip() not in ("0", "")
-        fonts.add((p[1].strip(), bold, ital))
-    for e in events:
-        for x in INLINE_FN.findall(e):
-            fonts.add((x.strip(), False, False))
-
     out, section = [], None
     for line in head:
         out.append(line)
@@ -276,5 +266,44 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
                 out.extend(events)
             section = None
 
+    result = "".join(out)
     stats["events_kept"] = len(events)
-    return "".join(out), sorted(fonts), stats
+    return result, families_in(result), stats
+
+
+def families_in(text):
+    """(family, bold, italic) for every face a built file asks for. Reading this
+    back off disk is what lets a cached episode still emit its font list."""
+    fams = set()
+    section = None
+    for raw in text.splitlines():
+        s = raw.strip()
+        low = s.lower()
+        if s.startswith("[") and s.endswith("]"):
+            section = low
+            continue
+        if section == "[v4+ styles]" and s.startswith("Style:"):
+            p = s.split(":", 1)[1].split(",")
+            if len(p) > 1:
+                fams.add((p[1].strip(),
+                          len(p) > 7 and p[7].strip() not in ("0", ""),
+                          len(p) > 8 and p[8].strip() not in ("0", "")))
+        elif section == "[events]":
+            for x in INLINE_FN.findall(raw):
+                fams.add((x.strip(), False, False))
+    return sorted(fams)
+
+
+def build(src, op_dialogues=None, ed_dialogues=None):
+    """Filtered ASS plus the font URLs its styles ask for."""
+    out, families, stats = filter_ass(src, op_dialogues, ed_dialogues)
+    urls, missing = fonts.urls_for(families)
+    stats["fonts_missing"] = missing
+    return out, urls, stats
+
+
+def font_urls_for_file(path):
+    """The same list for a file already on disk, without rebuilding it."""
+    with io.open(path, encoding="utf-8-sig", errors="replace") as fh:
+        urls, _ = fonts.urls_for(families_in(fh.read()))
+    return urls

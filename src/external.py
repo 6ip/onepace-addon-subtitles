@@ -3,7 +3,7 @@ import os
 import json
 import hashlib
 import urllib.parse
-from .convert.ass_to_vtt import ass_to_vtt
+from .convert.ass_filter import build as build_ass, font_urls_for_file
 from .lang import LANG_SHORT
 from .paths import CDN_SRT_BASE_URL, EXTERNAL_DIR, EXTERNAL_INDEX, EXTERNAL_STATE, OUTPUT_SUBS_DIR
 
@@ -11,7 +11,7 @@ EXTERNAL_TAGS = {}
 
 
 def _subtitle_digest(url: str):
-    """md5 of the local .vtt behind a CDN url; None if unreadable (never deduped)."""
+    """md5 of the local file behind a CDN url; None if unreadable (never deduped)."""
     if not url.startswith(CDN_SRT_BASE_URL):
         return None
     rel = urllib.parse.unquote(url[len(CDN_SRT_BASE_URL):])
@@ -89,7 +89,8 @@ def external_output_dir(stremio_id, subtitles_dict, folder_by_prefix, overrides)
     return None
 
 
-def run_external_pass(subtitles_dict, have, local_hashes, folder_by_prefix, overrides):
+def run_external_pass(subtitles_dict, have, local_hashes, folder_by_prefix, overrides,
+                      font_sink=None):
     """
     Fill (episode, language) gaps from our own complete .ass files.
 
@@ -135,18 +136,17 @@ def run_external_pass(subtitles_dict, have, local_hashes, folder_by_prefix, over
         sub_id = f"{stremio_id}_{tag}_{short}" if tag else f"{stremio_id}_{short}"
         nested_dir = os.path.join(OUTPUT_SUBS_DIR, *rel_dir.split("/"))
         os.makedirs(nested_dir, exist_ok=True)
-        local_vtt_path = os.path.join(nested_dir, f"{sub_id}.vtt")
+        local_ass_path = os.path.join(nested_dir, f"{sub_id}.ass")
 
         hash_key = f"external/{filename}"
         file_sha = file_digest(source)
-        if (not os.path.exists(local_vtt_path)) or local_hashes.get(hash_key) != file_sha:
+        if (not os.path.exists(local_ass_path)) or local_hashes.get(hash_key) != file_sha:
             try:
                 with open(source, encoding="utf-8-sig", errors="ignore") as fh:
                     ass_text = fh.read()
-                vtt_text = ass_to_vtt(ass_text, None, None, lang_code,
-                                      spa_style_filter=False)
-                with open(local_vtt_path, "w", encoding="utf-8") as f:
-                    f.write(vtt_text)
+                ass_out, _, _ = build_ass(ass_text)
+                with open(local_ass_path, "w", encoding="utf-8") as f:
+                    f.write(ass_out)
                 local_hashes[hash_key] = file_sha
                 print(f"    [+] external: built {sub_id}")
             except Exception as e:
@@ -170,19 +170,25 @@ def run_external_pass(subtitles_dict, have, local_hashes, folder_by_prefix, over
         if not (stremio_id and lang_code and rel_dir):
             print(f"    [-] external: incomplete record for {sub_id}")
             continue
-        rel_path = f"{rel_dir}/{sub_id}.vtt"
+        rel_path = f"{rel_dir}/{sub_id}.ass"
         if not os.path.exists(os.path.join(OUTPUT_SUBS_DIR, *rel_path.split("/"))):
-            print(f"    [-] external: {sub_id}.vtt is missing, keeping the record")
+            print(f"    [-] external: {sub_id}.ass is missing, keeping the record")
             missing += 1
             continue
         if (stremio_id, lang_code) in repo_has:
             covered += 1                   # the repo has it now; the record stays
             continue
-        subtitles_dict.setdefault(stremio_id, []).append({
+        entry = {
             "id": sub_id,
             "url": CDN_SRT_BASE_URL + urllib.parse.quote(rel_path, safe='/'),
             "lang": lang_code,
-        })
+        }
+        track_fonts = font_urls_for_file(os.path.join(OUTPUT_SUBS_DIR, *rel_path.split("/")))
+        if track_fonts:
+            entry["fonts"] = track_fonts
+            if font_sink is not None:
+                font_sink.update(track_fonts)
+        subtitles_dict.setdefault(stremio_id, []).append(entry)
         have.add((stremio_id, lang_code))
         added += 1
 

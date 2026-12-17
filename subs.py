@@ -5,7 +5,8 @@ import json
 import time
 import urllib.request
 import urllib.parse
-from src.convert.ass_to_vtt import ass_to_vtt
+from src.convert import fonts
+from src.convert.ass_filter import build as build_ass, font_urls_for_file
 from src.dedupe import VARIANT_ID, dedup_and_label, subtitle_sort_key
 from src.external import run_external_pass
 from src.lang import LANG_MAP
@@ -88,6 +89,8 @@ def main():
             rel = p[len("main/"):]
             _ASS_PATH_INDEX[rel.lower()] = rel
 
+    print(f"[+] Indexed {fonts.build_index(tree_data.get('tree', []))} upstream fonts.")
+
     print("[?] Fetching sub.properties for OP/ED mapping...")
     try:
         prop_req = urllib.request.Request(RAW_ASS_BASE_URL + "main/sub.properties", headers={'User-Agent': 'Mozilla/5.0'})
@@ -118,6 +121,8 @@ def main():
 
     os.makedirs(OUTPUT_SUBS_DIR, exist_ok=True)
     subtitles_dict = {}
+    all_font_urls = set()
+    missing_fonts = {}
     
     ass_files = [item for item in tree_data.get("tree", []) if item.get("path", "").endswith(".ass")]
     print(f"[+] Found {len(ass_files)} .ass files to process. Starting conversion...")
@@ -210,19 +215,19 @@ def main():
             unique_sub_id = f"{original_unique_id}_{counter}"
             counter += 1
 
-        vtt_filename = f"{unique_sub_id}.vtt"
-        
+        ass_filename = f"{unique_sub_id}.ass"
+
         nested_dir = os.path.join(OUTPUT_SUBS_DIR, arc_folder, ep_folder)
-        os.makedirs(nested_dir, exist_ok=True) 
-        
-        local_vtt_path = os.path.join(nested_dir, vtt_filename)
-        
-        rel_path = f"{arc_folder}/{ep_folder}/{vtt_filename}"
+        os.makedirs(nested_dir, exist_ok=True)
+
+        local_ass_path = os.path.join(nested_dir, ass_filename)
+
+        rel_path = f"{arc_folder}/{ep_folder}/{ass_filename}"
         cdn_url = CDN_SRT_BASE_URL + urllib.parse.quote(rel_path, safe='/')
-        
+
         # OP/ED rules are keyed by whole numbers; a .5 shares its neighbour's era.
         op_path, ed_path = get_op_ed_paths(op_ed_key, int(float(ep_num)), lang_code, op_ed_rules)
-        file_exists = os.path.exists(local_vtt_path)
+        file_exists = os.path.exists(local_ass_path)
         
         if file_exists and path not in local_hashes and not full_rebuild:
             local_hashes[path] = file_sha
@@ -241,19 +246,21 @@ def main():
                         ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
                         
                     # Fetch, Parse, and Inject OP/ED
+                    # libass reorders RTL itself, so the visual pass stays off here.
                     op_dialogues, ed_dialogues = None, None
                     if op_path:
                         op_content = fetch_op_ed(op_path)
-                        if op_content: op_dialogues = process_op_ed_file(op_content, 0, lang_code)
+                        if op_content: op_dialogues = process_op_ed_file(op_content, 0, lang_code, False)
                     if ed_path:
                         ed_content = fetch_op_ed(ed_path)
-                        if ed_content: ed_dialogues = process_op_ed_file(ed_content, 0, lang_code)
-                        
-                    # Call the VTT function with injected themes
-                    vtt_text = ass_to_vtt(ass_text, op_dialogues, ed_dialogues, lang_code)
-                    
-                    with open(local_vtt_path, "w", encoding="utf-8") as f:
-                        f.write(vtt_text)
+                        if ed_content: ed_dialogues = process_op_ed_file(ed_content, 0, lang_code, False)
+
+                    ass_out, _, st = build_ass(ass_text, op_dialogues, ed_dialogues)
+                    for fam in st.get("fonts_missing", ()):
+                        missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
+
+                    with open(local_ass_path, "w", encoding="utf-8") as f:
+                        f.write(ass_out)
                         
                     local_hashes[path] = file_sha
                         
@@ -277,11 +284,16 @@ def main():
                 print(f"[-] Giving up on {filename} after 5 retries.")
                 continue
 
-        subtitles_dict[stremio_id].append({
+        entry = {
             "id": unique_sub_id,
             "url": cdn_url,
-            "lang": lang_code 
-        })
+            "lang": lang_code
+        }
+        track_fonts = font_urls_for_file(local_ass_path)
+        if track_fonts:
+            entry["fonts"] = track_fonts
+            all_font_urls.update(track_fonts)
+        subtitles_dict[stremio_id].append(entry)
 
         if i > 0 and i % 50 == 0:
             print(f"    -> Processing {i}/{len(ass_files)} files... (Autosaving hashes)")
@@ -349,15 +361,15 @@ def main():
         arc_folder = FOLDER_OVERRIDE.get(prefix) or folder_by_prefix.get(prefix) or arc_name
         ep_folder = pad_episode(ep_num)
         unique_sub_id = f"{stremio_id}_{short}"
-        vtt_filename = f"{unique_sub_id}.vtt"
+        ass_filename = f"{unique_sub_id}.ass"
         nested_dir = os.path.join(OUTPUT_SUBS_DIR, arc_folder, ep_folder)
         os.makedirs(nested_dir, exist_ok=True)
-        local_vtt_path = os.path.join(nested_dir, vtt_filename)
-        rel_path = f"{arc_folder}/{ep_folder}/{vtt_filename}"
+        local_ass_path = os.path.join(nested_dir, ass_filename)
+        rel_path = f"{arc_folder}/{ep_folder}/{ass_filename}"
         cdn_url = CDN_SRT_BASE_URL + urllib.parse.quote(rel_path, safe='/')
 
         # Convert only if missing or the source changed (hash-tracked like the main pass).
-        if (not os.path.exists(local_vtt_path)) or (local_hashes.get(fpath) != file_sha):
+        if (not os.path.exists(local_ass_path)) or (local_hashes.get(fpath) != file_sha):
             ok = False
             for attempt in range(5):
                 try:
@@ -365,9 +377,11 @@ def main():
                                                     headers={'User-Agent': 'Mozilla/5.0'})
                     with urllib.request.urlopen(dl_req) as dl_resp:
                         ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
-                    vtt_text = ass_to_vtt(ass_text, None, None, lang_code)  # OP/ED already baked in
-                    with open(local_vtt_path, "w", encoding="utf-8") as f:
-                        f.write(vtt_text)
+                    ass_out, _, st = build_ass(ass_text)  # OP/ED already baked in
+                    for fam in st.get("fonts_missing", ()):
+                        missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
+                    with open(local_ass_path, "w", encoding="utf-8") as f:
+                        f.write(ass_out)
                     local_hashes[fpath] = file_sha
                     time.sleep(0.5)
                     ok = True
@@ -386,16 +400,19 @@ def main():
             if not ok:
                 continue
 
-        subtitles_dict.setdefault(stremio_id, []).append({
-            "id": unique_sub_id, "url": cdn_url, "lang": lang_code
-        })
+        entry = {"id": unique_sub_id, "url": cdn_url, "lang": lang_code}
+        track_fonts = font_urls_for_file(local_ass_path)
+        if track_fonts:
+            entry["fonts"] = track_fonts
+            all_font_urls.update(track_fonts)
+        subtitles_dict.setdefault(stremio_id, []).append(entry)
         have.add((stremio_id, lang_code))  # so duplicate Final Subs don't double-add
         filled += 1
 
     print(f"[+] Final Subs fallback: filled {filled} missing (episode, language) gaps.")
 
     run_external_pass(subtitles_dict, have, local_hashes,
-                      folder_by_prefix, FOLDER_OVERRIDE)
+                      folder_by_prefix, FOLDER_OVERRIDE, all_font_urls)
 
     dedup_and_label(subtitles_dict)
 
@@ -409,6 +426,23 @@ def main():
     with open(HASHES_FILE, "w", encoding="utf-8") as f:
         json.dump(local_hashes, f, indent=4)
     
+    if missing_fonts:
+        print(f"\n[!] {len(missing_fonts)} font famil(ies) not published upstream; "
+              f"the baseline covers them:")
+        for fam, n in sorted(missing_fonts.items(), key=lambda kv: -kv[1])[:10]:
+            print(f"      {fam:34} {n} track(s)")
+
+    if all_font_urls:
+        print(f"\n[?] Checking {len(all_font_urls)} distinct font URLs...")
+        bad = fonts.check(sorted(all_font_urls))
+        if bad:
+            print(f"[-] {len(bad)} font URL(s) did not answer 200 - subtitles would "
+                  f"render as boxes:")
+            for url, why in bad[:10]:
+                print(f"      {why}  {url}")
+            raise SystemExit(1)
+        print("[+] Every font URL answers 200.")
+
     print(f"\n[+] Processed {len(subtitles_dict)} episodes.")
     print("[+] Subtitle files saved to meta/subs/")
     print("[+] hashes.json finalized!")

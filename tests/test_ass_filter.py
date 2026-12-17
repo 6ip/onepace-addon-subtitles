@@ -180,3 +180,34 @@ def test_brand_steps_aside_for_lyrics_in_its_window():
                           op_dialogues=early)
     assert st["lyrics"] == 1
     assert st["slot"] == 9
+
+
+def test_families_in_reads_a_built_file_back():
+    out, fonts_before, _ = run([
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,{\\fnOP_SKULL}Sign\n",
+    ])
+    from src.convert.ass_filter import families_in
+    assert families_in(out) == fonts_before
+
+
+def test_build_resolves_urls_and_survives_a_round_trip():
+    import io as _io
+    import os as _os
+    import tempfile
+    from src.convert import fonts as _fonts
+    from src.convert.ass_filter import build, font_urls_for_file
+    _fonts.build_index([{"path": p} for p in [
+        "main/Other/Common Fonts/Impress_BT_Pace_Regular.ttf",
+        "main/Other/Common Fonts/Duality.ttf",
+        "main/Other/Common Fonts/FOT_Greco_Std_DB_Strp.otf",
+        "main/Other/Arabic Fonts/Bahij Nassim.ttf",
+    ]])
+    out, urls, st = build(HEAD + "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n")
+    assert urls and all(u.startswith("https://raw.githubusercontent.com/") for u in urls)
+    fd, path = tempfile.mkstemp(suffix=".ass")
+    _os.close(fd)
+    try:
+        _io.open(path, "w", encoding="utf-8").write(out)
+        assert font_urls_for_file(path) == urls
+    finally:
+        _os.remove(path)

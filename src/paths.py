@@ -23,8 +23,8 @@ EXTERNAL_INDEX = os.path.join(EXTERNAL_DIR, "index.json")
 # and replayed on every run, including the bot's.
 EXTERNAL_STATE = os.path.join(BASE_DIR, "meta", "external.json")
 
-# Bump when ass_to_vtt logic changes: forces one full rebuild so old VTTs can't stay stale.
-CONVERTER_VERSION = 2
+# Bump when the converter changes: forces one full rebuild so old files cannot stay stale.
+CONVERTER_VERSION = 3
 
 CONFIG_URL = "https://raw.githubusercontent.com/6ip/onepace-streams/refs/heads/main/config.json"
 
