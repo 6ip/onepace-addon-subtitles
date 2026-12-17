@@ -1,0 +1,219 @@
+"""Shrink a One Pace .ass to what libass needs, keeping the typesetting."""
+import re
+
+RAW_BASE = "https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/refs/heads/main/"
+
+EFFECT_NAMES = frozenset((
+    "lead-in", "hi-light", "lead-out", "verse", "karaoke", "mask", "glow", "shape",
+    "gradient", "dust", "petals", "border clip", "move", "circle", "cross", "translation"))
+
+K_TAG     = re.compile(r"\\k[fo]?\d")
+DRAWING   = re.compile(r"\\p[1-9]")
+RESET     = re.compile(r"\\r([^\\}]+)")
+INLINE_FN = re.compile(r"\\fn([^\\}]+)")
+AN_TAG    = re.compile(r"\\an([1-9])")
+POS_TAG   = re.compile(r"\\(?:pos|move)\(\s*([-+]?[\d.]+)\s*,\s*([-+]?[\d.]+)")
+MPV_WARN  = re.compile(r"mpv\.?io", re.I)
+TIME      = re.compile(r"^(\d+):(\d\d):(\d\d)\.(\d\d)$")
+
+HIDE_TAGS = r"{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}"
+WARN_TEXT = r'One Pace Addon\NEnable "Style ASS subtitles" in the settings!'
+
+BRAND_TEXT   = "One Pace Addon"
+BRAND_FONT   = "Duality"
+BRAND_URL    = RAW_BASE + "main/Other/Common%20Fonts/Duality.ttf"
+BRAND_COLOUR = "&H00FFD59C"
+BRAND_HOLD   = 6.0
+BRAND_SLOTS  = (8, 9, 7, 6, 4, 3, 1)
+BRAND_TRIES  = (1.0, 7.5, 14.0, 20.5)
+
+
+def _ms(stamp):
+    m = TIME.match(stamp.strip())
+    if not m:
+        return None
+    h, mi, s, cs = (int(x) for x in m.groups())
+    return ((h * 60 + mi) * 60 + s) * 1000 + cs * 10
+
+
+def _stamp(ms):
+    cs = int(round(ms / 10.0))
+    s, cs = divmod(cs, 100)
+    mi, s = divmod(s, 60)
+    h, mi = divmod(mi, 60)
+    return "%d:%02d:%02d.%02d" % (h, mi, s, cs)
+
+
+def _classify(name, effect, text):
+    low = text.lower()
+    if K_TAG.search(text):
+        return "k-tag"
+    if ("fx" in effect or "effector" in effect or "template" in effect
+            or "code" in effect or "retime" in effect
+            or "fxgroup" in low or "_g." in low):
+        return "effector"
+    if name in EFFECT_NAMES:
+        return "effect-layer"
+    if DRAWING.search(text):
+        return "drawing"
+    return None
+
+
+def _slot(text, style_align, play_x, play_y):
+    """Where this line actually lands: \\pos wins over \\an wins over the style."""
+    pos = POS_TAG.search(text)
+    if pos:
+        x, y = float(pos.group(1)), float(pos.group(2))
+        col = 0 if x < play_x / 3.0 else (1 if x < 2 * play_x / 3.0 else 2)
+        base = 7 if y < play_y / 3.0 else (4 if y < 2 * play_y / 3.0 else 1)
+        return base + col
+    an = AN_TAG.search(text)
+    if an:
+        return int(an.group(1))
+    return style_align
+
+
+def _place_brand(events, aligns, play_x, play_y):
+    for start in BRAND_TRIES:
+        lo, hi = start * 1000, (start + BRAND_HOLD) * 1000
+        busy = set()
+        for e in events:
+            if not e.startswith("Dialogue:"):
+                continue
+            f = e.split(",", 9)
+            a, b = _ms(f[1]), _ms(f[2])
+            if a is None or b is None or b <= lo or a >= hi:
+                continue
+            busy.add(_slot(f[9], aligns.get(f[3].strip().lower(), 2), play_x, play_y))
+        for slot in BRAND_SLOTS:
+            if slot not in busy:
+                return start, slot
+    return BRAND_TRIES[0], 9
+
+
+def _brand(events, kept_styles, aligns, play_x, play_y, taken):
+    start, slot = _place_brand(events, aligns, play_x, play_y)
+    size = max(24, int(round(46 * (play_y or 1080) / 1080.0)))
+    marg = max(16, int(round(32 * (play_y or 1080) / 1080.0)))
+    name = "OnePaceAddon"
+    while name.lower() in taken:
+        name += "X"
+    style = ("Style: %s,%s,%d,%s,&H000000FF,&H00141414,&H64000000,-1,0,0,0,"
+             "100,100,0.4,0,1,2.8,1.8,%d,40,46,%d,1\n"
+             % (name, BRAND_FONT, size, BRAND_COLOUR, slot, marg))
+    line = ("Dialogue: 100,%s,%s,%s,,0,0,0,,{\\fad(450,550)}%s\n"
+            % (_stamp(start * 1000), _stamp((start + BRAND_HOLD) * 1000), name, BRAND_TEXT))
+    return style, line, slot
+
+
+def filter_ass(src):
+    """Return (text, font_families, stats). Drops animation bulk, keeps typesetting."""
+    head, events, styles = [], [], []
+    aligns, section = {}, None
+    play_x, play_y = 1920, 1080
+    stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None}
+    rewritten = 0
+
+    for raw in src.splitlines(True):
+        s = raw.strip()
+        low = s.lower()
+        if low.startswith("playresx:"):
+            try:
+                play_x = int(float(s.split(":", 1)[1]))
+            except ValueError:
+                pass
+        elif low.startswith("playresy:"):
+            try:
+                play_y = int(float(s.split(":", 1)[1]))
+            except ValueError:
+                pass
+        if s.startswith("[") and s.endswith("]"):
+            section = low
+
+        if section == "[events]" and s.startswith(("Dialogue:", "Comment:")):
+            f = raw.split(",", 9)
+            if len(f) < 10:
+                events.append(raw)
+                continue
+            name, effect, text = f[4].strip().lower(), f[8].strip().lower(), f[9]
+            cat = _classify(name, effect, text)
+            if cat:
+                stats["dropped"][cat] = stats["dropped"].get(cat, 0) + 1
+                stats["bytes"][cat] = stats["bytes"].get(cat, 0) + len(raw.encode("utf-8"))
+                continue
+            if MPV_WARN.search(text):
+                m = re.match(r"\{[^}]*\}", text)
+                block = m.group(0) if m else ""
+                if block and r"\b1" not in block:
+                    block = block[:-1] + r"\b1}"
+                f[9] = (block or HIDE_TAGS) + WARN_TEXT + "\n"
+                raw = ",".join(f)
+                rewritten += 1
+            events.append(raw)
+        elif section == "[v4+ styles]" and s.startswith("Style:"):
+            parts = s.split(":", 1)[1].split(",")
+            try:
+                aligns[parts[0].strip().lower()] = int(parts[18])
+            except (IndexError, ValueError):
+                aligns[parts[0].strip().lower()] = 2
+            styles.append(raw)
+        else:
+            head.append(raw)
+
+    used = set()
+    for e in events:
+        if e.startswith(("Dialogue:", "Comment:")):
+            used.add(e.split(",", 9)[3].strip().lower())
+        for m in RESET.finditer(e):
+            used.add(m.group(1).strip().lower())
+    used.add("default")
+
+    kept_styles = [st for st in styles
+                   if st.split(":", 1)[1].split(",")[0].strip().lower() in used]
+    stats["styles_kept"] = len(kept_styles)
+    stats["styles_pruned"] = len(styles) - len(kept_styles)
+
+    if rewritten:
+        stats["warning"] = "rewritten"
+    elif kept_styles:
+        counts = {}
+        for e in events:
+            if e.startswith("Dialogue:"):
+                k = e.split(",", 9)[3].strip()
+                counts[k] = counts.get(k, 0) + 1
+        by_name = {st.split(":", 1)[1].split(",")[0].strip(): st for st in kept_styles}
+        pick = next((n for n in by_name if "warning" in n.lower()), None)
+        if pick is None:
+            pick = next((n for n, _ in sorted(counts.items(), key=lambda kv: -kv[1])
+                         if n in by_name), next(iter(by_name)))
+        events.insert(0, "Dialogue: 0,0:00:00.00,0:00:10.00,%s,,0,0,0,,%s%s\n"
+                      % (pick, HIDE_TAGS, WARN_TEXT))
+        stats["warning"] = "injected"
+
+    taken = {st.split(":", 1)[1].split(",")[0].strip().lower() for st in kept_styles}
+    bstyle, bline, slot = _brand(events, kept_styles, aligns, play_x, play_y, taken)
+    kept_styles.append(bstyle)
+    events.insert(0, bline)
+    stats["slot"] = slot
+
+    fonts = {st.split(",")[1].strip() for st in kept_styles}
+    for e in events:
+        fonts.update(x.strip() for x in INLINE_FN.findall(e))
+
+    out, section = [], None
+    for line in head:
+        out.append(line)
+        low = line.strip().lower()
+        if low == "[v4+ styles]":
+            section = "styles"
+        elif low == "[events]":
+            section = "events"
+        elif line.strip().startswith("Format:"):
+            if section == "styles":
+                out.extend(kept_styles)
+            elif section == "events":
+                out.extend(events)
+            section = None
+
+    stats["events_kept"] = len(events)
+    return "".join(out), sorted(fonts), stats
