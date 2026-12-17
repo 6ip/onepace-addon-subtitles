@@ -8,6 +8,7 @@ from .convert.common import _KARAOKE_PATTERN, _X_POS_PATTERN, _Y_POS_PATTERN, _i
 from .lang import BIDI_MARKS_RE, RTL_LANGS, RTL_SCRIPT_RE, SCRIPT_RE_FOR_LANG, fix_rtl_visual_typing, wrap_rtl
 from .paths import RAW_ASS_BASE_URL
 from .properties import match_rule
+from .source import local_text
 
 def process_op_ed_file(ass_content: str, offset_ms: int, lang_code: str,
                        visual_rtl: bool = True) -> list:
@@ -231,13 +232,15 @@ def fetch_op_ed(path: str):
     print(f"    [+] Fetching Theme into memory: {filename}")
     download_url = RAW_ASS_BASE_URL + "main/" + urllib.parse.quote(path)
     try:
-        req = urllib.request.Request(download_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req) as resp:
-            content = resp.read().decode('utf-8-sig', errors='ignore')
+        content = local_text("main/" + path)
+        if content is None:
+            req = urllib.request.Request(download_url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req) as resp:
+                content = resp.read().decode('utf-8-sig', errors='ignore')
+            time.sleep(0.5)  # Be nice to GitHub's rate limits
             
         # 2. Save the text directly to our RAM cache for the next episode
         _OP_ED_CACHE[path] = content
-        time.sleep(0.5) # Be nice to GitHub's rate limits
         return content
     except Exception as e:
         print(f"    [-] Failed to fetch theme {path}: {e}")

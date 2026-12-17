@@ -12,6 +12,7 @@ from src.external import run_external_pass
 from src.lang import LANG_MAP
 from src.opening import _ASS_PATH_INDEX, fetch_op_ed, get_op_ed_paths, process_op_ed_file
 from src.paths import CDN_SRT_BASE_URL, CONFIG_URL, CONVERTER_VERSION, HASHES_FILE, META_FILES, META_URL_BASE, OUTPUT_JSON, OUTPUT_SUBS_DIR, RAW_ASS_BASE_URL, REPO_API_URL
+from src import source
 from src.properties import EP_NUMBER, clean_string, episode_token, pad_episode, parse_arc_folders, parse_folder_prefixes, parse_properties_rules
 
         
@@ -89,13 +90,19 @@ def main():
             rel = p[len("main/"):]
             _ASS_PATH_INDEX[rel.lower()] = rel
 
+    mirrored = source.index_tree(tree_data.get("tree", []))
+    if mirrored:
+        print(f"[+] Local mirror indexed: {mirrored} blobs will be read instead of downloaded.")
+
     print(f"[+] Indexed {fonts.build_index(tree_data.get('tree', []))} upstream fonts.")
 
     print("[?] Fetching sub.properties for OP/ED mapping...")
     try:
-        prop_req = urllib.request.Request(RAW_ASS_BASE_URL + "main/sub.properties", headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(prop_req) as response:
-            prop_text = response.read().decode('utf-8')
+        prop_text = source.local_text("main/sub.properties")
+        if prop_text is None:
+            prop_req = urllib.request.Request(RAW_ASS_BASE_URL + "main/sub.properties", headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(prop_req) as response:
+                prop_text = response.read().decode('utf-8')
         op_ed_rules = parse_properties_rules(prop_text)
         folder_prefixes = parse_folder_prefixes(prop_text)
         arc_folders = parse_arc_folders(prop_text)
@@ -241,9 +248,12 @@ def main():
             success = False
             for attempt in range(5):
                 try:
-                    dl_req = urllib.request.Request(download_url, headers={'User-Agent': 'Mozilla/5.0'})
-                    with urllib.request.urlopen(dl_req) as dl_resp:
-                        ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
+                    ass_text = source.local_text(path)
+                    downloaded = ass_text is None
+                    if downloaded:
+                        dl_req = urllib.request.Request(download_url, headers={'User-Agent': 'Mozilla/5.0'})
+                        with urllib.request.urlopen(dl_req) as dl_resp:
+                            ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
                         
                     # Fetch, Parse, and Inject OP/ED
                     # libass reorders RTL itself, so the visual pass stays off here.
@@ -265,7 +275,8 @@ def main():
                     local_hashes[path] = file_sha
                         
                     success = True
-                    time.sleep(0.5) 
+                    if downloaded:
+                        time.sleep(0.5)
                     break
                     
                 except urllib.error.HTTPError as e:
@@ -373,17 +384,21 @@ def main():
             ok = False
             for attempt in range(5):
                 try:
-                    dl_req = urllib.request.Request(RAW_ASS_BASE_URL + urllib.parse.quote(fpath),
-                                                    headers={'User-Agent': 'Mozilla/5.0'})
-                    with urllib.request.urlopen(dl_req) as dl_resp:
-                        ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
+                    ass_text = source.local_text(fpath)
+                    downloaded = ass_text is None
+                    if downloaded:
+                        dl_req = urllib.request.Request(RAW_ASS_BASE_URL + urllib.parse.quote(fpath),
+                                                        headers={'User-Agent': 'Mozilla/5.0'})
+                        with urllib.request.urlopen(dl_req) as dl_resp:
+                            ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
                     ass_out, _, st = build_ass(ass_text)  # OP/ED already baked in
                     for fam in st.get("fonts_missing", ()):
                         missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
                     with open(local_ass_path, "w", encoding="utf-8") as f:
                         f.write(ass_out)
                     local_hashes[fpath] = file_sha
-                    time.sleep(0.5)
+                    if downloaded:
+                        time.sleep(0.5)
                     ok = True
                     break
                 except urllib.error.HTTPError as e:
