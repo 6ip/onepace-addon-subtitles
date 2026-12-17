@@ -27,11 +27,14 @@ _REGION_NOTES = {
 
 _LABEL_MARKERS = re.compile(r'\(([^)]*)\)\s*$')
 
+# "English (EXT, CC) (2)" - the trailing count is a collision counter, not a marker.
+_LABEL_COLLISION = re.compile(r'\s*\(\s*\d+\s*\)\s*$')
+
 
 def subtitle_sort_key(entry: dict):
     """Sort by language, then cut (normal before EXT), plain track leading each."""
     label = entry.get("label") or ""
-    m = _LABEL_MARKERS.search(label)
+    m = _LABEL_MARKERS.search(_LABEL_COLLISION.sub("", label))
     markers = [part.strip() for part in m.group(1).split(",")] if m else []
 
     is_extended = 1 if _EXTENDED in markers else 0
@@ -41,7 +44,7 @@ def subtitle_sort_key(entry: dict):
     if known:
         rank = min(known)
     elif others:
-        rank = len(_VARIANT_RANK)       # unrecognised marker (e.g. "2") sorts last
+        rank = len(_VARIANT_RANK)       # a genuinely unrecognised marker sorts last
     else:
         rank = -1                       # unmarked track leads its cut
 
