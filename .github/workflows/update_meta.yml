@@ -35,7 +35,7 @@ jobs:
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
 
-          # Add all changes (JSONs, VTTs, and Hash memory)
+          # Add all changes (JSONs, subtitles, and Hash memory)
           git add .
 
           if git diff --staged --quiet; then

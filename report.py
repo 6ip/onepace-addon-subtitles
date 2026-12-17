@@ -41,7 +41,7 @@ def blob(rev, path):
 
 
 def episode_name(url_or_path):
-    """'meta/subs/08 Reverse Mountain/02/RM_2_ru.vtt' -> 'Reverse Mountain 2'."""
+    """'meta/subs/08 Reverse Mountain/02/RM_2_ru.ass' -> 'Reverse Mountain 2'."""
     tail = url_or_path.replace("%20", " ")
     if "meta/subs/" not in tail:
         return None
@@ -98,7 +98,7 @@ def staged_files():
         if len(parts) < 2:
             continue
         status, path = parts[0], parts[-1]
-        if not path.endswith(".vtt"):
+        if not path.endswith(".ass"):
             continue
         if status.startswith("R"):
             renamed.append(path)
