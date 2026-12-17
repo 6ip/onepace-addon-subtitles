@@ -22,6 +22,19 @@ def index_tree(items):
     return len(_TREE_SHA)
 
 
+def _disable(why):
+    """A desynced cat-file stream could return another blob's bytes, so stop trusting it."""
+    global _BATCH
+    print(f"[-] Local mirror disabled ({why}); falling back to downloads.")
+    _TREE_SHA.clear()
+    if _BATCH is not None:
+        try:
+            _BATCH.kill()
+        except Exception:
+            pass
+        _BATCH = None
+
+
 def _batch():
     global _BATCH
     if _BATCH is None:
@@ -41,13 +54,18 @@ def local_text(path):
         proc.stdin.write(sha.encode() + b"\n")
         proc.stdin.flush()
         header = proc.stdout.readline().split()
-        if len(header) != 3 or header[1] != b"blob":
+        if len(header) == 2 and header[1] == b"missing":
+            return None               # the clone is behind; the stream is still in step
+        if len(header) != 3 or header[1] != b"blob" or header[0] != sha.encode():
+            _disable("unexpected cat-file header")
             return None
         size = int(header[2])
         raw = proc.stdout.read(size)
         proc.stdout.read(1)
-    except Exception:
+    except Exception as e:
+        _disable(repr(e))
         return None
     if len(raw) != size:
+        _disable("short read")
         return None
     return raw.decode("utf-8-sig", errors="ignore")
