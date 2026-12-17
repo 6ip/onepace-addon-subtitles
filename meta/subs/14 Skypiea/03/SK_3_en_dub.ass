@@ -1,0 +1,551 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Roger Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Episode-Captions-207-,Impress BT Pace,99,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,0,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00003FFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.67,0:01:49.69,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:25.42,0:00:25.44,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:02:32.51,0:02:42.50,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:47.42,0:01:49.96,Main-207-,Luffy,0,0,0,,"The Forbidden Sacred Ground!
+Dialogue: 50,0:01:49.98,0:01:54.09,Main-207-,Luffy,0,0,0,,The Island Where God Lives\Nand Heaven's Judgement!"
+Dialogue: 50,0:01:54.09,0:01:56.72,Main-207-,Luffy,0,0,0,,There's actually a God?!
+Dialogue: 50,0:01:56.72,0:01:58.26,Main-207-,Luffy,0,0,0,,And he lives\Non an island up here
+Dialogue: 50,0:01:58.26,0:02:00.31,Main-207-,Luffy,0,0,0,,that no one's\Nallowed to walk on?
+Dialogue: 50,0:02:02.89,0:02:03.60,Main-207-,Conis,0,0,0,,He does.
+Dialogue: 50,0:02:03.60,0:02:05.52,Main-207-,Usopp,0,0,0,,I'm sure that everyone\Nnoticed the big sign
+Dialogue: 50,0:02:05.52,0:02:07.23,Main-207-,Usopp,0,0,0,,that said "Godland Skypiea."
+Dialogue: 50,0:02:07.23,0:02:10.65,Main-207-,Usopp,0,0,0,,That means this land is ruled\Nby the almighty God Eneru.
+Dialogue: 50,0:02:11.28,0:02:13.07,Main-207-,Usopp,0,0,0,,God's name is Eneru?
+Dialogue: 50,0:02:15.20,0:02:18.53,Main-207-,Usopp,0,0,0,,He knows and sees everything.\NHe's truly omniscient.
+Dialogue: 50,0:02:18.53,0:02:19.95,Main-207-,Usopp,0,0,0,,Everything?
+Dialogue: 50,0:02:19.95,0:02:23.91,Main-207-,Usopp,0,0,0,,He keeps his all-seeing eyes\Nfocused on everyone. Always.
+Dialogue: 50,0:02:23.91,0:02:25.00,Main-207-,Usopp,0,0,0,,For real?
+Dialogue: 50,0:02:25.00,0:02:26.04,Main-207-,Usopp,0,0,0,,Like right now?
+Dialogue: 50,0:02:26.04,0:02:27.29,Main-207-,Conis,0,0,0,,Oh, yes.
+Dialogue: 50,0:02:29.13,0:02:30.50,Main-207-,Conis,0,0,0,,I hate it when people stare\Nat me and I can't see them!
+Dialogue: 50,0:02:30.50,0:02:33.63,Main-207-,Nami,0,0,0,,I can't get over\Nthe size of those trees.
+Dialogue: 50,0:02:34.18,0:02:35.30,Main-207-,Conis,0,0,0,,{\an8}Wait a minute.
+Dialogue: 50,0:02:36.55,0:02:39.39,Main-207-,Conis,0,0,0,,So they do have earthen\Nground up here.
+Dialogue: 50,0:02:44.35,0:02:45.35,Main-207-,Conis,0,0,0,,I see.
+Dialogue: 50,0:02:45.35,0:02:48.36,Main-207-,Conis,0,0,0,,A place we're not allowed\Nto go to no matter what, huh?
+Dialogue: 50,0:02:48.69,0:02:49.27,Main-207-,Nami,0,0,0,,Ah!
+Dialogue: 50,0:02:49.27,0:02:50.98,Main-207-,Luffy,0,0,0,,I've seen that look in your\Neyes before, Luffy,
+Dialogue: 50,0:02:50.98,0:02:52.36,Main-207-,Luffy,0,0,0,,and it always gets\Nus into trouble!
+Dialogue: 50,0:02:52.36,0:02:53.69,Main-207-,Luffy,0,0,0,,When the lady says\Nwe can't go there
+Dialogue: 50,0:02:53.69,0:02:56.32,Main-207-,Luffy,0,0,0,,because it's sacred or whatever,\Nthat's exactly what she means!
+Dialogue: 50,0:02:56.32,0:02:57.49,Main-207-,Luffy,0,0,0,,We cannot go there!
+Dialogue: 50,0:02:57.49,0:02:59.83,Main-207-,Luffy,0,0,0,,I am not letting you drag me\Ndown with you this time!
+Dialogue: 50,0:02:59.83,0:03:01.62,Main-207-,Luffy,0,0,0,,No. Hey. Heh.
+Dialogue: 50,0:03:02.66,0:03:05.54,Main-207-,Nami,0,0,0,,I understand we're not\Nsupposed to go there.
+Dialogue: 50,0:03:07.88,0:03:08.92,Main-207-,Straw Hats,0,0,0,,Come on!
+Dialogue: 50,0:03:08.92,0:03:12.42,Main-207-,Straw Hats,0,0,0,,You really think I'm the kinda\Nguy who would do that? Heh.
+Dialogue: 50,0:03:13.21,0:03:15.34,Main-207-,Straw Hats,0,0,0,,{\q2}– Yes. Absolutely.\N– Yes. Absolutely.
+Dialogue: 50,0:03:17.09,0:03:17.80,Main-207-,Luffy,0,0,0,,Hey, wait.
+Dialogue: 50,0:03:17.80,0:03:19.80,Main-207-,Luffy,0,0,0,,If this guy is God, then\Nshouldn't he forgive you
+Dialogue: 50,0:03:19.80,0:03:21.10,Main-207-,Luffy,0,0,0,,no matter what you do?
+Dialogue: 50,0:03:21.10,0:03:22.76,Main-207-,Luffy,0,0,0,,Walking around on some\Nforbidden island
+Dialogue: 50,0:03:22.76,0:03:24.35,Main-207-,Luffy,0,0,0,,doesn't seem like\Na big deal to me.
+Dialogue: 50,0:03:24.35,0:03:25.35,Main-207-,Conis,0,0,0,,No.
+Dialogue: 50,0:03:25.35,0:03:27.31,Main-207-,Conis,0,0,0,,Breaking any law set\Nforth by our almighty
+Dialogue: 50,0:03:27.31,0:03:29.73,Main-207-,Conis,0,0,0,,is nothing less than sacrilege.
+Dialogue: 50,0:03:29.73,0:03:32.48,Main-207-,Luffy,0,0,0,,So I guess it\Ndoesn't matter either way.
+Dialogue: 50,0:03:33.86,0:03:36.65,Main-207-,Chopper,0,0,0,,He'd go even if it\Nmeant he'd die in the process.
+Dialogue: 50,0:03:37.36,0:03:38.95,Secondary-207-,Sanji,0,0,0,,{\an8}Nami! Nami...
+Dialogue: 50,0:03:38.45,0:03:40.57,Main-207-,Sanji,0,0,0,,All right. Let's\Ngo and find her!
+Dialogue: 50,0:03:40.32,0:03:41.53,Secondary-207-,Sanji,0,0,0,,{\an8}We're wasting time!
+Dialogue: 50,0:03:41.53,0:03:43.24,Secondary-207-,Usopp,0,0,0,,{\an8}You don't care\Nabout saving Nami!
+Dialogue: 50,0:03:42.83,0:03:45.08,Main-207-,Sanji,0,0,0,,You just wanna satisfy\Nyour twisted urge
+Dialogue: 50,0:03:44.62,0:03:46.91,Secondary-207-,Sanji,0,0,0,,{\an8}to do the exact opposite\Nof what you've been told!
+Dialogue: 50,0:03:50.46,0:03:54.46,Main-207-,Nami,0,0,0,,Those are the biggest\Ntrees I've ever seen in my life.
+Dialogue: 50,0:03:54.46,0:03:56.38,Main-207-,Nami,0,0,0,,They've gotta be\Nhundreds of years old.
+Dialogue: 50,0:03:56.38,0:03:59.64,Main-207-,Nami,0,0,0,,That, or things grow bigger\Na few miles up in the sky.
+Dialogue: 50,0:04:00.30,0:04:02.51,Main-207-,Nami,0,0,0,,And they're so tall.
+Dialogue: 50,0:04:03.85,0:04:06.31,Main-207-,Nami,0,0,0,,I can't even see\Nwhere they top out.
+Dialogue: 50,0:04:08.69,0:04:11.10,Main-207-,Nami,0,0,0,,Luffy, we gotta get going.
+Dialogue: 50,0:04:11.10,0:04:13.57,Main-207-,Luffy,0,0,0,,Yeah, I know.\NJust gimme a second.
+Dialogue: 50,0:04:13.57,0:04:14.78,Main-207-,Nami,0,0,0,,Fine. Don't listen to me.
+Dialogue: 50,0:04:14.78,0:04:17.24,Main-207-,Nami,0,0,0,,But you're gonna feel awful\Nif something bad happens to Nami
+Dialogue: 50,0:04:17.24,0:04:19.28,Main-207-,Nami,0,0,0,,while you're busy\Nstuffing your face.
+Dialogue: 50,0:04:19.91,0:04:21.20,Main-207-,Luffy,0,0,0,,The food'll be here\Nwhen we get back!
+Dialogue: 50,0:04:21.78,0:04:23.74,Main-207-,Luffy,0,0,0,,Mh-hm. I'm right behind you.
+Dialogue: 50,0:04:25.20,0:04:25.83,Main-207-,Luffy,0,0,0,,Conis, I know this guy,
+Dialogue: 50,0:04:25.83,0:04:27.37,Main-207-,Luffy,0,0,0,,and I could be here\Nall day waiting on him.
+Dialogue: 50,0:04:27.37,0:04:29.08,Main-207-,Luffy,0,0,0,,Could you tell me how\Nto get to the Upper Yard?
+Dialogue: 50,0:04:29.08,0:04:30.50,Main-207-,Luffy,0,0,0,,I gotta go help Nami.
+Dialogue: 50,0:04:30.50,0:04:32.58,Main-207-,Luffy,0,0,0,,But you don't know for sure.
+Dialogue: 50,0:04:32.58,0:04:33.67,Main-207-,Sanji,0,0,0,,Hm?
+Dialogue: 50,0:04:33.67,0:04:34.59,Main-207-,Sanji,0,0,0,,About Nami.
+Dialogue: 50,0:04:34.59,0:04:36.09,Main-207-,Sanji,0,0,0,,She might just be\Nout on the clouds
+Dialogue: 50,0:04:36.09,0:04:37.92,Main-207-,Sanji,0,0,0,,and nowhere near the Upper Yard.
+Dialogue: 50,0:04:37.92,0:04:38.88,Main-207-,Sanji,0,0,0,,I mean...
+Dialogue: 50,0:04:40.93,0:04:43.35,Main-207-,Conis,0,0,0,,I can't explain how\Ndevastating it could be to us
+Dialogue: 50,0:04:43.35,0:04:45.64,Main-207-,Conis,0,0,0,,to incur the wrath\Nof our God Eneru.
+Dialogue: 50,0:04:49.14,0:04:49.98,Main-207-,Zabo,0,0,0,,Help!
+Dialogue: 50,0:04:52.94,0:04:54.86,Main-207-,Zabo,0,0,0,,Somebody help me!
+Dialogue: 50,0:04:59.20,0:05:00.70,Main-207-,Luffy,0,0,0,,I can't live like this!
+Dialogue: 50,0:05:01.74,0:05:02.07,Main-207-,Luffy,0,0,0,,What's your problem?
+Dialogue: 50,0:05:02.07,0:05:03.20,Main-207-,Usopp,0,0,0,,I'm nervous.
+Dialogue: 50,0:05:27.06,0:05:27.89,Main-207-,Usopp,0,0,0,,Oh, no!
+Dialogue: 50,0:05:37.52,0:05:39.90,Main-207-,Nami,0,0,0,,Bastard. He took my prey.
+Dialogue: 50,0:05:42.03,0:05:44.70,Main-207-,Nami,0,0,0,,Those voices. Those sounds.
+Dialogue: 50,0:05:44.70,0:05:45.91,Main-207-,Nami,0,0,0,,What were they?
+Dialogue: 50,0:05:49.62,0:05:51.62,Main-207-,Shura,0,0,0,,Just give up!
+Dialogue: 50,0:05:51.62,0:05:53.21,Main-207-,Satori,0,0,0,,You should do the same.
+Dialogue: 50,0:05:53.21,0:05:55.29,Main-207-,Satori,0,0,0,,This boy is mine! Ha-ha!
+Dialogue: 50,0:05:55.29,0:05:56.54,Main-207-,Satori,0,0,0,,Not if I can help it!
+Dialogue: 50,0:05:56.54,0:05:59.09,Main-207-,Satori,0,0,0,,Oh, but it doesn't\Nlook like you can!
+Dialogue: 50,0:06:09.64,0:06:11.31,Main-207-,Nami,0,0,0,,Wait. What the...?
+Dialogue: 50,0:06:11.31,0:06:12.48,Main-207-,Nami,0,0,0,,Who are they?
+Dialogue: 50,0:06:13.18,0:06:15.27,Main-207-,Nami,0,0,0,,Something tells me\NI don't wanna find out.
+Dialogue: 50,0:06:15.27,0:06:16.90,Main-207-,Nami,0,0,0,,What's going on?
+Dialogue: 50,0:06:17.23,0:06:20.44,Main-207-,Pagaya,0,0,0,,Hmm. So this is your\Nold waver, huh?
+Dialogue: 50,0:06:21.40,0:06:23.45,Main-207-,Pagaya,0,0,0,,You should take\Nbetter care of it.
+Dialogue: 50,0:06:23.45,0:06:25.66,Main-207-,Pagaya,0,0,0,,It's not ours. We found\Nit like that that.
+Dialogue: 50,0:06:25.66,0:06:27.66,Main-207-,Pagaya,0,0,0,,Would you like me\Nto take a look at it?
+Dialogue: 50,0:06:27.66,0:06:30.58,Main-207-,Pagaya,0,0,0,,Assuming it's fixable, I should\Nbe able to do that for you.
+Dialogue: 50,0:06:30.58,0:06:33.25,Main-207-,Pagaya,0,0,0,,I'm an engineer\Nthat specializes in dial ships,
+Dialogue: 50,0:06:33.25,0:06:34.33,Main-207-,Pagaya,0,0,0,,so I should know.
+Dialogue: 50,0:07:18.96,0:07:20.46,Main-207-,Man,0,0,0,,What the...?
+Dialogue: 50,0:07:23.92,0:07:25.84,Main-207-,Man,0,0,0,,You, down there, help!
+Dialogue: 50,0:07:25.84,0:07:28.26,Main-207-,Man,0,0,0,,Please, give me a ride! Please!
+Dialogue: 50,0:07:28.26,0:07:31.93,Main-207-,Man,0,0,0,,You want a ride? But this\Nis a one person boat.
+Dialogue: 50,0:07:31.93,0:07:33.56,Main-207-,Man,0,0,0,,Please help me!
+Dialogue: 50,0:07:33.56,0:07:35.94,Main-207-,Man,0,0,0,,Oh, I can't. There's no room.
+Dialogue: 50,0:07:36.35,0:07:39.31,Main-207-,Man,0,0,0,,Either give me the boat\Nor I'll slice you up!
+Dialogue: 50,0:07:40.69,0:07:41.94,Main-207-,Zabo,0,0,0,,Guerilla!
+Dialogue: 50,0:07:45.15,0:07:45.99,Main-207-,Zabo,0,0,0,,No.
+Dialogue: 50,0:08:07.84,0:08:09.68,Main-207-,Wyper,0,0,0,,Is this Eneru's doing?
+Dialogue: 50,0:08:18.56,0:08:20.77,Main-207-,Wyper,0,0,0,,How dare you harm Vearth!
+Dialogue: 50,0:09:03.86,0:09:06.19,Main-207-,Ohm,0,0,0,,Get some water\Ndials down here now!
+Dialogue: 50,0:09:06.19,0:09:07.78,Main-207-,Ohm,0,0,0,,The fire's spreading!
+Dialogue: 50,0:09:12.91,0:09:14.70,Main-207-,McKinley,0,0,0,,Form up. Salute!
+Dialogue: 50,0:09:15.91,0:09:16.74,Main-207-,McKinley,0,0,0,,{\q2}– Heso!\N– Heso!
+Dialogue: 50,0:09:20.04,0:09:21.66,Main-207-,McKinley,0,0,0,,Good day. Heso!
+Dialogue: 50,0:09:21.66,0:09:23.67,Main-207-,McKinley,0,0,0,,What are the White\NBerets doing here?
+Dialogue: 50,0:09:24.04,0:09:26.00,Main-207-,Woman,0,0,0,,Oh, no, something\Nmust've happened.
+Dialogue: 50,0:09:26.38,0:09:28.88,Main-207-,Woman,0,0,0,,You are all warned\Nto use extreme caution!
+Dialogue: 50,0:09:28.88,0:09:30.84,Main-207-,Woman,0,0,0,,I've received word\Nthat illegal entrants
+Dialogue: 50,0:09:30.84,0:09:33.97,Main-207-,McKinley,0,0,0,,have infiltrated Skypiea\Nthrough Angel Beach today.
+Dialogue: 50,0:09:35.43,0:09:37.76,Main-207-,McKinley,0,0,0,,There are reportedly\Nseven suspects!
+Dialogue: 50,0:09:37.76,0:09:39.10,Main-207-,McKinley,0,0,0,,But do not worry!
+Dialogue: 50,0:09:39.10,0:09:41.10,Main-207-,McKinley,0,0,0,,You can help with our\Nsearch and investigation
+Dialogue: 50,0:09:41.10,0:09:43.14,Main-207-,McKinley,0,0,0,,by reporting all\Nsuspicious activity!
+Dialogue: 50,0:09:43.14,0:09:45.19,Main-207-,McKinley,0,0,0,,Leave it to the White Berets!
+Dialogue: 50,0:09:45.19,0:09:49.40,Main-207-,McKinley,0,0,0,,{\q2}– White Berets!\N– White Berets!
+Dialogue: 50,0:09:49.40,0:09:50.49,Main-207-,Gedatsu,0,0,0,,Did you see that?
+Dialogue: 50,0:09:50.49,0:09:53.66,Main-207-,Gedatz,0,0,0,,It appeared as if he was talking\Nto someone in the water.
+Dialogue: 50,0:09:53.66,0:09:55.78,Main-207-,Satori,0,0,0,,He was probably delusional.
+Dialogue: 50,0:09:55.78,0:09:58.87,Main-207-,Shura,0,0,0,,Would someone\Nplease shut that dog up?
+Dialogue: 50,0:09:58.87,0:10:02.21,Main-207-,Satori,0,0,0,,He was most likely\Nbegging for his life.
+Dialogue: 50,0:10:02.21,0:10:05.08,Main-207-,Ohm,0,0,0,,Why did Eneru take\Ncare of that guy himself?
+Dialogue: 50,0:10:05.08,0:10:08.34,Main-207-,Ohm,0,0,0,,Isn't that why he sent us\Nhere in the first place?
+Dialogue: 50,0:10:08.34,0:10:10.00,Main-207-,Gedatsu,0,0,0,,We probably ran out of time.
+Dialogue: 50,0:10:10.00,0:10:11.42,Main-207-,Satori,0,0,0,,Ran out of time?
+Dialogue: 50,0:10:12.42,0:10:14.01,Main-207-,Gedatsu,0,0,0,,Yet another group\Nof illegal entrants
+Dialogue: 50,0:10:14.01,0:10:16.26,Main-207-,Shura,0,0,0,,have already\Ninfiltrated Skypiea.
+Dialogue: 50,0:10:16.93,0:10:18.01,Main-207-,Shura,0,0,0,,Again?
+Dialogue: 50,0:10:18.01,0:10:20.35,Main-207-,Gedatz,0,0,0,,Old lady Amazon\Ninformed us that it's a ship
+Dialogue: 50,0:10:20.35,0:10:23.14,Main-207-,Gedatz,0,0,0,,with seven Blue Sea\Ndwellers on board.
+Dialogue: 50,0:10:23.14,0:10:25.44,Thoughts-207-,Nami,0,0,0,,Seven Blue Sea dwellers?
+Dialogue: 50,0:10:25.44,0:10:27.48,Thoughts-207-,Nami,0,0,0,,That's probably us!
+Dialogue: 50,0:10:27.48,0:10:29.23,Main-207-,Nami,0,0,0,,We're here illeagally?
+Dialogue: 50,0:10:29.23,0:10:31.28,Flashbacks-207-,Amazon,0,0,0,,But if you wish to proceed,
+Dialogue: 50,0:10:31.28,0:10:33.15,Flashbacks-207-,Amazon,0,0,0,,you must first pay\Nthe entrance fee
+Dialogue: 50,0:10:33.15,0:10:35.16,Flashbacks-207-,Amazon,0,0,0,,of one billion\Nextols per person.
+Dialogue: 50,0:10:35.16,0:10:36.95,Flashbacks-207-,Amazon,0,0,0,,That is the law.
+Dialogue: 50,0:10:38.78,0:10:43.00,Thoughts-207-,Nami,0,0,0,,Because we didn't pay\Nthe entrance fee? No way!
+Dialogue: 50,0:10:43.75,0:10:45.29,Main-207-,Ohm,0,0,0,,Seven heads.
+Dialogue: 50,0:10:45.29,0:10:48.34,Main-207-,Ohm,0,0,0,,Looks like one of us\Nis gonna have to share.
+Dialogue: 50,0:10:48.34,0:10:51.21,Thoughts-207-,Nami,0,0,0,,What the heck is happening\Non this island?
+Dialogue: 50,0:10:51.21,0:10:53.30,Thoughts-207-,Nami,0,0,0,,And who are those people?
+Dialogue: 50,0:10:53.97,0:10:55.84,Thoughts-207-,Nami,0,0,0,,This is crazy!
+Dialogue: 50,0:11:04.77,0:11:07.02,Main-207-,Nami,0,0,0,,I need to get back\Nto the others to warn them.
+Dialogue: 50,0:11:07.02,0:11:09.90,Main-207-,Nami,0,0,0,,I just hope I get to them\Nbefore it's too late.
+Dialogue: 50,0:11:15.95,0:11:17.61,Main-207-,Chopper,0,0,0,,Beat this one, Usopp! Look!
+Dialogue: 50,0:11:20.45,0:11:22.83,Main-207-,Usopp,0,0,0,,I don't think that'll\Nbe a problem!
+Dialogue: 50,0:11:24.00,0:11:27.67,Main-207-,Usopp,0,0,0,,See? My cloud sculpture's so\Ngood it should be in a museum!
+Dialogue: 50,0:11:28.38,0:11:29.67,Main-207-,Chopper,0,0,0,,That's amazing!
+Dialogue: 50,0:11:30.04,0:11:32.96,Main-207-,Chopper,0,0,0,,That's the worst looking\Nart I've ever seen!
+Dialogue: 50,0:11:32.96,0:11:34.05,Main-207-,Luffy,0,0,0,,So can you fix it?
+Dialogue: 50,0:11:34.05,0:11:36.42,Main-207-,Pagaya,0,0,0,,I've never seen\Nparts like these before.
+Dialogue: 50,0:11:36.42,0:11:38.18,Main-207-,Pagaya,0,0,0,,Come on, just fix it already!
+Dialogue: 50,0:11:38.18,0:11:39.89,Main-207-,Pagaya,0,0,0,,I'm sorry, but until\NI have a chance
+Dialogue: 50,0:11:39.89,0:11:42.56,Main-207-,Pagaya,0,0,0,,to look at this closer,\NI don't know if I can fix it.
+Dialogue: 50,0:11:42.56,0:11:43.85,Main-207-,Pagaya,0,0,0,,Will you at least try?
+Dialogue: 50,0:11:43.85,0:11:45.23,Main-207-,Pagaya,0,0,0,,Yes, of course.
+Dialogue: 50,0:11:50.10,0:11:51.06,Main-207-,Pagaya,0,0,0,,Huh?
+Dialogue: 50,0:11:51.06,0:11:52.82,Main-207-,McKinley,0,0,0,,Looks like we have company.
+Dialogue: 50,0:12:00.62,0:12:02.53,Main-207-,McKinley,0,0,0,,You there! On the beach!
+Dialogue: 50,0:12:02.53,0:12:03.66,Main-207-,McKinley,0,0,0,,Don't move!
+Dialogue: 50,0:12:03.66,0:12:05.95,Main-207-,McKinley,0,0,0,,Does he mean us?
+Dialogue: 50,0:12:17.76,0:12:21.05,Main-207-,Sanji,0,0,0,,Hey, uh...\Nwhy are they crawling?
+Dialogue: 50,0:12:21.05,0:12:22.10,Main-207-,Usopp,0,0,0,,Who knows?
+Dialogue: 50,0:12:22.10,0:12:25.14,Main-207-,Chopper,0,0,0,,I mean, they've\Nobviously got issues.
+Dialogue: 50,0:12:25.14,0:12:27.73,Main-207-,Chopper,0,0,0,,Because they're\Ncrawling around like crabs?
+Dialogue: 50,0:12:28.81,0:12:31.86,Main-207-,McKinley,0,0,0,,White berets, halt!
+Dialogue: 50,0:12:34.52,0:12:35.73,Main-207-,McKinley / Conis,0,0,0,,{\q2}– Heso!\N– Heso!
+Dialogue: 50,0:12:35.73,0:12:36.57,Main-207-,Conis,0,0,0,,Heso.
+Dialogue: 50,0:12:36.57,0:12:37.57,Main-207-,Pagaya,0,0,0,,Heso, gentlemen.
+Dialogue: 50,0:12:37.57,0:12:38.78,Main-207-,Suu,0,0,0,,Suu-suu.
+Dialogue: 50,0:12:38.78,0:12:41.74,Main-207-,Suu,0,0,0,,Speak our language!\NWe can't understand you.
+Dialogue: 50,0:12:41.74,0:12:44.16,Main-207-,Suu,0,0,0,,What are they? Soldiers?
+Dialogue: 50,0:12:44.16,0:12:45.58,Main-207-,Suu,0,0,0,,Usopp said they have issues.
+Dialogue: 50,0:12:45.58,0:12:47.75,Main-207-,Suu,0,0,0,,Well, look what we have here.
+Dialogue: 50,0:12:47.75,0:12:49.54,Main-207-,Suu,0,0,0,,You must be\Nthe Blue Sea dwellers
+Dialogue: 50,0:12:49.54,0:12:52.21,Main-207-,Suu,0,0,0,,who have illegally entered\Nthe sovereign land of Skypiea!
+Dialogue: 50,0:12:52.21,0:12:53.42,Main-207-,All,0,0,0,,{\q2}– Huh?\N– Huh?
+Dialogue: 50,0:12:53.42,0:12:55.50,Main-207-,McKinley,0,0,0,,Prepare to have the weight\Nof Heaven's Judgment
+Dialogue: 50,0:12:55.50,0:12:56.84,Main-207-,McKinley,0,0,0,,brought down upon you!
+Dialogue: 50,0:12:57.71,0:12:59.09,Main-207-,McKinley,0,0,0,,You're calling them criminals?
+Dialogue: 50,0:12:59.09,0:13:01.13,Main-207-,McKinley,0,0,0,,Illegal entry? What's that?
+Dialogue: 50,0:13:01.13,0:13:03.34,Main-207-,McKinley,0,0,0,,Don't waste your\Nbreath making excuses.
+Dialogue: 50,0:13:03.34,0:13:05.85,Main-207-,McKinley,0,0,0,,Amazon, the woman who\Nstands at Heaven's Gate,
+Dialogue: 50,0:13:05.85,0:13:08.81,Main-207-,McKinley,0,0,0,,captured these very images\Nusing her vision dial.
+Dialogue: 50,0:13:08.81,0:13:11.10,Main-207-,McKinley,0,0,0,,No, wait. That can't be!
+Dialogue: 50,0:13:11.10,0:13:13.23,Main-207-,McKinley,0,0,0,,I think this is all\Na big misunderstanding,
+Dialogue: 50,0:13:13.23,0:13:14.40,Main-207-,McKinley,0,0,0,,Captain McKinley.
+Dialogue: 50,0:13:14.40,0:13:17.61,Main-207-,McKinley,0,0,0,,They're not the criminals\Nyou're making them out to be.
+Dialogue: 50,0:13:17.61,0:13:19.74,Main-207-,Sanji,0,0,0,,What do you mean\Nby illegal entry?
+Dialogue: 50,0:13:19.74,0:13:21.78,Main-207-,Robin,0,0,0,,Does this have to do\Nwith that ridiculous
+Dialogue: 50,0:13:21.78,0:13:23.57,Main-207-,Robin,0,0,0,,one billion extol entrance fee?
+Dialogue: 50,0:13:23.57,0:13:25.20,Main-207-,Robin,0,0,0,,Because we didn't\Npay her a thing.
+Dialogue: 50,0:13:25.20,0:13:27.49,Main-207-,Usopp,0,0,0,,But didn't that old lady say\Nwe didn't have to pay it?
+Dialogue: 50,0:13:27.49,0:13:29.33,Main-207-,Usopp,0,0,0,,It's not like she\Ntried to stop us.
+Dialogue: 50,0:13:29.33,0:13:30.33,Main-207-,Chopper,0,0,0,,Yeah, that's true!
+Dialogue: 50,0:13:30.33,0:13:33.29,Main-207-,Chopper,0,0,0,,Enough! There's no sense\Ntrying to deny it.
+Dialogue: 50,0:13:33.29,0:13:34.42,Main-207-,Chopper,0,0,0,,Now, fess up!
+Dialogue: 50,0:13:34.42,0:13:37.30,Main-207-,McKinley,0,0,0,,Don't worry, you need not\Nbecome panicked just yet.
+Dialogue: 50,0:13:37.30,0:13:38.63,Main-207-,McKinley,0,0,0,,According to Heaven's Judgment,
+Dialogue: 50,0:13:38.63,0:13:41.47,Main-207-,McKinley,0,0,0,,Illegal Entry is only\Nan 11th degree crime!
+Dialogue: 50,0:13:41.47,0:13:43.14,Main-207-,McKinley,0,0,0,,Once you accept\Nyour punishment...
+Dialogue: 50,0:13:43.14,0:13:44.22,Main-207-,McKinley,0,0,0,,which will be minimal...
+Dialogue: 50,0:13:44.22,0:13:46.26,Main-207-,McKinley,0,0,0,,you become legal\Ntourists on the spot
+Dialogue: 50,0:13:46.26,0:13:47.97,Main-207-,McKinley,0,0,0,,and may go about your business.
+Dialogue: 50,0:13:47.97,0:13:49.89,Main-207-,McKinley,0,0,0,,Well, you shoulda\Ntold us that sooner,
+Dialogue: 50,0:13:49.89,0:13:51.06,Main-207-,McKinley,0,0,0,,but before we accept,
+Dialogue: 50,0:13:51.06,0:13:53.52,Main-207-,McKinley,0,0,0,,what exactly do you have\Nplanned as far as punishment?
+Dialogue: 50,0:13:53.52,0:13:55.06,Main-207-,McKinley,0,0,0,,A mere slap on the wrist.
+Dialogue: 50,0:13:55.06,0:13:57.98,Main-207-,McKinley,0,0,0,,All you need to do is pay\Nten times the entrance fee.
+Dialogue: 50,0:13:57.98,0:13:59.86,Main-207-,McKinley,0,0,0,,Of course, if you\Npay immediately,
+Dialogue: 50,0:13:59.86,0:14:02.28,Main-207-,McKinley,0,0,0,,we'll pretend this little\Nepisode never happened.
+Dialogue: 50,0:14:02.28,0:14:05.49,Main-207-,McKinley,0,0,0,,So, ten billion per person,\Ntimes seven people
+Dialogue: 50,0:14:05.49,0:14:08.37,Main-207-,McKinley,0,0,0,,makes your total\N70 billion extols.
+Dialogue: 50,0:14:08.37,0:14:09.33,Main-207-,McKinley,0,0,0,,Cash only.
+Dialogue: 50,0:14:09.33,0:14:12.00,Main-207-,McKinley,0,0,0,,Wait, 70 billion extols?
+Dialogue: 50,0:14:12.00,0:14:14.00,Main-207-,McKinley,0,0,0,,That sounds like\Nan awful lotta money!
+Dialogue: 50,0:14:14.00,0:14:15.54,Main-207-,McKinley,0,0,0,,How much is that in berries?
+Dialogue: 50,0:14:15.54,0:14:18.04,Main-207-,McKinley,0,0,0,,That's the currency used\Nin the Blue Sea World, right?
+Dialogue: 50,0:14:18.04,0:14:21.51,Main-207-,McKinley,0,0,0,,Today's exchange rates\Nare 10,000 extols per berry.
+Dialogue: 50,0:14:21.51,0:14:23.63,Main-207-,Nami,0,0,0,,Let's see now,\Nthere's, uh, 10,000,
+Dialogue: 50,0:14:23.63,0:14:25.18,Main-207-,Nami,0,0,0,,and you gotta carry\Nthe one, and, uh,
+Dialogue: 50,0:14:25.18,0:14:26.51,Main-207-,Nami,0,0,0,,is there a decimal in there?
+Dialogue: 50,0:14:26.51,0:14:27.35,Main-207-,Nami,0,0,0,,Five?
+Dialogue: 50,0:14:27.35,0:14:31.27,Main-207-,Nami,0,0,0,,Seventy billion extols is seven\Nmillion berries, genius.
+Dialogue: 50,0:14:31.27,0:14:34.48,Main-207-,McKinley,0,0,0,,Get real! Do you realize\Nhow expensive that is?!
+Dialogue: 50,0:14:34.48,0:14:36.52,Main-207-,McKinley,0,0,0,,After risking our lives\Ncoming to this place,
+Dialogue: 50,0:14:36.52,0:14:38.15,Main-207-,McKinley,0,0,0,,why should we have\Nto pay a stupid fee
+Dialogue: 50,0:14:38.15,0:14:40.15,Main-207-,McKinley,0,0,0,,just to enter your\Nprecious city?
+Dialogue: 50,0:14:40.15,0:14:41.48,Main-207-,McKinley,0,0,0,,We can't agree to that!
+Dialogue: 50,0:14:41.48,0:14:43.24,Main-207-,McKinley,0,0,0,,You brought this on yourselves.
+Dialogue: 50,0:14:43.24,0:14:46.70,Main-207-,McKinley,0,0,0,,If you had just paid the 700,000\NBerries in the first place,
+Dialogue: 50,0:14:46.70,0:14:48.37,Main-207-,McKinley,0,0,0,,we wouldn't be having this talk.
+Dialogue: 50,0:14:48.37,0:14:50.49,Main-207-,Sanji,0,0,0,,That's still way too expensive!
+Dialogue: 50,0:14:51.62,0:14:53.20,Main-207-,Sanji,0,0,0,,This is your first warning.
+Dialogue: 50,0:14:53.20,0:14:57.00,Main-207-,Sanji,0,0,0,,The White Berets serve under\Nthe vassals of almighty Eneru.
+Dialogue: 50,0:14:57.00,0:14:59.96,Main-207-,Sanji,0,0,0,,Arguing with us will only raise\Nthe level of your crime.
+Dialogue: 50,0:14:59.96,0:15:02.34,Main-207-,Sanji,0,0,0,,Oh, whatever, man.
+Dialogue: 50,0:15:02.34,0:15:03.51,Main-207-,Sanji,0,0,0,,Let's forget these idiots.
+Dialogue: 50,0:15:03.51,0:15:05.84,Main-207-,Sanji,0,0,0,,We need to start looking\Nfor Nami. I'm getting worried.
+Dialogue: 50,0:15:05.84,0:15:08.34,Main-207-,Sanji,0,0,0,,She may need my tender\Naffections right about now.
+Dialogue: 50,0:15:08.34,0:15:09.05,Main-207-,Chopper,0,0,0,,Is she in trouble?
+Dialogue: 50,0:15:09.05,0:15:10.30,Main-207-,Luffy,0,0,0,,I doubt it.
+Dialogue: 50,0:15:16.35,0:15:18.81,Thoughts-207-,Nami,0,0,0,,Those weird guys\Nfrom earlier somehow knew
+Dialogue: 50,0:15:18.81,0:15:20.86,Thoughts-207-,Nami,0,0,0,,about us coming to Skypiea.
+Dialogue: 50,0:15:20.86,0:15:23.57,Thoughts-207-,Nami,0,0,0,,That means Luffy and the\Nothers may be in trouble.
+Dialogue: 50,0:15:23.57,0:15:24.94,Thoughts-207-,Nami,0,0,0,,Better hurry back!
+Dialogue: 50,0:15:28.70,0:15:31.03,Main-207-,Luffy,0,0,0,,I can't wait to ride this thing!
+Dialogue: 50,0:15:31.03,0:15:32.91,Main-207-,Luffy,0,0,0,,I hope you can fix it.
+Dialogue: 50,0:15:34.33,0:15:36.29,Main-207-,McKinley,0,0,0,,This waver looks\Ndownright abused!
+Dialogue: 50,0:15:36.29,0:15:38.96,Main-207-,McKinley,0,0,0,,If I find out you're responsible\Nfor this damage,
+Dialogue: 50,0:15:38.96,0:15:41.34,Main-207-,McKinley,0,0,0,,you're looking\Nat a tenth degree crime:
+Dialogue: 50,0:15:41.34,0:15:43.38,Main-207-,McKinley,0,0,0,,"Destruction of Sky\NIsland Property
+Dialogue: 50,0:15:43.38,0:15:44.76,Main-207-,McKinley,0,0,0,,by a Blue Sea Dweller."
+Dialogue: 50,0:15:44.76,0:15:47.05,Main-207-,Pagaya,0,0,0,,I'm sorry, Captain McKinley,\Nthis is my fault.
+Dialogue: 50,0:15:47.05,0:15:49.05,Main-207-,Pagaya,0,0,0,,I crashed the waver, not him.
+Dialogue: 50,0:15:49.05,0:15:50.89,Main-207-,Luffy,0,0,0,,Yeah, besides,\Nthis thing's mine.
+Dialogue: 50,0:15:50.89,0:15:53.85,Main-207-,McKinley,0,0,0,,Is that right?\NSounds suspicious to me.
+Dialogue: 50,0:15:53.85,0:15:56.10,Main-207-,McKinley,0,0,0,,I was under the impression\Nwavers didn't exist
+Dialogue: 50,0:15:56.10,0:15:57.23,Main-207-,McKinley,0,0,0,,in the Blue Sea World.
+Dialogue: 50,0:15:57.23,0:15:59.27,Main-207-,McKinley,0,0,0,,If this one was stolen\Nfrom Skypiea,
+Dialogue: 50,0:15:59.27,0:16:01.23,Main-207-,McKinley,0,0,0,,the degree of your\Ncrime will increase!
+Dialogue: 50,0:16:01.23,0:16:03.57,Main-207-,McKinley,0,0,0,,It's not stolen!\NWanna fight about it?
+Dialogue: 50,0:16:03.57,0:16:04.90,Main-207-,McKinley,0,0,0,,Excuse me?
+Dialogue: 50,0:16:06.70,0:16:09.53,Main-207-,Nami,0,0,0,,Oh, no, there's\Na whole group of people!
+Dialogue: 50,0:16:09.53,0:16:12.16,Main-207-,Nami,0,0,0,,I hope they're not\Nthose guys from before.
+Dialogue: 50,0:16:12.16,0:16:13.12,Main-207-,Nami,0,0,0,,Whoever they are,
+Dialogue: 50,0:16:13.12,0:16:16.20,Main-207-,Nami,0,0,0,,I hope Luffy's not pulling\Nany of his usual stunts.
+Dialogue: 50,0:16:16.20,0:16:18.25,Main-207-,Nami,0,0,0,,Let's sit down and take\Na breather, okay?
+Dialogue: 50,0:16:18.25,0:16:20.29,Main-207-,Nami,0,0,0,,Zoro, Luffy, Chopper,\Nthere's no reason for us...
+Dialogue: 50,0:16:20.29,0:16:22.21,Main-207-,Nami,0,0,0,,I'm back!
+Dialogue: 50,0:16:22.46,0:16:25.42,Main-207-,Nami,0,0,0,,Nami, baby! I missed you!
+Dialogue: 50,0:16:25.42,0:16:29.43,Main-207-,Nami,0,0,0,,Luffy! Promise you won't\Nstart any trouble, okay?!
+Dialogue: 50,0:16:29.43,0:16:31.30,Main-207-,Luffy,0,0,0,,Don't know if I\Ncan keep that promise!
+Dialogue: 50,0:16:31.30,0:16:32.55,Main-207-,Luffy,0,0,0,,Hey! Nami!
+Dialogue: 50,0:16:32.55,0:16:35.22,Main-207-,Luffy,0,0,0,,We need you to fork up seven\Nmillion berries from your stash
+Dialogue: 50,0:16:35.22,0:16:36.85,Main-207-,Luffy,0,0,0,,to pay for all the fines we got!
+Dialogue: 50,0:16:36.85,0:16:40.23,Main-207-,Luffy,0,0,0,,Oh, good! So we pay\Nthe fine and we're clear?
+Dialogue: 50,0:16:41.44,0:16:43.56,Main-207-,Luffy,0,0,0,,Did he say seven million?
+Dialogue: 50,0:16:45.86,0:16:47.53,Main-207-,McKinley,0,0,0,,Hm? What?!
+Dialogue: 50,0:16:48.95,0:16:50.82,Main-207-,Nami,0,0,0,,You're ripping us off!
+Dialogue: 50,0:16:58.41,0:16:59.29,Main-207-,Nami,0,0,0,,Oh, crap!
+Dialogue: 50,0:16:59.29,0:17:01.75,Main-207-,Nami,0,0,0,,I was so worked up I forgot\Nto hit the brakes!
+Dialogue: 50,0:17:01.75,0:17:02.79,Main-207-,Both,0,0,0,,{\q2}– Ouch.\N– Ouch.
+Dialogue: 50,0:17:02.79,0:17:04.25,Main-207-,Both / Nami,0,0,0,,{\q2}– Captain!\N– Captain!
+Dialogue: 50,0:17:04.67,0:17:06.25,Main-207-,Nami,0,0,0,,Hey, thanks for letting\Nme use your waver.
+Dialogue: 50,0:17:06.25,0:17:08.05,Main-207-,Nami,0,0,0,,I love the way it handles.
+Dialogue: 50,0:17:08.05,0:17:09.51,Main-207-,Pagaya,0,0,0,,I'm glad you enjoyed it.
+Dialogue: 50,0:17:09.51,0:17:10.38,Main-207-,Pagaya,0,0,0,,But more importantly,
+Dialogue: 50,0:17:10.38,0:17:12.72,Main-207-,Pagaya,0,0,0,,do you realize how much\Ntrouble you're in now?
+Dialogue: 50,0:17:12.72,0:17:13.43,Secondary-207-,White Beret A,0,0,0,,{\an8}Captain...
+Dialogue: 50,0:17:13.43,0:17:15.60,Secondary-207-,Nami,0,0,0,,{\an8}Guys, let's make\Nourselves scarce.
+Dialogue: 50,0:17:15.72,0:17:16.60,Main-207-,Luffy,0,0,0,,Aww. Aren't you gonna finish
+Dialogue: 50,0:17:16.60,0:17:17.81,Main-207-,Luffy,0,0,0,,the fight you just started?
+Dialogue: 50,0:17:17.81,0:17:19.77,Main-207-,Nami,0,0,0,,Trust me, this Eneru\Nis not someone
+Dialogue: 50,0:17:19.77,0:17:21.23,Main-207-,Nami,0,0,0,,we wanna mess with.
+Dialogue: 50,0:17:21.23,0:17:22.02,Main-207-,Nami,0,0,0,,Oh, yes, quite.
+Dialogue: 50,0:17:22.02,0:17:25.27,Main-207-,Nami,0,0,0,,And knocking out an official\Nis a crime of the fifth degree.
+Dialogue: 50,0:17:25.27,0:17:28.19,Main-207-,Conis,0,0,0,,Once you're found guilty\Nof committing a fifth degree crime,
+Dialogue: 50,0:17:28.19,0:17:29.82,Main-207-,Conis,0,0,0,,almighty Eneru will banish you
+Dialogue: 50,0:17:29.82,0:17:31.66,Main-207-,Conis,0,0,0,,to the land\Nof the drifting clouds.
+Dialogue: 50,0:17:31.66,0:17:33.24,Main-207-,Conis,0,0,0,,How's that bad?
+Dialogue: 50,0:17:33.24,0:17:35.03,Main-207-,Luffy,0,0,0,,Land of the drifting clouds?
+Dialogue: 50,0:17:35.03,0:17:36.87,Main-207-,Luffy,0,0,0,,That sounds like fun!
+Dialogue: 50,0:17:36.87,0:17:39.41,Main-207-,Luffy,0,0,0,,It's a death sentence. You die!
+Dialogue: 50,0:17:39.41,0:17:41.79,Main-207-,All,0,0,0,,They'll put you and your\Nship on a small cloud
+Dialogue: 50,0:17:41.79,0:17:43.38,Main-207-,All,0,0,0,,and set you adrift in the sea
+Dialogue: 50,0:17:43.38,0:17:46.00,Main-207-,All,0,0,0,,with no chance\Nof rescue or escape.
+Dialogue: 50,0:17:46.00,0:17:49.59,Main-207-,All,0,0,0,,You'll eventually die a very\Nslow and painful death.
+Dialogue: 50,0:17:49.59,0:17:51.17,Main-207-,All,0,0,0,,It's terrible!
+Dialogue: 50,0:17:51.55,0:17:52.76,Main-207-,All,0,0,0,,Interesting.
+Dialogue: 50,0:17:52.76,0:17:55.64,Main-207-,All,0,0,0,,That must be why we saw\Nthat ship fall from the sky.
+Dialogue: 50,0:17:55.64,0:17:57.31,Main-207-,All,0,0,0,,Wait, what are you\Ntalking about?
+Dialogue: 50,0:17:57.31,0:17:59.89,Main-207-,Nami,0,0,0,,Don't you remember\Nthat galleon we saw falling?
+Dialogue: 50,0:17:59.89,0:18:02.31,Main-207-,Nami,0,0,0,,The St. Briss,\NI think it was called.
+Dialogue: 50,0:18:02.31,0:18:03.14,Main-207-,Nami,0,0,0,,For all we know,
+Dialogue: 50,0:18:03.14,0:18:06.19,Main-207-,Nami,0,0,0,,that crew could've been\Npunished over 200 years ago.
+Dialogue: 50,0:18:11.53,0:18:13.24,Main-207-,White Beret B,0,0,0,,{\q2}– You! Criminals!\N– You! Criminals!
+Dialogue: 50,0:18:13.24,0:18:15.62,Main-207-,White Beret B,0,0,0,,Do you scum know\Nwhat you've done to our Captain?
+Dialogue: 50,0:18:15.62,0:18:16.49,Main-207-,Nami,0,0,0,,Who cares?
+Dialogue: 50,0:18:16.49,0:18:18.16,Main-207-,Nami,0,0,0,,Sanji, let me handle this.
+Dialogue: 50,0:18:18.16,0:18:19.54,Main-207-,Nami,0,0,0,,Anything for you!
+Dialogue: 50,0:18:19.54,0:18:22.25,Main-207-,Nami,0,0,0,,Don't take it so personally.\NIt was a lucky shot!
+Dialogue: 50,0:18:22.25,0:18:23.58,Main-207-,White Beret B,0,0,0,,A lucky shot?
+Dialogue: 50,0:18:23.58,0:18:25.58,Main-207-,Nami,0,0,0,,Completely unintentional!
+Dialogue: 50,0:18:25.58,0:18:26.71,Main-207-,Nami,0,0,0,,You're lying!
+Dialogue: 50,0:18:26.71,0:18:28.42,Main-207-,Nami,0,0,0,,No, I'm telling you the truth.
+Dialogue: 50,0:18:28.42,0:18:30.26,Main-207-,Nami,0,0,0,,but can you blame\Na beginner for messing up
+Dialogue: 50,0:18:30.26,0:18:31.63,Main-207-,Nami,0,0,0,,and nearly killing your boss?
+Dialogue: 50,0:18:32.05,0:18:33.34,Main-207-,Luffy,0,0,0,,That's weird,\Nseemed like you had
+Dialogue: 50,0:18:33.34,0:18:35.01,Main-207-,Luffy,0,0,0,,a pretty good handle\Non it to me.
+Dialogue: 50,0:18:35.01,0:18:36.51,Main-207-,Nami,0,0,0,,Shuddup!
+Dialogue: 50,0:18:36.51,0:18:37.35,Main-207-,Usopp,0,0,0,,Quiet, Luffy!
+Dialogue: 50,0:18:38.05,0:18:40.77,Main-207-,Usopp,0,0,0,,Nami's trying to trick them into\Nthinking it was an accident.
+Dialogue: 50,0:18:40.47,0:18:42.10,Secondary-207-,Usopp,0,0,0,,{\an8}Don't blow it, okay?
+Dialogue: 50,0:18:41.98,0:18:43.14,Main-207-,Pagaya,0,0,0,,All right!
+Dialogue: 50,0:18:43.14,0:18:44.10,Main-207-,Pagaya,0,0,0,,Gentlemen.
+Dialogue: 50,0:18:44.10,0:18:46.02,Main-207-,Pagaya,0,0,0,,As important as your\Ninvestigation is,
+Dialogue: 50,0:18:46.02,0:18:49.11,Main-207-,Pagaya,0,0,0,,perhaps it would be best to get\Nthe captain to a doctor first.
+Dialogue: 50,0:18:49.11,0:18:50.11,Main-207-,Pagaya,0,0,0,,Just a thought.
+Dialogue: 50,0:18:50.11,0:18:51.98,Main-207-,Pagaya,0,0,0,,Oh. Right! The captain!
+Dialogue: 50,0:18:52.65,0:18:54.15,Main-207-,Pagaya,0,0,0,,Now, there's no reason to panic.
+Dialogue: 50,0:18:54.15,0:18:55.82,Main-207-,Pagaya,0,0,0,,Let's take him to my house.
+Dialogue: 50,0:18:55.82,0:18:57.28,Main-207-,White Beret B,0,0,0,,We'll get right on that.
+Dialogue: 50,0:18:57.28,0:18:58.12,Main-207-,Nami / White Beret B,0,0,0,,{\q2}– Heso!\N– Heso!
+Dialogue: 50,0:19:00.91,0:19:01.95,Main-207-,White Beret B,0,0,0,,Consider yourselves under
+Dialogue: 50,0:19:01.95,0:19:03.25,Main-207-,White Beret B,0,0,0,,preliminary arrest.
+Dialogue: 50,0:19:03.25,0:19:05.33,Main-207-,White Beret B,0,0,0,,Don't go anywhere! Got it?
+Dialogue: 50,0:19:05.33,0:19:07.33,Main-207-,White Beret B,0,0,0,,The poor captain's bleeding!
+Dialogue: 50,0:19:08.38,0:19:10.17,Main-207-,Sanji,0,0,0,,Why are they crawling again?
+Dialogue: 50,0:19:10.17,0:19:12.30,Main-207-,Sanji,0,0,0,,Can't they just carry him\Nlike normal people?
+Dialogue: 50,0:19:12.30,0:19:13.72,Main-207-,Sanji,0,0,0,,You guys saved my life,
+Dialogue: 50,0:19:13.72,0:19:16.64,Main-207-,Sanji,0,0,0,,so I know you're not as bad\Nas they claim you are.
+Dialogue: 50,0:19:16.64,0:19:19.14,Main-207-,Sanji,0,0,0,,So take this chance\Nand get out of here!
+Dialogue: 50,0:19:19.14,0:19:20.01,Main-207-,Sanji,0,0,0,,Wait!
+Dialogue: 50,0:19:21.89,0:19:24.43,Main-207-,Nami,0,0,0,,I think we'd\Nbetter take her advice.
+Dialogue: 50,0:19:24.85,0:19:27.19,Main-207-,Nami,0,0,0,,When I was on the waver,\NI saw it for myself.
+Dialogue: 50,0:19:27.19,0:19:29.56,Main-207-,Nami,0,0,0,,An island filled with monsters!
+Dialogue: 50,0:19:29.56,0:19:31.65,Main-207-,Zoro,0,0,0,,Great, so you did\Nexactly what everyone
+Dialogue: 50,0:19:31.65,0:19:33.07,Main-207-,Zoro,0,0,0,,was hoping you wouldn't do.
+Dialogue: 50,0:19:33.07,0:19:35.99,Main-207-,Zoro,0,0,0,,You mean the place we were\Ntold to never ever set foot on?
+Dialogue: 50,0:19:35.99,0:19:36.90,Main-207-,Luffy,0,0,0,,And there's monsters?
+Dialogue: 50,0:19:36.90,0:19:39.78,Main-207-,Usopp,0,0,0,,Whoa! Don't give 'im any ideas!
+Dialogue: 50,0:19:39.78,0:19:41.70,Main-207-,Usopp,0,0,0,,It's nothing to get\Nexcited about, Luffy.
+Dialogue: 50,0:19:41.70,0:19:44.25,Main-207-,Usopp,0,0,0,,The last thing we need\Nis to get involved with this.
+Dialogue: 50,0:19:44.25,0:19:46.96,Main-207-,Sanji,0,0,0,,Regardless, we're\Nleaving, now let's go!
+Dialogue: 50,0:19:46.96,0:19:49.50,Main-207-,Sanji,0,0,0,,Ah, it'll break my heart\Nto be away from Conis,
+Dialogue: 50,0:19:49.50,0:19:51.67,Main-207-,Sanji,0,0,0,,but if that's what\NNami wants, so be it.
+Dialogue: 50,0:19:51.67,0:19:53.50,Main-207-,Nami,0,0,0,,If we stick around any longer,
+Dialogue: 50,0:19:53.50,0:19:55.97,Main-207-,Nami,0,0,0,,Conis and Pagaya may get\Nin trouble because of us.
+Dialogue: 50,0:19:55.97,0:19:57.01,Main-207-,Usopp,0,0,0,,That's true.
+Dialogue: 50,0:19:57.01,0:19:59.80,Main-207-,Usopp,0,0,0,,Those White Berets will charge\Nthem as our accomplices!
+Dialogue: 50,0:19:59.80,0:20:01.51,Main-207-,Usopp,0,0,0,,If we can escape now on our own,
+Dialogue: 50,0:20:01.51,0:20:03.56,Main-207-,Usopp,0,0,0,,then it shouldn't cause\Nthem any trouble, right?
+Dialogue: 50,0:20:03.56,0:20:05.06,Main-207-,Usopp,0,0,0,,After all, how can\Nthey be helping us
+Dialogue: 50,0:20:05.06,0:20:06.56,Main-207-,Usopp,0,0,0,,when they're with that captain?
+Dialogue: 50,0:20:06.56,0:20:09.65,Main-207-,Usopp,0,0,0,,Okay, that's the plan. Let's go!
+Dialogue: 50,0:20:14.44,0:20:16.44,Main-207-,Nami,0,0,0,,Luffy, what are you doing?
+Dialogue: 50,0:20:16.44,0:20:17.78,Main-207-,Luffy,0,0,0,,Why are we running away?
+Dialogue: 50,0:20:17.78,0:20:20.07,Main-207-,Luffy,0,0,0,,They haven't done anything.
+Dialogue: 50,0:20:20.07,0:20:21.99,Main-207-,Luffy,0,0,0,,Whoever arrests\Nthem is an idiot.
+Dialogue: 50,0:20:21.99,0:20:22.95,Main-207-,Luffy,0,0,0,,I know that, but...
+Dialogue: 50,0:20:26.16,0:20:28.42,Thoughts-207-,Conis,0,0,0,,Please. Please hurry.
+Dialogue: 50,0:20:31.08,0:20:33.46,Main-207-,McKinley,0,0,0,,The Blue Sea dwellers\Nwill never escape!
+Dialogue: 50,0:20:35.88,0:20:38.42,Main-207-,Conis,0,0,0,,Can't you two argue\Non the boat? Come on!
+Dialogue: 50,0:20:38.42,0:20:40.51,Main-207-,Conis,0,0,0,,How many times do\NI have to tell you?!
+Dialogue: 50,0:20:40.51,0:20:44.51,Main-207-,Conis,0,0,0,,Staying here equals more\Ntrouble for everybody!
+Dialogue: 50,0:20:44.51,0:20:46.77,Main-207-,Conis,0,0,0,,We're in trouble no matter what.
+Dialogue: 50,0:20:47.39,0:20:49.06,Main-207-,Conis,0,0,0,,Save yourselves!
+Dialogue: 50,0:20:49.06,0:20:50.35,Main-207-,Conis,0,0,0,,Please, go!
+Dialogue: 50,0:20:50.35,0:20:51.90,Main-207-,Conis,0,0,0,,Ugh. Just great.
+Dialogue: 50,0:20:51.90,0:20:53.02,Main-207-,McKinley,0,0,0,,Be careful, miss.
+Dialogue: 50,0:20:53.02,0:20:55.11,Main-207-,McKinley,0,0,0,,If you say anything\Nto defend these criminals,
+Dialogue: 50,0:20:55.11,0:20:58.28,Main-207-,McKinley,0,0,0,,I will consider you and your\Nfather accomplices.
+Dialogue: 50,0:20:58.28,0:21:01.66,Main-207-,McKinley,0,0,0,,These people must be punished\Nto the full extent of the law
+Dialogue: 50,0:21:01.66,0:21:05.12,Main-207-,McKinley,0,0,0,,for all the abusive language\Nand deplorable violence.
+Dialogue: 50,0:21:05.12,0:21:08.83,Main-207-,McKinley,0,0,0,,I find them guilty\Nof fifth degree crimes.
+Dialogue: 50,0:21:08.83,0:21:10.71,Main-207-,McKinley,0,0,0,,In the name of almighty Eneru,
+Dialogue: 50,0:21:10.71,0:21:13.50,Main-207-,McKinley,0,0,0,,you are banished to drift\Nin the clouds for eternity.
+Dialogue: 50,0:21:14.79,0:21:16.80,Main-207-,McKinley,0,0,0,,I told you, it was an accident!
+Dialogue: 50,0:21:16.80,0:21:18.30,Main-207-,McKinley,0,0,0,,Oh. Forget it.
+Dialogue: 50,0:21:18.30,0:21:20.22,Main-207-,McKinley,0,0,0,,Arrest them!
+Dialogue: 50,0:21:21.30,0:21:23.80,Main-207-,McKinley,0,0,0,,Just run! You can't win!
+Dialogue: 50,0:21:25.85,0:21:27.93,Main-207-,McKinley,0,0,0,,{\fad(150,150)}Fire the milky arrows!
+Dialogue: 50,0:21:29.98,0:21:31.35,Main-207-,Nami,0,0,0,,Go, Nami! Run!
+Dialogue: 50,0:21:31.35,0:21:32.44,Main-207-,Nami,0,0,0,,Ya think?
+Dialogue: 50,0:21:35.90,0:21:37.32,Main-207-,Nami,0,0,0,,What the heck?
+Dialogue: 50,0:21:37.32,0:21:38.74,Main-207-,Nami,0,0,0,,Clouds?
+Dialogue: 50,0:21:41.90,0:21:45.32,Main-207-,McKinley,0,0,0,,White Berets! Attack!
+Dialogue: 50,0:21:55.67,0:21:57.55,Main-207-,McKinley,0,0,0,,Cool trick! Mind if I try?
+Dialogue: 50,0:22:02.68,0:22:03.64,Main-207-,Luffy,0,0,0,,Whoa!
+Dialogue: 50,0:22:09.52,0:22:10.93,Main-207-,Luffy,0,0,0,,You see his arm?
+Dialogue: 50,0:22:11.27,0:22:13.27,Main-207-,Conis,0,0,0,,Look! He's all stretchy!
+Dialogue: 50,0:22:13.27,0:22:14.94,Main-207-,Conis,0,0,0,,I hope he's okay!
+Dialogue: 50,0:22:16.61,0:22:20.03,Main-207-,Luffy,0,0,0,,{\fad(150,150)}Gum-Gum...
+Dialogue: 50,0:22:20.03,0:22:22.40,Main-207-,Luffy,0,0,0,,No way! devil fruit!
+Dialogue: 50,0:22:22.40,0:22:25.82,Main-207-,Luffy,0,0,0,,{\fad(150,150)}...Fireworks!
+Dialogue: 50,0:23:01.19,0:23:02.57,Main-207-,Zoro,0,0,0,,Piece of cake.
+Dialogue: 50,0:23:03.40,0:23:06.53,Main-207-,Zoro,0,0,0,,Nami! How's the money\Nsituation looking?
+Dialogue: 50,0:23:06.53,0:23:08.37,Main-207-,Nami,0,0,0,,Fifty thousand berries left!
+Dialogue: 50,0:23:08.37,0:23:11.04,Main-207-,Zoro,0,0,0,,Fifty thousand?\NWe're that broke?
+Dialogue: 50,0:23:11.04,0:23:14.00,Main-207-,Nami,0,0,0,,Normally that'd last\Nus a day or two at most.
+Dialogue: 50,0:23:14.00,0:23:16.25,Main-207-,Nami,0,0,0,,What's the deal?\NWhy are we so poor?
+Dialogue: 50,0:23:16.25,0:23:18.96,Main-207-,Nami,0,0,0,,Listen up, everybody! Your\Ncaptain has something to say!
+Dialogue: 50,0:23:18.96,0:23:21.05,Main-207-,Nami,0,0,0,,Everyone on my ship\Nneeds to be more good
+Dialogue: 50,0:23:21.05,0:23:22.13,Main-207-,Nami,0,0,0,,with money from now on!
+Dialogue: 50,0:23:22.13,0:23:23.72,Main-207-,Nami,0,0,0,,So lead by example!
+Dialogue: 50,0:23:23.72,0:23:24.55,Main-207-,Usopp,0,0,0,,Huh?!
+Dialogue: 50,0:23:25.59,0:23:27.64,Main-207-,Usopp,0,0,0,,In any case,\Nthe Fighting Formation B
+Dialogue: 50,0:23:27.64,0:23:29.47,Main-207-,Usopp,0,0,0,,I taught them to use\Nwas successful.
+Dialogue: 50,0:23:29.47,0:23:30.22,Main-207-,Usopp,0,0,0,,There's that.
+Dialogue: 50,0:23:30.22,0:23:31.26,Main-207-,Chopper,0,0,0,,Really?
+Dialogue: 50,0:23:31.26,0:23:33.31,Main-207-,Chopper,0,0,0,,They defeated the White Berets.
+Dialogue: 50,0:23:33.31,0:23:34.81,Main-207-,Chopper,0,0,0,,Unbelievable!
+Dialogue: 50,0:23:34.81,0:23:36.90,Main-207-,Chopper,0,0,0,,At this altitude,\Nthe athletic ability
+Dialogue: 50,0:23:36.90,0:23:39.94,Main-207-,Chopper,0,0,0,,of Blue Sea dwellers\Nusually decreases.
+Dialogue: 50,0:23:45.53,0:23:47.99,Thoughts-207-,McKinley,0,0,0,,Those poor deluded fools.
+Dialogue: 50,0:23:47.99,0:23:51.20,Main-207-,McKinley,0,0,0,,Sorry, criminals!\NYou have no chance of escape!
+Dialogue: 50,0:23:51.20,0:23:52.28,Main-207-,Sanji,0,0,0,,Hm?
+Dialogue: 50,0:23:52.28,0:23:53.58,Main-207-,McKinley,0,0,0,,You should have behaved
+Dialogue: 50,0:23:53.58,0:23:56.12,Main-207-,McKinley,0,0,0,,and done what I told you to do.
+Dialogue: 50,0:23:56.12,0:23:59.67,Main-207-,McKinley,0,0,0,,Of all the upholders\Nof Law here in Skypiea,
+Dialogue: 50,0:23:59.67,0:24:02.13,Main-207-,McKinley,0,0,0,,we White Berets\Nare the most lenient.
+Dialogue: 50,0:24:02.13,0:24:05.80,Main-207-,McKinley,0,0,0,,However, they are not\Nnearly as forgiving!
+Dialogue: 50,0:24:08.51,0:24:10.14,Main-207-,McKinley,0,0,0,,Congratulations!
+Dialogue: 50,0:24:10.14,0:24:13.64,Main-207-,McKinley,0,0,0,,You are now considered\Nsecond degree criminals.
+Dialogue: 50,0:24:13.64,0:24:16.35,Main-207-,McKinley,0,0,0,,You can try to cry for mercy...
+Dialogue: 50,0:24:18.06,0:24:20.48,Main-207-,McKinley,0,0,0,,...but you will all be judged...
+Dialogue: 50,0:24:21.44,0:24:24.02,Main-207-,McKinley,0,0,0,,...by the Priests of Upper Yard!
+Dialogue: 50,0:24:24.02,0:24:25.03,Main-207-,McKinley,0,0,0,,Heso!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:49.76,0:01:54.09,Episode-Title-207-,,0,0,0,,{\bord2.4\c&H0D0501&\3c&H0D0501&\blur0.6\fad(684,0)\1a&HFF&\t(604,684,\1a&H00&)}Divine Reckoning
+Dialogue: 1,0:01:49.76,0:01:54.09,Episode-Title-207-,,0,0,0,,{\bord0\c&HFAF9F9&\4a&HFF&\blur0.6\fad(684,0)}Divine Reckoning
+Dialogue: 0,0:09:09.61,0:09:13.28,Episode-Captions-207-,,0,0,0,,{\pos(720,675)\fscx80\fscy81\fnDFPGiHi-W7-Strp\bord3.8\c&H535353&\3c&H535353&\1a&HFF&\blur0.8\fad(189,436)\t(144,189,\1a&H00&)\t(3234,3279,\1a&HFF&)}Lovely Street\NAngel Island
+Dialogue: 1,0:09:09.61,0:09:13.28,Episode-Captions-207-,,0,0,0,,{\pos(720,675)\fscx80\fscy81\fnDFPGiHi-W7-Strp\bord0.6\c&HFAF6F4&\3c&HFAF6F4&\1a&HFF&\4a&HFF&\blur0.8\fad(189,436)\t(144,189,\1a&H00&)\t(3234,3279,\1a&HFF&)}Lovely Street\NAngel Island
+Dialogue: 2,0:09:09.61,0:09:13.28,Episode-Captions-207-,,0,0,0,,{\pos(720,675)\fscx80\fscy81\fnDFPGiHi-W7-Strp\bord0\c&HFAF6F4&\4a&HFF&\blur0.8\fad(189,436)}Lovely Street\NAngel Island
+Dialogue: 0,0:09:19.00,0:09:21.67,Episode-Captions-207-,,0,0,0,,{\an8\fscx80\fscy80\fnDFPGiHi-W7-Strp\bord3.6\c&H535353&\3c&H535353&\1a&HFF&\blur1\fad(392,0)\t(347,392,\1a&H00&)}Captain McKinley\NWhite Berets, Skypiea Police
+Dialogue: 1,0:09:19.00,0:09:21.67,Episode-Captions-207-,,0,0,0,,{\an8\fscx80\fscy80\fnDFPGiHi-W7-Strp\bord0.6\c&HFAF6F4&\3c&HFAF6F4&\1a&HFF&\4a&HFF&\blur1\fad(392,0)\t(347,392,\1a&H00&)}Captain McKinley\NWhite Berets, Skypiea Police
+Dialogue: 2,0:09:19.00,0:09:21.67,Episode-Captions-207-,,0,0,0,,{\an8\fscx80\fscy80\fnDFPGiHi-W7-Strp\bord0\c&HFAF6F4&\4a&HFF&\blur1\fad(392,0)}Captain McKinley\NWhite Berets, Skypiea Police
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:05.28,0:00:07.78,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Video Editing
+Dialogue: 0,0:00:05.28,0:00:07.78,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Feeso
+Dialogue: 0,0:00:07.78,0:00:10.28,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Graphics
+Dialogue: 0,0:00:07.78,0:00:10.28,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Datenshi
+Dialogue: 0,0:00:10.29,0:00:12.79,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Quality Control
+Dialogue: 0,0:00:10.29,0:00:12.79,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Galaxy 9000\NPepperjack\NScolines\NZenef\NNateTheBird
+Dialogue: 0,0:00:12.79,0:00:15.29,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Karaoke
+Dialogue: 0,0:00:12.79,0:00:15.29,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}KaitouYahiko
+Dialogue: 0,0:00:15.29,0:00:17.79,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Soundtracking
+Dialogue: 0,0:00:15.29,0:00:17.79,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Halee
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Timing
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(44,209)\fscx120\fscy120\bord3.3}Typesetting
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(89,270)\fscx145\fscy145\bord3.5}PhosCity
+Dialogue: 0,0:00:20.30,0:00:22.92,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Dubtitles
+Dialogue: 0,0:00:20.30,0:00:22.92,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:22.92,0:00:25.42,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Translation
+Dialogue: 0,0:00:22.92,0:00:25.42,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}arch1t3cht\NFunimation\NPamkinPinguin\Nrangicus
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:07.07,0:00:11.37,Roger Monologue,Gold Roger,0,0,0,,The world... What a glorious place!
+Dialogue: 0,0:00:11.37,0:00:15.66,Roger Monologue,Gold Roger,0,0,0,,Seek freedom, and it will lie\Nstretched out before your eyes.
+Dialogue: 0,0:00:16.70,0:00:21.25,Roger Monologue,Gold Roger,0,0,0,,If the endless dream guides\Nyour restless spirit, seize it!
+Dialogue: 0,0:00:21.25,0:00:24.46,Roger Monologue,Gold Roger,0,0,0,,{\fad(0,400)}Raise your flag and stand tall!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=16}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=17}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e0;1;14
+Data: 14,_aegi_folddata,e1;1;14
+Data: 15,_aegi_folddata,e1;1;13
+Data: 16,_aegi_folddata,e0;1;15
+Data: 17,_aegi_folddata,e1;1;15

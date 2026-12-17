@@ -1,0 +1,556 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.88,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:19.00,0:00:19.02,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\q2\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:31.86,0:01:41.85,Warning,,0,0,0,,{\q2\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:49.96,0:01:52.84,Main-207+,Shishilian,0,0,0,,Sir Kin'emon! Sir Denjiro!
+Dialogue: 50,0:01:52.84,0:01:54.30,Main-207+,Shishilian,0,0,0,,Godspeed ahead!
+Dialogue: 50,0:01:54.80,0:01:56.35,Main-207+,Kin'emon,0,0,0,,And to you as well!
+Dialogue: 50,0:02:23.87,0:02:26.38,Flashbacks-207+,Denjiro,0,0,0,,We're out of money! What now?
+Dialogue: 50,0:02:26.38,0:02:27.25,Flashbacks-207+,Inuarashi,0,0,0,,Oops!
+Dialogue: 50,0:02:27.25,0:02:30.09,Flashbacks-207+,Inuarashi,0,0,0,,Oh no! What about dinner?
+Dialogue: 50,0:02:30.09,0:02:32.42,Flashbacks-207+,Oden,0,0,0,,Yes! Here's the plan!
+Dialogue: 50,0:02:32.42,0:02:34.42,Flashbacks-207+,Oden,0,0,0,,Let's head to town and beg!
+Dialogue: 50,0:02:34.42,0:02:36.01,Flashbacks-207+,Kin'emon,0,0,0,,Please, no.
+Dialogue: 50,0:02:43.98,0:02:46.60,Main-207+,Kin'emon,0,0,0,,It must've been hard. I'm sorry.
+Dialogue: 50,0:02:48.02,0:02:48.86,Main-207+,Izo,0,0,0,,Kin.
+Dialogue: 50,0:02:51.78,0:02:54.57,Main-207+,Izo,0,0,0,,Don't stop. We must go on.
+Dialogue: 50,0:02:55.53,0:02:56.41,Main-207+,Kin'emon,0,0,0,,Izo?
+Dialogue: 50,0:03:02.70,0:03:06.42,Main-207+,Kin'emon,0,0,0,,This may be our end.\NAre you certain?
+Dialogue: 50,0:03:06.42,0:03:09.54,Main-207+,Kin'emon,0,0,0,,I've missed too many chances\Nfor a meaningful death.
+Dialogue: 50,0:03:12.00,0:03:13.84,Main-207+,Kin'emon,0,0,0,,All right. Onward.
+Dialogue: 50,0:03:17.76,0:03:18.76,Main-207+,Kin'emon,0,0,0,,Okiku.
+Dialogue: 50,0:03:48.25,0:03:52.88,Main-207+,Kaido,0,0,0,,So. I have given you\Na choice, samurai of Orochi.
+Dialogue: 50,0:03:54.26,0:03:56.59,Main-207+,Kaido,0,0,0,,You're free to die\Nalongside your lord,
+Dialogue: 50,0:03:56.59,0:03:57.84,Main-207+,Kaido,0,0,0,,if you like.
+Dialogue: 50,0:03:57.84,0:04:00.51,Main-207+,Kaido,0,0,0,,But wouldn't you rather\Nconquer the world with me?
+Dialogue: 50,0:04:01.10,0:04:04.14,Main-207+,Kaido,0,0,0,,I know that you\Nsamurai are famously loyal.
+Dialogue: 50,0:04:06.02,0:04:09.14,Main-207+,Kaido,0,0,0,,And if any of you have\Nthe courage to challenge us,
+Dialogue: 50,0:04:09.14,0:04:11.10,Main-207+,Kaido,0,0,0,,you have my respect.
+Dialogue: 50,0:04:13.90,0:04:15.86,Main-207+,Fukurokuju,0,0,0,,I speak for all our ninjas.
+Dialogue: 50,0:04:15.86,0:04:19.36,Main-207+,Fukurokuju,0,0,0,,As head of the Oniwabanshu,\NI pledge my forces to you.
+Dialogue: 50,0:04:19.99,0:04:22.24,Main-207+,Fukurokuju,0,0,0,,We are 5,000 strong!
+Dialogue: 50,0:04:22.99,0:04:26.75,Main-207+,Hotei,0,0,0,,The samurai, who also\Nnumber 5,000 in total,
+Dialogue: 50,0:04:26.75,0:04:29.04,Main-207+,Hotei,0,0,0,,pledge their allegiance as well!
+Dialogue: 50,0:04:31.46,0:04:33.08,Main-207+,Kaido,0,0,0,,I welcome you!
+Dialogue: 50,0:04:38.92,0:04:42.76,Main-207+,Beast Pirate A,0,0,0,,Our lord is dead.\NWell, whatever.
+Dialogue: 50,0:04:44.51,0:04:45.89,Main-207+,Beast Pirate A,0,0,0,,That's great, man!
+Dialogue: 50,0:04:45.89,0:04:47.64,Main-207+,Beast Pirate A,0,0,0,,I'm so glad we're not enemies!
+Dialogue: 50,0:04:47.64,0:04:49.18,Main-207+,Beast Pirate A,0,0,0,,I didn't wanna have to kill you!
+Dialogue: 50,0:04:49.52,0:04:51.27,Main-207+,Beast Pirate A,0,0,0,,Here's to a bright future!
+Dialogue: 50,0:04:55.73,0:04:58.15,Main-207+,Hyogoro,0,0,0,,How dare you call\Nyourself samurai after that?
+Dialogue: 50,0:04:58.15,0:05:00.99,Main-207+,Big Mom,0,0,0,,Not now, Boss. We gotta lay low!
+Dialogue: 50,0:05:04.32,0:05:05.87,Main-207+,Big Mom,0,0,0,,Well, what do you know!
+Dialogue: 50,0:05:05.87,0:05:09.87,Main-207+,Big Mom,0,0,0,,That idiot's flunkies couldn't\Nwait to get a new master!
+Dialogue: 50,0:05:11.00,0:05:13.54,Main-207+,Big Mom,0,0,0,,Nice thinking, Kaido!
+Dialogue: 50,0:05:22.38,0:05:27.01,Main-207+,Big Mom,0,0,0,,Our forces are already\Ncoming together nicely!
+Dialogue: 50,0:05:28.35,0:05:29.60,Main-207+,Nami,0,0,0,,Let me go!
+Dialogue: 50,0:05:29.60,0:05:32.60,Main-207+,Carrot,0,0,0,,Hey! Ow! Don't be a jerk!
+Dialogue: 50,0:05:32.60,0:05:35.65,Main-207+,Carrot,0,0,0,,Keep those slippery\NStraw Hats restrained.
+Dialogue: 50,0:05:39.36,0:05:42.20,Thoughts-207+,Nami,0,0,0,,If you think you've won,\Nyou're dead wrong.
+Dialogue: 50,0:05:42.20,0:05:45.70,Thoughts-207+,Nami,0,0,0,,As long as Shinobu escapes,\Nwe still have a chance!
+Dialogue: 50,0:05:46.32,0:05:49.04,Thoughts-207+,Shinobu,0,0,0,,Forgive me, Onami!\NI'm going ahead!
+Dialogue: 50,0:05:49.95,0:05:52.96,Thoughts-207+,Nami,0,0,0,,I'll be fine. Just save Momo!
+Dialogue: 50,0:05:54.08,0:05:56.17,Thoughts-207+,Shinobu,0,0,0,,Lord Oden knew from the start!
+Dialogue: 50,0:05:56.17,0:05:59.05,Thoughts-207+,Shinobu,0,0,0,,Taking down Orochi\Ndoesn't change anything!
+Dialogue: 50,0:05:59.05,0:06:02.76,Thoughts-207+,Shinobu,0,0,0,,For 20 years, Kaido has\Nbeen our true enemy.
+Dialogue: 50,0:06:02.76,0:06:04.38,Thoughts-207+,Shinobu,0,0,0,,The only target that matters!
+Dialogue: 50,0:06:13.44,0:06:16.31,Main-207+,Kaido,0,0,0,,There's no shogun in Wano now.
+Dialogue: 50,0:06:16.31,0:06:21.53,Main-207+,Kaido,0,0,0,,All his samurai, all his ninja,\Nall his men, will serve me.
+Dialogue: 50,0:06:22.99,0:06:24.45,Main-207+,Kaido,0,0,0,,The people in the Flower Capital
+Dialogue: 50,0:06:24.45,0:06:26.57,Main-207+,Kaido,0,0,0,,don't know a damn thing.
+Dialogue: 50,0:06:26.57,0:06:28.58,Main-207+,Kaido,0,0,0,,They're dancing the night away,
+Dialogue: 50,0:06:28.58,0:06:32.04,Main-207+,Kaido,0,0,0,,in what'll be their final\Nhours of freedom.
+Dialogue: 50,0:06:39.13,0:06:43.05,Main-207+,Kaido,0,0,0,,'Cause I'll say one thing. I've\Nalways had my doubts about you.
+Dialogue: 50,0:06:44.30,0:06:45.43,Main-207+,Kaido,0,0,0,,It's hard for me to believe
+Dialogue: 50,0:06:45.43,0:06:48.97,Main-207+,Kaido,0,0,0,,that you're the son\Nof a man like Kozuki Oden.
+Dialogue: 50,0:06:48.97,0:06:51.52,Main-207+,Kaido,0,0,0,,You're nothing\Nbut a whimpering coward.
+Dialogue: 50,0:06:53.48,0:06:55.06,Main-207+,Momonosuke,0,0,0,,That's not true.
+Dialogue: 50,0:06:58.02,0:07:01.61,Main-207+,Kaido,0,0,0,,This execution serves\Nto bring an end
+Dialogue: 50,0:07:01.61,0:07:04.19,Main-207+,Kaido,0,0,0,,to the Land of Wano\Nas you know it.
+Dialogue: 50,0:07:04.78,0:07:07.95,Main-207+,Kaido,0,0,0,,I've been thinking back\Nto the day 20 years ago,
+Dialogue: 50,0:07:07.95,0:07:10.28,Main-207+,Kaido,0,0,0,,when we met in the burning castle.
+Dialogue: 50,0:07:12.62,0:07:15.66,Main-207+,Kaido,0,0,0,,I asked a question\Nyou never answered.
+Dialogue: 50,0:07:21.30,0:07:23.55,Thoughts-207+,Momonosuke,0,0,0,,Someone. Help.
+Dialogue: 50,0:07:26.68,0:07:27.13,Main-207+,Kaido,0,0,0,,Now tell me your name, damn it!
+Dialogue: 50,0:07:27.13,0:07:29.39,Flashbacks-207+,Kaido,0,0,0,,Now tell me your name, damn it!
+Dialogue: 50,0:07:29.39,0:07:30.85,Flashbacks-207+,Kaido,0,0,0,,Spineless brat!
+Dialogue: 50,0:07:36.89,0:07:39.52,Flashbacks-207+,Momonosuke,0,0,0,,Somebody, help!
+Dialogue: 50,0:07:48.11,0:07:51.37,Main-207+,Kaido,0,0,0,,If you're not the son\Nof Kozuki Oden and Toki,
+Dialogue: 50,0:07:51.37,0:07:53.62,Main-207+,Kaido,0,0,0,,then I'll cancel your\Nexecution immediately
+Dialogue: 50,0:07:53.62,0:07:55.45,Main-207+,Kaido,0,0,0,,and let you walk free.
+Dialogue: 50,0:07:56.79,0:07:58.79,Main-207+,Kaido,0,0,0,,You would have my apologies.
+Dialogue: 50,0:07:59.29,0:08:02.25,Main-207+,Kaido,0,0,0,,It would have been a great\Nmistake on my part.
+Dialogue: 50,0:08:04.76,0:08:10.26,Main-207+,Kaido,0,0,0,,But if it wasn't an error,\Nand you are their son,
+Dialogue: 50,0:08:10.26,0:08:12.47,Main-207+,Kaido,0,0,0,,you'll suffer the same fate as Oden.
+Dialogue: 50,0:08:12.47,0:08:14.85,Main-207+,Kaido,0,0,0,,And die by my hand.
+Dialogue: 50,0:08:21.06,0:08:25.03,Main-207+,Kaido,0,0,0,,Now, brat. One last time.
+Dialogue: 50,0:08:25.78,0:08:28.32,Main-207+,Kaido,0,0,0,,What is your name?
+Dialogue: 50,0:08:28.32,0:08:30.91,Main-207+,Beast Pirate A,0,0,0,,See how generous\Nthe commander can be?
+Dialogue: 50,0:08:30.91,0:08:31.82,Main-207+,Beast Pirate B,0,0,0,,Don't worry, kid,
+Dialogue: 50,0:08:31.82,0:08:33.66,Main-207+,Beast Pirate A,0,0,0,,your dad won't be ashamed of you!
+Dialogue: 50,0:08:33.66,0:08:35.74,Main-207+,Beast Pirate A,0,0,0,,He's been dead for years!
+Dialogue: 50,0:08:36.91,0:08:41.21,Main-207+,Beast Pirate A,0,0,0,,Come up with a funny name\Nfor us, okay? You got this!
+Dialogue: 50,0:08:45.25,0:08:46.59,Thoughts-207+,Hyogoro,0,0,0,,No one will look down on you
+Dialogue: 50,0:08:46.59,0:08:48.80,Thoughts-207+,Hyogoro,0,0,0,,if you have to lie,\NLord Momonosuke.
+Dialogue: 50,0:08:48.80,0:08:51.05,Thoughts-207+,Hyogoro,0,0,0,,Just please, stay alive!
+Dialogue: 50,0:08:58.27,0:09:00.35,Main-207+,Yamato,0,0,0,,What? Are you serious?
+Dialogue: 50,0:09:01.10,0:09:03.73,Main-207+,Yamato,0,0,0,,That boy is the real\NKozuki Momonosuke?
+Dialogue: 50,0:09:04.27,0:09:07.32,Main-207+,Luffy,0,0,0,,'Course he is!\NOden's retainers are alive, too!
+Dialogue: 50,0:09:08.69,0:09:09.78,Main-207+,Luffy,0,0,0,,Huh? What?!
+Dialogue: 50,0:09:13.87,0:09:15.33,Main-207+,Luffy,0,0,0,,The enemy!
+Dialogue: 50,0:09:20.04,0:09:22.33,Main-207+,Luffy & Kin'emon,0,0,0,,Get out of my way!
+Dialogue: 50,0:09:26.96,0:09:29.55,Main-207+,Yamato,0,0,0,,You mean the samurai made it?
+Dialogue: 50,0:09:29.55,0:09:32.18,Main-207+,Yamato,0,0,0,,All of them are alive? Really?
+Dialogue: 50,0:09:34.80,0:09:37.06,Main-207+,Yamato,0,0,0,,So Oden's sacrifice was worth it!
+Dialogue: 50,0:09:37.06,0:09:39.81,Main-207+,Yamato,0,0,0,,That's great!\NHe did it!
+Dialogue: 50,0:09:40.93,0:09:43.02,Main-207+,Yamato,0,0,0,,Why are we standing around?
+Dialogue: 50,0:09:43.02,0:09:45.77,Main-207+,Yamato,0,0,0,,Let's get out there\Nand rescue Momonosuke!
+Dialogue: 50,0:09:47.07,0:09:48.40,Main-207+,Yamato,0,0,0,,I can't wait!
+Dialogue: 50,0:09:48.40,0:09:49.86,Main-207+,Yamato,0,0,0,,If the Akazaya Nine are here,
+Dialogue: 50,0:09:49.86,0:09:51.74,Main-207+,Yamato,0,0,0,,then that means I\Nget to meet them!
+Dialogue: 50,0:09:51.74,0:09:53.57,Main-207+,Luffy,0,0,0,,Put me down, Yomato!
+Dialogue: 50,0:09:54.16,0:09:57.03,Main-207+,Luffy,0,0,0,,Huh? Wait a sec.\NWhat did you just call me?
+Dialogue: 50,0:09:57.03,0:10:00.20,Main-207+,Beast Pirate F,0,0,0,,Master Yamato! Please stop!
+Dialogue: 50,0:10:01.25,0:10:03.16,Main-207+,Beast Pirate A,0,0,0,,Come back!
+Dialogue: 50,0:10:03.16,0:10:04.50,Main-207+,Beast Pirate A,0,0,0,,Master Yamato and Straw Hat Luffy
+Dialogue: 50,0:10:04.50,0:10:06.42,Main-207+,Beast Pirate A,0,0,0,,are heading to the floor\Nand moving fast!
+Dialogue: 50,0:10:06.42,0:10:08.00,Main-207+,Beast Pirate A,0,0,0,,You mean the Performance Floor?
+Dialogue: 50,0:10:08.00,0:10:09.21,Main-207+,Beast Pirate G,0,0,0,,Yes, sir!
+Dialogue: 50,0:10:09.21,0:10:11.01,Main-207+,Beast Pirate A,0,0,0,,We're closing in to catch\Nthem right now!
+Dialogue: 50,0:10:11.01,0:10:13.72,Main-207+,Beast Pirate A,0,0,0,,No, don't bother.\NYou're no match for...
+Dialogue: 50,0:10:15.59,0:10:17.93,Main-207+,Beast Pirate A,0,0,0,,{\fad(0,690)}Beating up my men now, are you?
+Dialogue: 50,0:10:18.64,0:10:23.14,Main-207+,Ulti,0,0,0,,Yamato! I'm gonna bust you up!
+Dialogue: 50,0:10:30.73,0:10:32.65,Main-207+,Chopper,0,0,0,,Usopp! Stop!\NWe can't go this way!
+Dialogue: 50,0:10:33.03,0:10:35.03,Main-207+,Chopper,0,0,0,,It's too scary! Too scary!
+Dialogue: 50,0:10:35.03,0:10:38.45,Main-207+,Usopp,0,0,0,,This whole mission is scary,\Nbut you heard them!
+Dialogue: 50,0:10:38.45,0:10:40.37,Main-207+,Usopp,0,0,0,,They're gonna kill Momo!
+Dialogue: 50,0:10:40.37,0:10:41.91,Main-207+,Usopp,0,0,0,,I know, but look!
+Dialogue: 50,0:10:41.91,0:10:44.83,Main-207+,Usopp,0,0,0,,Those giants!\NThey'll gobble us up!
+Dialogue: 50,0:10:44.83,0:10:48.34,Main-207+,Usopp,0,0,0,,They'll grind our bones\Nto make their bread!
+Dialogue: 50,0:10:48.34,0:10:50.21,Main-207+,Usopp,0,0,0,,We can do this, pal!
+Dialogue: 50,0:10:50.21,0:10:52.92,Main-207+,Usopp,0,0,0,,Even an Emperor of the Sea\Ncouldn't take us out, right?
+Dialogue: 50,0:10:53.59,0:10:57.05,Main-207+,Usopp,0,0,0,,If Big Mom can't beat\NGeneral Franky, then no one can!
+Dialogue: 50,0:10:57.89,0:10:59.35,Main-207+,Usopp,0,0,0,,{\pos(534,1053)}I can't!
+Dialogue: 50,0:10:59.35,0:11:01.60,Main-207+,Usopp,0,0,0,,{\pos(534,1053)}I don't care!\NThey're still too scary!
+Dialogue: 50,0:11:01.60,0:11:04.89,Main-207+,Usopp,0,0,0,,{\pos(1524,1053)}Don't freak out!\NYou're scaring me, too!
+Dialogue: 50,0:11:05.39,0:11:08.23,Main-207+,Usopp,0,0,0,,Tank Commander Chopper,\Nwhat's your order?
+Dialogue: 50,0:11:20.53,0:11:22.04,Flashbacks-207+,Luffy,0,0,0,,What is your deal?
+Dialogue: 50,0:11:23.79,0:11:26.29,Flashbacks-207+,Luffy,0,0,0,,You're a samurai, huh? So what?
+Dialogue: 50,0:11:26.29,0:11:28.29,Flashbacks-207+,Luffy,0,0,0,,'Cause I'm gonna be\NKing of the Pirates!
+Dialogue: 50,0:11:31.46,0:11:31.96,Flashbacks-207+,Luffy,0,0,0,,Your father's\Na great man, Momonosuke.
+Dialogue: 50,0:11:31.96,0:11:34.33,Flashbacks-207+,Luffy,0,0,0,,Your father's a great man.
+Dialogue: 50,0:11:35.05,0:11:37.13,Flashbacks-207+,Kaido,0,0,0,,Momonosuke, one day,\Nyou will rule this land.
+Dialogue: 50,0:11:37.13,0:11:39.64,Flashbacks-207+,Kaido,0,0,0,,Then you'll understand.
+Dialogue: 50,0:11:48.52,0:11:51.56,Flashbacks-207+,Oden,0,0,0,,Hm? You want to know\Nthe meaning of your name?
+Dialogue: 50,0:11:51.56,0:11:52.27,Flashbacks-207+,Oden,0,0,0,,Yes!
+Dialogue: 50,0:11:54.78,0:11:56.49,Flashbacks-207+,Oden,0,0,0,,I want you to be strong.
+Dialogue: 50,0:11:56.49,0:11:57.82,Flashbacks-207+,Oden,0,0,0,,But more than that, you should be
+Dialogue: 50,0:11:57.82,0:12:00.32,Flashbacks-207+,Oden,0,0,0,,compassionate and broad-minded.
+Dialogue: 50,0:12:04.83,0:12:06.00,Flashbacks-207+,Momonosuke,0,0,0,,Momo!
+Dialogue: 50,0:12:09.33,0:12:12.09,Main-207+,Momonosuke,0,0,0,,The word "Momo" means\Npeerless among men!
+Dialogue: 50,0:12:07.66,0:12:09.33,Main-207+,Momonosuke,0,0,0,,"Momo" is a word that means\Npeerless among men!
+Dialogue: 50,0:12:14.92,0:12:15.42,Main-207+,Momonosuke,0,0,0,,You want my name?
+Dialogue: 50,0:12:13.63,0:12:14.92,Main-207+,Momonosuke,0,0,0,,You want my name?
+Dialogue: 50,0:12:15.42,0:12:18.34,Main-207+,Momonosuke,0,0,0,,It's Kozuki Momonosuke!
+Dialogue: 50,0:12:18.34,0:12:18.96,Main-207+,Momonosuke,0,0,0,,Hear me now!
+Dialogue: 50,0:12:18.96,0:12:20.24,Main-207+,Momonosuke,0,0,0,,Hear me now!
+Dialogue: 50,0:12:20.80,0:12:22.60,Main-207+,Momonosuke,0,0,0,,I shall become
+Dialogue: 50,0:12:22.60,0:12:22.80,Main-207+,Momonosuke,0,0,0,,I shall become
+Dialogue: 50,0:12:22.80,0:12:27.64,Main-207+,Momonosuke,0,0,0,,the Shogun of the Land of Wano!
+Dialogue: 50,0:12:27.64,0:12:28.39,Main-207+,Momonosuke,0,0,0,,the Shogun of the Land of Wano!
+Dialogue: 50,0:12:34.15,0:12:35.65,Main-207+,Hyogoro,0,0,0,,Of course you will, my lord!
+Dialogue: 50,0:12:37.57,0:12:39.82,Main-207+,Shinobu,0,0,0,,I'm coming, Lord Momonosuke.
+Dialogue: 50,0:12:39.82,0:12:41.49,Main-207+,Shinobu,0,0,0,,I promise I'll save you!
+Dialogue: 50,0:12:43.08,0:12:45.83,Main-207+,Yamato,0,0,0,,It seems the future of Wano\Nis in good hands!
+Dialogue: 50,0:12:45.83,0:12:47.20,Main-207+,Yamato,0,0,0,,We're almost there, Luffy!
+Dialogue: 50,0:12:49.66,0:12:51.46,Main-207+,Luffy,0,0,0,,Let me take these things off!
+Dialogue: 50,0:12:51.46,0:12:52.67,Main-207+,Luffy,0,0,0,,I promised, right?
+Dialogue: 50,0:12:52.67,0:12:53.79,Main-207+,Yamato,0,0,0,,Yes, please!
+Dialogue: 50,0:12:55.67,0:12:58.17,Main-207+,Yamato,0,0,0,,But, uh, just in case.
+Dialogue: 50,0:12:58.17,0:12:59.63,Main-207+,Yamato,0,0,0,,Could you throw them far away?
+Dialogue: 50,0:13:00.18,0:13:03.26,Main-207+,Yamato,0,0,0,,I don't think they'll explode,\Nbut I can't be sure.
+Dialogue: 50,0:13:12.94,0:13:14.61,Main-207+,Kaido,0,0,0,,What's wrong with this country?
+Dialogue: 50,0:13:14.61,0:13:18.15,Main-207+,Kaido,0,0,0,,You're nothing but fools!
+Dialogue: 50,0:13:24.70,0:13:27.33,Thoughts-207+,Momonosuke,0,0,0,,Father. Mother.
+Dialogue: 50,0:13:28.00,0:13:29.91,Thoughts-207+,Momonosuke,0,0,0,,I am a disappointment.
+Dialogue: 50,0:13:29.91,0:13:32.12,Thoughts-207+,Momonosuke,0,0,0,,To you and to myself.
+Dialogue: 50,0:13:32.12,0:13:34.79,Thoughts-207+,Momonosuke,0,0,0,,All I wanted was to be able\Nto face you with pride
+Dialogue: 50,0:13:34.79,0:13:37.21,Thoughts-207+,Momonosuke,0,0,0,,when we reunite in the afterlife!
+Dialogue: 50,0:13:39.09,0:13:40.72,Thoughts-207+,Momonosuke,0,0,0,,Hiyori, I wish I could see you again,
+Dialogue: 50,0:13:40.72,0:13:42.68,Thoughts-207+,Momonosuke,0,0,0,,if even for a moment!
+Dialogue: 50,0:13:42.68,0:13:46.93,Thoughts-207+,Momonosuke,0,0,0,,I don't want to die!\NCurse these tears!
+Dialogue: 50,0:13:47.72,0:13:50.31,Thoughts-207+,Momonosuke,0,0,0,,A samurai should not\Ncry in front of others.
+Dialogue: 50,0:13:50.31,0:13:52.52,Thoughts-207+,Momonosuke,0,0,0,,I am ashamed!
+Dialogue: 50,0:14:02.15,0:14:03.86,Main-207+,Yamato,0,0,0,,You took them off!
+Dialogue: 50,0:14:10.16,0:14:11.41,Main-207+,Yamato,0,0,0,,Luffy?
+Dialogue: 50,0:14:11.41,0:14:13.96,Main-207+,Yamato,0,0,0,,It was true!
+Dialogue: 50,0:14:13.96,0:14:17.29,Main-207+,Yamato,0,0,0,,Go to hell you stupid, ugly,\Ncow-gorilla bastard!
+Dialogue: 50,0:14:17.29,0:14:17.75,Main-207+,Yamato,0,0,0,,Huh?
+Dialogue: 50,0:14:18.80,0:14:22.92,Main-207+,Yamato,0,0,0,,You really were going to kill me!
+Dialogue: 50,0:14:22.92,0:14:25.72,Main-207+,Queen,0,0,0,,Where the hell did\Nthat explosion come from?
+Dialogue: 50,0:14:25.72,0:14:28.26,Main-207+,Queen,0,0,0,,Somebody figure it out, right now!
+Dialogue: 50,0:14:35.44,0:14:39.36,Main-207+,Yamato,0,0,0,,Well, that settles it.\NI've made up my mind.
+Dialogue: 50,0:14:39.36,0:14:41.19,Main-207+,Yamato,0,0,0,,You're not my father anymore!
+Dialogue: 50,0:14:43.03,0:14:45.16,Main-207+,Queen,0,0,0,,Whatever trouble you're starting,
+Dialogue: 50,0:14:45.16,0:14:47.03,Main-207+,Queen,0,0,0,,you better knock it off!
+Dialogue: 50,0:14:56.29,0:14:57.71,Main-207+,Luffy,0,0,0,,Come back, Yamato!
+Dialogue: 50,0:15:06.59,0:15:08.60,Main-207+,Luffy,0,0,0,,Glad we weren't too late.
+Dialogue: 50,0:15:08.60,0:15:11.47,Main-207+,Luffy,0,0,0,,But this isn't our fight to start.
+Dialogue: 50,0:15:17.98,0:15:20.57,Main-207+,Luffy,0,0,0,,That honor belongs\Nto somebody else.
+Dialogue: 50,0:15:20.57,0:15:22.28,Main-207+,Luffy,0,0,0,,And you know who it is!
+Dialogue: 50,0:15:33.54,0:15:35.58,Main-207+,Denjiro,0,0,0,,Nyago!
+Dialogue: 50,0:16:31.89,0:16:32.47,Main-207+,King,0,0,0,,Huh?
+Dialogue: 50,0:16:33.47,0:16:35.10,Main-207+,King,0,0,0,,The Akazaya samurai!
+Dialogue: 50,0:16:35.10,0:16:37.10,Main-207+,King,0,0,0,,Where did they come from?!
+Dialogue: 50,0:16:41.98,0:16:44.02,Main-207+,Jack,0,0,0,,What? The Kings of the Minks?
+Dialogue: 50,0:16:44.02,0:16:45.48,Main-207+,Jack,0,0,0,,They're still alive?!
+Dialogue: 50,0:16:48.15,0:16:51.20,Main-207+,King,0,0,0,,We won't lose to a bunch of ghosts!
+Dialogue: 50,0:16:53.78,0:16:54.41,Main-207+,King,0,0,0,,Izo!
+Dialogue: 50,0:16:59.87,0:17:01.00,Main-207+,Queen,0,0,0,,Hey, you! Shitheads!
+Dialogue: 50,0:17:01.00,0:17:02.33,Main-207+,Queen,0,0,0,,Hey you, shitheads!
+Dialogue: 50,0:17:02.33,0:17:05.13,Main-207+,Queen,0,0,0,,Stop drinking and come\Nkick some ass!
+Dialogue: 50,0:17:05.13,0:17:09.63,Main-207+,Queen,0,0,0,,The party is off!\NWe're under attack!
+Dialogue: 50,0:17:10.93,0:17:14.10,Main-207+,Kaido,0,0,0,,It's you. Kyoshiro!
+Dialogue: 50,0:17:14.97,0:17:17.18,Main-207+,Kaido,0,0,0,,Kaido!
+Dialogue: 50,0:17:19.94,0:17:22.94,Main-207+,Kaido,0,0,0,,I'll kill you as many\Ntimes as it takes!
+Dialogue: 50,0:17:28.40,0:17:30.32,Flashbacks-207+,Oden,0,0,0,,Surrender your name!
+Dialogue: 50,0:17:31.03,0:17:33.16,Flashbacks-207+,Oden,0,0,0,,Be as a child!
+Dialogue: 50,0:17:33.78,0:17:36.66,Main-207+,Kaido,0,0,0,,The blades you wield are powerless!
+Dialogue: 50,0:17:36.66,0:17:38.41,Main-207+,Kaido,0,0,0,,They can't cut me!
+Dialogue: 50,0:17:46.84,0:17:49.30,Flashbacks-207+,Oden,0,0,0,,Stake your very lives on this attack!
+Dialogue: 50,0:17:52.05,0:17:53.01,Main-207+,Kaido,0,0,0,,Oden?
+Dialogue: 50,0:17:53.80,0:17:58.72,Flashbacks-207+,Oden,0,0,0,,Leave the Land of Wano,\Nand never return!
+Dialogue: 50,0:18:35.05,0:18:37.64,Flashbacks-207+,Oden,0,0,0,,{\fad(150,150)}Oden Two-Sword Style!
+Dialogue: 50,0:18:38.85,0:18:40.72,Flashbacks-207+,Oden,0,0,0,,{\fad(150,150)}Paradise Totsuka!
+Dialogue: 50,0:18:48.86,0:18:51.61,Thoughts-207+,Kaido,0,0,0,,I feel it in the old\Nscar Oden gave me.
+Dialogue: 50,0:18:51.61,0:18:53.99,Thoughts-207+,Kaido,0,0,0,,How did their blades\Npierce my flesh?
+Dialogue: 50,0:18:54.45,0:18:57.28,Thoughts-207+,Kaido,0,0,0,,Why does it burn?!
+Dialogue: 50,0:18:57.66,0:19:01.12,Flashbacks-207+,Oden,0,0,0,,You have underestimated\Nmy samurai, Kaido.
+Dialogue: 50,0:19:01.49,0:19:04.29,Flashbacks-207+,Oden,0,0,0,,They can call me a hero or a fool.
+Dialogue: 50,0:19:05.25,0:19:08.63,Flashbacks-207+,Oden,0,0,0,,They can even forget me\Nif they so please.
+Dialogue: 50,0:19:08.63,0:19:09.54,Flashbacks-207+,Oden,0,0,0,,But...
+Dialogue: 50,0:19:14.09,0:19:18.30,Flashbacks-207+,Oden,0,0,0,,No matter what,\Nmy spirit will live on!
+Dialogue: 50,0:19:27.00,0:19:27.35,Main-207+,Kaido,0,0,0,,This shouldn't be possible.
+Dialogue: 50,0:19:27.35,0:19:28.69,Thoughts-207+,Kaido,0,0,0,,This shouldn't be possible.
+Dialogue: 50,0:19:28.69,0:19:31.73,Thoughts-207+,Kaido,0,0,0,,Are they using Ryuo like Oden did?
+Dialogue: 50,0:19:35.57,0:19:38.66,Main-207+,Kaido,0,0,0,,Pierce him through!
+Dialogue: 50,0:20:05.93,0:20:08.64,Main-207+,Yamato,0,0,0,,It's really them.\NThe Akazaya Samurai.
+Dialogue: 50,0:20:08.64,0:20:10.69,Main-207+,Luffy,0,0,0,,Yeah, I know! Cool, huh?
+Dialogue: 50,0:20:11.98,0:20:14.44,Main-207+,Big Mom,0,0,0,,This is my second\Nbloody party in a row!
+Dialogue: 50,0:20:14.94,0:20:16.49,Main-207+,Big Mom,0,0,0,,You're not dead down there,\Nare you, Kaido?
+Dialogue: 50,0:20:16.49,0:20:17.45,Main-207+,Big Mom,0,0,0,,Kaido!
+Dialogue: 50,0:20:17.82,0:20:19.03,Main-207+,Queen,0,0,0,,Now get in there!
+Dialogue: 50,0:20:19.03,0:20:21.62,Main-207+,Queen,0,0,0,,Slaughter those Akazaya rats!
+Dialogue: 50,0:20:24.45,0:20:27.33,Main-207+,King,0,0,0,,So Straw Hat and the others\Nwere just decoys.
+Dialogue: 50,0:20:27.33,0:20:29.71,Main-207+,King,0,0,0,,They were covering\Nfor the samurai's surprise attack!
+Dialogue: 50,0:20:29.71,0:20:31.54,Main-207+,Jack,0,0,0,,Keep your eyes peeled, men.
+Dialogue: 50,0:20:31.54,0:20:35.13,Main-207+,Jack,0,0,0,,If those samurai snuck in,\Nthere might be more intruders.
+Dialogue: 50,0:20:35.50,0:20:37.01,Main-207+,Hyogoro,0,0,0,,You bet there are!
+Dialogue: 50,0:20:59.49,0:21:00.53,Main-207+,Yatappe,0,0,0,,Hm?
+Dialogue: 50,0:21:10.75,0:21:12.67,Main-207+,Hyogoro,0,0,0,,Listen, you spineless thugs!
+Dialogue: 50,0:21:13.13,0:21:16.38,Main-207+,Hyogoro,0,0,0,,I won't let you lay a finger\Non those samurai!
+Dialogue: 50,0:21:17.21,0:21:18.96,Main-207+,Luffy,0,0,0,,C'mon! Let's get in there and fight!
+Dialogue: 50,0:21:18.96,0:21:21.13,Main-207+,Yamato,0,0,0,,I could go for some payback, too!
+Dialogue: 50,0:21:21.13,0:21:24.01,Main-207+,Ulti,0,0,0,,I've found you, Yamato!
+Dialogue: 50,0:21:24.35,0:21:25.76,Main-207+,Ulti,0,0,0,,Now get wrecked!
+Dialogue: 50,0:21:27.85,0:21:28.81,Main-207+,Ulti,0,0,0,,Headbutt!
+Dialogue: 50,0:21:40.07,0:21:42.28,Main-207+,Ulti,0,0,0,,How dare you clobber\Nme with that club!
+Dialogue: 50,0:21:42.74,0:21:44.87,Main-207+,Ulti,0,0,0,,I am supposed to be your ally
+Dialogue: 50,0:21:44.87,0:21:48.41,Main-207+,Ulti,0,0,0,,and now you're running around\Nand playing hero with Straw Hat?
+Dialogue: 50,0:21:48.41,0:21:50.96,Main-207+,Ulti,0,0,0,,That's ever-ever so messed up!
+Dialogue: 50,0:21:51.62,0:21:53.75,Main-207+,Yamato,0,0,0,,There's nothing messed up about it.
+Dialogue: 50,0:21:53.75,0:21:57.67,Main-207+,Yamato,0,0,0,,For this is the day that I\Nwill become Kozuki Oden.
+Dialogue: 50,0:21:58.17,0:21:59.46,Main-207+,Ulti,0,0,0,,Huh?
+Dialogue: 50,0:21:59.46,0:22:00.92,Main-207+,Ulti,0,0,0,,You totally lost me!
+Dialogue: 50,0:22:00.92,0:22:02.42,Main-207+,Ulti,0,0,0,,Ugh, you are such an idiot!
+Dialogue: 50,0:22:04.09,0:22:06.85,Main-207+,Yamato,0,0,0,,Master Yamato, we need your help!
+Dialogue: 50,0:22:06.85,0:22:10.14,Main-207+,Yamato,0,0,0,,The commander just got attacked\Nby the Akazaya Samurai.
+Dialogue: 50,0:22:10.14,0:22:12.52,Main-207+,Yamato,0,0,0,,We've got invaders\Nrunning all over the place!
+Dialogue: 50,0:22:12.52,0:22:14.85,Main-207+,Yamato,0,0,0,,Whatever you're doing\Nnow is not the time!
+Dialogue: 50,0:22:14.85,0:22:16.06,Main-207+,Yamato,0,0,0,,I disagree.
+Dialogue: 50,0:22:16.06,0:22:19.11,Main-207+,Yamato,0,0,0,,I'm not your ally anymore,\NI am your enemy in fact,
+Dialogue: 50,0:22:19.11,0:22:21.49,Main-207+,Yamato,0,0,0,,and I don't care if my father dies!
+Dialogue: 50,0:22:22.78,0:22:24.78,Main-207+,Big Mom,0,0,0,,More chaos I see!
+Dialogue: 50,0:22:21.49,0:22:22.78,Main-207+,Beast Pirates,0,0,0,,What?!
+Dialogue: 50,0:22:24.78,0:22:28.12,Main-207+,Big Mom,0,0,0,,Never a dull moment\Nat this party, huh?
+Dialogue: 50,0:22:29.87,0:22:30.62,Main-207+,Big Mom,0,0,0,,Huh?
+Dialogue: 50,0:22:31.33,0:22:34.00,Main-207+,Big Mom,0,0,0,,{\fad(150,150)}...Elephant Gun!
+Dialogue: 50,0:22:36.50,0:22:37.92,Main-207+,Big Mom,0,0,0,,Wait a minute.
+Dialogue: 50,0:22:51.56,0:22:52.89,Main-207+,Nami,0,0,0,,That's not good.
+Dialogue: 50,0:22:52.89,0:22:54.48,Main-207+,Carrot,0,0,0,,Did she notice Luffy?
+Dialogue: 50,0:23:05.70,0:23:08.91,Main-207+,Luffy,0,0,0,,I can't deal with Big Mom!\NI got a job to do!
+Dialogue: 50,0:23:10.78,0:23:12.95,Main-207+,Big Mom,0,0,0,,It's Straw Hat Luffy!
+Dialogue: 50,0:23:12.95,0:23:16.71,Main-207+,Big Mom,0,0,0,,I have you now.
+Dialogue: 50,0:23:46.40,0:23:49.12,Main-207+,Carrot,0,0,0,,Ya ready, Carrot?\NIt's time to go!
+Dialogue: 50,0:23:49.78,0:23:50.91,Main-207+,Carrot,0,0,0,,Right!
+Dialogue: 50,0:23:53.62,0:23:54.91,Main-207+,Nami,0,0,0,,You're in for it now.
+Dialogue: 50,0:23:57.00,0:23:58.54,Main-207+,Nami,0,0,0,,{\fad(150,150)}Black Balls!
+Dialogue: 50,0:24:02.09,0:24:04.76,Main-207+,Nami,0,0,0,,Whoa! Buddy! What did she do?
+Dialogue: 50,0:24:05.42,0:24:07.38,Main-207+,Nami,0,0,0,,This is gonna hurt!
+Dialogue: 50,0:24:07.38,0:24:09.64,Main-207+,Nami,0,0,0,,And I got something, too!
+Dialogue: 50,0:24:09.64,0:24:11.80,Main-207+,Nami,0,0,0,,{\fad(150,150)}One Storm Cloud coming your way!
+Dialogue: 50,0:24:50.84,0:24:54.35,Main-207+,Big Mom,0,0,0,,You think you can kick dirt\Nin the face of my family?
+Dialogue: 50,0:24:54.35,0:24:57.06,Main-207+,Big Mom,0,0,0,,You think I was going\Nto let you live?
+Dialogue: 50,0:24:58.89,0:25:00.98,Main-207+,Big Mom,0,0,0,,I came here for you!
+Dialogue: 50,0:25:00.98,0:25:04.98,Main-207+,Big Mom,0,0,0,,That is to say,\NI came here to kill you!
+Dialogue: 50,0:25:04.98,0:25:07.36,Main-207+,Big Mom,0,0,0,,Straw Hat!
+Dialogue: 50,0:25:09.49,0:25:12.41,Main-207+,Big Mom,0,0,0,,What brings you\Nto the Land of Wano?
+Dialogue: 50,0:25:12.41,0:25:15.95,Main-207+,Big Mom,0,0,0,,You don't actually think you can\Ntake down Kaido, do you?
+Dialogue: 50,0:25:15.95,0:25:18.08,Main-207+,Big Mom,0,0,0,,What a laugh, ya little kidder!
+Dialogue: 50,0:25:18.08,0:25:20.62,Main-207+,Big Mom,0,0,0,,That's not why I'm here.
+Dialogue: 50,0:25:21.33,0:25:22.04,Main-207+,Big Mom,0,0,0,,Hm?
+Dialogue: 50,0:25:23.00,0:25:23.75,Main-207+,Yamato,0,0,0,,Luffy?
+Dialogue: 50,0:25:27.92,0:25:31.63,Main-207+,Hyogoro,0,0,0,,Huh? Mister Straw Hat Man.\NWhat'd you say?
+Dialogue: 50,0:25:31.63,0:25:33.89,Main-207+,Yamato,0,0,0,,If that's not it, then why?
+Dialogue: 50,0:25:34.97,0:25:37.68,Main-207+,Yamato,0,0,0,,I won't stop at Kaido.
+Dialogue: 50,0:25:40.44,0:25:43.86,Main-207+,Kaido,0,0,0,,Orochi said that after 20 years,
+Dialogue: 50,0:25:43.86,0:25:47.82,Main-207+,Kaido,0,0,0,,the Akazaya Samurai would\Ncome to get their revenge.
+Dialogue: 50,0:25:47.82,0:25:50.36,Main-207+,Kaido,0,0,0,,Everyone thought he\Nwas just being paranoid,
+Dialogue: 50,0:25:50.36,0:25:53.66,Main-207+,Kaido,0,0,0,,then one by one,\Nthe pieces came together.
+Dialogue: 50,0:25:57.04,0:26:00.58,Main-207+,Kaido,0,0,0,,But even Orochi didn't think\Nyou would team up with pirates.
+Dialogue: 50,0:26:00.58,0:26:03.11,Main-207+,Kaido,0,0,0,,It seems they were among\Nthe so-called "ghosts"
+Dialogue: 50,0:26:03.11,0:26:05.25,Main-207+,Kaido,0,0,0,,appearing at Oden Castle.
+Dialogue: 50,0:26:05.25,0:26:09.09,Main-207+,Kaido,0,0,0,,Reports from Punk Hazard,\Nthe battle in Dressrosa,
+Dialogue: 50,0:26:09.09,0:26:11.59,Main-207+,Kaido,0,0,0,,your allies in Zou.
+Dialogue: 50,0:26:11.59,0:26:16.14,Main-207+,Kaido,0,0,0,,All threads that were tied\Ntogether by the Straw Hats.
+Dialogue: 50,0:26:16.14,0:26:18.72,Main-207+,Kaido,0,0,0,,Huh. Funny how it all worked out.
+Dialogue: 50,0:26:18.72,0:26:20.93,Main-207+,Kaido,0,0,0,,I've been eyeing\NStraw Hat for some time,
+Dialogue: 50,0:26:20.93,0:26:23.98,Main-207+,Kaido,0,0,0,,and yet there you were,\Nhiding in his shadow.
+Dialogue: 50,0:26:24.81,0:26:27.40,Main-207+,Kaido,0,0,0,,Some of you held out for 20 years,
+Dialogue: 50,0:26:27.40,0:26:29.57,Main-207+,Kaido,0,0,0,,some leapt forward in time,
+Dialogue: 50,0:26:29.57,0:26:32.11,Main-207+,Kaido,0,0,0,,and you gathered\Nan impressive army.
+Dialogue: 50,0:26:33.70,0:26:37.99,Main-207+,Kaido,0,0,0,,But watch out, 'cause pirates\Nwill stab you in the back.
+Dialogue: 50,0:26:39.24,0:26:42.41,Main-207+,Kaido,0,0,0,,The second Straw Hat\Nrealizes you're gonna lose,
+Dialogue: 50,0:26:42.41,0:26:44.58,Main-207+,Kaido,0,0,0,,he'll turn tail and leave you.
+Dialogue: 50,0:26:44.58,0:26:48.00,Main-207+,Kaido,0,0,0,,Besides, I've already\Ntaken him down a peg once.
+Dialogue: 50,0:26:48.00,0:26:49.88,Main-207+,Kaido,0,0,0,,He's useless as an ally!
+Dialogue: 50,0:26:50.55,0:26:53.86,Main-207+,Kin'emon,0,0,0,,I have heard more than enough\Nof your baseless slander!
+Dialogue: 50,0:26:54.88,0:26:57.72,Main-207+,Kin'emon,0,0,0,,Sir Luffy is nothing like you!
+Dialogue: 50,0:26:58.39,0:27:02.31,Main-207+,Luffy,0,0,0,,You, Kaido, Orochi, and all\Nof your stupid friends, too!
+Dialogue: 50,0:27:02.31,0:27:04.06,Main-207+,Luffy,0,0,0,,You're getting your asses kicked.
+Dialogue: 50,0:27:04.06,0:27:06.44,Main-207+,Luffy,0,0,0,,Every last one of you!
+Dialogue: 50,0:27:06.44,0:27:08.73,Main-207+,Kin'emon,0,0,0,,You mark my words,\Nhe will stand at
+Dialogue: 50,0:27:08.73,0:27:10.78,Main-207+,Kin'emon,0,0,0,,the pinnacle of this sea someday!
+Dialogue: 50,0:27:13.86,0:27:14.82,Main-207+,Kin'emon,0,0,0,,Luffy.
+Dialogue: 50,0:27:11.11,0:27:13.28,Main-207+,Kin'emon,0,0,0,,Even if every last one of us dies,
+Dialogue: 50,0:27:13.28,0:27:13.86,Main-207+,Kin'emon,0,0,0,,Sir Luffy will remain!
+Dialogue: 50,0:27:14.82,0:27:17.66,Main-207+,Kin'emon,0,0,0,,Daybreak will come\Nto the Land of Wano again!
+Dialogue: 50,0:27:17.66,0:27:19.83,Main-207+,Kin'emon,0,0,0,,It shall be!
+Dialogue: 50,0:27:19.83,0:27:22.45,Main-207+,Kin'emon,0,0,0,,Because that's what\Nwe promised our lord!
+Dialogue: 50,0:27:24.54,0:27:25.41,Main-207+,Luffy,0,0,0,,It's gonna be an all-out war!
+Dialogue: 50,0:27:25.41,0:27:28.50,Main-207+,Luffy,0,0,0,,It's gonna be an all-out war!
+Dialogue: 50,0:27:31.04,0:27:33.42,Main-207+,Big Mom,0,0,0,,Awfully cocky, aren't you?
+Dialogue: 50,0:27:33.42,0:27:36.76,Main-207+,Big Mom,0,0,0,,What are you gonna do\Nwith just a few hundred troops?
+Dialogue: 50,0:27:43.85,0:27:46.10,Main-207+,Queen,0,0,0,,What she said! Idiots!
+Dialogue: 50,0:27:47.60,0:27:48.10,Main-207+,Queen,0,0,0,,Huh?
+Dialogue: 50,0:27:48.10,0:27:52.15,Main-207+,Transponder Snail A,0,0,0,,Cu-lick.
+Dialogue: 50,0:27:52.90,0:27:54.74,Main-207+,Beast Pirate A,0,0,0,,It's an emergency!
+Dialogue: 50,0:27:54.74,0:27:56.65,Main-207+,Beast Pirate A,0,0,0,,Thousands of intruders\Nare pouring in
+Dialogue: 50,0:27:56.65,0:27:58.53,Main-207+,Beast Pirate A,0,0,0,,from the back of the castle!
+Dialogue: 50,0:27:59.78,0:28:04.83,Main-207+,Queen,0,0,0,,What?! That's impossible!
+Dialogue: 50,0:28:08.58,0:28:10.13,Main-207+,Samurai,0,0,0,,Let's go!
+Dialogue: 50,0:28:17.13,0:28:19.97,Main-207+,Beast Pirate B,0,0,0,,All right, fine.\NIf that's what you want.
+Dialogue: 50,0:28:28.52,0:28:30.15,Main-207+,Zoro,0,0,0,,C'mon, I can do this all day.
+Dialogue: 50,0:28:30.15,0:28:31.27,Main-207+,Beast Pirate A,0,0,0,,Is that joke?
+Dialogue: 50,0:28:31.27,0:28:34.36,Main-207+,Samurai B,0,0,0,,The only joke here is you!
+Dialogue: 50,0:28:36.11,0:28:36.82,Thoughts-207+,Beast Pirate A,0,0,0,,Why...?
+Dialogue: 50,0:28:36.82,0:28:40.16,Main-207+,Beast Pirate A,0,0,0,,A samurai.
+Dialogue: 50,0:28:46.04,0:28:49.16,Main-207+,Beast Pirate A,0,0,0,,Sir Zorojuro!\NWe're here to help you!
+Dialogue: 50,0:28:49.16,0:28:50.54,Main-207+,Beast Pirate A,0,0,0,,This is Point C!
+Dialogue: 50,0:28:50.54,0:28:53.50,Main-207+,Beast Pirate A,0,0,0,,The samurai who got caught\Nin the Flower Capital are here!
+Dialogue: 50,0:28:53.50,0:28:55.46,Main-207+,Beast Pirate A,0,0,0,,They're teaming up\Nwith the prisoners from Udon
+Dialogue: 50,0:28:55.46,0:28:56.76,Main-207+,Beast Pirate A,0,0,0,,and kicking our butts hard!
+Dialogue: 50,0:29:00.72,0:29:05.01,Main-207+,Samurai,0,0,0,,Let's keep it up.\NWe don't want to fall behind.
+Dialogue: 50,0:29:32.00,0:29:35.09,Main-207+,Cho,0,0,0,,What a gentleman you are,\Nclearing the way for us.
+Dialogue: 50,0:29:35.09,0:29:36.00,Main-207+,Cho,0,0,0,,You have my thanks.
+Dialogue: 50,0:29:36.00,0:29:38.26,Main-207+,Kid,0,0,0,,I'm not here to help you out.
+Dialogue: 50,0:29:38.26,0:29:41.51,Main-207+,Kid,0,0,0,,I'm here to take revenge on Kaido,\Nand that's the end of it.
+Dialogue: 50,0:29:41.80,0:29:43.89,Main-207+,Kid,0,0,0,,If you get in my way, I'll crush you,
+Dialogue: 50,0:29:43.89,0:29:45.60,Main-207+,Kid,0,0,0,,just like anyone else.
+Dialogue: 50,0:29:45.97,0:29:47.85,Main-207+,Law,0,0,0,,Well, at least you warned me.
+Dialogue: 50,0:29:49.02,0:29:49.93,Main-207+,Law,0,0,0,,{\fad(150,150)}Room!
+Dialogue: 50,0:29:53.02,0:29:54.90,Main-207+,Beast Pirate A,0,0,0,,Go to hell!
+Dialogue: 50,0:29:55.86,0:29:57.19,Main-207+,Law,0,0,0,,{\fad(150,150)}Amputation!
+Dialogue: 50,0:29:58.90,0:30:00.07,Main-207+,Law,0,0,0,,{\fad(150,150)}And Shambles.
+Dialogue: 50,0:30:11.62,0:30:13.04,Thoughts-207+,Samurai C,0,0,0,,These pirates\Nthat Sir Kin'emon brought
+Dialogue: 50,0:30:13.04,0:30:14.29,Thoughts-207+,Samurai,0,0,0,,are really something!
+Dialogue: 50,0:30:14.29,0:30:16.00,Thoughts-207+,Samurai,0,0,0,,I think we can win this!
+Dialogue: 50,0:30:16.84,0:30:20.42,Main-207+,Samurai,0,0,0,,Uh... C'mon, you guys.\NWhat's the deal?
+Dialogue: 50,0:30:20.42,0:30:21.92,Main-207+,Beast Pirate A,0,0,0,,The former Warlord, Law,
+Dialogue: 50,0:30:21.92,0:30:23.13,Main-207+,Beast Pirate A,0,0,0,,just showed up, too!
+Dialogue: 50,0:30:23.13,0:30:24.72,Main-207+,Beast Pirate A,0,0,0,,We're getting\Noverwhelmed out here!
+Dialogue: 50,0:30:24.72,0:30:26.35,Main-207+,Beast Pirate A,0,0,0,,The enemy troops are teaming up!
+Dialogue: 50,0:30:26.35,0:30:28.06,Main-207+,Beast Pirate A,0,0,0,,What'd you say?!
+Dialogue: 50,0:30:28.06,0:30:28.97,Main-207+,Beast Pirate J,0,0,0,,Help, Master Queen!
+Dialogue: 50,0:30:28.97,0:30:30.47,Main-207+,Beast Pirate J,0,0,0,,You guys have more bad news?!
+Dialogue: 50,0:30:30.81,0:30:32.89,Main-207+,Beast Pirate J,0,0,0,,There's enemies\Nat the entrance to the island!
+Dialogue: 50,0:30:32.89,0:30:36.19,Main-207+,Beast Pirate J,0,0,0,,Marco the Phoenix and Perospero\Nhave joined forces and they...
+Dialogue: 50,0:30:37.65,0:30:40.48,Main-207+,Queen,0,0,0,,What gives?! Just say it!
+Dialogue: 50,0:30:40.48,0:30:41.99,Main-207+,Queen,0,0,0,,Don't leave me hanging!
+Dialogue: 50,0:30:44.95,0:30:46.70,Main-207+,Queen,0,0,0,,{\fad(150,150)}Candy Maiden!
+Dialogue: 50,0:30:50.70,0:30:52.37,Main-207+,Beast Pirate A,0,0,0,,You gotta be kidding me!
+Dialogue: 50,0:30:52.37,0:30:55.21,Main-207+,Beast Pirate A,0,0,0,,Sure wasn't expecting\Nthose two to team up!
+Dialogue: 50,0:31:00.34,0:31:04.01,Main-207+,Kin'emon,0,0,0,,All right. It's time\Nto hunt some beasties.
+Dialogue: 50,0:31:04.68,0:31:07.30,Main-207+,Perospero,0,0,0,,Lickity-stick with me\Nand this will be easy!
+Dialogue: 50,0:31:07.30,0:31:09.97,Main-207+,Perospero,0,0,0,,I'll make them all\NCandymen soon enough.
+Dialogue: 50,0:31:09.97,0:31:11.14,Main-207+,Perospero,0,0,0,,Wait and see!
+Dialogue: 50,0:31:15.77,0:31:18.61,Main-207+,Queen,0,0,0,,All right, you drunk assholes.\NThe party is off!
+Dialogue: 50,0:31:18.61,0:31:21.65,Main-207+,Queen,0,0,0,,Time to stop eating\Nand kick some ass!
+Dialogue: 50,0:31:21.65,0:31:23.28,Main-207+,Queen,0,0,0,,Grab your weapons and go!
+Dialogue: 50,0:31:23.28,0:31:25.90,Main-207+,Queen,0,0,0,,We've got a raid on our hands!
+Dialogue: 50,0:31:33.91,0:31:35.58,Thoughts-207+,Momonosuke,0,0,0,,It begins.
+Dialogue: 50,0:31:40.00,0:31:41.92,Thoughts-207+,Shinobu,0,0,0,,Kaido is out of the picture,
+Dialogue: 50,0:31:41.92,0:31:44.97,Thoughts-207+,Shinobu,0,0,0,,but there are still three\NLead Performers down there.
+Dialogue: 50,0:31:45.63,0:31:47.26,Thoughts-207+,Shinobu,0,0,0,,I must be patient.
+Dialogue: 50,0:31:47.80,0:31:50.14,Thoughts-207+,Shinobu,0,0,0,,Please hold on, Lord Momonosuke!
+Dialogue: 50,0:31:50.14,0:31:53.10,Thoughts-207+,Shinobu,0,0,0,,I promise I'll find a way to save you!
+Dialogue: 50,0:31:53.72,0:31:58.35,Main-207+,Shinobu,0,0,0,,Everyone! Let us\Nreclaim the Land of Wano!
+Dialogue: 50,0:32:14.91,0:32:16.04,Main-207+,Kaido,0,0,0,,Heh.
+Dialogue: 50,0:32:25.46,0:32:28.05,Main-207+,Kaido,0,0,0,,I heard what you said, Straw Hat!
+Dialogue: 50,0:32:28.05,0:32:30.26,Main-207+,Kaido,0,0,0,,You're gonna kick my ass, huh?
+Dialogue: 50,0:32:31.43,0:32:33.51,Main-207+,Kaido,0,0,0,,I accept your challenge!
+Dialogue: 50,0:32:33.51,0:32:35.64,Main-207+,Kaido,0,0,0,,Let's see what you're made of!
+Dialogue: 50,0:32:42.86,0:32:44.65,Main-207+,Kaido,0,0,0,,You're about to face the strongest
+Dialogue: 50,0:32:44.65,0:32:45.15,Main-207+,Kaido,0,0,0,,military power in the world!
+Dialogue: 50,0:32:45.15,0:32:47.07,Main-207+,Kaido,0,0,0,,military power in the world!
+Dialogue: 50,0:33:07.67,0:33:09.09,Main-207+,Kin'emon,0,0,0,,Sir Luffy!
+Dialogue: 50,0:33:09.09,0:33:09.88,Main-207+,Luffy,0,0,0,,Hm?
+Dialogue: 50,0:33:16.72,0:33:17.22,Main-207+,Kin'emon,0,0,0,,You have my thanks!
+Dialogue: 50,0:33:17.22,0:33:18.43,Main-207+,Kin'emon,0,0,0,,You have my thanks.
+Dialogue: 50,0:33:20.90,0:33:21.40,Main-207+,Kin'emon,0,0,0,,Same to you!\NI'll catch up later!
+Dialogue: 50,0:33:18.43,0:33:20.90,Main-207+,Kin'emon,0,0,0,,Same to you!\NI'll catch up later!
+Dialogue: 50,0:33:49.42,0:33:51.30,Main-207+,Kaido,0,0,0,,Damn that wind.
+Dialogue: 50,0:33:51.30,0:33:52.76,Main-207+,Kaido,0,0,0,,Sobered me right up.
+Dialogue: 50,0:33:52.76,0:33:57.18,Main-207+,Kaido,0,0,0,,A fight this epic\Nshould be out in the open.
+Dialogue: 50,0:33:57.18,0:33:59.85,Main-207+,Kaido,0,0,0,,Reminds me of the last\Ntime we fought.
+Dialogue: 50,0:34:00.48,0:34:02.73,Main-207+,Kaido,0,0,0,,How do you expect to win this fight
+Dialogue: 50,0:34:02.73,0:34:04.90,Main-207+,Kaido,0,0,0,,now that Oden is dead?
+Dialogue: 50,0:34:04.90,0:34:06.02,Main-207+,Inuarashi,0,0,0,,We don't have Oden,
+Dialogue: 50,0:34:06.02,0:34:08.07,Main-207+,Inuarashi,0,0,0,,but there's something\Nelse we do have.
+Dialogue: 50,0:34:08.07,0:34:10.86,Main-207+,Nekomamushi,0,0,0,,We were sure that you-gara\Nwould turn into a dragon.
+Dialogue: 50,0:34:11.44,0:34:14.24,Main-207+,Nekomamushi,0,0,0,,Which means we would\Nhave to fight outside.
+Dialogue: 50,0:34:18.29,0:34:18.79,Main-207+,Kaido,0,0,0,,Huh?
+Dialogue: 50,0:34:22.62,0:34:24.12,Main-207+,Shishilian,0,0,0,,We have no fear!
+Dialogue: 50,0:34:24.83,0:34:26.88,Main-207+,Shishilian,0,0,0,,Red-hot anticipation\Nburns in our hearts!
+Dialogue: 50,0:34:26.88,0:34:31.05,Main-207+,Kaido,0,0,0,,All our fury is about to be\Nunleashed on you-gara!
+Dialogue: 50,0:34:31.05,0:34:33.76,Main-207+,Kaido,0,0,0,,Heh. The Mink tribe.
+Dialogue: 50,0:34:33.76,0:34:35.14,Main-207+,Nekomamushi,0,0,0,,Damn straight.
+Dialogue: 50,0:34:35.14,0:34:38.39,Main-207+,Nekomamushi,0,0,0,,They're the finest warriors\Nour kingdom has to offer.
+Dialogue: 50,0:34:43.35,0:34:45.69,Main-207+,Nekomamushi,0,0,0,,The snowfall is quite mild.
+Dialogue: 50,0:34:46.44,0:34:46.94,Main-207+,Nekomamushi,0,0,0,,The sky is clear,\Nand the full moon's out.
+Dialogue: 50,0:34:46.94,0:34:50.48,Main-207+,Nekomamushi,0,0,0,,The sky is clear and the cherry\Nblossoms flutter about
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 2,0:01:45.08,0:01:49.63,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.6\fad(734,0)}Retainers of Glory
+Dialogue: 1,0:01:45.08,0:01:49.63,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\fad(734,0)\t(692,734,\1a&H00&)}Retainers of Glory
+Dialogue: 10,0:01:49.63,0:01:52.84,Captions-207+,,0,0,0,,{\an5\pos(1645,292)\fscx55\fscy55\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Rear\N\NEntrance
+Dialogue: 0,0:18:43.10,0:18:43.23,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H0E0676&\3c&HE0C9F0&\blur1}Hal{\alpha&HFF&}cyon
+Dialogue: 1,0:18:43.10,0:18:43.23,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord0\1c&H0E0676&\blur1}Hal{\alpha&HFF&}cyon
+Dialogue: 0,0:18:43.23,0:18:43.35,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H0C7673&\3c&H9EF1ED&\blur1}Halcyon
+Dialogue: 1,0:18:43.23,0:18:43.35,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord0\1c&H0C7673&\blur1}Halcyon
+Dialogue: 0,0:18:43.35,0:18:43.48,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H437606&\3c&HB1D18A&\blur1}Halcyon
+Dialogue: 1,0:18:43.35,0:18:43.48,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord0\1c&H437606&\blur1}Halcyon
+Dialogue: 0,0:18:43.48,0:18:43.56,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H580874&\3c&HFAB5FB&\blur1}Halcyon
+Dialogue: 1,0:18:43.48,0:18:43.56,Captions-207+,,0,0,0,,{\pos(235,540)\an5\fnBrush Strokes\fs120\bord0\1c&H580874&\blur1}Halcyon
+Dialogue: 0,0:18:43.35,0:18:43.48,Captions-207+,,0,0,0,,{\pos(1710,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H437606&\3c&HB1D18A&\blur1}Tot{\alpha&HFF&}suka
+Dialogue: 1,0:18:43.35,0:18:43.48,Captions-207+,,0,0,0,,{\pos(1710,540)\an5\fnBrush Strokes\fs120\bord0\1c&H437606&\blur1}Tot{\alpha&HFF&}suka
+Dialogue: 0,0:18:43.48,0:18:43.56,Captions-207+,,0,0,0,,{\pos(1710,540)\an5\fnBrush Strokes\fs120\bord2.5\1c&H580874&\3c&HFAB5FB&\blur1}Totsuka
+Dialogue: 1,0:18:43.48,0:18:43.56,Captions-207+,,0,0,0,,{\pos(1710,540)\an5\fnBrush Strokes\fs120\bord0\1c&H580874&\blur1}Totsuka
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\b600\c&H000000&}fedew
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 2,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(1293,615)}Karaoke
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(1293,615)}Karaoke
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.8\fscx95\fscy95\c&H000000&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 2,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(358,705)}Gab
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 2,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Graphics
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\b600\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\b600\pos(800,620)}Translation
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\b600\pos(800,620)}Translation
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 2,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(806,660)}Dubtitles
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(806,660)}Dubtitles
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(830,700)}NateTheBird
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,700)}NateTheBird
+Dialogue: 2,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,700)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,328)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,328)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 2,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,315)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,315)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 2,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(810,680)}Timing
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(810,680)}Timing
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(834,727)}NateTheBird
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Dialogue: 2,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

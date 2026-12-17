@@ -1,0 +1,596 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Title-207-,Agency FB,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,120,100,1.1,0,1,2.2,0,2,23,23,383,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Roger Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Dialogue: 0,0:00:00.00,0:00:10.00,Main-207-,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.71,0:01:49.73,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:24.35,0:00:24.37,Default,Merged OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:54.51,0:01:56.10,Main-207-,Usopp,0,0,0,,What did you want\Nto tell us, Old-timer?
+Dialogue: 50,0:01:56.93,0:01:58.72,Main-207-,Cricket,0,0,0,,Listen up and listen good.
+Dialogue: 50,0:01:58.72,0:02:00.77,Main-207-,Cricket,0,0,0,,I've decided to tell you\Nguys everything I know
+Dialogue: 50,0:02:00.77,0:02:02.48,Main-207-,Cricket,0,0,0,,about the sky island.
+Dialogue: 50,0:02:03.27,0:02:04.90,Main-207-,Cricket,0,0,0,,Most of this is rumor\Nand hearsay,
+Dialogue: 50,0:02:04.90,0:02:06.52,Main-207-,Cricket,0,0,0,,so you'll have to make\Nup your own minds
+Dialogue: 50,0:02:06.52,0:02:07.65,Main-207-,Cricket,0,0,0,,whether you believe it or not.
+Dialogue: 50,0:02:08.02,0:02:09.32,Main-207-,Luffy,0,0,0,,Mm. I believe it!
+Dialogue: 50,0:02:09.32,0:02:10.11,Main-207-,Cricket,0,0,0,,Quiet!
+Dialogue: 50,0:02:10.11,0:02:12.19,Main-207-,Cricket,0,0,0,,There's something\Nvery strange that happens
+Dialogue: 50,0:02:12.19,0:02:14.03,Main-207-,Cricket,0,0,0,,in this part of the ocean.
+Dialogue: 50,0:02:14.03,0:02:16.37,Main-207-,Cricket,0,0,0,,Everything will suddenly\Nturn black as night,
+Dialogue: 50,0:02:16.37,0:02:18.12,Main-207-,Cricket,0,0,0,,right in the middle\Nof the brightest day!
+Dialogue: 50,0:02:18.62,0:02:19.45,Main-207-,Cricket,0,0,0,,Hey, yeah!
+Dialogue: 50,0:02:19.45,0:02:21.04,Main-207-,Cricket,0,0,0,,The same thing happened to us!
+Dialogue: 0,0:02:21.04,0:02:21.75,Main-207-,Cricket,0,0,0,,Right?
+Dialogue: 50,0:02:21.75,0:02:23.58,Main-207-,Cricket,0,0,0,,Yeah! It was like\Nthe sun vanished
+Dialogue: 0,0:02:23.58,0:02:26.50,Main-207-,Cricket,0,0,0,,and then these enormous\Nmonsters showed up!
+Dialogue: 50,0:02:28.04,0:02:29.54,Main-207-,Cricket,0,0,0,,You saw the giants?
+Dialogue: 50,0:02:29.54,0:02:31.30,Main-207-,Cricket,0,0,0,,There's a tale about\Nwhere they come from,
+Dialogue: 0,0:02:31.30,0:02:33.88,Main-207-,Cricket,0,0,0,,but forget about 'em for now.\NWe can go into it later.
+Dialogue: 50,0:02:33.88,0:02:36.51,Main-207-,Cricket,0,0,0,,Now, about this strange nightfall.
+Dialogue: 50,0:02:39.10,0:02:42.89,Main-207-,Nami,0,0,0,,It's caused by the shadow\Nof an extremely dense cloud.
+Dialogue: 50,0:02:42.89,0:02:44.77,Main-207-,Nami,0,0,0,,Cumulonimbus clouds?
+Dialogue: 50,0:02:44.77,0:02:47.23,Main-207-,Luffy,0,0,0,,But it was too dark for clouds.\NIt was like the sun went out!
+Dialogue: 0,0:02:47.23,0:02:52.15,Main-207-,Luffy,0,0,0,,{\q2}Yeah! It was more of an eclipse! Clouds\Non a cloudy day are just sort of cloudy!
+Dialogue: 50,0:02:52.15,0:02:53.24,Main-207-,Luffy,0,0,0,,Yeah, just sort of cloudy!
+Dialogue: 50,0:02:53.24,0:02:54.20,Main-207-,Luffy,0,0,0,,Yeah, cloudy!
+Dialogue: 50,0:02:54.20,0:02:55.53,Main-207-,Luffy,0,0,0,,Shut your gobs and listen!
+Dialogue: 50,0:02:56.61,0:02:59.16,Main-207-,Luffy,0,0,0,,This cloud is called\Na "cumuloregalis."
+Dialogue: 50,0:02:59.16,0:03:00.83,Main-207-,Luffy,0,0,0,,It forms high in the sky.
+Dialogue: 50,0:03:00.83,0:03:04.00,Main-207-,Luffy,0,0,0,,It has no internal air currents\Nand never turns to rain.
+Dialogue: 50,0:03:04.00,0:03:05.58,Main-207-,Luffy,0,0,0,,No light can reach the ground,
+Dialogue: 50,0:03:05.58,0:03:08.46,Main-207-,Luffy,0,0,0,,and a sunny afternoon\Nturns black as pitch.
+Dialogue: 50,0:03:08.46,0:03:10.92,Main-207-,Luffy,0,0,0,,It's like some\Ngiant hand reached up
+Dialogue: 50,0:03:10.92,0:03:13.17,Main-207-,Luffy,0,0,0,,and snuffed out the sun\Nlike it was a candle.
+Dialogue: 50,0:03:13.67,0:03:17.13,Main-207-,Luffy,0,0,0,,Some say that cumuloregalis\Nclouds are floating fossils,
+Dialogue: 50,0:03:17.13,0:03:19.01,Main-207-,Luffy,0,0,0,,petrified clouds\Nthat hang in the sky
+Dialogue: 50,0:03:19.01,0:03:21.43,Main-207-,Luffy,0,0,0,,unchanged for thousands of years.
+Dialogue: 50,0:03:21.43,0:03:23.35,Main-207-,Luffy,0,0,0,,You've gotta be kidding us!
+Dialogue: 50,0:03:23.35,0:03:26.06,Main-207-,Luffy,0,0,0,,A petrified cloud that drifts\Naround for centuries?
+Dialogue: 50,0:03:26.06,0:03:28.94,Main-207-,Luffy,0,0,0,,Hey, I'm just telling you\Nwhat people have told me.
+Dialogue: 50,0:03:28.94,0:03:31.57,Main-207-,Luffy,0,0,0,,Whether you believe it\Nor not is entirely up to you.
+Dialogue: 50,0:03:31.57,0:03:33.73,Main-207-,Luffy,0,0,0,,So it's a mystery cloud?
+Dialogue: 0,0:03:33.73,0:03:37.24,Main-207-,Luffy,0,0,0,,Yeah, I guess that sums it up\Nabout as well as anything else.
+Dialogue: 50,0:03:37.24,0:03:38.66,Main-207-,Luffy,0,0,0,,This is so awesome!
+Dialogue: 50,0:03:38.66,0:03:39.66,Main-207-,Luffy,0,0,0,,You see?
+Dialogue: 50,0:03:39.66,0:03:41.70,Main-207-,Luffy,0,0,0,,There's only one place\Nthis sky island can be
+Dialogue: 0,0:03:41.70,0:03:45.00,Main-207-,Luffy,0,0,0,,if it's real and that's on top\Nof one of those clouds!
+Dialogue: 50,0:03:45.00,0:03:46.20,Main-207-,Luffy,0,0,0,,Okay! Let's go!
+Dialogue: 50,0:03:46.20,0:03:47.79,Main-207-,Luffy,0,0,0,,We're on our way up\Nto the clouds!
+Dialogue: 50,0:03:47.79,0:03:49.62,Main-207-,Luffy,0,0,0,,Come on, Zoro, wake up!
+Dialogue: 50,0:03:49.62,0:03:50.88,Main-207-,Luffy,0,0,0,,Get ready, everybody!
+Dialogue: 0,0:03:50.88,0:03:51.96,Main-207-,Zoro,0,0,0,,What? Is it morning already?
+Dialogue: 50,0:03:51.96,0:03:52.96,Main-207-,Luffy,0,0,0,,We're going up to the sky!
+Dialogue: 50,0:03:52.96,0:03:55.01,Main-207-,Luffy,0,0,0,,Thanks for all\Nthe information, Pops!
+Dialogue: 0,0:03:55.01,0:03:56.01,Main-207-,Luffy,0,0,0,,Set sail!
+Dialogue: 50,0:03:56.01,0:03:59.26,Main-207-,Luffy,0,0,0,,I told you idiots before.\NWe don't know how to get there!
+Dialogue: 50,0:04:00.43,0:04:01.80,Main-207-,Luffy,0,0,0,,Yeah, that's gonna\Nbe the hard part,
+Dialogue: 50,0:04:01.80,0:04:03.89,Main-207-,Luffy,0,0,0,,'cause you'll be risking\Nyour lives every minute!
+Dialogue: 50,0:04:03.89,0:04:05.52,Main-207-,Luffy,0,0,0,,Y'mean like now?
+Dialogue: 0,0:04:05.52,0:04:09.31,Main-207-,Luffy,0,0,0,,There's only one way to get\Nthere: the Knock-Up Stream.
+Dialogue: 50,0:04:09.31,0:04:12.02,Main-207-,Luffy,0,0,0,,It shoots straight up in the air,\Nso it could theoretically
+Dialogue: 50,0:04:12.02,0:04:13.82,Main-207-,Luffy,0,0,0,,take you into the sky\Nif you're lucky.
+Dialogue: 50,0:04:13.82,0:04:16.24,Main-207-,Luffy,0,0,0,,Wait a minute, are you\Ntrying to say this current
+Dialogue: 50,0:04:16.24,0:04:17.70,Main-207-,Luffy,0,0,0,,can actually send ships flying?
+Dialogue: 50,0:04:17.70,0:04:19.16,Main-207-,Chopper,0,0,0,,Great, then it'll be a snap!
+Dialogue: 50,0:04:19.16,0:04:21.91,Main-207-,Chopper,0,0,0,,All we have to do\Nis hitch a ride up! Haha!
+Dialogue: 0,0:04:21.91,0:04:24.41,Main-207-,Chopper,0,0,0,,Yahoo!
+Dialogue: 50,0:04:24.41,0:04:25.79,Main-207-,Usopp,0,0,0,,On an ocean current?
+Dialogue: 50,0:04:25.79,0:04:28.16,Main-207-,Usopp,0,0,0,,Except wouldn't we wind\Nup falling back into the ocean
+Dialogue: 50,0:04:28.16,0:04:30.21,Main-207-,Usopp,0,0,0,,and getting smashed into pieces?
+Dialogue: 50,0:04:30.21,0:04:31.79,Main-207-,Usopp,0,0,0,,Usually, that's true,
+Dialogue: 50,0:04:31.79,0:04:33.79,Main-207-,Usopp,0,0,0,,unless you can get\Nthe timing just right.
+Dialogue: 50,0:04:33.79,0:04:35.71,Main-207-,Usopp,0,0,0,,It's one thing\Nto sit here all comfy
+Dialogue: 50,0:04:35.71,0:04:38.26,Main-207-,Usopp,0,0,0,,and talk about riding\Nthe Knock-Up Stream.
+Dialogue: 50,0:04:38.80,0:04:40.43,Main-207-,Usopp,0,0,0,,But if you think\Nthis trip is gonna be
+Dialogue: 50,0:04:40.43,0:04:41.84,Main-207-,Usopp,0,0,0,,some kind of pleasure cruise,
+Dialogue: 50,0:04:41.84,0:04:43.72,Main-207-,Usopp,0,0,0,,you're in for a very\Nrude awakening.
+Dialogue: 0,0:04:43.72,0:04:44.43,Main-207-,Chopper,0,0,0,,Oh...
+Dialogue: 50,0:04:45.93,0:04:49.23,Main-207-,Cricket,0,0,0,,The Knock-Up Stream\Nis as dangerous as any hurricane.
+Dialogue: 50,0:04:49.23,0:04:51.85,Main-207-,Cricket,0,0,0,,It should be avoided\Nat all costs!
+Dialogue: 50,0:04:53.23,0:04:55.73,Main-207-,Cricket,0,0,0,,But how exactly can\Na current of water rise up
+Dialogue: 50,0:04:55.73,0:04:56.94,Main-207-,Cricket,0,0,0,,in the air in the first place?
+Dialogue: 0,0:04:57.32,0:04:58.07,Main-207-,Cricket,0,0,0,,Come on.
+Dialogue: 50,0:04:58.07,0:05:00.90,Main-207-,Cricket,0,0,0,,We've never heard of anything\Nlike that before, right, guys?
+Dialogue: 50,0:05:04.12,0:05:05.95,Main-207-,Cricket,0,0,0,,I've heard a lot\Nof different explanations
+Dialogue: 50,0:05:05.95,0:05:08.16,Main-207-,Cricket,0,0,0,,for the Knock-Up Stream,\Nbut there's only been one
+Dialogue: 50,0:05:08.16,0:05:10.46,Main-207-,Cricket,0,0,0,,that's made any sense\Nto me, though so far
+Dialogue: 0,0:05:10.46,0:05:12.88,Main-207-,Cricket,0,0,0,,no one has been stupid\Nenough to try and confirm it.
+Dialogue: 0,0:05:13.88,0:05:14.84,Main-207-,Cricket,0,0,0,,It's like this.
+Dialogue: 50,0:05:19.05,0:05:20.63,Main-207-,Cricket,0,0,0,,Deep below the ocean floor
+Dialogue: 50,0:05:20.63,0:05:23.34,Main-207-,Cricket,0,0,0,,there are large cavities\Nfilled with air.
+Dialogue: 50,0:05:23.34,0:05:25.85,Main-207-,Cricket,0,0,0,,Cool seawater seeps\Ninto these air pockets
+Dialogue: 50,0:05:25.85,0:05:29.68,Main-207-,Cricket,0,0,0,,and geothermal energy heats\Nit until it becomes steam.
+Dialogue: 50,0:05:29.68,0:05:31.89,Main-207-,Cricket,0,0,0,,Over time, the pressure builds.
+Dialogue: 50,0:05:31.89,0:05:33.81,Main-207-,Cricket,0,0,0,,And when it finally\Nbecomes too great,
+Dialogue: 50,0:05:33.81,0:05:35.90,Main-207-,Cricket,0,0,0,,there's a tremendous explosion.
+Dialogue: 50,0:05:35.90,0:05:38.23,Main-207-,Cricket,0,0,0,,This explosion hurls\Nthe water into the air
+Dialogue: 50,0:05:38.23,0:05:40.03,Main-207-,Cricket,0,0,0,,and creates\Na current to the sky!
+Dialogue: 50,0:05:41.32,0:05:43.74,Main-207-,Cricket,0,0,0,,The effect lasts\Nfor about one minute.
+Dialogue: 50,0:05:43.74,0:05:46.28,Main-207-,Cricket,0,0,0,,Connecting the ocean\Nto the sky like a bridge.
+Dialogue: 50,0:05:46.28,0:05:47.66,Main-207-,Cricket,0,0,0,,One minute?
+Dialogue: 50,0:05:47.66,0:05:49.79,Main-207-,Cricket,0,0,0,,Do you realize how\Nenormous an explosion
+Dialogue: 50,0:05:49.79,0:05:51.00,Main-207-,Cricket,0,0,0,,like that would have to be?
+Dialogue: 50,0:05:51.00,0:05:53.62,Main-207-,Cricket,0,0,0,,The explosions occur\Nin widely different locations
+Dialogue: 50,0:05:53.62,0:05:54.96,Main-207-,Cricket,0,0,0,,about five times a month.
+Dialogue: 50,0:05:55.54,0:05:58.50,Main-207-,Cricket,0,0,0,,We'd be blown into fish food\Nif we tried that, old man!
+Dialogue: 50,0:05:59.13,0:06:01.51,Main-207-,Cricket,0,0,0,,Anyway, you can't\Nreally explain something
+Dialogue: 50,0:06:01.51,0:06:03.51,Main-207-,Cricket,0,0,0,,like this with words\Nand theories.
+Dialogue: 50,0:06:03.51,0:06:05.72,Main-207-,Cricket,0,0,0,,It's one of the great\Nmysteries of creation.
+Dialogue: 50,0:06:05.72,0:06:08.22,Main-207-,Cricket,0,0,0,,So... So then, we gotta\Nride this current
+Dialogue: 50,0:06:08.22,0:06:09.85,Main-207-,Cricket,0,0,0,,that shows up five times\Na month into the air
+Dialogue: 50,0:06:09.85,0:06:11.85,Main-207-,Cricket,0,0,0,,to reach some island in the sky
+Dialogue: 50,0:06:11.85,0:06:13.85,Main-207-,Cricket,0,0,0,,and just hope\Nit's waiting for us?
+Dialogue: 50,0:06:14.27,0:06:16.27,Main-207-,Cricket,0,0,0,,I'd say that sums\Nit up pretty well.
+Dialogue: 50,0:06:16.86,0:06:20.19,Main-207-,Cricket,0,0,0,,And if you miss, you fall back\Ndown, slam into the ocean,
+Dialogue: 0,0:06:20.19,0:06:22.28,Main-207-,Cricket,0,0,0,,and get blown into fish food.
+Dialogue: 50,0:06:22.82,0:06:24.49,Main-207-,Cricket,0,0,0,,Just like you said.
+Dialogue: 50,0:06:27.24,0:06:30.20,Main-207-,Usopp,0,0,0,,Okay! So we're gonna\Nforget about sky island, right?
+Dialogue: 50,0:06:32.08,0:06:34.04,Main-207-,Luffy,0,0,0,,Because it's nuts, Luffy,\Nit's completely insane,
+Dialogue: 50,0:06:34.04,0:06:36.25,Main-207-,Luffy,0,0,0,,you'd have to be luckier\Nthan Mr. Lucky MacLuckluck
+Dialogue: 50,0:06:36.25,0:06:39.88,Main-207-,Luffy,0,0,0,,of Luckyland on his lucky day to\Npull off a stunt like this one!
+Dialogue: 0,0:06:41.76,0:06:43.84,Main-207-,Luffy,0,0,0,,It'll be okay! Let's go!
+Dialogue: 50,0:06:43.84,0:06:44.76,Main-207-,Luffy,0,0,0,,Naturally.
+Dialogue: 50,0:06:44.76,0:06:46.30,Main-207-,Luffy,0,0,0,,How can you say it'll be okay?
+Dialogue: 50,0:06:46.30,0:06:47.97,Main-207-,Luffy,0,0,0,,Think about it for a second!
+Dialogue: 50,0:06:47.97,0:06:49.76,Main-207-,Luffy,0,0,0,,And what about\Nthe poor Going Merry?
+Dialogue: 50,0:06:49.76,0:06:52.31,Main-207-,Luffy,0,0,0,,Did you even stop to consider\Nthe shape she's in?
+Dialogue: 50,0:06:52.31,0:06:54.31,Main-207-,Usopp,0,0,0,,The way she's suffering?
+Dialogue: 50,0:06:54.31,0:06:56.27,Main-207-,Cricket,0,0,0,,There's no way you can\Nexpect her to stand up
+Dialogue: 50,0:06:56.27,0:06:58.19,Main-207-,Cricket,0,0,0,,to a disaster like\Nthis in her condition!
+Dialogue: 50,0:06:58.19,0:07:00.61,Main-207-,Cricket,0,0,0,,He's absolutely right;\Nshe's worthless.
+Dialogue: 50,0:07:00.61,0:07:03.03,Main-207-,Cricket,0,0,0,,Even brand new, that wreck\Nwouldn't stand a chance.
+Dialogue: 50,0:07:03.03,0:07:04.28,Main-207-,Cricket,0,0,0,,Say what?
+Dialogue: 50,0:07:04.28,0:07:06.36,Main-207-,Cricket,0,0,0,,Speed, weight, strength.
+Dialogue: 50,0:07:06.36,0:07:08.53,Main-207-,Cricket,0,0,0,,The explosion would blow\Nthat ship to pieces
+Dialogue: 50,0:07:08.53,0:07:10.78,Main-207-,Cricket,0,0,0,,before it had a chance\Nto get airborne.
+Dialogue: 50,0:07:11.83,0:07:12.74,Main-207-,Cricket,0,0,0,,Yeah.
+Dialogue: 50,0:07:12.74,0:07:13.62,Main-207-,Cricket,0,0,0,,See?
+Dialogue: 50,0:07:13.62,0:07:14.91,Main-207-,Cricket,0,0,0,,It's hopeless.
+Dialogue: 50,0:07:14.91,0:07:17.25,Main-207-,Cricket,0,0,0,,But don't worry, I think\NI can help you out there.
+Dialogue: 0,0:07:17.25,0:07:20.71,Main-207-,Cricket,0,0,0,,I'll have Masira and Shojo do\Na complete refit of your ship.
+Dialogue: 50,0:07:20.71,0:07:22.80,Main-207-,Cricket,0,0,0,,I'll also have them\Nreinforce the superstructure
+Dialogue: 50,0:07:22.80,0:07:23.88,Main-207-,Cricket,0,0,0,,to withstand the strain.
+Dialogue: 50,0:07:23.88,0:07:24.84,Main-207-,Cricket,0,0,0,,You bet!
+Dialogue: 50,0:07:24.84,0:07:26.80,Main-207-,Luffy,0,0,0,,Don't worry, guys,\Nwe're all over it!
+Dialogue: 50,0:07:26.80,0:07:28.30,Thoughts-207-,Luffy,0,0,0,,Thanks, fellas!
+Dialogue: 0,0:07:28.30,0:07:30.35,Main-207-,Usopp & Nami,0,0,0,,– Yeah, thanks a lot.\N– Yeah, thanks a lot.
+Dialogue: 50,0:07:32.01,0:07:33.35,Main-207-,Usopp,0,0,0,,Have you really\Nthought about this?
+Dialogue: 50,0:07:33.35,0:07:34.48,Main-207-,Luffy,0,0,0,,What?
+Dialogue: 50,0:07:34.48,0:07:37.02,Main-207-,Nami,0,0,0,,Well, about... Oh, yeah,\Nhow about the fact that at most,
+Dialogue: 50,0:07:37.02,0:07:39.40,Main-207-,Nami,0,0,0,,we can only stay one\Nmore day on this island,
+Dialogue: 50,0:07:39.40,0:07:40.69,Main-207-,Nami,0,0,0,,or did that slip your mind?
+Dialogue: 50,0:07:40.69,0:07:42.36,Main-207-,Nami,0,0,0,,After that, the Log Pose\Nwill lock
+Dialogue: 50,0:07:42.36,0:07:45.74,Main-207-,Usopp,0,0,0,,onto the next island's location,\Nand we'll have to move on.
+Dialogue: 0,0:07:45.74,0:07:47.66,Main-207-,Usopp,0,0,0,,That's right! That's right!
+Dialogue: 50,0:07:47.66,0:07:48.86,Main-207-,Usopp,0,0,0,,We gotta move on!
+Dialogue: 50,0:07:48.86,0:07:50.07,Main-207-,Usopp,0,0,0,,Hey, old man!
+Dialogue: 50,0:07:50.07,0:07:51.62,Main-207-,Usopp,0,0,0,,I realize you're not\Na fortune teller
+Dialogue: 50,0:07:51.62,0:07:53.45,Main-207-,Usopp,0,0,0,,and you probably don't\Nhave the vaguest idea,
+Dialogue: 50,0:07:53.45,0:07:55.33,Main-207-,Usopp,0,0,0,,but how many days will\Nit be until the next time
+Dialogue: 50,0:07:55.33,0:07:57.41,Main-207-,Usopp,0,0,0,,the Knock-Up Stream lines up\Nwith the cumuloregalis,
+Dialogue: 0,0:07:57.41,0:08:00.42,Main-207-,Usopp,0,0,0,,or better yet, how many weeks?\NOr months? Or years? Or centuries?
+Dialogue: 0,0:08:00.42,0:08:02.04,Main-207-,Usopp,0,0,0,,Now, take your time.\NI'm in no hurry.
+Dialogue: 50,0:08:02.04,0:08:03.67,Main-207-,Cricket,0,0,0,,Can I lend you an abacus?
+Dialogue: 50,0:08:03.67,0:08:05.13,Main-207-,Cricket,0,0,0,,It'll be at around\Nnoon tomorrow,
+Dialogue: 50,0:08:05.13,0:08:06.84,Main-207-,Cricket,0,0,0,,so you better get ready.
+Dialogue: 50,0:08:06.84,0:08:08.63,Main-207-,Usopp,0,0,0,,Wait a minute,\Nyou mean we can make it?
+Dialogue: 50,0:08:08.63,0:08:09.97,Main-207-,Cricket,0,0,0,,Afraid so.
+Dialogue: 50,0:08:09.97,0:08:11.85,Main-207-,Usopp,0,0,0,,If you're scared, then don't go.
+Dialogue: 50,0:08:14.06,0:08:15.18,Main-207-,Usopp,0,0,0,,You're lying!
+Dialogue: 0,0:08:15.18,0:08:15.77,Main-207-,Cricket,0,0,0,,Hmm?
+Dialogue: 50,0:08:15.77,0:08:17.64,Main-207-,Cricket,0,0,0,,There's something\Nfishy about this!
+Dialogue: 50,0:08:17.64,0:08:19.73,Main-207-,Cricket,0,0,0,,We've known you\Nless than twenty-four hours!
+Dialogue: 50,0:08:19.73,0:08:20.98,Main-207-,Cricket,0,0,0,,Why are you being so helpful?
+Dialogue: 50,0:08:21.40,0:08:22.73,Main-207-,Cricket,0,0,0,,And what's more?
+Dialogue: 50,0:08:22.73,0:08:23.90,Main-207-,Cricket,0,0,0,,Now, hold on, Usopp!
+Dialogue: 50,0:08:23.90,0:08:25.82,Main-207-,Cricket,0,0,0,,You hold on 'til I finish!
+Dialogue: 50,0:08:25.82,0:08:28.45,Main-207-,Cricket,0,0,0,,This sky island,\Nthis legendary place
+Dialogue: 50,0:08:28.45,0:08:30.74,Main-207-,Cricket,0,0,0,,we don't even know the location\Nof is just gonna show up
+Dialogue: 50,0:08:30.74,0:08:33.49,Main-207-,Cricket,0,0,0,,out of the blue\Nat noon tomorrow?
+Dialogue: 50,0:08:33.49,0:08:34.91,Main-207-,Cricket,0,0,0,,And to help us get there.
+Dialogue: 50,0:08:34.91,0:08:38.41,Main-207-,Cricket,0,0,0,,You're gonna rebuild and reinforce\Nour ship for nothing?
+Dialogue: 50,0:08:38.41,0:08:41.54,Main-207-,Cricket,0,0,0,,When something looks too good\Nto be true, it probably is!
+Dialogue: 50,0:08:41.54,0:08:42.63,Main-207-,Cricket,0,0,0,,The infamous Liar Noland
+Dialogue: 50,0:08:42.63,0:08:44.50,Main-207-,Cricket,0,0,0,,is your great-great\Ngrand whatever, right?
+Dialogue: 50,0:08:45.13,0:08:47.59,Main-207-,Cricket,0,0,0,,So how do we know\Nwe can trust you?
+Dialogue: 50,0:08:49.76,0:08:51.18,Main-207-,Cricket,0,0,0,,Hey, old man!
+Dialogue: 0,0:08:51.18,0:08:53.01,Main-207-,Cricket,0,0,0,,Soup's on! Come\Nand get it while it's hot!
+Dialogue: 0,0:08:53.01,0:08:54.72,Main-207-,Cricket,0,0,0,,Move it!
+Dialogue: 0,0:08:54.72,0:08:55.72,Main-207-,Cricket,0,0,0,,Nami, din...
+Dialogue: 0,0:08:57.89,0:08:58.93,Main-207-,Cricket,0,0,0,,Hmm...
+Dialogue: 50,0:08:59.44,0:09:01.02,Main-207-,Cricket,0,0,0,,Wha-What is it?
+Dialogue: 50,0:09:01.02,0:09:01.85,Main-207-,Cricket,0,0,0,,You wanna fight me?
+Dialogue: 50,0:09:02.69,0:09:05.52,Main-207-,Cricket,0,0,0,,Masira said whenever\Nthe "midday night" occurs
+Dialogue: 50,0:09:05.52,0:09:08.49,Main-207-,Cricket,0,0,0,,in this area, a cumuloregalis\Ncloud appears
+Dialogue: 50,0:09:08.49,0:09:10.78,Main-207-,Cricket,0,0,0,,in the southern\Nsky the next day.
+Dialogue: 50,0:09:11.45,0:09:14.45,Main-207-,Cricket,0,0,0,,Based on its usual cycle\Nof five appearances a month
+Dialogue: 50,0:09:14.45,0:09:16.08,Main-207-,Cricket,0,0,0,,I'm guessing\Nthe Knock-Up Stream
+Dialogue: 50,0:09:16.08,0:09:18.58,Main-207-,Cricket,0,0,0,,will also erupt\Ntomorrow at midday.
+Dialogue: 50,0:09:18.58,0:09:21.00,Main-207-,Cricket,0,0,0,,That will probably\Nalso be to the south.
+Dialogue: 50,0:09:21.00,0:09:22.62,Main-207-,Cricket,0,0,0,,I can't be 100 percent certain,
+Dialogue: 50,0:09:22.62,0:09:25.04,Main-207-,Cricket,0,0,0,,but there's a good chance\Nthe two events will coincide.
+Dialogue: 0,0:09:32.84,0:09:36.47,Main-207-,Cricket,0,0,0,,I'm proud to have met\Na bunch of brave fools like you.
+Dialogue: 50,0:09:36.47,0:09:38.14,Main-207-,Cricket,0,0,0,,You're true pirates.
+Dialogue: 50,0:09:39.10,0:09:41.60,Main-207-,Cricket,0,0,0,,Now then, let's\Ngo inside and eat.
+Dialogue: 50,0:09:41.60,0:09:45.77,Main-207-,Cricket,0,0,0,,Tonight, I want you to call\Nmy home your home, my friends.
+Dialogue: 50,0:09:48.86,0:09:50.49,Main-207-,Cricket,0,0,0,,Come on, Usopp. It's chow time!
+Dialogue: 50,0:09:50.49,0:09:52.65,Main-207-,Cricket,0,0,0,,Yeah, come on, you guys!
+Dialogue: 50,0:09:52.65,0:09:54.53,Main-207-,Sanji,0,0,0,,Chopper, go get Robin!
+Dialogue: 0,0:09:54.53,0:09:55.37,Main-207-,Chopper,0,0,0,,You bet!
+Dialogue: 50,0:09:57.20,0:09:59.91,Main-207-,Usopp,0,0,0,,It looks like we're\Ngoing to this sky island,
+Dialogue: 50,0:09:59.91,0:10:01.46,Main-207-,Usopp,0,0,0,,whether we're ready or not.
+Dialogue: 50,0:10:01.46,0:10:03.79,Main-207-,Usopp,0,0,0,,Well, let's just hope\Nour luck continues to hold.
+Dialogue: 50,0:10:03.79,0:10:07.21,Main-207-,Usopp,0,0,0,,Nami, do you think\NI'm a spineless little coward?
+Dialogue: 50,0:10:07.21,0:10:09.13,Main-207-,Usopp,0,0,0,,You forgot to mention "idiot."
+Dialogue: 50,0:10:09.13,0:10:11.09,Main-207-,Usopp,0,0,0,,And I know how you feel.
+Dialogue: 0,0:10:11.09,0:10:13.22,Main-207-,Usopp,0,0,0,,Now why not go apologize?
+Dialogue: 50,0:10:15.43,0:10:17.26,Main-207-,Usopp,0,0,0,,I'm sorry, Old-timer!
+Dialogue: 50,0:10:17.26,0:10:18.39,Main-207-,Cricket,0,0,0,,{\fad(0,800)}What are you doing?
+Dialogue: 50,0:10:18.39,0:10:20.06,Main-207-,Cricket,0,0,0,,{\fad(0,800)}Don't wipe that nose on me!
+Dialogue: 50,0:10:20.06,0:10:21.39,Main-207-,Cricket,0,0,0,,{\fad(0,800)}It's disgusting!
+Dialogue: 50,0:10:21.39,0:10:22.31,Main-207-,Cricket,0,0,0,,{\fad(0,800)}Idiot!
+Dialogue: 0,0:10:24.85,0:10:25.94,Main-207-,Luffy,0,0,0,,Come over here, buddy.
+Dialogue: 0,0:10:25.94,0:10:27.44,Main-207-,Luffy,0,0,0,,Dance with me.
+Dialogue: 50,0:10:27.94,0:10:29.36,Main-207-,Luffy,0,0,0,,Oh, yeah, keep it coming.
+Dialogue: 50,0:10:29.36,0:10:30.78,Main-207-,Luffy,0,0,0,,That really hits the old spot!
+Dialogue: 0,0:10:30.78,0:10:33.07,Main-207-,Usopp,0,0,0,,Eat up, everyone.\NI'm just getting started.
+Dialogue: 50,0:10:33.07,0:10:34.57,Main-207-,Usopp,0,0,0,,There's plenty more on the way!
+Dialogue: 0,0:10:34.57,0:10:35.36,Main-207-,Usopp,0,0,0,,Here!
+Dialogue: 50,0:10:36.07,0:10:37.49,Main-207-,Masira,0,0,0,,Gotcha, ape face!
+Dialogue: 50,0:10:37.49,0:10:38.41,Main-207-,Masira,0,0,0,,Oh, yeah!
+Dialogue: 50,0:10:38.41,0:10:40.79,Main-207-,Masira,0,0,0,,It was hot sauce!
+Dialogue: 0,0:10:40.79,0:10:41.95,Main-207-,Masira,0,0,0,,Come here, you squirrely,
+Dialogue: 50,0:10:41.95,0:10:43.25,Main-207-,Masira,0,0,0,,goggle-eyed little freak!
+Dialogue: 50,0:10:43.25,0:10:44.21,Main-207-,Masira,0,0,0,,Hey, good-looking!
+Dialogue: 50,0:10:44.21,0:10:45.08,Main-207-,Masira,0,0,0,,You wanna sit next to me?
+Dialogue: 50,0:10:45.08,0:10:46.75,Main-207-,Masira,0,0,0,,Whoa, shift down\Na gear, old man,
+Dialogue: 50,0:10:46.75,0:10:49.13,Main-207-,Cricket,0,0,0,,you're about a hundred years\Ntoo old to be hitting on Nami!
+Dialogue: 50,0:10:58.10,0:10:59.93,Main-207-,Cricket,0,0,0,,The skull's right eye.
+Dialogue: 50,0:11:00.43,0:11:02.39,Main-207-,Cricket,0,0,0,,That's where I saw the gold.
+Dialogue: 0,0:11:02.39,0:11:03.35,Main-207-,Nami,0,0,0,,Gold?
+Dialogue: 50,0:11:07.23,0:11:09.11,Main-207-,Cricket,0,0,0,,Those words, smeared with tears,
+Dialogue: 50,0:11:09.11,0:11:12.32,Main-207-,Cricket,0,0,0,,are the last ones Noland\Nwrote in his logbook.
+Dialogue: 0,0:11:12.32,0:11:15.53,Main-207-,Cricket,0,0,0,,The skull's right eye,\Nthat's where I saw the gold.
+Dialogue: 50,0:11:16.20,0:11:19.20,Main-207-,Cricket,0,0,0,,That very same day,\NNoland was executed.
+Dialogue: 50,0:11:19.74,0:11:22.24,Main-207-,Cricket,0,0,0,,I still don't know\Nwhat he meant by that.
+Dialogue: 50,0:11:22.24,0:11:24.16,Main-207-,Cricket,0,0,0,,Does it refer\Nto the name of a city,
+Dialogue: 50,0:11:24.16,0:11:27.37,Main-207-,Cricket,0,0,0,,or some landmark that used\Nto exist on the island?
+Dialogue: 50,0:11:27.37,0:11:31.00,Main-207-,Cricket,0,0,0,,Or is it just a poetic allusion\Nto his own impending death?
+Dialogue: 50,0:11:31.00,0:11:33.88,Main-207-,Cricket,0,0,0,,The blank pages that follow\Ngive us no clue.
+Dialogue: 50,0:11:35.26,0:11:37.30,Main-207-,Cricket,0,0,0,,And that's the reason\Nwe continue to dive
+Dialogue: 50,0:11:37.30,0:11:39.14,Main-207-,Cricket,0,0,0,,to the bottom of the sea!
+Dialogue: 50,0:11:39.14,0:11:40.22,Main-207-,Usopp,0,0,0,,We dream!
+Dialogue: 0,0:11:41.18,0:11:42.93,Main-207-,Usopp,0,0,0,,Hooray for us!
+Dialogue: 0,0:11:44.93,0:11:47.85,Main-207-,Usopp,0,0,0,,We're gonna go flying! Ha!
+Dialogue: 50,0:11:47.85,0:11:50.94,Main-207-,Usopp,0,0,0,,Not if you keep\Neating like that, we won't!
+Dialogue: 50,0:11:55.44,0:11:56.53,Main-207-,Eddy,0,0,0,,It's getting pretty dark,
+Dialogue: 50,0:11:56.53,0:11:58.24,Main-207-,Eddy,0,0,0,,but I can still make out\Nthe shoreline.
+Dialogue: 50,0:11:58.24,0:11:59.07,Main-207-,Bellamy,0,0,0,,It's clear.
+Dialogue: 50,0:11:59.07,0:12:01.95,Main-207-,Bellamy,0,0,0,,Drop anchor and prepare to land.
+Dialogue: 50,0:12:01.95,0:12:06.70,Main-207-,Bellamy,0,0,0,,Golden treasure shouldn't\Nbe wasted on starry-eyed dreamers.
+Dialogue: 50,0:12:08.87,0:12:11.96,Main-207-,Cricket,0,0,0,,"Log entry for May 21st, 1122.
+Dialogue: 50,0:12:11.96,0:12:14.30,Main-207-,Cricket,0,0,0,,Today I arrived on Jaya.
+Dialogue: 50,0:12:15.09,0:12:17.63,Main-207-,Cricket,0,0,0,,Shortly after making landfall,\Nwe were startled
+Dialogue: 50,0:12:17.63,0:12:20.34,Main-207-,Cricket,0,0,0,,by the peculiar cries of some\Nstrange bird from deep
+Dialogue: 0,0:12:20.34,0:12:22.30,Main-207-,Cricket,0,0,0,,in the forest,\Nas well as the tolling
+Dialogue: 50,0:12:22.30,0:12:24.97,Main-207-,Cricket,0,0,0,,of what seemed\Nto be an enormous bell.
+Dialogue: 50,0:12:24.97,0:12:28.48,Main-207-,Cricket,0,0,0,,The ringing of that golden bell\Nresounded far and wide,
+Dialogue: 50,0:12:28.48,0:12:30.48,Main-207-,Cricket,0,0,0,,as if announcing\Nthe presence of some great
+Dialogue: 50,0:12:30.48,0:12:32.81,Main-207-,Cricket,0,0,0,,and prosperous city of the past.
+Dialogue: 50,0:12:32.81,0:12:34.78,Main-207-,Cricket,0,0,0,,Its fleeting echoes\Nthe only reminder
+Dialogue: 50,0:12:34.78,0:12:38.03,Main-207-,Cricket,0,0,0,,that this land was once home\Nto a mighty civilization."
+Dialogue: 50,0:12:40.99,0:12:43.58,Main-207-,Cricket,0,0,0,,No land! No land!
+Dialogue: 50,0:12:43.58,0:12:44.95,Main-207-,Cricket,0,0,0,,"In our pride and our arrogance,
+Dialogue: 0,0:12:44.95,0:12:47.87,Main-207-,Cricket,0,0,0,,we thought we had seen and heard\Neverything in our short lives,
+Dialogue: 50,0:12:47.87,0:12:51.04,Main-207-,Cricket,0,0,0,,but the sound of that bell\Ntolling left us all speechless.
+Dialogue: 50,0:12:51.04,0:12:52.71,Main-207-,Cricket,0,0,0,,It was as if the clang\Nof that bell
+Dialogue: 50,0:12:52.71,0:12:54.92,Main-207-,Cricket,0,0,0,,had struck us all\Ndumb with wonder!"
+Dialogue: 0,0:12:58.05,0:13:00.01,Main-207-,Cricket,0,0,0,,Attaway, Noland!
+Dialogue: 50,0:13:00.59,0:13:02.51,Main-207-,Cricket,0,0,0,,I just love stories\Nwith bells in them,
+Dialogue: 50,0:13:02.51,0:13:03.60,Main-207-,Cricket,0,0,0,,especially gold ones!
+Dialogue: 50,0:13:03.60,0:13:05.18,Main-207-,Cricket,0,0,0,,Hey, Old-timer, it sounds like
+Dialogue: 50,0:13:05.18,0:13:07.31,Main-207-,Cricket,0,0,0,,you just might be a little\Nfond of Noland after all!
+Dialogue: 50,0:13:09.64,0:13:10.35,Main-207-,Cricket,0,0,0,,Look at this!
+Dialogue: 0,0:13:10.35,0:13:12.77,Main-207-,Nami,0,0,0,,Wow! A golden bell!
+Dialogue: 50,0:13:13.52,0:13:15.69,Main-207-,Nami,0,0,0,,Huh. Doesn't seem\Ntoo enormous to me.
+Dialogue: 50,0:13:16.44,0:13:17.86,Main-207-,Shojo,0,0,0,,None of these is the one Noland
+Dialogue: 50,0:13:17.86,0:13:19.74,Main-207-,Shojo,0,0,0,,was writing about\Nin his logbook.
+Dialogue: 50,0:13:19.74,0:13:21.74,Main-207-,Shojo,0,0,0,,These are bell-shaped\Ngolden ingots we found
+Dialogue: 50,0:13:21.74,0:13:23.12,Main-207-,Shojo,0,0,0,,on the ocean\Nfloor during a dive.
+Dialogue: 50,0:13:23.12,0:13:24.20,Main-207-,Shojo,0,0,0,,Golden ingots?
+Dialogue: 0,0:13:24.20,0:13:26.58,Main-207-,Shojo,0,0,0,,The city of gold.\NHah! It is real!
+Dialogue: 50,0:13:26.58,0:13:29.00,Main-207-,Shojo,0,0,0,,It's still not proof, though.
+Dialogue: 50,0:13:29.00,0:13:31.46,Main-207-,Shojo,0,0,0,,You could find golden relics\Nlike that lying around
+Dialogue: 50,0:13:31.46,0:13:33.12,Main-207-,Shojo,0,0,0,,in any old ruin\Nin this part of the world.
+Dialogue: 50,0:13:33.12,0:13:35.00,Main-207-,Robin,0,0,0,,Maybe so, but it does suggest
+Dialogue: 50,0:13:35.00,0:13:37.88,Main-207-,Robin,0,0,0,,there was a civilization\Nhere some time in the past.
+Dialogue: 50,0:13:37.88,0:13:39.30,Main-207-,Robin,0,0,0,,Ingots are made to divide gold
+Dialogue: 50,0:13:39.30,0:13:41.09,Main-207-,Robin,0,0,0,,into standardized\Nunits of weight.
+Dialogue: 50,0:13:41.55,0:13:43.97,Main-207-,Nami,0,0,0,,And that would indicate\Nan advanced trading society.
+Dialogue: 50,0:13:43.97,0:13:46.47,Main-207-,Nami,0,0,0,,Right, and you remember\Nthat peculiar bird call
+Dialogue: 50,0:13:46.47,0:13:47.81,Main-207-,Nami,0,0,0,,he said they heard\Nwhen they landed?
+Dialogue: 0,0:13:47.81,0:13:48.85,Main-207-,Nami,0,0,0,,Show it to them!
+Dialogue: 50,0:13:51.39,0:13:52.56,Main-207-,Cricket,0,0,0,,There's more gold?
+Dialogue: 50,0:13:52.56,0:13:53.85,Main-207-,Cricket,0,0,0,,Just look at the size of it!
+Dialogue: 50,0:13:54.40,0:13:55.65,Main-207-,Cricket,0,0,0,,That's the last of them.
+Dialogue: 50,0:13:55.65,0:13:57.27,Main-207-,Nami,0,0,0,,It's gorgeous!
+Dialogue: 50,0:13:57.27,0:13:59.11,Main-207-,Nami,0,0,0,,Golden bells and birds, huh?
+Dialogue: 50,0:13:59.11,0:14:00.78,Main-207-,Cricket,0,0,0,,Do you think\Nthey might be symbols
+Dialogue: 50,0:14:00.78,0:14:02.61,Main-207-,Cricket,0,0,0,,of some ancient\NJayan civilization?
+Dialogue: 50,0:14:03.32,0:14:05.74,Main-207-,Cricket,0,0,0,,I really couldn't say\Nfor certain, but I'm pretty sure
+Dialogue: 0,0:14:05.74,0:14:08.20,Main-207-,Cricket,0,0,0,,all these pieces were part\Nof the same casting.
+Dialogue: 50,0:14:08.20,0:14:10.54,Main-207-,Cricket,0,0,0,,This creature\Nis called a South Bird.
+Dialogue: 50,0:14:10.54,0:14:12.41,Main-207-,Cricket,0,0,0,,You can still find them\Non this island today.
+Dialogue: 50,0:14:12.41,0:14:14.62,Main-207-,Cricket,0,0,0,,Wow, and they\Nhave a peculiar call?
+Dialogue: 50,0:14:14.62,0:14:16.71,Main-207-,Cricket,0,0,0,,Uh-huh. Just like\Nin the logbook.
+Dialogue: 50,0:14:16.71,0:14:18.75,Main-207-,Cricket,0,0,0,,Sailors have used\NSouth Birds on ships
+Dialogue: 50,0:14:18.75,0:14:21.09,Main-207-,Cricket,0,0,0,,since ancient times\Nto help them nav–
+Dialogue: 0,0:14:23.76,0:14:25.51,Main-207-,Cricket & Masira & Shojo,0,0,0,,– Oh, no!\N– Oh, no!
+Dialogue: 50,0:14:25.51,0:14:26.47,Main-207-,Cricket,0,0,0,,What's wrong?
+Dialogue: 50,0:14:26.47,0:14:27.72,Main-207-,Cricket,0,0,0,,This is really bad!
+Dialogue: 50,0:14:27.72,0:14:29.01,Main-207-,Sanji,0,0,0,,You guys gotta get to the forest
+Dialogue: 50,0:14:29.01,0:14:30.68,Main-207-,Sanji,0,0,0,,on the south side\Nof the island right away!
+Dialogue: 50,0:14:30.68,0:14:32.60,Main-207-,Sanji,0,0,0,,Huh? What do you mean?
+Dialogue: 50,0:14:32.60,0:14:33.35,Main-207-,Sanji,0,0,0,,Are you crazy?
+Dialogue: 50,0:14:33.35,0:14:34.31,Main-207-,Sanji,0,0,0,,Don't waste a minute,
+Dialogue: 50,0:14:34.31,0:14:36.31,Main-207-,Sanji,0,0,0,,you gotta capture one\Nof these birds and quickly!
+Dialogue: 50,0:14:36.31,0:14:37.90,Main-207-,Sanji,0,0,0,,How come? Why?
+Dialogue: 50,0:14:37.90,0:14:39.36,Main-207-,Sanji,0,0,0,,What do we need the bird for?
+Dialogue: 50,0:14:39.36,0:14:41.03,Main-207-,Cricket,0,0,0,,Now listen carefully!
+Dialogue: 50,0:14:41.03,0:14:43.40,Main-207-,Cricket,0,0,0,,Tomorrow you're going to sail\Nfor the Knock-Up Stream.
+Dialogue: 50,0:14:43.40,0:14:45.16,Main-207-,Cricket,0,0,0,,It lies directly south of here.
+Dialogue: 50,0:14:45.16,0:14:46.95,Main-207-,Cricket,0,0,0,,How are you going to get there?
+Dialogue: 50,0:14:49.33,0:14:52.04,Main-207-,Cricket,0,0,0,,We just sail the ship\Ndue south, of course.
+Dialogue: 50,0:14:52.04,0:14:54.04,Main-207-,Cricket,0,0,0,,Have you forgotten\Nthis is the Grand Line?
+Dialogue: 50,0:14:54.04,0:14:55.46,Main-207-,Cricket,0,0,0,,You're heading for open sea!
+Dialogue: 50,0:14:55.46,0:14:57.75,Main-207-,Cricket,0,0,0,,You won't be able\Nto get your bearings.
+Dialogue: 50,0:14:57.75,0:14:58.84,Main-207-,Cricket,0,0,0,,Wait, he's right.
+Dialogue: 50,0:14:58.84,0:15:01.84,Main-207-,Cricket,0,0,0,,Without a landmass to lock onto,\Nthe Log Pose will be useless,
+Dialogue: 50,0:15:01.84,0:15:03.51,Main-207-,Cricket,0,0,0,,and there'll be no way\Nfor us to navigate.
+Dialogue: 50,0:15:03.51,0:15:05.05,Main-207-,Cricket,0,0,0,,But there's got to be some way
+Dialogue: 50,0:15:05.05,0:15:06.80,Main-207-,Cricket,0,0,0,,we can figure out\Nwhich direction to sail.
+Dialogue: 50,0:15:06.80,0:15:09.76,Main-207-,Cricket,0,0,0,,There is if you can\Nlay your hands on one of these birds!
+Dialogue: 50,0:15:10.47,0:15:12.10,Main-207-,Cricket,0,0,0,,Certain animals\Nare known to have
+Dialogue: 50,0:15:12.10,0:15:14.27,Main-207-,Cricket,0,0,0,,a very accurate internal\Nsense of direction,
+Dialogue: 50,0:15:14.27,0:15:16.27,Main-207-,Cricket,0,0,0,,as if they're born\Nwith a natural compass.
+Dialogue: 50,0:15:17.44,0:15:19.94,Main-207-,Cricket,0,0,0,,That makes Zoro\Ndumber than an animal!
+Dialogue: 50,0:15:19.94,0:15:22.23,Main-207-,Cricket,0,0,0,,Oh, yeah, right. Like\Nyou have any room to talk.
+Dialogue: 50,0:15:22.23,0:15:24.15,Main-207-,Cricket,0,0,0,,The South Bird\Nis a perfect example
+Dialogue: 50,0:15:24.15,0:15:25.65,Main-207-,Cricket,0,0,0,,of this kind of creature.
+Dialogue: 50,0:15:27.36,0:15:29.66,Main-207-,Cricket,0,0,0,,In the middle\Nof a vast, barren plain
+Dialogue: 0,0:15:29.66,0:15:30.62,Main-207-,Cricket,0,0,0,,or a trackless ocean,
+Dialogue: 0,0:15:30.62,0:15:33.37,Main-207-,Cricket,0,0,0,,its body will always point\Nin the same direction.
+Dialogue: 0,0:15:34.66,0:15:36.37,Main-207-,Luffy,0,0,0,,Ohhh...
+Dialogue: 50,0:15:36.37,0:15:37.37,Main-207-,Luffy,0,0,0,,You see?
+Dialogue: 50,0:15:37.37,0:15:39.25,Main-207-,Cricket,0,0,0,,If you don't get going\Nto that forest and catch
+Dialogue: 50,0:15:39.25,0:15:41.00,Main-207-,Cricket,0,0,0,,one of those birds right\Nnow, you'll have to kiss
+Dialogue: 50,0:15:41.00,0:15:42.92,Main-207-,Cricket,0,0,0,,your only chance to get\Nto sky island goodbye!
+Dialogue: 0,0:15:42.92,0:15:43.88,Main-207-,Cricket,0,0,0,,Aaah!
+Dialogue: 50,0:15:43.88,0:15:46.72,Main-207-,Cricket,0,0,0,,And you're just\Ntelling us this now?
+Dialogue: 0,0:15:46.72,0:15:48.30,Main-207-,Cricket,0,0,0,,Quit your whining!
+Dialogue: 50,0:15:49.64,0:15:51.10,Main-207-,Cricket,0,0,0,,There's no time for that now!
+Dialogue: 50,0:15:51.10,0:15:51.85,Main-207-,Cricket,0,0,0,,Go!
+Dialogue: 50,0:15:51.85,0:15:52.51,Main-207-,Luffy,0,0,0,,Move it or lose it!
+Dialogue: 50,0:15:52.51,0:15:54.64,Main-207-,Luffy,0,0,0,,You expect us to go\Nstumbling through the forest
+Dialogue: 50,0:15:54.64,0:15:55.43,Main-207-,Luffy,0,0,0,,in the middle of the night?
+Dialogue: 50,0:15:55.43,0:15:56.73,Main-207-,Cricket,0,0,0,,Don't forget these!
+Dialogue: 0,0:15:58.73,0:16:00.77,Main-207-,Luffy,0,0,0,,The three of us are gonna\Nget started on the repairs
+Dialogue: 50,0:16:00.77,0:16:02.44,Main-207-,Luffy,0,0,0,,to your broken-down ship.
+Dialogue: 50,0:16:02.44,0:16:03.78,Main-207-,Luffy,0,0,0,,You know, now that I\Nthink about it,
+Dialogue: 50,0:16:03.78,0:16:05.69,Main-207-,Luffy,0,0,0,,we probably shouldn't\Nhave had that party.
+Dialogue: 50,0:16:05.69,0:16:07.61,Main-207-,Luffy,0,0,0,,Oh, sure, now you tell us!
+Dialogue: 0,0:16:07.61,0:16:09.49,Main-207-,Luffy,0,0,0,,Listen! The clock's ticking.
+Dialogue: 50,0:16:09.49,0:16:13.24,Main-207-,Luffy,0,0,0,,{\q2}You have until morning to catch a South Bird\Nor you can forget about the whole thing!
+Dialogue: 50,0:16:14.16,0:16:15.45,Main-207-,Luffy,0,0,0,,Whoa, it's pitch black!
+Dialogue: 50,0:16:15.45,0:16:17.71,Main-207-,Sanji,0,0,0,,Will you let\Ngo of me, you idiot?
+Dialogue: 50,0:16:22.21,0:16:25.21,Main-207-,Usopp,0,0,0,,My stomach's still\Nso stuffed from that dinner.
+Dialogue: 50,0:16:25.21,0:16:27.13,Main-207-,Usopp,0,0,0,,I couldn't catch\Na bird if I saw one.
+Dialogue: 0,0:16:27.51,0:16:29.09,Main-207-,Usopp,0,0,0,,So where are they?
+Dialogue: 50,0:16:30.05,0:16:32.47,Main-207-,Usopp,0,0,0,,Let's just catch one of 'em\Nand get back to drinkin'.
+Dialogue: 50,0:16:32.47,0:16:34.97,Main-207-,Usopp,0,0,0,,Will someone remind me how\Nwe ended up in this mess?
+Dialogue: 0,0:16:35.64,0:16:36.48,Main-207-,Sanji,0,0,0,,Move it!
+Dialogue: 50,0:16:36.48,0:16:38.02,Main-207-,Sanji,0,0,0,,Man, he couldn't\Ntell us in the daylight.
+Dialogue: 50,0:16:38.02,0:16:39.44,Main-207-,Sanji,0,0,0,,It had to be the middle\Nof the night.
+Dialogue: 50,0:16:40.44,0:16:41.40,Main-207-,Sanji,0,0,0,,Where are the birds?
+Dialogue: 50,0:16:41.40,0:16:43.15,Main-207-,Sanji,0,0,0,,If I had any idea\Nwhere the birds were,
+Dialogue: 50,0:16:43.15,0:16:44.77,Main-207-,Sanji,0,0,0,,do you think we'd be out\Nhere looking for them?
+Dialogue: 50,0:16:45.15,0:16:47.19,Main-207-,Luffy,0,0,0,,All we know is this thing's\Ngot a peculiar call.
+Dialogue: 50,0:16:47.19,0:16:48.20,Main-207-,Sanji,0,0,0,,Yeah, and it looks
+Dialogue: 50,0:16:48.20,0:16:50.20,Main-207-,Sanji,0,0,0,,just like that gold statue\Nhe showed us.
+Dialogue: 50,0:16:50.20,0:16:52.24,Main-207-,Sanji,0,0,0,,It's kinda hard\Nfor me to believe any bird
+Dialogue: 50,0:16:52.24,0:16:53.78,Main-207-,Sanji,0,0,0,,could be that screwy\Nlooking in real life.
+Dialogue: 50,0:16:53.78,0:16:56.83,Main-207-,Sanji,0,0,0,,Anyway, saying it has\Na peculiar call is too vague,
+Dialogue: 50,0:16:56.83,0:16:58.00,Main-207-,Sanji,0,0,0,,we can't ID it from that!
+Dialogue: 50,0:16:58.00,0:16:59.83,Main-207-,Sanji,0,0,0,,Well, the old coot\Ndidn't seem to think
+Dialogue: 50,0:16:59.83,0:17:01.46,Main-207-,Sanji,0,0,0,,we'd have any\Ntrouble finding one.
+Dialogue: 0,0:17:01.46,0:17:03.63,Main-207-,South Bird,0,0,0,,Duuuuu!
+Dialogue: 50,0:17:03.63,0:17:05.96,Main-207-,Straw Hats,0,0,0,,Hey! That sounded peculiar!
+Dialogue: 50,0:17:05.96,0:17:06.71,Main-207-,Straw Hats,0,0,0,,Oh, ya think?
+Dialogue: 50,0:17:07.13,0:17:07.84,Main-207-,Straw Hats,0,0,0,,Yeah!
+Dialogue: 50,0:17:07.84,0:17:10.09,Main-207-,Straw Hats,0,0,0,,Well, we're here. Let's do it\Nand get it over with!
+Dialogue: 50,0:17:10.09,0:17:11.59,Main-207-,Straw Hats,0,0,0,,Three nets, three teams.
+Dialogue: 50,0:17:11.59,0:17:13.05,Main-207-,Luffy,0,0,0,,Let's split up\Nand bag that bird!
+Dialogue: 50,0:17:13.05,0:17:14.01,Main-207-,Luffy & Zoro,0,0,0,,– Right!\N– Right!
+Dialogue: 50,0:17:14.01,0:17:15.01,Main-207-,Luffy,0,0,0,,Let's go!
+Dialogue: 50,0:17:15.01,0:17:16.43,Main-207-,Luffy,0,0,0,,We're gonna beat up a bird!
+Dialogue: 50,0:17:18.35,0:17:20.31,Main-207-,Luffy,0,0,0,,We're trying to catch it!
+Dialogue: 50,0:17:26.52,0:17:27.65,Main-207-,Luffy,0,0,0,,Don't worry, Nami-baby,
+Dialogue: 50,0:17:27.65,0:17:30.15,Main-207-,Luffy,0,0,0,,no matter what we run into,\NI'm here to protect you.
+Dialogue: 50,0:17:30.15,0:17:31.90,Main-207-,Luffy,0,0,0,,Me too, Sanji-lump?
+Dialogue: 50,0:17:31.90,0:17:34.07,Main-207-,Sanji,0,0,0,,Will you suck it up\Nand stop being such a wuss?
+Dialogue: 0,0:17:34.07,0:17:34.87,Main-207-,Usopp,0,0,0,,Come on, guys,
+Dialogue: 50,0:17:34.87,0:17:37.70,Main-207-,Usopp,0,0,0,,let's catch that bird\Nand get out of here!
+Dialogue: 50,0:17:38.20,0:17:39.62,Main-207-,Usopp,0,0,0,,Okay, let's all settle down
+Dialogue: 50,0:17:39.62,0:17:42.04,Main-207-,Usopp,0,0,0,,and see if we can hear\Nthat bird's call again.
+Dialogue: 0,0:17:42.71,0:17:44.04,Main-207-,Usopp,0,0,0,,Chee-awww!
+Dialogue: 50,0:17:44.04,0:17:45.59,Main-207-,Usopp,0,0,0,,Hey, there it is!
+Dialogue: 0,0:17:45.92,0:17:47.38,Main-207-,Usopp,0,0,0,,Chee-aw!
+Dialogue: 50,0:17:47.38,0:17:48.55,Main-207-,Usopp,0,0,0,,Come on out!
+Dialogue: 50,0:17:48.55,0:17:48.88,Main-207-,Sanji,0,0,0,,Moron!
+Dialogue: 0,0:17:48.88,0:17:51.01,Main-207-,Usopp,0,0,0,,Chee-aaw!
+Dialogue: 50,0:17:51.01,0:17:53.01,Main-207-,Usopp,0,0,0,,Hey, why are you catching me?
+Dialogue: 50,0:17:53.01,0:17:55.34,Main-207-,Usopp,0,0,0,,Huh? Hey, nice accessorizing\Nthere, Nami!
+Dialogue: 50,0:17:55.34,0:17:56.72,Main-207-,Usopp,0,0,0,,Where'd you get that thing?
+Dialogue: 0,0:17:56.72,0:17:58.81,Main-207-,Usopp,0,0,0,,What thing? Ah!
+Dialogue: 0,0:17:59.64,0:18:01.94,Main-207-,Usopp,0,0,0,,Spider!
+Dialogue: 50,0:18:02.64,0:18:04.69,Main-207-,Usopp,0,0,0,,What, it's just a spider.
+Dialogue: 50,0:18:04.69,0:18:05.90,Main-207-,Usopp,0,0,0,,Come here, you poor thing.
+Dialogue: 50,0:18:06.36,0:18:08.28,Main-207-,Usopp,0,0,0,,I hate spiders, you idiot!
+Dialogue: 50,0:18:08.28,0:18:10.15,Main-207-,Usopp,0,0,0,,Throw that thing away!
+Dialogue: 50,0:18:10.15,0:18:12.78,Main-207-,Usopp,0,0,0,,Get rid of it, Usopp!\NIt's gotta be poisonous!
+Dialogue: 50,0:18:12.78,0:18:14.99,Main-207-,Usopp,0,0,0,,Ahh! They're falling\Nfrom the trees!
+Dialogue: 50,0:18:14.99,0:18:17.41,Main-207-,Usopp,0,0,0,,This is just too nasty.
+Dialogue: 50,0:18:17.41,0:18:19.91,Main-207-,Usopp,0,0,0,,I bet you're a species\Nof tarantula!
+Dialogue: 50,0:18:19.91,0:18:22.12,Main-207-,Usopp,0,0,0,,Don't worry, you guys,\Nthey don't bite you
+Dialogue: 50,0:18:22.12,0:18:23.79,Main-207-,Usopp,0,0,0,,unless you make them\Nangry or frighten them.
+Dialogue: 50,0:18:23.79,0:18:25.88,Main-207-,Usopp,0,0,0,,I used to wrestle with spiders\Nlike this all the time.
+Dialogue: 50,0:18:25.88,0:18:27.54,Main-207-,Usopp,0,0,0,,Are you outta\Nyour tiny little mind?
+Dialogue: 50,0:18:27.54,0:18:30.13,Main-207-,Usopp,0,0,0,,Hairy bugs like\Nthat completely freak me out!
+Dialogue: 50,0:18:30.13,0:18:30.96,Main-207-,Usopp,0,0,0,,Yeah, me too!
+Dialogue: 50,0:18:30.96,0:18:32.22,Main-207-,Usopp,0,0,0,,They make my flesh crawl!
+Dialogue: 50,0:18:32.22,0:18:33.84,Main-207-,Usopp,0,0,0,,Throw it away! I can't stand it!
+Dialogue: 50,0:18:33.84,0:18:35.05,Main-207-,Usopp,0,0,0,,Oh, really?
+Dialogue: 50,0:18:35.05,0:18:36.64,Main-207-,Usopp,0,0,0,,But you don't seem\Nto have any problem
+Dialogue: 0,0:18:36.64,0:18:38.51,Main-207-,Usopp,0,0,0,,with those centipedes\Nand moths on the tree behind you.
+Dialogue: 50,0:18:46.15,0:18:48.27,Main-207-,Usopp,0,0,0,,I hate those things too!
+Dialogue: 50,0:18:50.15,0:18:52.49,Main-207-,Usopp,0,0,0,,Wait! Don't leave me here alone!
+Dialogue: 0,0:18:52.49,0:18:53.49,Main-207-,Robin,0,0,0,,Wait!
+Dialogue: 50,0:18:54.70,0:18:56.57,Main-207-,Robin,0,0,0,,That sounded like\Nsomeone screaming.
+Dialogue: 50,0:18:56.57,0:18:57.24,Main-207-,Luffy,0,0,0,,Really?
+Dialogue: 0,0:19:02.33,0:19:05.29,Main-207-,Zoro,0,0,0,,A centipede, and a big one.
+Dialogue: 50,0:19:05.29,0:19:07.50,Main-207-,Zoro,0,0,0,,You don't have to kill every\Nliving thing we meet.
+Dialogue: 50,0:19:07.50,0:19:08.34,Main-207-,Zoro,0,0,0,,It's kind of rude.
+Dialogue: 50,0:19:09.09,0:19:11.71,Main-207-,Zoro,0,0,0,,Yeah, well, he shouldn't\Nhave snuck up on me.
+Dialogue: 50,0:19:12.46,0:19:13.38,Main-207-,Zoro,0,0,0,,Hey, wait!
+Dialogue: 50,0:19:13.38,0:19:14.17,Main-207-,Zoro,0,0,0,,Now what?
+Dialogue: 50,0:19:14.55,0:19:17.18,Main-207-,Zoro,0,0,0,,You're going back\Nthe way we came.
+Dialogue: 0,0:19:17.18,0:19:19.18,Main-207-,Zoro,0,0,0,,Duuuuu!
+Dialogue: 50,0:19:19.18,0:19:21.06,Main-207-,Zoro,0,0,0,,There it is again!
+Dialogue: 0,0:19:21.06,0:19:22.02,Main-207-,Zoro,0,0,0,,Come on!
+Dialogue: 50,0:19:22.72,0:19:25.27,Main-207-,Zoro,0,0,0,,And be careful not\Nto step in the quicksand.
+Dialogue: 50,0:19:26.94,0:19:28.69,Main-207-,Zoro,0,0,0,,Hey! Wait for–
+Dialogue: 0,0:19:33.32,0:19:35.11,Main-207-,Chopper,0,0,0,,I gotcha!
+Dialogue: 50,0:19:35.70,0:19:37.11,Main-207-,Chopper,0,0,0,,It's an Atlas!
+Dialogue: 50,0:19:37.11,0:19:37.91,Main-207-,Chopper,0,0,0,,Atlas?
+Dialogue: 50,0:19:37.91,0:19:40.24,Main-207-,Chopper,0,0,0,,That's right. This one\Nand the Hercules beetle
+Dialogue: 0,0:19:40.24,0:19:41.70,Main-207-,Chopper,0,0,0,,are some of the most\Nprized insects
+Dialogue: 50,0:19:41.70,0:19:43.29,Main-207-,Chopper,0,0,0,,in the world for collectors!
+Dialogue: 50,0:19:43.29,0:19:45.50,Main-207-,Chopper,0,0,0,,You mean there are people\Nwho collect insects?
+Dialogue: 50,0:19:45.50,0:19:46.16,Main-207-,Luffy,0,0,0,,Oh, yeah!
+Dialogue: 50,0:19:46.16,0:19:47.92,Main-207-,Luffy,0,0,0,,And these guys are some\Nof the hardest to catch!
+Dialogue: 50,0:19:47.92,0:19:50.54,Main-207-,Luffy,0,0,0,,Hey, which one is cooler,\Nthat bug or the One Piece?
+Dialogue: 50,0:19:50.54,0:19:52.71,Main-207-,Luffy,0,0,0,,Ah! That's a tough one!
+Dialogue: 50,0:19:53.09,0:19:55.38,Main-207-,Chopper,0,0,0,,Luffy!\NThere's one over here too!
+Dialogue: 0,0:19:55.38,0:19:56.17,Main-207-,Chopper,0,0,0,,Oh, yeah!
+Dialogue: 50,0:19:56.17,0:19:58.13,Main-207-,Chopper,0,0,0,,A Miyama stag beetle!
+Dialogue: 50,0:19:58.13,0:19:59.47,Main-207-,Chopper,0,0,0,,Gotta catch it!
+Dialogue: 0,0:20:00.39,0:20:02.06,Main-207-,Chopper,0,0,0,,He flew away!
+Dialogue: 0,0:20:02.85,0:20:05.48,Main-207-,Luffy,0,0,0,,Duuuuu!
+Dialogue: 50,0:20:05.48,0:20:08.27,Main-207-,Luffy,0,0,0,,After him!\NDon't let him get away!
+Dialogue: 0,0:20:09.02,0:20:11.31,Main-207-,Luffy,0,0,0,,A beehive! Run!
+Dialogue: 50,0:20:23.91,0:20:26.83,Main-207-,Luffy,0,0,0,,What the heck\Nis wrong with this forest?
+Dialogue: 0,0:20:27.79,0:20:29.50,Main-207-,Luffy,0,0,0,,Luffy, look up there!
+Dialogue: 50,0:20:29.50,0:20:30.50,Main-207-,Luffy,0,0,0,,The bird!
+Dialogue: 50,0:20:30.50,0:20:31.96,Main-207-,Luffy,0,0,0,,He's the one who dropped\Nthe beehives!
+Dialogue: 50,0:20:31.96,0:20:34.25,Main-207-,Luffy,0,0,0,,Duuu! Duuu!
+Dialogue: 50,0:20:34.25,0:20:35.84,Main-207-,Luffy,0,0,0,,What'd he say?\NWhat'd he say?
+Dialogue: 50,0:20:35.84,0:20:36.84,Main-207-,Luffy,0,0,0,,Did you understand him?
+Dialogue: 0,0:20:37.88,0:20:38.47,Main-207-,Chopper,0,0,0,,Uhh.
+Dialogue: 50,0:20:38.47,0:20:42.14,Main-207-,Chopper,0,0,0,,He said, "I'll kill anyone\Nwho disturbs this forest!"
+Dialogue: 50,0:20:53.40,0:20:55.07,Main-207-,Masira,0,0,0,,Now, now, little boy,
+Dialogue: 50,0:20:55.07,0:20:57.36,Main-207-,Masira,0,0,0,,you don't really want to go\Nand make us angry, do you?
+Dialogue: 50,0:20:57.36,0:20:59.78,Main-207-,Masira,0,0,0,,It's not nice to show\Nup in the middle of the night
+Dialogue: 50,0:20:59.78,0:21:01.78,Main-207-,Masira,0,0,0,,and demand gold from someone.
+Dialogue: 0,0:21:02.36,0:21:04.58,Main-207-,Masira,0,0,0,,Now get lost. We've\Ngot a lot of work to do
+Dialogue: 0,0:21:04.58,0:21:05.87,Main-207-,Masira,0,0,0,,and not a lot of time to do it.
+Dialogue: 50,0:21:07.29,0:21:09.33,Main-207-,Bellamy,0,0,0,,You must be the bodyguards.
+Dialogue: 50,0:21:09.33,0:21:12.17,Main-207-,Bellamy,0,0,0,,And the old man must\Nbe the ex-pirate Cricket.
+Dialogue: 50,0:21:12.17,0:21:13.46,Main-207-,Bellamy,0,0,0,,I heard the sad story
+Dialogue: 50,0:21:13.46,0:21:15.80,Main-207-,Bellamy,0,0,0,,of the Mont Blanc family\Nback at the tavern.
+Dialogue: 50,0:21:15.80,0:21:18.05,Main-207-,Bellamy,0,0,0,,It moved me to tears.
+Dialogue: 50,0:21:18.05,0:21:21.38,Main-207-,Bellamy,0,0,0,,But stealing another man's\Ntreasure moves me even more.
+Dialogue: 50,0:21:21.38,0:21:23.60,Main-207-,Bellamy,0,0,0,,I'm a pirate. Ha!
+Dialogue: 50,0:21:23.60,0:21:24.18,Main-207-,Bellamy,0,0,0,,Cricket!
+Dialogue: 50,0:21:24.18,0:21:26.10,Main-207-,Bellamy,0,0,0,,Maybe you'd like to know\Nwhat people call me
+Dialogue: 50,0:21:26.10,0:21:27.85,Main-207-,Bellamy,0,0,0,,before I take\Nyour whole life's work.
+Dialogue: 50,0:21:27.85,0:21:29.39,Main-207-,Bellamy,0,0,0,,The Hyena!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:49.76,0:01:54.68,Title-207-,,0,0,0,,{\blur0.8\fad(725,1025)\bord1.7\c&H000000&\1a&HFF&\t(684,725,\1a&H00&)\t(3854,3895,\1a&HFF&)}Let's Eat
+Dialogue: 1,0:01:49.76,0:01:54.68,Title-207-,,0,0,0,,{\blur0.7\fad(725,1025)\c&HE7E6E5&\bord0\4a&HFF&}Let's Eat
+Dialogue: 1,0:17:24.77,0:17:30.15,Captions-207-,,0,0,0,,{\fad(524,0)\bord1\blur15\1a&HFF&\fnDFPGiHi-W7-Strp\fs80\pos(720,600)}Team 1\NSanji - Usopp - Nami
+Dialogue: 2,0:17:24.77,0:17:30.15,Captions-207-,,0,0,0,,{\fad(524,0)\shad0\bord0\blur0.6\fnDFPGiHi-W7-Strp\fs80\pos(720,600)}Team 1\NSanji - Usopp - Nami
+Dialogue: 1,0:18:54.11,0:18:57.24,Captions-207-,,0,0,0,,{\fad(482,0)\bord1\blur20\1a&HFF&\fnDFPGiHi-W7-Strp\fs80\pos(720,600)}Team 2\NZoro - Robin
+Dialogue: 2,0:18:54.11,0:18:57.24,Captions-207-,,0,0,0,,{\fad(482,0)\shad0\bord0\blur0.6\fnDFPGiHi-W7-Strp\fs80\pos(720,600)}Team 2\NZoro - Robin
+Dialogue: 1,0:19:35.70,0:19:40.28,Captions-207-,,0,0,0,,{\fad(475,476)\bord1\blur15\1a&HFF&\fnDFPGiHi-W7-Strp\fs80\pos(720,570)}Team 3\NLuffy - Chopper
+Dialogue: 2,0:19:35.70,0:19:40.28,Captions-207-,,0,0,0,,{\fad(475,476)\shad0\bord0\blur0.6\fnDFPGiHi-W7-Strp\fs80\pos(720,570)}Team 3\NLuffy - Chopper
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:05.28,0:00:07.78,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Video Editing
+Dialogue: 0,0:00:05.28,0:00:07.78,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Sewil
+Dialogue: 0,0:00:07.78,0:00:10.28,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Graphics
+Dialogue: 0,0:00:07.78,0:00:10.28,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Datenshi
+Dialogue: 0,0:00:10.29,0:00:12.79,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Quality Control
+Dialogue: 0,0:00:10.29,0:00:12.79,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Galaxy 9000\NPepperjack\NZenef\NPhosCity\NNateTheBird
+Dialogue: 0,0:00:12.79,0:00:15.29,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Karaoke
+Dialogue: 0,0:00:12.79,0:00:15.29,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}KaitouYahiko
+Dialogue: 0,0:00:15.29,0:00:17.79,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Soundtracking
+Dialogue: 0,0:00:15.29,0:00:17.79,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Halee
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Timing
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(44,259)\fscx120\fscy120\bord3.3}Typesetting
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(89,320)\fscx145\fscy145\bord3.5}Gab
+Dialogue: 0,0:00:20.30,0:00:22.92,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Dubtitles
+Dialogue: 0,0:00:20.30,0:00:22.92,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:22.92,0:00:25.42,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Translation
+Dialogue: 0,0:00:22.92,0:00:25.42,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}arch1t3cht\NFunimation\NGaijin\NPamkinPinguin\Nrangicus
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:07.07,0:00:11.37,Roger Monologue,Gold Roger,0,0,0,,The world... What a glorious place!
+Dialogue: 0,0:00:11.37,0:00:15.66,Roger Monologue,Gold Roger,0,0,0,,Seek freedom, and it will lie\Nstretched out before your eyes.
+Dialogue: 0,0:00:16.70,0:00:21.25,Roger Monologue,Gold Roger,0,0,0,,If the endless dream guides\Nyour restless spirit, seize it!
+Dialogue: 0,0:00:21.25,0:00:24.46,Roger Monologue,Gold Roger,0,0,0,,{\fad(0,400)}Raise your flag and stand tall!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=16}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=17}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e0;1;14
+Data: 14,_aegi_folddata,e1;1;14
+Data: 15,_aegi_folddata,e1;1;13
+Data: 16,_aegi_folddata,e0;1;15
+Data: 17,_aegi_folddata,e1;1;15

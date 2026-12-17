@@ -1,0 +1,507 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Roger Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00003FFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Episode-Captions-207-,Impress BT Pace,99,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.4,0,2,16,16,27,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00003FFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.67,0:01:49.69,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:25.42,0:00:25.44,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:53.93,0:02:03.92,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:02:14.57,0:02:17.03,Main-207-,Blackbeard,0,0,0,,Oh, well. They got away!
+Dialogue: 100,0:02:12.03,0:02:12.61,Main-207-,Blackbeard,0,0,0,,[BLACKBEARD laughing]
+Dialogue: 100,0:02:17.03,0:02:18.28,Main-207-,Doc Q,0,0,0,,[DOC Q coughs]
+Dialogue: 100,0:01:52.55,0:01:54.97,Main-207-,Blackbeard,0,0,0,,[grunting]
+Dialogue: 100,0:02:18.28,0:02:19.91,Main-207-,Doc Q,0,0,0,,What they got is lucky.
+Dialogue: 100,0:02:19.91,0:02:22.58,Main-207-,Doc Q,0,0,0,,So what? We're just gonna\Nsit here and let 'em escape?
+Dialogue: 100,0:02:22.58,0:02:24.92,Main-207-,Burgess,0,0,0,,We just lost 160-million-berry bounty
+Dialogue: 100,0:02:24.92,0:02:26.12,Main-207-,Burgess,0,0,0,,and you're laughin' about it?
+Dialogue: 100,0:02:26.12,0:02:28.00,Main-207-,Blackbeard,0,0,0,,Come on! We gotta do somethin'!
+Dialogue: 100,0:02:28.00,0:02:29.75,Main-207-,Blackbeard,0,0,0,,[BLACKBEARD laughs]
+Dialogue: 100,0:02:29.75,0:02:32.42,Main-207-,Blackbeard,0,0,0,,Easy, Burgess.\NThey haven't left this world.
+Dialogue: 100,0:02:32.42,0:02:35.01,Main-207-,Blackbeard,0,0,0,,They'll be back.\NWe'll meet them soon enough,
+Dialogue: 100,0:02:35.01,0:02:37.34,Main-207-,Blackbeard,0,0,0,,as long as we stay\Non the Grand Line.
+Dialogue: 100,0:02:37.34,0:02:41.26,Main-207-,Blackbeard,0,0,0,,This is true. We are but cogs\Nin the gears of fate.
+Dialogue: 100,0:02:41.26,0:02:43.18,Main-207-,Blackbeard,0,0,0,,And though they've managed\Nto escape us today,
+Dialogue: 100,0:02:43.18,0:02:45.14,Main-207-,Blackbeard,0,0,0,,they cannot outrun destiny.
+Dialogue: 100,0:02:45.35,0:02:47.06,Main-207-,Blackbeard,0,0,0,,[BLACKBEARD laughs]
+Dialogue: 100,0:02:47.06,0:02:48.31,Main-207-,Blackbeard,0,0,0,,[BLACKBEARD] Ya see, Burgess?
+Dialogue: 100,0:02:48.31,0:02:49.98,Main-207-,Burgess,0,0,0,,[BURGESS] Bah! Whatever.
+Dialogue: 100,0:02:49.98,0:02:51.53,Main-207-,Doc Q,0,0,0,,[DOC Q coughing]
+Dialogue: 100,0:02:51.53,0:02:53.82,Main-207-,Blackbeard,0,0,0,,[BLACKBEARD laughing]
+Dialogue: 100,0:03:10.96,0:03:12.09,Main-207-,Zoro,0,0,0,,What the...?
+Dialogue: 100,0:03:12.09,0:03:15.13,Main-207-,Zoro,0,0,0,,What just happened to us?\NEveryone all right?
+Dialogue: 100,0:03:17.88,0:03:21.18,Main-207-,Zoro,0,0,0,,Hey! Look, guys!\NOut there! What is that?
+Dialogue: 100,0:03:21.76,0:03:22.89,Main-207-,Sanji,0,0,0,,[SANJI] What in the world?
+Dialogue: 100,0:03:22.89,0:03:24.85,Main-207-,Luffy,0,0,0,,[LUFFY] It's solid white!
+Dialogue: 100,0:03:24.85,0:03:25.77,Main-207-,Luffy,0,0,0,,They're clouds!
+Dialogue: 100,0:03:25.77,0:03:28.56,Main-207-,Luffy,0,0,0,,But how? Why aren't we falling?
+Dialogue: 100,0:03:28.56,0:03:30.65,Main-207-,Luffy,0,0,0,,[LUFFY] Clouds float.\NBoats float. Same thing!
+Dialogue: 100,0:03:30.65,0:03:34.19,Main-207-,Chopper & Sanji & Zoro,0,0,0,,{\q2}[CHOPPER, SANJI, ZORO]\N– No, it's not!\N– No, it's not!
+Dialogue: 100,0:03:34.19,0:03:35.94,Main-207-,Chopper,0,0,0,,Oh, no! Usopp's not breathing!
+Dialogue: 100,0:03:35.94,0:03:36.74,Main-207-,Chopper,0,0,0,,He's not?
+Dialogue: 100,0:03:36.74,0:03:38.86,Main-207-,Sanji,0,0,0,,Someone do something!\NMouth-to-mouth!
+Dialogue: 100,0:03:38.86,0:03:39.36,Main-207-,Sanji,0,0,0,,[SANJI] Right!
+Dialogue: 100,0:03:39.36,0:03:41.12,Main-207-,Chopper,0,0,0,,I'll do mouth-to-mouth on Nami!
+Dialogue: 100,0:03:41.12,0:03:41.78,Main-207-,Chopper,0,0,0,,Moron.
+Dialogue: 100,0:03:41.78,0:03:44.12,Main-207-,Chopper,0,0,0,,[CHOPPER] Usopp!\NCome on, speak to me!
+Dialogue: 100,0:03:45.87,0:03:47.62,Main-207-,Both,0,0,0,,{\q2}[BOTH]\N– He's alive!\N– He's alive!
+Dialogue: 100,0:03:47.62,0:03:48.71,Main-207-,Both,0,0,0,,I am?
+Dialogue: 100,0:03:48.71,0:03:50.33,Main-207-,Usopp,0,0,0,,[screams]
+Dialogue: 100,0:03:50.79,0:03:51.88,Main-207-,Usopp,0,0,0,,[USOPP] Then where are we?!
+Dialogue: 100,0:03:51.88,0:03:53.21,Main-207-,Usopp,0,0,0,,What's with all these clouds?!
+Dialogue: 100,0:03:53.21,0:03:54.30,Main-207-,Both,0,0,0,,They're everywhere!
+Dialogue: 100,0:03:54.30,0:03:57.97,Main-207-,Both,0,0,0,,Basically, it's...\Nit's an ocean in the sky.
+Dialogue: 100,0:03:57.97,0:04:00.09,Main-207-,Both,0,0,0,,No way. Seriously?
+Dialogue: 100,0:04:01.55,0:04:04.43,Main-207-,Nami,0,0,0,,[NAMI] But look, the Log Pose\Nis still pointing up.
+Dialogue: 100,0:04:04.43,0:04:06.06,Main-207-,Robin,0,0,0,,So we must still\Nbe somewhere in the middle
+Dialogue: 100,0:04:06.06,0:04:07.60,Main-207-,Robin,0,0,0,,of the cumuloregalis cloud.
+Dialogue: 100,0:04:07.60,0:04:09.94,Main-207-,Nami,0,0,0,,Wait, you mean we have\Nto travel even higher?
+Dialogue: 100,0:04:09.94,0:04:11.94,Main-207-,Sanji,0,0,0,,That's what the Log Pose\Nsays, at least.
+Dialogue: 100,0:04:11.94,0:04:13.61,Main-207-,Sanji,0,0,0,,Did I hear you call me a moron?
+Dialogue: 100,0:04:13.61,0:04:15.03,Main-207-,Zoro,0,0,0,,[ZORO] I dunno, didja?
+Dialogue: 100,0:04:15.03,0:04:16.32,Main-207-,Zoro,0,0,0,,An ocean!
+Dialogue: 100,0:04:16.32,0:04:18.07,Main-207-,Zoro,0,0,0,,[laughing]
+Dialogue: 100,0:04:18.07,0:04:22.24,Main-207-,Luffy,0,0,0,,Here I go! Cloud-ocean\Nswimming champ, Usopp!
+Dialogue: 100,0:04:22.24,0:04:23.08,Main-207-,Luffy,0,0,0,,{\an8}[LUFFY whistling]
+Dialogue: 100,0:04:22.95,0:04:24.54,Main-207-,Chopper,0,0,0,,[CHOPPER] Yay! You can do it!
+Dialogue: 100,0:04:24.47,0:04:26.23,Main-207-,Luffy & Chopper,0,0,0,,{\an1\q2\pos(329,1053)}– [LUFFY] Go, Usopp!\N– Hey, you can't swim here!
+Dialogue: 100,0:04:26.04,0:04:28.50,Main-207-,Chopper,0,0,0,,{\an8}[laughing]
+Dialogue: 100,0:04:26.24,0:04:28.50,Main-207-,Chopper,0,0,0,,We still don't know\Nanything about this place.
+Dialogue: 100,0:04:28.50,0:04:29.42,Main-207-,Chopper,0,0,0,,Watch me!
+Dialogue: 100,0:04:29.42,0:04:31.71,Main-207-,Chopper,0,0,0,,He did it!
+Dialogue: 100,0:04:31.71,0:04:33.00,Main-207-,Chopper,0,0,0,,He's so brave!
+Dialogue: 100,0:04:39.09,0:04:40.30,Thoughts-207-,Usopp,0,0,0,,[USOPP] It's hard to see anything,
+Dialogue: 100,0:04:40.30,0:04:42.18,Thoughts-207-,Usopp,0,0,0,,but I'm really moving!
+Dialogue: 100,0:04:42.18,0:04:44.22,Thoughts-207-,Usopp,0,0,0,,There's so little resistance!
+Dialogue: 100,0:04:44.89,0:04:50.06,Thoughts-207-,Usopp,0,0,0,,Wow, I'm just going deeper\Nand deeper. It's so easy!
+Dialogue: 100,0:04:50.06,0:04:54.02,Main-207-,Usopp,0,0,0,,Aw, man. It's no fair.
+Dialogue: 100,0:04:56.11,0:05:00.65,Main-207-,Usopp,0,0,0,,Hey, uh...\NHe's not comin' back up.
+Dialogue: 100,0:05:01.36,0:05:03.07,Main-207-,Usopp,0,0,0,,You know, it's possible
+Dialogue: 100,0:05:03.07,0:05:05.91,Main-207-,Usopp,0,0,0,,this ocean may not\Nhave an actual bottom.
+Dialogue: 100,0:05:05.91,0:05:06.83,Main-207-,Usopp,0,0,0,,Say what?
+Dialogue: 100,0:05:06.83,0:05:09.16,Main-207-,Luffy,0,0,0,,Idiot! Did that fool just\Nfall through the clouds?
+Dialogue: 100,0:05:09.16,0:05:10.62,Main-207-,Chopper,0,0,0,,Usopp!
+Dialogue: 100,0:05:11.71,0:05:13.63,Main-207-,Chopper,0,0,0,,I just told him\Nnot to go in there!
+Dialogue: 100,0:05:13.63,0:05:15.50,Main-207-,Robin,0,0,0,,Luffy! Stretch out\Nas far as you can!
+Dialogue: 100,0:05:15.50,0:05:17.21,Main-207-,Robin,0,0,0,,I am! But I can't see\Nwhere he is!
+Dialogue: 100,0:05:17.21,0:05:18.80,Main-207-,Robin,0,0,0,,Just leave that part to me!
+Dialogue: 100,0:05:19.38,0:05:20.97,Main-207-,Robin,0,0,0,,{\fad(150,0)}Ojos Fleur!
+Dialogue: 100,0:05:38.53,0:05:39.61,Main-207-,Robin,0,0,0,,[ROBIN] There he is!
+Dialogue: 100,0:05:39.61,0:05:41.07,Main-207-,Luffy,0,0,0,,[LUFFY] What? Where?
+Dialogue: 100,0:05:43.53,0:05:45.03,Main-207-,Robin,0,0,0,,{\fad(150,0)}[ROBIN] Vente Fleur!
+Dialogue: 100,0:05:49.20,0:05:50.08,Main-207-,Robin,0,0,0,,[grunts]
+Dialogue: 100,0:05:51.00,0:05:52.54,Main-207-,Robin,0,0,0,,Okay. Now pull him up.
+Dialogue: 100,0:05:52.54,0:05:54.21,Main-207-,Chopper,0,0,0,,All right, I got him!
+Dialogue: 100,0:05:54.21,0:05:55.04,Main-207-,Chopper,0,0,0,,[grunting]
+Dialogue: 100,0:05:56.92,0:05:58.75,Main-207-,Chopper,0,0,0,,[CHOPPER] Is he heavy?
+Dialogue: 100,0:05:58.75,0:06:00.01,Main-207-,Robin,0,0,0,,[ROBIN] He shouldn't be that heavy.
+Dialogue: 100,0:06:00.01,0:06:00.84,Main-207-,Chopper,0,0,0,,[CHOPPER] C'mon, Luffy!
+Dialogue: 100,0:06:00.84,0:06:02.05,Main-207-,Chopper,0,0,0,,Pull harder!
+Dialogue: 100,0:06:04.89,0:06:07.10,Main-207-,Luffy,0,0,0,,Yes! He's back! Huh?
+Dialogue: 100,0:06:07.60,0:06:09.89,Main-207-,Luffy,0,0,0,,[LUFFY] But he's not alone!
+Dialogue: 100,0:06:09.89,0:06:10.72,Main-207-,Nami,0,0,0,,{\an8}[NAMI screams]
+Dialogue: 100,0:06:10.64,0:06:12.48,Main-207-,Sanji,0,0,0,,[SANJI] They're trying to eat him!
+Dialogue: 100,0:06:12.48,0:06:13.73,Main-207-,Both,0,0,0,,[BOTH screaming]
+Dialogue: 100,0:06:15.40,0:06:17.61,Main-207-,Zoro,0,0,0,,[ZORO] You hungry? Eat this!
+Dialogue: 100,0:06:21.65,0:06:22.65,Main-207-,Zoro,0,0,0,,Huh?
+Dialogue: 100,0:06:43.88,0:06:47.14,Main-207-,Sanji,0,0,0,,This air... It's so thin.
+Dialogue: 100,0:06:47.14,0:06:48.30,Main-207-,Sanji,0,0,0,,It's hard to breathe.
+Dialogue: 100,0:06:48.30,0:06:49.64,Main-207-,Sanji,0,0,0,,[SANJI] What do you make of this?
+Dialogue: 100,0:06:49.64,0:06:51.64,Main-207-,Sanji,0,0,0,,It's the strangest\Ncreature I've ever seen.
+Dialogue: 100,0:06:51.64,0:06:53.39,Main-207-,Sanji,0,0,0,,I'm not even sure it's a fish.
+Dialogue: 100,0:06:53.81,0:06:56.40,Main-207-,Luffy,0,0,0,,[LUFFY] That octopus thing was\Nmore like a big balloon.
+Dialogue: 100,0:06:56.40,0:06:58.40,Main-207-,Zoro,0,0,0,,[ZORO] Yeah, except balloons\Ndon't have teeth.
+Dialogue: 100,0:06:58.40,0:07:00.86,Main-207-,Nami,0,0,0,,[NAMI] But how can there be fish\Nup here in the clouds?
+Dialogue: 100,0:07:00.86,0:07:02.32,Main-207-,Robin,0,0,0,,[ROBIN] You said it best yourself.
+Dialogue: 100,0:07:02.32,0:07:04.19,Main-207-,Robin,0,0,0,,Basically, it's\Nan ocean in the sky.
+Dialogue: 100,0:07:04.19,0:07:06.40,Main-207-,Chopper,0,0,0,,[CHOPPER] So what's\Nthis big snake thing?
+Dialogue: 100,0:07:06.40,0:07:07.82,Main-207-,Luffy,0,0,0,,[LUFFY] I dunno. A flatfish?
+Dialogue: 100,0:07:07.82,0:07:10.66,Main-207-,Chopper,0,0,0,,[CHOPPER] But it wasn't\Nflat till Sanji kicked it.
+Dialogue: 100,0:07:12.91,0:07:14.79,Main-207-,Chopper,0,0,0,,[screaming]
+Dialogue: 100,0:07:15.71,0:07:17.33,Main-207-,Chopper,0,0,0,,Oh, come on, Usopp.\NWhat is it this time?
+Dialogue: 100,0:07:18.21,0:07:20.84,Main-207-,Usopp,0,0,0,,[USOPP] There's\Nsomething in my pants!
+Dialogue: 100,0:07:17.33,0:07:18.21,Main-207-,Chopper,0,0,0,,Usopp!
+Dialogue: 100,0:07:21.92,0:07:25.55,Main-207-,Usopp,0,0,0,,Sky island scary.\NSky island scary...
+Dialogue: 100,0:07:25.55,0:07:26.59,Main-207-,Usopp,0,0,0,,Not his day.
+Dialogue: 100,0:07:26.59,0:07:29.18,Main-207-,Usopp,0,0,0,,Sky island scary.\NSky island scary...
+Dialogue: 100,0:07:29.97,0:07:32.06,Main-207-,Usopp,0,0,0,,Hold on. Do you know\Nwhat this is?
+Dialogue: 100,0:07:32.06,0:07:33.39,Main-207-,Usopp,0,0,0,,I think it's one of the "skyfish"
+Dialogue: 100,0:07:33.39,0:07:35.06,Main-207-,Robin,0,0,0,,Noland described in his log.
+Dialogue: 100,0:07:35.06,0:07:37.10,Main-207-,Robin,0,0,0,,It sounded pretty\Nfantastic at the time,
+Dialogue: 100,0:07:37.10,0:07:38.35,Main-207-,Robin,0,0,0,,but now that I see it,
+Dialogue: 100,0:07:38.35,0:07:40.94,Main-207-,Robin,0,0,0,,it looks like these creatures\Nhave somehow actually evolved
+Dialogue: 100,0:07:40.94,0:07:42.57,Main-207-,Usopp,0,0,0,,to survive up here\Nin the clouds.
+Dialogue: 100,0:07:42.57,0:07:43.36,Main-207-,Luffy,0,0,0,,They evolved?
+Dialogue: 100,0:07:43.36,0:07:45.69,Main-207-,Luffy,0,0,0,,You mean they turned all flat\Nand balloony and stuff?
+Dialogue: 100,0:07:45.69,0:07:47.74,Main-207-,Nami,0,0,0,,To make themselves even lighter.
+Dialogue: 100,0:07:47.74,0:07:50.03,Main-207-,Robin,0,0,0,,The buoyancy up here must\Nbe several times weaker
+Dialogue: 100,0:07:50.03,0:07:51.70,Main-207-,Robin,0,0,0,,than in the oceans down below.
+Dialogue: 100,0:07:51.70,0:07:53.37,Main-207-,Nami,0,0,0,,And they grew scales\Nlike feathers.
+Dialogue: 100,0:07:53.37,0:07:55.91,Main-207-,Nami,0,0,0,,And those weird\Ncarnivore-like mouths.
+Dialogue: 100,0:07:56.62,0:07:57.96,Main-207-,Nami,0,0,0,,I tried sautéing it.
+Dialogue: 100,0:07:57.96,0:07:59.00,Main-207-,Nami,0,0,0,,Delicious!
+Dialogue: 100,0:07:59.00,0:08:01.29,Main-207-,Nami,0,0,0,,Hey! We were still examining that!
+Dialogue: 100,0:08:01.29,0:08:03.34,Main-207-,Nami,0,0,0,,What were you guys thinking?
+Dialogue: 100,0:08:03.34,0:08:05.13,Main-207-,Nami,0,0,0,,Hm, wait. This is good!
+Dialogue: 100,0:08:05.13,0:08:07.26,Main-207-,Nami,0,0,0,,I've never tasted\Nanything like it!
+Dialogue: 100,0:08:07.26,0:08:09.09,Main-207-,Sanji,0,0,0,,[SANJI] Well, you know me.\NI aim to please.
+Dialogue: 100,0:08:09.09,0:08:10.80,Main-207-,Luffy,0,0,0,,[LUFFY] Ooh! Let's eat\Nthat big one too!
+Dialogue: 100,0:08:10.80,0:08:12.93,Main-207-,Chopper,0,0,0,,[CHOPPER] So,\Nwhere's this "sky island"?
+Dialogue: 100,0:08:12.93,0:08:15.85,Main-207-,Chopper,0,0,0,,Huh? What's that?
+Dialogue: 100,0:08:15.85,0:08:17.23,Main-207-,Chopper,0,0,0,,A ship.
+Dialogue: 100,0:08:17.23,0:08:18.85,Main-207-,Chopper,0,0,0,,Hey, guys! There's a–
+Dialogue: 100,0:08:20.19,0:08:20.73,Main-207-,Chopper,0,0,0,,[gasps]
+Dialogue: 100,0:08:21.10,0:08:22.52,Main-207-,Chopper,0,0,0,,[CHOPPER screams]
+Dialogue: 100,0:08:22.86,0:08:24.61,Main-207-,Sanji,0,0,0,,[SANJI] Say, what's wrong, Chopper?
+Dialogue: 100,0:08:27.24,0:08:28.99,Main-207-,Sanji,0,0,0,,[SANJI] What's the deal?\NYou see somethin' out there?
+Dialogue: 100,0:08:28.99,0:08:31.91,Main-207-,Zoro,0,0,0,,Yeah! A ship!\NIt was there, but then it split!
+Dialogue: 100,0:08:31.91,0:08:33.32,Main-207-,Zoro,0,0,0,,[ZORO] Say what?
+Dialogue: 100,0:08:33.32,0:08:36.33,Main-207-,Zoro,0,0,0,,And there's a bull with wings!\NAnd he's running around...
+Dialogue: 100,0:08:36.33,0:08:37.75,Main-207-,Zoro,0,0,0,,[ZORO] You're talkin' crazy!\NCalm down!
+Dialogue: 100,0:08:37.75,0:08:39.62,Main-207-,Zoro,0,0,0,,What got into him?
+Dialogue: 100,0:08:41.79,0:08:43.96,Main-207-,Zoro,0,0,0,,Check it out. He's right.
+Dialogue: 100,0:08:43.96,0:08:47.05,Main-207-,Zoro,0,0,0,,There's a guy runnin'\Naround out there.
+Dialogue: 100,0:08:47.05,0:08:49.09,Main-207-,Zoro,0,0,0,,Hey, stop! What do you want?
+Dialogue: 100,0:08:49.09,0:08:50.18,Main-207-,Wyper,0,0,0,,[WYPER] To destroy you!
+Dialogue: 100,0:08:50.18,0:08:51.80,Main-207-,Wyper,0,0,0,,Oh, is that all?
+Dialogue: 100,0:08:51.80,0:08:52.68,Main-207-,Luffy,0,0,0,,He's mine.
+Dialogue: 100,0:08:52.68,0:08:54.60,Main-207-,Luffy,0,0,0,,Who is? What's goin' on?
+Dialogue: 100,0:09:01.52,0:09:03.36,Main-207-,Nami,0,0,0,,[NAMI] Hey! Don't let\Nthis guy walk all over you!
+Dialogue: 100,0:09:03.36,0:09:04.11,Main-207-,Nami,0,0,0,,Get him!
+Dialogue: 100,0:09:09.86,0:09:10.65,Main-207-,Chopper,0,0,0,,{\an8}[CHOPPER screams]
+Dialogue: 100,0:09:10.45,0:09:11.82,Main-207-,Gan Fall,0,0,0,,He's gonna blow us up!
+Dialogue: 100,0:09:11.82,0:09:14.32,Main-207-,Gan Fall,0,0,0,,Sky island scary.\NSky island scary.
+Dialogue: 100,0:09:15.45,0:09:16.79,Main-207-,Gan Fall,0,0,0,,[GAN FALL] That's enough, villain!
+Dialogue: 100,0:09:30.22,0:09:31.84,Main-207-,Gan Fall,0,0,0,,Oh, great! Now who's this guy?
+Dialogue: 100,0:09:38.39,0:09:41.56,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Miss, you may call me\Nthe Sky Knight.
+Dialogue: 100,0:09:49.53,0:09:50.69,Main-207-,Gan Fall,0,0,0,,He's gone.
+Dialogue: 100,0:09:51.78,0:09:53.49,Main-207-,Gan Fall,0,0,0,,What's going on here?
+Dialogue: 100,0:09:53.49,0:09:55.70,Main-207-,Gan Fall,0,0,0,,Who the heck was that guy?
+Dialogue: 100,0:09:55.70,0:09:58.12,Main-207-,Gan Fall,0,0,0,,And you. Could you\Nbe any more worthless?
+Dialogue: 100,0:09:58.12,0:10:01.00,Main-207-,Chopper,0,0,0,,That was pathetic! You had him\Noutnumbered three to one!
+Dialogue: 100,0:10:01.00,0:10:03.21,Main-207-,Chopper,0,0,0,,[CHOPPER] You saved us!\NThanks a lot!
+Dialogue: 100,0:10:03.21,0:10:04.79,Main-207-,Gan Fall,0,0,0,,[GAN FALL] I'm just doing my duty.
+Dialogue: 100,0:10:04.79,0:10:06.17,Main-207-,Gan Fall,0,0,0,,This one's on the house.
+Dialogue: 100,0:10:07.00,0:10:09.80,Main-207-,Gan Fall,0,0,0,,What gives? I feel so weak.
+Dialogue: 100,0:10:09.80,0:10:11.01,Main-207-,Luffy,0,0,0,,[LUFFY] Yeah.
+Dialogue: 100,0:10:11.01,0:10:14.30,Main-207-,Luffy,0,0,0,,I... could barely move.
+Dialogue: 100,0:10:14.30,0:10:16.43,Main-207-,Robin,0,0,0,,[ROBIN] It must be\Nbecause of the thin air.
+Dialogue: 100,0:10:16.43,0:10:17.35,Main-207-,Zoro,0,0,0,,[ZORO] What?
+Dialogue: 100,0:10:17.35,0:10:19.68,Main-207-,Zoro,0,0,0,,Oh, yeah. I almost\Nforgot about that.
+Dialogue: 100,0:10:19.68,0:10:21.52,Main-207-,Gan Fall,0,0,0,,[GAN FALL] You must\Nbe Blue Sea People.
+Dialogue: 100,0:10:21.52,0:10:23.77,Main-207-,Nami,0,0,0,,[NAMI] "Blue Sea People"?\NWhat's that?
+Dialogue: 100,0:10:23.77,0:10:24.85,Main-207-,Gan Fall,0,0,0,,And who are you?
+Dialogue: 100,0:10:24.85,0:10:26.77,Main-207-,Gan Fall,0,0,0,,[GAN FALL] As I said,\NI am the Sky Knight.
+Dialogue: 100,0:10:26.77,0:10:28.94,Main-207-,Gan Fall,0,0,0,,And "Blue Sea People"\Nis what we call those
+Dialogue: 100,0:10:28.94,0:10:30.57,Main-207-,Gan Fall,0,0,0,,who live beneath the clouds.
+Dialogue: 100,0:10:30.57,0:10:32.15,Main-207-,Gan Fall,0,0,0,,[GAN FALL] I'm assuming that\Nyou've traveled here
+Dialogue: 100,0:10:32.15,0:10:33.61,Main-207-,Gan Fall,0,0,0,,from the Blue Sea.
+Dialogue: 100,0:10:33.61,0:10:34.90,Main-207-,Luffy,0,0,0,,[LUFFY] Yeah, that's right.
+Dialogue: 100,0:10:34.90,0:10:36.20,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Then that explains it.
+Dialogue: 100,0:10:36.20,0:10:39.41,Main-207-,Gan Fall,0,0,0,,You have reached the White Sea,\N7,000 meters in the air.
+Dialogue: 100,0:10:39.41,0:10:41.54,Main-207-,Gan Fall,0,0,0,,The White-White Sea,\Nwhere I assume you're heading,
+Dialogue: 100,0:10:41.54,0:10:44.04,Main-207-,Gan Fall,0,0,0,,is still further up,\Nabout 10,000 meters.
+Dialogue: 100,0:10:44.04,0:10:47.42,Main-207-,Gan Fall,0,0,0,,Ordinary Blue Sea People can't\Npossibly endure it here.
+Dialogue: 100,0:10:47.42,0:10:49.67,Main-207-,Gan Fall,0,0,0,,Okay, I think\NI've gotten used to it.
+Dialogue: 100,0:10:49.67,0:10:52.05,Main-207-,Gan Fall,0,0,0,,Yeah. I actually feel\Nmuch better already.
+Dialogue: 100,0:10:52.05,0:10:54.34,Main-207-,Gan Fall,0,0,0,,[GAN FALL] No, no, no.\NThat's just not possible.
+Dialogue: 100,0:10:54.34,0:10:55.34,Main-207-,Chopper,0,0,0,,[CHOPPER] So, Mr. Knight,
+Dialogue: 100,0:10:55.34,0:10:58.55,Main-207-,Chopper,0,0,0,,why was that guy running around\Nin the clouds attacking people?
+Dialogue: 100,0:10:58.55,0:11:00.51,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Now, now. Not so fast.
+Dialogue: 100,0:11:00.51,0:11:02.10,Main-207-,Gan Fall,0,0,0,,No doubt you have\Nmany questions,
+Dialogue: 100,0:11:02.10,0:11:04.48,Main-207-,Gan Fall,0,0,0,,but first we have\Nmatters of business to discuss.
+Dialogue: 100,0:11:04.48,0:11:05.69,Main-207-,Nami,0,0,0,,[NAMI] Business?
+Dialogue: 100,0:11:05.69,0:11:07.94,Main-207-,Gan Fall,0,0,0,,You see, I am a soldier-for-hire.
+Dialogue: 100,0:11:07.94,0:11:10.02,Main-207-,Gan Fall,0,0,0,,The White Seas\Ncan be quite dangerous.
+Dialogue: 100,0:11:10.02,0:11:11.65,Main-207-,Gan Fall,0,0,0,,There are guerrillas\Nlurking about,
+Dialogue: 100,0:11:11.65,0:11:14.15,Main-207-,Gan Fall,0,0,0,,like the one you've just faced,\Nwho would like nothing more
+Dialogue: 100,0:11:14.15,0:11:16.32,Main-207-,Gan Fall,0,0,0,,than to turn you\Ninto food for the skyfish.
+Dialogue: 100,0:11:16.74,0:11:19.53,Main-207-,Gan Fall,0,0,0,,But if you purchase\Na five-million-extol One Whistle,
+Dialogue: 100,0:11:19.53,0:11:21.03,Main-207-,Gan Fall,0,0,0,,I'll protect you.
+Dialogue: 100,0:11:21.74,0:11:23.95,Main-207-,Luffy,0,0,0,,[LUFFY] Huh?\NWhat're you talkin' about?
+Dialogue: 100,0:11:23.95,0:11:27.21,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Uh! Now, listen!\NThat price is quite reasonable!
+Dialogue: 100,0:11:27.21,0:11:29.79,Main-207-,Gan Fall,0,0,0,,I can't afford to lower it\Na single extol more!
+Dialogue: 100,0:11:29.79,0:11:31.46,Main-207-,Gan Fall,0,0,0,,I have to earn a living too.
+Dialogue: 100,0:11:31.46,0:11:33.42,Main-207-,Sanji,0,0,0,,[SANJI] Yeah, but what the heck\Nis an "extol"?
+Dialogue: 100,0:11:33.42,0:11:36.09,Main-207-,Gan Fall,0,0,0,,And what's this "whistle"\Nthing or whatever?
+Dialogue: 100,0:11:36.09,0:11:37.01,Main-207-,Gan Fall,0,0,0,,[GAN FALL] You don't know?
+Dialogue: 100,0:11:37.01,0:11:38.68,Main-207-,Gan Fall,0,0,0,,I don't understand.\NYou came here
+Dialogue: 100,0:11:38.68,0:11:40.97,Main-207-,Gan Fall,0,0,0,,from the summit\Nof High-West, didn't you?
+Dialogue: 100,0:11:40.97,0:11:43.18,Main-207-,Gan Fall,0,0,0,,Surely you must have\Npassed an island or two.
+Dialogue: 100,0:11:43.18,0:11:44.98,Main-207-,Gan Fall,0,0,0,,I still don't know what\Nyou're talkin' about.
+Dialogue: 100,0:11:44.98,0:11:46.39,Main-207-,Gan Fall,0,0,0,,Wait, let me get this straight.
+Dialogue: 100,0:11:46.39,0:11:48.65,Main-207-,Gan Fall,0,0,0,,You're saying there's another\Nway we could've gotten up here
+Dialogue: 100,0:11:48.65,0:11:51.02,Main-207-,Gan Fall,0,0,0,,where we would have passed\N"an island or two"?
+Dialogue: 100,0:11:51.02,0:11:53.23,Main-207-,Gan Fall,0,0,0,,As in, there's more\Nthan one sky island?
+Dialogue: 100,0:11:53.23,0:11:55.82,Main-207-,Gan Fall,0,0,0,,[GAN FALL] What? Don't tell me\Nyou traveled by way of...
+Dialogue: 100,0:11:55.82,0:11:57.61,Main-207-,Robin,0,0,0,,[ROBIN] We rode up on\Nthe Knock-Up Stream.
+Dialogue: 100,0:11:57.61,0:11:59.86,Main-207-,Gan Fall,0,0,0,,[GAN FALL] My word.\NThat monstrous current?
+Dialogue: 100,0:11:59.86,0:12:02.41,Main-207-,Gan Fall,0,0,0,,So there are still souls\Nin the world brave enough
+Dialogue: 100,0:12:02.41,0:12:03.91,Main-207-,Gan Fall,0,0,0,,to make the attempt.
+Dialogue: 100,0:12:03.91,0:12:08.00,Main-207-,Nami,0,0,0,,[NAMI] I knew it! So we risked\Nour lives for nothing!
+Dialogue: 100,0:12:08.00,0:12:10.12,Main-207-,Nami,0,0,0,,Are you happy?!\NWe could've all been killed!
+Dialogue: 100,0:12:10.12,0:12:12.09,Main-207-,Nami,0,0,0,,If we'd just asked\Naround a little more,
+Dialogue: 100,0:12:12.09,0:12:13.63,Main-207-,Nami,0,0,0,,we could've found\Na safer way to get here!
+Dialogue: 100,0:12:13.63,0:12:14.92,Main-207-,Gan Fall,0,0,0,,Of all the reckless, stupid,\Ninsane things to do!
+Dialogue: 100,0:12:14.92,0:12:15.67,Main-207-,Gan Fall,0,0,0,,What were you thinking?
+Dialogue: 100,0:12:17.72,0:12:19.80,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Did you\Nlose any of your crew?
+Dialogue: 100,0:12:19.80,0:12:21.55,Main-207-,Gan Fall,0,0,0,,No. We all made it.
+Dialogue: 100,0:12:21.55,0:12:23.89,Main-207-,Gan Fall,0,0,0,,Then you can consider\Nyourselves fortunate.
+Dialogue: 100,0:12:23.89,0:12:25.22,Main-207-,Gan Fall,0,0,0,,Had you taken a different route,
+Dialogue: 100,0:12:25.22,0:12:27.18,Main-207-,Gan Fall,0,0,0,,one or two of you would've\Nsurvived the journey,
+Dialogue: 100,0:12:27.18,0:12:28.64,Main-207-,Gan Fall,0,0,0,,but the rest would've perished.
+Dialogue: 100,0:12:28.64,0:12:30.14,Main-207-,Gan Fall,0,0,0,,That's the gamble.
+Dialogue: 100,0:12:30.14,0:12:31.52,Main-207-,Gan Fall,0,0,0,,By way of the Knock-Up Stream,
+Dialogue: 100,0:12:31.52,0:12:33.73,Main-207-,Gan Fall,0,0,0,,either everyone dies\Nor everyone survives.
+Dialogue: 100,0:12:33.73,0:12:36.03,Main-207-,Gan Fall,0,0,0,,Those are the only two\Npossible outcomes.
+Dialogue: 100,0:12:36.03,0:12:37.61,Main-207-,Gan Fall,0,0,0,,Not many are willing to accept
+Dialogue: 100,0:12:37.61,0:12:39.49,Main-207-,Gan Fall,0,0,0,,that sort of all-or-nothing risk.
+Dialogue: 100,0:12:39.49,0:12:41.28,Main-207-,Gan Fall,0,0,0,,Especially these days.
+Dialogue: 100,0:12:41.28,0:12:43.95,Main-207-,Gan Fall,0,0,0,,If nothing else, I see now\Nthat you are navigators
+Dialogue: 100,0:12:43.95,0:12:46.62,Main-207-,Gan Fall,0,0,0,,of exceptional\Nbravery and skill.
+Dialogue: 100,0:12:46.62,0:12:49.00,Main-207-,Gan Fall,0,0,0,,Yeah, well, I hate\Nto take all the credit,
+Dialogue: 100,0:12:49.00,0:12:51.33,Main-207-,Gan Fall,0,0,0,,but see, when things got\Nscary and these guys
+Dialogue: 100,0:12:51.33,0:12:53.04,Main-207-,Gan Fall,0,0,0,,were all screamin'\Nand cryin' for their mommies,
+Dialogue: 100,0:12:53.04,0:12:55.38,Main-207-,Gan Fall,0,0,0,,I was the one\Nwho stood up and said...
+Dialogue: 100,0:12:55.38,0:12:56.42,Main-207-,Usopp,0,0,0,,Nothing at all!
+Dialogue: 100,0:12:56.42,0:12:57.21,Main-207-,Usopp,0,0,0,,Thought so.
+Dialogue: 100,0:12:57.21,0:12:59.13,Main-207-,Gan Fall,0,0,0,,[GAN FALL] This is the One Whistle!
+Dialogue: 100,0:12:59.13,0:13:01.93,Main-207-,Gan Fall,0,0,0,,It is yours to use as you see fit.
+Dialogue: 100,0:13:02.89,0:13:04.80,Main-207-,Gan Fall,0,0,0,,Should you find\Nyourselves in danger,
+Dialogue: 100,0:13:04.80,0:13:07.35,Main-207-,Gan Fall,0,0,0,,you have but to blow it\Nand I will come to your aid!
+Dialogue: 100,0:13:07.35,0:13:10.02,Main-207-,Gan Fall,0,0,0,,As I said, normally, I would\Ncharge you five million extol,
+Dialogue: 100,0:13:10.02,0:13:13.36,Main-207-,Gan Fall,0,0,0,,but for today, please accept\Nthis as my gift to you.
+Dialogue: 100,0:13:13.36,0:13:15.94,Main-207-,Gan Fall,0,0,0,,But wait!\NWe still don't know your name!
+Dialogue: 100,0:13:16.69,0:13:21.28,Main-207-,Gan Fall,0,0,0,,I am Gan Fall.\NAnd this is my partner Pierre!
+Dialogue: 100,0:13:21.28,0:13:21.99,Main-207-,Gan Fall,0,0,0,,Pi-e!
+Dialogue: 100,0:13:23.16,0:13:26.28,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Despite appearances,\NPierre is no ordinary bird.
+Dialogue: 100,0:13:29.83,0:13:32.04,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Long ago, he ate\Nof a Horse-Horse Fruit
+Dialogue: 100,0:13:32.04,0:13:33.92,Main-207-,Gan Fall,0,0,0,,and gained its powers.
+Dialogue: 100,0:13:35.29,0:13:36.71,Main-207-,Gan Fall,0,0,0,,What? What powers?
+Dialogue: 100,0:13:36.71,0:13:38.34,Main-207-,Gan Fall,0,0,0,,[GAN FALL] He is able to transform
+Dialogue: 100,0:13:38.34,0:13:40.26,Main-207-,Gan Fall,0,0,0,,into a horse with wings!
+Dialogue: 100,0:13:40.26,0:13:41.38,Main-207-,Gan Fall,0,0,0,,Namely...
+Dialogue: 100,0:13:41.38,0:13:43.89,Main-207-,Gan Fall,0,0,0,,Oh! Wow! A Pegasus!
+Dialogue: 100,0:13:43.89,0:13:45.55,Main-207-,Gan Fall,0,0,0,,[GAN FALL] Yes! A Pegasus!
+Dialogue: 100,0:13:45.55,0:13:46.43,Main-207-,Gan Fall,0,0,0,,[PIERRE] Pi-e!
+Dialogue: 100,0:13:49.02,0:13:51.81,Main-207-,All,0,0,0,,{\q2}[ALL]\N– Wow, that's... something.\N– Wow, that's... something.
+Dialogue: 100,0:13:51.81,0:13:57.02,Main-207-,Gan Fall,0,0,0,,[GAN FALL] May luck be with you,\Nbrave warriors!
+Dialogue: 100,0:13:57.02,0:13:59.53,Main-207-,Sanji,0,0,0,,[SANJI] Am I the only one\Nwho finds that bizarre?
+Dialogue: 100,0:13:59.53,0:14:02.99,Main-207-,Robin,0,0,0,,[ROBIN] In the end, he really\Ndidn't tell us anything, did he?
+Dialogue: 100,0:14:02.99,0:14:04.95,Main-207-,Usopp,0,0,0,,[USOPP] No. Nothing, actually.
+Dialogue: 100,0:14:04.95,0:14:07.08,Main-207-,Sanji,0,0,0,,[SANJI] Well,\Nback to square one, I guess.
+Dialogue: 100,0:14:07.08,0:14:09.20,Main-207-,Sanji,0,0,0,,Yeah. Where are we supposed\Nto go from here?
+Dialogue: 100,0:14:09.20,0:14:10.04,Main-207-,Luffy,0,0,0,,[LUFFY] I know!
+Dialogue: 100,0:14:10.04,0:14:12.58,Main-207-,Luffy,0,0,0,,Let's call the old man\Nback and ask him!
+Dialogue: 100,0:14:13.08,0:14:14.25,Main-207-,Luffy,0,0,0,,Don't even think\Nabout it, Luffy!
+Dialogue: 100,0:14:14.25,0:14:16.17,Main-207-,Luffy,0,0,0,,You don't blow that whistle\Nto ask for directions!
+Dialogue: 100,0:14:16.17,0:14:18.17,Main-207-,Luffy,0,0,0,,It's supposed to be\Nfor emergencies only!
+Dialogue: 100,0:14:18.17,0:14:18.71,Main-207-,Luffy,0,0,0,,Yeah!
+Dialogue: 100,0:14:18.71,0:14:21.30,Main-207-,Luffy,0,0,0,,What if that guerrilla guy\Nwho attacked us comes back again?
+Dialogue: 100,0:14:21.30,0:14:23.05,Main-207-,Luffy,0,0,0,,You wanna get blown up?
+Dialogue: 100,0:14:23.05,0:14:26.14,Main-207-,Chopper,0,0,0,,I'll tell you what. For now,\Nlet's just keep moving.
+Dialogue: 100,0:14:26.14,0:14:28.39,Main-207-,Chopper,0,0,0,,[CHOPPER] Hey,\Nlook over there, you guys!
+Dialogue: 100,0:14:28.93,0:14:29.89,Main-207-,Robin,0,0,0,,What is that?
+Dialogue: 100,0:14:29.89,0:14:31.43,Main-207-,Robin,0,0,0,,Some kinda cloud.
+Dialogue: 100,0:14:31.43,0:14:33.56,Main-207-,Robin,0,0,0,,It looks more like a waterfall.
+Dialogue: 100,0:14:34.23,0:14:37.27,Main-207-,Zoro,0,0,0,,[ZORO] Okay, that settles it.\NWe go that way.
+Dialogue: 100,0:14:52.83,0:14:54.96,Main-207-,Robin,0,0,0,,Hey! Hold up!\NStop the boat here!
+Dialogue: 100,0:14:54.96,0:14:57.04,Main-207-,Robin,0,0,0,,[ROBIN] Hmm. Looks like\Nthe way's blocked.
+Dialogue: 100,0:14:57.04,0:14:58.71,Main-207-,Chopper,0,0,0,,[CHOPPER] What do we do?
+Dialogue: 100,0:14:58.71,0:15:00.38,Main-207-,Chopper,0,0,0,,Those big clouds\Nlook like they're floating
+Dialogue: 100,0:15:00.38,0:15:02.51,Main-207-,Chopper,0,0,0,,on top of the ocean,\Nsorta like icebergs.
+Dialogue: 100,0:15:02.51,0:15:03.88,Main-207-,Chopper,0,0,0,,So, what? They're "cloud-bergs"?
+Dialogue: 100,0:15:03.88,0:15:06.43,Main-207-,Chopper,0,0,0,,Well, there's obviously\Nsomething different about them.
+Dialogue: 100,0:15:06.43,0:15:08.55,Main-207-,Chopper,0,0,0,,Maybe I can grab a piece.
+Dialogue: 100,0:15:08.55,0:15:12.39,Main-207-,Luffy,0,0,0,,{\fad(150,0)}Gum-Gum... Pistol!
+Dialogue: 100,0:15:12.39,0:15:14.02,Main-207-,Luffy,0,0,0,,It bounced off!
+Dialogue: 100,0:15:15.14,0:15:16.64,Main-207-,Luffy,0,0,0,,[laughs]
+Dialogue: 100,0:15:17.15,0:15:17.90,Main-207-,Luffy,0,0,0,,Ah!
+Dialogue: 100,0:15:19.23,0:15:21.57,Main-207-,Luffy,0,0,0,,[LUFFY] Hey, look! I'm not sinking!
+Dialogue: 100,0:15:21.57,0:15:25.11,Main-207-,Luffy,0,0,0,,It's all fluffy and bouncy!\NIt's great! Ha!
+Dialogue: 100,0:15:25.11,0:15:28.53,Main-207-,Luffy,0,0,0,,You guys oughta try this!\NCome on! It's fun!
+Dialogue: 100,0:15:28.74,0:15:29.70,Main-207-,Luffy,0,0,0,,[LUFFY laughing]
+Dialogue: 100,0:15:29.70,0:15:31.08,Main-207-,Luffy,0,0,0,,How does this work?
+Dialogue: 100,0:15:31.08,0:15:31.91,Main-207-,Usopp,0,0,0,,It's a mystery.
+Dialogue: 100,0:15:31.91,0:15:34.54,Main-207-,Usopp,0,0,0,,[USOPP] Wa-hoo! Here I come!
+Dialogue: 100,0:15:34.54,0:15:35.75,Main-207-,Usopp,0,0,0,,Me too! Me too!
+Dialogue: 100,0:15:35.75,0:15:38.17,Main-207-,Usopp,0,0,0,,[sighs]
+Dialogue: 100,0:15:38.17,0:15:42.17,Main-207-,Usopp,0,0,0,,So soft. It's like a gigantic\Nmarshmallow pillow.
+Dialogue: 100,0:15:42.17,0:15:44.71,Main-207-,Usopp,0,0,0,,Maybe I'll just take a little nap.
+Dialogue: 100,0:15:44.71,0:15:48.09,Main-207-,All,0,0,0,,[ALL laughing]
+Dialogue: 100,0:15:51.10,0:15:54.31,Main-207-,Nami,0,0,0,,Hm. Well, we obviously can't\Nsail through these clouds,
+Dialogue: 100,0:15:54.31,0:15:57.02,Main-207-,Nami,0,0,0,,so we'll have to find a way\Nto get around them somehow.
+Dialogue: 100,0:15:57.02,0:15:58.94,Main-207-,Nami,0,0,0,,Hey, you guys, see if you\Ncan spot a route
+Dialogue: 100,0:15:58.94,0:16:01.19,Main-207-,Nami,0,0,0,,the ship can take!
+Dialogue: 100,0:16:01.19,0:16:02.36,Main-207-,Usopp,0,0,0,,Yeah! Right!
+Dialogue: 100,0:16:02.36,0:16:04.23,Main-207-,Usopp,0,0,0,,[USOPP] Luffy! Come check this out!
+Dialogue: 100,0:16:04.23,0:16:05.24,Main-207-,Usopp,0,0,0,,What?
+Dialogue: 100,0:16:05.24,0:16:06.57,Main-207-,Nami,0,0,0,,[NAMI] Where do you\Nthink you're going?!
+Dialogue: 100,0:16:06.57,0:16:09.11,Main-207-,Nami,0,0,0,,Get back here!\NQuit playing around!
+Dialogue: 100,0:16:09.11,0:16:11.91,Main-207-,Luffy,0,0,0,,[LUFFY laughing]
+Dialogue: 100,0:16:11.91,0:16:13.24,Main-207-,Luffy,0,0,0,,What in the world is that?
+Dialogue: 100,0:16:13.24,0:16:14.37,Main-207-,Nami,0,0,0,,[NAMI] A gate?
+Dialogue: 100,0:16:14.37,0:16:15.54,Main-207-,Luffy,0,0,0,,Yeah! A big one.
+Dialogue: 100,0:16:15.54,0:16:18.25,Main-207-,Luffy,0,0,0,,It's up ahead, underneath\Nthat waterfall thingy.
+Dialogue: 100,0:16:18.25,0:16:20.12,Main-207-,Chopper,0,0,0,,[CHOPPER laughing]
+Dialogue: 100,0:16:20.12,0:16:21.71,Main-207-,Sanji,0,0,0,,[SANJI] So there's a\Nman-made structure
+Dialogue: 100,0:16:21.71,0:16:23.13,Main-207-,Sanji,0,0,0,,in the middle of the clouds?
+Dialogue: 100,0:16:23.13,0:16:25.21,Main-207-,Robin,0,0,0,,[ROBIN] At this point, I'm not sure\Nanything we'd find up here
+Dialogue: 100,0:16:25.21,0:16:27.01,Main-207-,Robin,0,0,0,,would surprise me.
+Dialogue: 100,0:16:27.01,0:16:28.84,Main-207-,Luffy,0,0,0,,[LUFFY] Well,\Nwe'll see it soon enough!
+Dialogue: 100,0:16:28.84,0:16:30.05,Main-207-,Chopper,0,0,0,,[CHOPPER] Take a left next.
+Dialogue: 100,0:16:30.05,0:16:31.09,Main-207-,Usopp,0,0,0,,[USOPP] No, go right!
+Dialogue: 100,0:16:31.09,0:16:32.22,Main-207-,Chopper,0,0,0,,[CHOPPER] But it's to our left!
+Dialogue: 100,0:16:32.22,0:16:33.80,Main-207-,Usopp,0,0,0,,[USOPP] It's on the right!
+Dialogue: 100,0:16:33.80,0:16:35.72,Main-207-,Luffy,0,0,0,,[LUFFY] I'll call the old knight guy!
+Dialogue: 100,0:16:38.64,0:16:40.19,Main-207-,Luffy,0,0,0,,Hey. We're here.
+Dialogue: 100,0:16:43.90,0:16:45.53,Main-207-,All,0,0,0,,[ALL gasp]
+Dialogue: 100,0:16:47.28,0:16:49.24,Main-207-,Sanji,0,0,0,,[SANJI] Yep. That's a gate, all right.
+Dialogue: 100,0:16:49.24,0:16:50.03,Main-207-,Nami,0,0,0,,[NAMI] And look.
+Dialogue: 100,0:16:50.03,0:16:53.37,Main-207-,Nami,0,0,0,,That weird cloud we saw really\Nis some kind of waterfall.
+Dialogue: 100,0:16:53.37,0:16:55.62,Main-207-,Nami,0,0,0,,It's coming down on top\Nof those "cloud-bergs."
+Dialogue: 100,0:16:55.62,0:16:57.45,Main-207-,Usopp,0,0,0,,[USOPP] Hold on,\Nam I reading this right?
+Dialogue: 100,0:16:57.45,0:17:00.21,Main-207-,Usopp,0,0,0,,"Heaven's Gate"?\NWhat's that all about?
+Dialogue: 100,0:17:00.21,0:17:02.88,Main-207-,Usopp,0,0,0,,Sounds like a place\Nyou go when you die.
+Dialogue: 100,0:17:02.88,0:17:04.38,Main-207-,Usopp,0,0,0,,Yeah? Well, now\Nthat you mention it,
+Dialogue: 100,0:17:04.38,0:17:06.63,Main-207-,Usopp,0,0,0,,maybe we are dead.\NYou ever think about that, huh?
+Dialogue: 100,0:17:06.63,0:17:09.30,Main-207-,Usopp,0,0,0,,Oh. You know, that would\Nactually go a long way
+Dialogue: 100,0:17:09.30,0:17:10.63,Main-207-,Usopp,0,0,0,,toward explaining\Nthis weird place.
+Dialogue: 100,0:17:10.63,0:17:12.43,Main-207-,Usopp,0,0,0,,But I don't wanna be dead!
+Dialogue: 100,0:17:12.43,0:17:13.34,Main-207-,Luffy,0,0,0,,[LUFFY laughs]
+Dialogue: 100,0:17:13.34,0:17:15.43,Main-207-,Luffy,0,0,0,,Who cares? We're here, right?
+Dialogue: 100,0:17:15.43,0:17:17.60,Main-207-,Nami,0,0,0,,Wherever this gate goes, I'm goin'.
+Dialogue: 100,0:17:17.60,0:17:19.31,Main-207-,Nami,0,0,0,,[NAMI] Will you get serious?!
+Dialogue: 100,0:17:19.31,0:17:20.60,Main-207-,Zoro,0,0,0,,[ZORO] Ow! What was that for?
+Dialogue: 100,0:17:20.60,0:17:22.69,Main-207-,Nami,0,0,0,,[NAMI] If you're making a joke,\Nit's not funny!
+Dialogue: 100,0:17:22.69,0:17:25.23,Main-207-,Chopper,0,0,0,,[CHOPPER] So,\Nwhy'd you hit me too?
+Dialogue: 100,0:17:25.23,0:17:27.69,Main-207-,Chopper,0,0,0,,Wait! Over there!\NThere's somebody coming out!
+Dialogue: 100,0:17:36.16,0:17:40.58,Main-207-,Chopper,0,0,0,,Wow. That's what sky people\Nlook like? She's so wrinkly.
+Dialogue: 100,0:17:40.58,0:17:41.75,Main-207-,Amazon,0,0,0,,State your business.
+Dialogue: 100,0:17:41.75,0:17:45.21,Main-207-,Amazon,0,0,0,,Sightseeing?\NWarmongering? Other?
+Dialogue: 100,0:17:45.96,0:17:47.75,Main-207-,Zoro,0,0,0,,It makes little difference.
+Dialogue: 100,0:17:47.75,0:17:49.51,Main-207-,Zoro,0,0,0,,But if you wish to proceed,
+Dialogue: 100,0:17:49.51,0:17:51.22,Main-207-,Zoro,0,0,0,,you must first pay\Nthe entrance fee
+Dialogue: 100,0:17:51.22,0:17:53.55,Main-207-,Zoro,0,0,0,,of one billion extol per person.
+Dialogue: 100,0:17:53.55,0:17:54.80,Main-207-,Zoro,0,0,0,,That is the law.
+Dialogue: 100,0:17:54.80,0:17:56.51,Main-207-,Zoro,0,0,0,,What?! One billion?!
+Dialogue: 100,0:17:56.51,0:17:59.02,Main-207-,Zoro,0,0,0,,They're really big\Non these extol things around here.
+Dialogue: 100,0:17:59.02,0:18:00.64,Main-207-,Zoro,0,0,0,,I can't even count that high.
+Dialogue: 100,0:18:00.64,0:18:02.52,Main-207-,Zoro,0,0,0,,I wonder how much\Nthat would be in berries.
+Dialogue: 100,0:18:02.52,0:18:05.48,Main-207-,Zoro,0,0,0,,It's got to be a lot.\NI mean, a billion anything.
+Dialogue: 100,0:18:05.48,0:18:07.40,Main-207-,Zoro,0,0,0,,It sounds expensive.
+Dialogue: 100,0:18:07.40,0:18:11.19,Main-207-,Zoro,0,0,0,,A billion per person,\Nwhich makes seven billion total.
+Dialogue: 100,0:18:11.19,0:18:12.86,Main-207-,Zoro,0,0,0,,Something's fishy here.
+Dialogue: 100,0:18:12.86,0:18:15.20,Main-207-,Zoro,0,0,0,,Seven billion just to go\Nthrough a stupid gate?
+Dialogue: 100,0:18:15.20,0:18:17.78,Main-207-,Nami,0,0,0,,I think this old bag's\Ntrying to scam us...
+Dialogue: 100,0:18:17.78,0:18:20.24,Main-207-,Nami,0,0,0,,Listen, about the money.
+Dialogue: 100,0:18:20.24,0:18:23.16,Main-207-,Nami,0,0,0,,What if, you know,\Nwe don't have it?
+Dialogue: 100,0:18:23.16,0:18:24.50,Main-207-,Nami,0,0,0,,You may still pass.
+Dialogue: 100,0:18:24.50,0:18:25.88,Main-207-,Nami,0,0,0,,What, seriously?
+Dialogue: 100,0:18:25.88,0:18:27.04,Main-207-,Amazon,0,0,0,,[AMAZON] The choice is yours.
+Dialogue: 100,0:18:27.04,0:18:29.46,Main-207-,Amazon,0,0,0,,I certainly won't try to stop you.
+Dialogue: 100,0:18:29.46,0:18:30.34,Main-207-,Nami & Usopp,0,0,0,,{\q2}[NAMI, USOPP]\N– Uh?\N– Uh?
+Dialogue: 100,0:18:30.96,0:18:33.01,Main-207-,Sanji,0,0,0,,My job description\Ndoes not require me
+Dialogue: 100,0:18:33.01,0:18:34.59,Main-207-,Sanji,0,0,0,,to actually guard the gate.
+Dialogue: 100,0:18:34.59,0:18:36.80,Main-207-,Luffy,0,0,0,,I'm merely here\Nto ask your intentions.
+Dialogue: 100,0:18:36.80,0:18:38.26,Main-207-,Luffy,0,0,0,,[LUFFY] So that settles it!
+Dialogue: 100,0:18:38.26,0:18:39.31,Main-207-,Luffy,0,0,0,,We wanna go to the sky islands!
+Dialogue: 100,0:18:39.31,0:18:41.56,Main-207-,Usopp,0,0,0,,[USOPP] But we don't have the\Nmoney, so we can't pay you!
+Dialogue: 100,0:18:41.56,0:18:43.77,Main-207-,Amazon,0,0,0,,[AMAZON] Very well.\NThe seven of you, then?
+Dialogue: 100,0:18:45.52,0:18:46.06,Main-207-,Amazon,0,0,0,,Yeah.
+Dialogue: 100,0:18:46.06,0:18:49.69,Main-207-,Nami,0,0,0,,Except we still need you\Nto tell us how to get there.
+Dialogue: 100,0:18:52.53,0:18:54.53,Main-207-,Nami & Chopper & Usopp,0,0,0,,[NAMI, CHOPPER, USOPP screaming]
+Dialogue: 100,0:18:54.53,0:18:56.49,Main-207-,Luffy,0,0,0,,[LUFFY] What the heck is that?
+Dialogue: 100,0:18:56.49,0:18:59.95,Main-207-,Luffy,0,0,0,,The White Sea's\Nfamous Express Lobster.
+Dialogue: 100,0:18:59.95,0:19:02.62,Main-207-,Luffy & Usopp,0,0,0,,[LUFFY, USOPP scream]
+Dialogue: 100,0:19:02.62,0:19:04.50,Main-207-,Usopp,0,0,0,,[USOPP] We're moving!
+Dialogue: 100,0:19:04.50,0:19:06.42,Main-207-,Chopper,0,0,0,,[CHOPPER] It's a giant lobster!
+Dialogue: 100,0:19:06.42,0:19:07.88,Main-207-,Zoro,0,0,0,,[ZORO] It's taking us up the waterfall!
+Dialogue: 100,0:19:07.88,0:19:09.96,Main-207-,Nami,0,0,0,,[NAMI] Everybody hang on tight!
+Dialogue: 100,0:19:09.96,0:19:11.46,Main-207-,Sanji,0,0,0,,[SANJI] It's so fast!
+Dialogue: 100,0:19:11.46,0:19:13.01,Main-207-,Usopp,0,0,0,,[USOPP screaming]
+Dialogue: 100,0:19:19.85,0:19:21.81,Main-207-,Amazon,0,0,0,,[screaming]
+Dialogue: 100,0:19:23.72,0:19:26.56,Main-207-,Amazon,0,0,0,,{\i1}[AMAZON] This is Heaven's Gate\Ninspector Amazon!
+Dialogue: 100,0:19:26.56,0:19:28.06,Main-207-,Amazon,0,0,0,,{\i1}Hear me now!
+Dialogue: 100,0:19:28.06,0:19:31.23,Main-207-,Amazon,0,0,0,,To the almighty God above,\Nand his holy priests,
+Dialogue: 100,0:19:31.23,0:19:33.15,Main-207-,Amazon,0,0,0,,I bear tidings!
+Dialogue: 100,0:19:33.15,0:19:37.45,Main-207-,Amazon,0,0,0,,{\i1}Seven illegal entrants have\Npassed into God's Land, Skypiea!
+Dialogue: 100,0:19:37.45,0:19:41.37,Main-207-,Amazon,0,0,0,,Bestow upon them\NHeaven's Judgment!
+Dialogue: 100,0:19:45.83,0:19:50.13,Main-207-,Amazon,0,0,0,,{\i1}[AMAZON] Bestow upon them\NHeaven's Judgment.
+Dialogue: 150,0:00:25.64,0:00:29.64,Main-207-,Music,0,0,0,,{\an8}[♪ "Hikari e" by Vic Mignogna]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:02:07.98,0:02:12.61,Episode-Title-207-,,0,0,0,,{\bord2\c&H262222&\3c&H171717&\1a&HFF&\blur0.6\fad(899,0)\t(854,899,\1a&H00&)}Heaven's Gate
+Dialogue: 1,0:02:07.98,0:02:12.61,Episode-Title-207-,,0,0,0,,{\bord0\4a&HFF&\blur0.6\fad(899,0)\c&HF8F8F9&}Heaven's Gate
+Dialogue: 0,0:17:32.03,0:17:36.15,Episode-Captions-207-,,0,0,0,,{\pos(720,759)\fscx75\fscy90\fnFOT-Greco Std DB Strp\b1\bord1.8\c&H030202&\3c&H030202&\1a&HFF&\blur0.5\fad(400,0)\t(355,400,\1a&H00&)}Inspector Amazon\NHeaven's Gate
+Dialogue: 1,0:17:32.03,0:17:36.15,Episode-Captions-207-,,0,0,0,,{\pos(720,759)\fscx75\fscy90\fnFOT-Greco Std DB Strp\b1\bord0\4a&HFF&\blur0.5\fad(400,0)}Inspector Amazon\NHeaven's Gate
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:05.28,0:00:07.78,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Video Editing
+Dialogue: 0,0:00:05.28,0:00:07.78,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Feeso
+Dialogue: 0,0:00:07.78,0:00:10.28,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Graphics
+Dialogue: 0,0:00:07.78,0:00:10.28,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Datenshi
+Dialogue: 0,0:00:10.29,0:00:12.79,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Quality Control
+Dialogue: 0,0:00:10.29,0:00:12.79,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Galaxy 9000\NPepperjack\NScolines\NZenef\NNateTheBird
+Dialogue: 0,0:00:12.79,0:00:15.29,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Karaoke
+Dialogue: 0,0:00:12.79,0:00:15.29,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}KaitouYahiko
+Dialogue: 0,0:00:15.29,0:00:17.79,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Soundtracking
+Dialogue: 0,0:00:15.29,0:00:17.79,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Halee
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Timing
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(44,209)\fscx120\fscy120\bord3.3}Typesetting
+Dialogue: 0,0:00:17.79,0:00:20.29,Episode-Credits-207-,,0,0,0,,{\pos(89,270)\fscx145\fscy145\bord3.5}PhosCity
+Dialogue: 0,0:00:20.30,0:00:22.92,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Closed Captioning
+Dialogue: 0,0:00:20.30,0:00:22.92,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:22.92,0:00:25.42,Episode-Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Translation
+Dialogue: 0,0:00:22.92,0:00:25.42,Episode-Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}arch1t3cht\NExecutor\NFunimation\Nmieks
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:07.07,0:00:11.37,Roger Monologue,Gold Roger,0,0,0,,[GOLD ROGER]\NThe world... What a glorious place!
+Dialogue: 0,0:00:11.37,0:00:15.66,Roger Monologue,Gold Roger,0,0,0,,Seek freedom, and it will lie\Nstretched out before your eyes.
+Dialogue: 0,0:00:16.70,0:00:21.25,Roger Monologue,Gold Roger,0,0,0,,If the endless dream guides\Nyour restless spirit, seize it!
+Dialogue: 0,0:00:21.25,0:00:24.46,Roger Monologue,Gold Roger,0,0,0,,{\fad(0,400)}Raise your flag and stand tall!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e0;1;10
+Data: 10,_aegi_folddata,e1;1;10
+Data: 11,_aegi_folddata,e1;1;9
+Data: 12,_aegi_folddata,e0;1;11
+Data: 13,_aegi_folddata,e1;1;11

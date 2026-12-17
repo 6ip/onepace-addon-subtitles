@@ -1,0 +1,698 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1440
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,180,180,27,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
+Style: RogerMonologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.92,0:01:49.94,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:25:46.98,0:25:47.00,Default,chptr,0,0,0,,{Ending}
+Comment: 0,0:00:41.10,0:00:41.12,Default,OP,0,0,0,,
+Comment: 0,0:25:46.94,0:25:46.96,Default,ED,0,0,0,,
+Dialogue: 50,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 50,0:01:49.92,0:01:59.91,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:13.32,0:00:14.76,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... {\alpha&HFF&}Fate... Dreams...
+Dialogue: 0,0:00:14.76,0:00:15.88,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... {\alpha&HFF&}Dreams...
+Dialogue: 0,0:00:15.88,0:00:17.25,RogerMonologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... Dreams...
+Dialogue: 0,0:00:17.25,0:00:21.87,RogerMonologue,Gold Roger,0,0,0,,These unstoppable ideals are\Nheld deep in the heart of man.
+Dialogue: 0,0:00:21.87,0:00:25.38,RogerMonologue,Gold Roger,0,0,0,,As long as there are people\Nwho seek freedom in this life,
+Dialogue: 0,0:00:25.38,0:00:28.05,RogerMonologue,Gold Roger,0,0,0,,{\fad(0,400)}these things shall not\Nvanish from the earth!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================DIALOGUE============================
+Dialogue: 105,0:01:56.62,0:01:58.49,Main-207-,Luffy,0,0,0,,[LUFFY] Whoa, look at that...!
+Dialogue: 105,0:01:58.49,0:02:00.58,Main-207-,Luffy,0,0,0,,His tears are making a rainbow!
+Dialogue: 105,0:02:00.58,0:02:02.75,Main-207-,Brogy,0,0,0,,[BROGY sobbing]
+Dialogue: 105,0:02:03.58,0:02:05.75,Main-207-,Nami,0,0,0,,With all this crying,\Nwe'll drown here.
+Dialogue: 105,0:02:05.75,0:02:08.09,Main-207-,Nami,0,0,0,,It's practically a waterfall.
+Dialogue: 105,0:02:08.09,0:02:10.84,Main-207-,Nami,0,0,0,,So sad... Master... Brogy!
+Dialogue: 105,0:02:29.78,0:02:32.19,Main-207-,Dorry,0,0,0,,Dorry... you're... alive!
+Dialogue: 105,0:02:32.19,0:02:34.20,Main-207-,Dorry,0,0,0,,[DORRY] I must have\Nlost consciousness...
+Dialogue: 105,0:02:34.20,0:02:35.74,Main-207-,Dorry,0,0,0,,[pants]
+Dialogue: 105,0:02:39.58,0:02:41.45,Thoughts-207-,Sanji,0,0,0,,[SANJI] Mr. 0...
+Dialogue: 105,0:02:41.45,0:02:43.87,Thoughts-207-,Sanji,0,0,0,,I've heard that name\Nsomewhere before...
+Dialogue: 105,0:02:43.87,0:02:45.37,Thoughts-207-,Sanji,0,0,0,,Wasn't that the name\Nof the boss guy
+Dialogue: 105,0:02:45.37,0:02:47.42,Thoughts-207-,Sanji,0,0,0,,that Vivi was so frightened of?
+Dialogue: 105,0:02:48.00,0:02:49.67,Thoughts-207-,Sanji,0,0,0,,Which would mean...
+Dialogue: 105,0:02:49.67,0:02:51.46,Thoughts-207-,Sanji,0,0,0,,...that the person\Nwho is on the other end
+Dialogue: 105,0:02:51.46,0:02:53.63,Thoughts-207-,Sanji,0,0,0,,of this transponder snail...
+Dialogue: 105,0:02:57.72,0:03:00.47,Thoughts-207-,Sanji,0,0,0,,[SANJI] ...is one of the\NSeven Warlords of the Sea.
+Dialogue: 105,0:03:00.47,0:03:04.48,Main-207-,Mr,0,0,0,,It's been a long time since\NI issued your orders, Mr. 3...
+Dialogue: 105,0:03:04.48,0:03:06.31,Main-207-,Mr,0,0,0,,What's happening on that island?
+Dialogue: 105,0:03:06.69,0:03:09.65,Thoughts-207-,Sanji,0,0,0,,[SANJI] All right, so I guess\Nthis Mr. 3 character
+Dialogue: 105,0:03:09.65,0:03:12.02,Thoughts-207-,Sanji,0,0,0,,is the owner of this\Ntransponder snail.
+Dialogue: 105,0:03:12.73,0:03:14.94,Thoughts-207-,Sanji,0,0,0,,I think I have\Nthis figured out now.
+Dialogue: 105,0:03:14.94,0:03:17.45,Thoughts-207-,Sanji,0,0,0,,This little place here\Nis an enemy hideout,
+Dialogue: 105,0:03:17.45,0:03:19.87,Thoughts-207-,Sanji,0,0,0,,and someone named Mr. 3\Nwas ordered by someone
+Dialogue: 105,0:03:19.87,0:03:23.04,Thoughts-207-,Sanji,0,0,0,,named Mr. 0 to come\Nto this island and kill Vivi.
+Dialogue: 105,0:03:23.04,0:03:25.25,Thoughts-207-,Sanji,0,0,0,,Damn it...\NWhat was I thinking...?
+Dialogue: 105,0:03:25.25,0:03:28.33,Thoughts-207-,Sanji,0,0,0,,This was no time for me\Nto be out on a hunting trip...!
+Dialogue: 105,0:03:28.33,0:03:30.34,Thoughts-207-,Sanji,0,0,0,,I hope that they're all still okay.
+Dialogue: 105,0:03:30.34,0:03:30.92,Main-207-,Mr,0,0,0,,Shit...
+Dialogue: 105,0:03:30.92,0:03:33.50,Main-207-,Mr. 0,0,0,0,,[MR. 0] {\i1}Well, are you\Ngoing to answer me{\i0}?
+Dialogue: 105,0:03:33.50,0:03:36.13,Main-207-,Mr,0,0,0,,{\i1}When I ask a question,\NI expect an answer{\i0}...
+Dialogue: 105,0:03:36.13,0:03:38.89,Main-207-,Mr,0,0,0,,{\i1}Have you eliminated Princess\NVivi and the Straw Hats{\i0}
+Dialogue: 105,0:03:38.89,0:03:40.05,Main-207-,Mr,0,0,0,,{\i1}as you were ordered{\i0}?
+Dialogue: 105,0:03:40.39,0:03:42.89,Main-207-,Mr,0,0,0,,Oh, yeah, the mission\Nwas successful.
+Dialogue: 105,0:03:42.89,0:03:45.56,Main-207-,Mr,0,0,0,,I eliminated all those pesky\Nbrats like you said to.
+Dialogue: 105,0:03:45.56,0:03:47.60,Main-207-,Mr,0,0,0,,Your secret is completely protected,
+Dialogue: 105,0:03:47.60,0:03:50.02,Main-207-,Mr,0,0,0,,so there's no need to keep\Ngoing after them anymore.
+Dialogue: 105,0:03:50.48,0:03:52.15,Main-207-,Mr,0,0,0,,I see... so...
+Dialogue: 105,0:03:52.52,0:03:55.03,Main-207-,Mr,0,0,0,,As we speak, the Unluckies\Nare headed your way
+Dialogue: 105,0:03:55.03,0:03:57.82,Main-207-,Mr,0,0,0,,in order to confirm\Nthe success of your mission
+Dialogue: 105,0:03:57.82,0:04:00.12,Main-207-,Mr,0,0,0,,and to deliver\Na certain package.
+Dialogue: 105,0:04:00.12,0:04:02.08,Main-207-,Mr,0,0,0,,The Unluckies. Of course...
+Dialogue: 105,0:04:02.08,0:04:02.95,Main-207-,Mr,0,0,0,,And a package?
+Dialogue: 105,0:04:02.95,0:04:06.91,Main-207-,Mr,0,0,0,,It's an Eternal Pose that will\Npoint you to Alabasta Kingdom.
+Dialogue: 105,0:04:08.12,0:04:09.29,Main-207-,Mr,0,0,0,,Once that arrives,
+Dialogue: 105,0:04:09.29,0:04:12.04,Main-207-,Mr,0,0,0,,you and Miss Golden Week\Nwill head for Alabasta.
+Dialogue: 105,0:04:12.04,0:04:14.63,Main-207-,Mr,0,0,0,,It's time for the next\Nphase of the plan.
+Dialogue: 105,0:04:15.13,0:04:17.55,Main-207-,Mr,0,0,0,,We are about\Nto begin embarking upon
+Dialogue: 105,0:04:17.55,0:04:19.59,Main-207-,Mr,0,0,0,,our most important\Noperation to date...
+Dialogue: 105,0:04:19.59,0:04:22.14,Main-207-,Mr,0,0,0,,Details will follow\Nafter you reach Alabasta.
+Dialogue: 105,0:04:22.14,0:04:23.68,Main-207-,Mr,0,0,0,,Wait for my orders.
+Dialogue: 105,0:04:25.56,0:04:26.14,Main-207-,Sanji,0,0,0,,[SANJI] Huh?
+Dialogue: 105,0:04:26.68,0:04:28.48,Main-207-,Sanji,0,0,0,,What the...\NWhat are those...
+Dialogue: 105,0:04:33.56,0:04:34.40,Main-207-,Mr,0,0,0,,{\i1}Mr. 3...! What was that{\i0}?!
+Dialogue: 105,0:04:34.40,0:04:37.19,Main-207-,Mr,0,0,0,,Oh, uh...\NIt's nothing... really.
+Dialogue: 105,0:04:39.32,0:04:41.03,Main-207-,Mr,0,0,0,,What the hell is that?
+Dialogue: 105,0:04:50.58,0:04:51.08,Main-207-,Sanji,0,0,0,,[SANJI] Hmm?
+Dialogue: 105,0:04:55.80,0:04:57.92,Main-207-,Sanji,0,0,0,,So I guess you're trying\Nto kill me, huh...?
+Dialogue: 105,0:04:57.92,0:04:59.34,Main-207-,Sanji,0,0,0,,Well, monkey, bring it on.
+Dialogue: 105,0:05:07.22,0:05:08.68,Main-207-,Sanji,0,0,0,,All right, you... What now...?
+Dialogue: 105,0:05:12.40,0:05:16.44,Main-207-,Sanji,0,0,0,,So what are you gonna do now,\Nyou oversized chicken?!
+Dialogue: 105,0:05:20.95,0:05:21.90,Main-207-,Mr,0,0,0,,{\i1}Hey{\i0}...
+Dialogue: 105,0:05:21.90,0:05:23.16,Main-207-,Mr,0,0,0,,{\i1}What's going on{\i0}...?
+Dialogue: 105,0:05:23.16,0:05:24.82,Main-207-,Mr,0,0,0,,{\i1}Answer me, Mr. 3{\i0}...
+Dialogue: 105,0:05:24.82,0:05:27.54,Main-207-,Mr,0,0,0,,Hey...! Well... nothing...
+Dialogue: 105,0:05:27.54,0:05:28.91,Main-207-,Mr,0,0,0,,It's just...
+Dialogue: 105,0:05:28.91,0:05:31.50,Main-207-,Mr,0,0,0,,...that damn Straw Hat\Nwas still alive.
+Dialogue: 105,0:05:31.50,0:05:34.33,Main-207-,Mr,0,0,0,,It's okay, though.\NI finished him off real good.
+Dialogue: 105,0:05:34.33,0:05:36.38,Main-207-,Mr,0,0,0,,{\fad(0,960)}No need to worry.
+Dialogue: 105,0:05:37.67,0:05:40.59,Main-207-,Mr. 0,0,0,0,,[MR. 0] What do you mean\Nhe was still alive...?
+Dialogue: 105,0:05:40.59,0:05:42.26,Main-207-,Mr,0,0,0,,I believe that just a moment ago
+Dialogue: 105,0:05:42.26,0:05:45.34,Main-207-,Mr,0,0,0,,you said that your mission\Nwas completed successfully...
+Dialogue: 105,0:05:45.34,0:05:46.85,Main-207-,Mr,0,0,0,,Isn't that correct?
+Dialogue: 105,0:05:47.35,0:05:49.60,Main-207-,Sanji,0,0,0,,[SANJI] Yes, that is what I said...
+Dialogue: 105,0:05:49.60,0:05:52.56,Main-207-,Mr,0,0,0,,I mean, I absolutely thought\Nthat it was completed then.
+Dialogue: 105,0:05:52.56,0:05:53.69,Main-207-,Mr,0,0,0,,But that Straw Hat guy,
+Dialogue: 105,0:05:53.69,0:05:56.06,Main-207-,Mr,0,0,0,,he's really a lot tougher\Nthan you'd expect...
+Dialogue: 105,0:05:57.11,0:05:59.53,Main-207-,Mr,0,0,0,,So let me see if I understand...
+Dialogue: 105,0:05:59.53,0:06:02.36,Main-207-,Mr,0,0,0,,The report you gave\Nme was a complete lie?
+Dialogue: 105,0:06:02.86,0:06:05.28,Main-207-,Mr,0,0,0,,Well, yeah, when you\Nput it that way,
+Dialogue: 105,0:06:05.28,0:06:07.28,Main-207-,Mr,0,0,0,,I guess the report\Nwasn't the truth,
+Dialogue: 105,0:06:07.28,0:06:10.20,Main-207-,Mr,0,0,0,,But now, I've gotten rid\Nof that Straw Hat for sure,
+Dialogue: 105,0:06:10.20,0:06:12.87,Main-207-,Mr,0,0,0,,so there's no need for you\Nto send anyone else after him
+Dialogue: 105,0:06:12.87,0:06:14.50,Main-207-,Mr,0,0,0,,or the others...
+Dialogue: 105,0:06:14.50,0:06:15.83,Main-207-,Mr. 0,0,0,0,,[MR. 0] Very well...
+Dialogue: 105,0:06:15.83,0:06:17.17,Main-207-,Mr,0,0,0,,Take the pose and head straight
+Dialogue: 105,0:06:17.17,0:06:19.25,Main-207-,Mr,0,0,0,,to Alabasta from there immediately.
+Dialogue: 105,0:06:19.25,0:06:20.55,Main-207-,Mr,0,0,0,,Do you understand me?
+Dialogue: 105,0:06:21.09,0:06:23.63,Main-207-,Nami,0,0,0,,[NAMI] But how are you still alive?
+Dialogue: 105,0:06:24.22,0:06:27.14,Main-207-,Usopp,0,0,0,,The weapons...\NThey saved me...
+Dialogue: 105,0:06:27.51,0:06:29.01,Main-207-,Usopp,0,0,0,,[USOPP] Weapons?
+Dialogue: 105,0:06:29.01,0:06:30.97,Main-207-,Luffy,0,0,0,,Oh, yeah!\NThat makes sense!
+Dialogue: 105,0:06:30.97,0:06:32.64,Main-207-,Luffy,0,0,0,,Not even weapons\Nthat were made in Elbaph
+Dialogue: 105,0:06:32.64,0:06:33.98,Main-207-,Luffy,0,0,0,,could hold up after\Na hundred years
+Dialogue: 105,0:06:33.98,0:06:35.65,Main-207-,Luffy,0,0,0,,of giants dueling\Nto the death with 'em!
+Dialogue: 105,0:06:35.65,0:06:37.65,Main-207-,Luffy,0,0,0,,They must be dull by now!
+Dialogue: 105,0:06:37.65,0:06:39.19,Main-207-,Luffy,0,0,0,,[sighs]
+Dialogue: 105,0:06:39.19,0:06:40.78,Main-207-,Luffy,0,0,0,,Now, that's a relief...
+Dialogue: 105,0:06:41.57,0:06:43.44,Main-207-,Luffy,0,0,0,,[chuckles] It's a miracle, really!
+Dialogue: 105,0:06:43.44,0:06:45.86,Main-207-,Brogy,0,0,0,,[BROGY sobs]
+Dialogue: 105,0:06:45.86,0:06:47.41,Main-207-,Dorry,0,0,0,,[DORRY] Brogy, would you let go...?
+Dialogue: 105,0:06:47.41,0:06:48.78,Main-207-,Dorry,0,0,0,,I'm a little sore, here.
+Dialogue: 105,0:06:48.78,0:06:51.45,Main-207-,Dorry,0,0,0,,I'm so glad you're\Nstill alive, Dorry...
+Dialogue: 105,0:06:51.45,0:06:53.12,Main-207-,Dorry,0,0,0,,It's amazing!\NGya, ba, ba, ba!
+Dialogue: 105,0:06:53.12,0:06:57.71,Main-207-,Dorry,0,0,0,,Gya, gya, gya, gya!\NGya, gya, gya, gya!
+Dialogue: 105,0:06:57.71,0:07:00.00,Main-207-,Zoro,0,0,0,,[ZORO] Come on,\Nthis wasn't a miracle.
+Dialogue: 105,0:07:00.00,0:07:01.71,Main-207-,Zoro,0,0,0,,The fact that those\Nweapons are even intact
+Dialogue: 105,0:07:01.71,0:07:04.05,Main-207-,Zoro,0,0,0,,after a century of fighting\Nis the miraculous part.
+Dialogue: 105,0:07:04.05,0:07:05.55,Main-207-,Zoro,0,0,0,,They should be scrap by now.
+Dialogue: 105,0:07:05.55,0:07:07.22,Main-207-,Zoro,0,0,0,,I'm surprised\Nthey lasted this long.
+Dialogue: 105,0:07:08.76,0:07:10.22,Main-207-,Zoro,0,0,0,,What a day this was...
+Dialogue: 105,0:07:10.22,0:07:13.22,Main-207-,Zoro,0,0,0,,Thank you, God of Elbaph,\Nfor this wonderful day!
+Dialogue: 105,0:07:13.22,0:07:15.56,Main-207-,Zoro,0,0,0,,{\t(1280,1300,1,\3c&HFFFFFF&\4c&HFFFFFF&)\t(1300,2260,1,\3c&H000000&\4c&H000000&)}Oh, is that true, Brogy?
+Dialogue: 105,0:07:15.56,0:07:17.19,Main-207-,Zoro,0,0,0,,You're saying that fighting\Nme while I was injured,
+Dialogue: 105,0:07:17.19,0:07:20.61,Main-207-,Zoro,0,0,0,,{\t(2373,0,1,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)\q2}cutting me down, and knocking\Nme out was all wonderful.
+Dialogue: 105,0:07:20.61,0:07:22.07,Main-207-,Zoro,0,0,0,,Don't be an idiot, Dorry.
+Dialogue: 105,0:07:22.07,0:07:25.07,Main-207-,Zoro,0,0,0,,That's not what I'm saying,\Nand you know it.
+Dialogue: 105,0:07:25.07,0:07:27.49,Main-207-,Zoro,0,0,0,,Would you keep\Nyour hands off my wounds?
+Dialogue: 105,0:07:27.49,0:07:28.70,Main-207-,Zoro,0,0,0,,Gya, gya, gya, gya!
+Dialogue: 105,0:07:28.70,0:07:30.24,Main-207-,Zoro,0,0,0,,Gya, ba, ba, ba!
+Dialogue: 105,0:07:36.41,0:07:39.17,Main-207-,Dorry,0,0,0,,[DORRY] You try doing that again\Nand see how far you get!
+Dialogue: 105,0:07:39.17,0:07:42.67,Main-207-,Brogy,0,0,0,,Yeah?! I could take\Nyou down in a heartbeat!
+Dialogue: 105,0:07:42.67,0:07:43.42,Main-207-,Brogy,0,0,0,,[BROGY growls]
+Dialogue: 105,0:07:43.42,0:07:44.76,Main-207-,Brogy,0,0,0,,Yeah...!
+Dialogue: 105,0:07:44.76,0:07:45.80,Main-207-,Brogy,0,0,0,,[laughs]
+Dialogue: 105,0:07:45.80,0:07:49.59,Main-207-,Mr,0,0,0,,Duel...! Fight!
+Dialogue: 105,0:07:49.59,0:07:51.89,Main-207-,Mr,0,0,0,,You two are fighting\Nagain, already?!
+Dialogue: 105,0:07:52.39,0:07:54.22,Main-207-,Mr. 0,0,0,0,,[MR. 0] We will have\Nno more radio contact
+Dialogue: 105,0:07:54.22,0:07:56.06,Main-207-,Mr,0,0,0,,from now on, understand?
+Dialogue: 105,0:07:56.06,0:07:58.35,Main-207-,Mr,0,0,0,,If Marines were to catch\Non to what we're doing,
+Dialogue: 105,0:07:58.35,0:07:59.85,Main-207-,Mr,0,0,0,,that would be most unfortunate.
+Dialogue: 105,0:07:59.85,0:08:02.98,Main-207-,Mr,0,0,0,,From this point on, all\Nof my orders will be sent via letter,
+Dialogue: 105,0:08:02.98,0:08:06.99,Main-207-,Mr,0,0,0,,following the usual protocol.\NThat will be all, Mr. 3...
+Dialogue: 105,0:08:06.99,0:08:08.61,Main-207-,Mr,0,0,0,,Good luck on your mission.
+Dialogue: 105,0:08:17.66,0:08:19.04,Main-207-,Mr. 0,0,0,0,,[MR. 0] Miss All Sunday.
+Dialogue: 105,0:08:20.29,0:08:21.00,Main-207-,Mr,0,0,0,,Yes, sir?
+Dialogue: 105,0:08:21.00,0:08:22.84,Main-207-,Mr. 0,0,0,0,,[MR. 0] I want you to send Mr. 2
+Dialogue: 105,0:08:22.84,0:08:24.50,Main-207-,Mr,0,0,0,,to Little Garden immediately.
+Dialogue: 105,0:08:24.96,0:08:25.80,Main-207-,Mr,0,0,0,,Huh?
+Dialogue: 105,0:08:26.67,0:08:29.09,Main-207-,Mr,0,0,0,,Mr. 3 is on his way\Nfrom Little Garden to Alabasta.
+Dialogue: 105,0:08:29.09,0:08:31.76,Main-207-,Mr,0,0,0,,I want you to see\Nthat he is eliminated...
+Dialogue: 105,0:08:32.30,0:08:36.72,Main-207-,Mr,0,0,0,,Perhaps that might be...\Na little extreme, Crocodile.
+Dialogue: 105,0:08:37.06,0:08:39.56,Main-207-,Mr. 0,0,0,0,,[MR. 0] We still have plenty\Nof agents to spare.
+Dialogue: 105,0:08:39.56,0:08:42.19,Main-207-,Mr,0,0,0,,Are you arguing with me,\NMiss All Sunday?
+Dialogue: 105,0:08:42.19,0:08:43.40,Main-207-,Robin,0,0,0,,[MISS ALL SUNDAY] No...
+Dialogue: 105,0:08:43.40,0:08:45.61,Main-207-,Robin,0,0,0,,I'll make the arrangements at once.
+Dialogue: 105,0:08:45.61,0:08:46.98,Main-207-,Robin,0,0,0,,Consider it done.
+Dialogue: 105,0:08:50.24,0:08:51.70,Main-207-,Mr,0,0,0,,Well, he finally hung up...
+Dialogue: 105,0:08:52.12,0:08:54.87,Main-207-,Mr,0,0,0,,Now... I wonder\Nwho these guys were...
+Dialogue: 105,0:08:54.87,0:08:56.87,Main-207-,Mr,0,0,0,,They sure are funny looking.
+Dialogue: 105,0:09:02.79,0:09:03.88,Main-207-,Mr,0,0,0,,What's this?
+Dialogue: 105,0:09:05.96,0:09:06.96,Main-207-,Subordinate A,0,0,0,,[SUBORDINATE] Captain Smoker!
+Dialogue: 105,0:09:06.96,0:09:09.72,Main-207-,Marine,0,0,0,,I've just intercepted\Na very intriguing signal!
+Dialogue: 105,0:09:10.51,0:09:11.84,Main-207-,Smoker,0,0,0,,[SMOKER] What is it?
+Dialogue: 105,0:09:13.43,0:09:14.55,Main-207-,Nami,0,0,0,,Ah!
+Dialogue: 105,0:09:14.55,0:09:17.10,Main-207-,Nami,0,0,0,,Such an incredible, full temper!
+Dialogue: 105,0:09:17.10,0:09:18.89,Main-207-,Zoro,0,0,0,,The legendary... Kashu!
+Dialogue: 105,0:09:18.89,0:09:21.69,Main-207-,Smoker,0,0,0,,[SMOKER] Tashigi! Tashigi!
+Dialogue: 105,0:09:21.69,0:09:23.65,Main-207-,Brogy,0,0,0,,Only here in the Grand Line
+Dialogue: 105,0:09:23.65,0:09:26.90,Main-207-,Brogy,0,0,0,,could I find such a prized\Nsword as this so quickly!
+Dialogue: 105,0:09:26.90,0:09:27.82,Main-207-,Brogy,0,0,0,,Tashigi!
+Dialogue: 105,0:09:27.82,0:09:29.40,Main-207-,Brogy,0,0,0,,Come here!
+Dialogue: 105,0:09:29.40,0:09:30.03,Main-207-,Brogy,0,0,0,,Are you deaf...?
+Dialogue: 105,0:09:30.03,0:09:30.99,Main-207-,Brogy,0,0,0,,Ah!
+Dialogue: 105,0:09:30.99,0:09:32.91,Main-207-,Brogy,0,0,0,,Yes, sir! Coming, Captain...
+Dialogue: 105,0:09:32.91,0:09:34.20,Main-207-,Brogy,0,0,0,,Ah!
+Dialogue: 105,0:09:33.20,0:09:34.53,Main-207-,Tashigi,0,0,0,,{\an8}[TASHIGI shrieks]
+Dialogue: 105,0:09:37.41,0:09:38.79,Main-207-,Tashigi,0,0,0,,[TASHIGI shrieks]
+Dialogue: 105,0:09:38.79,0:09:40.91,Main-207-,Smoker,0,0,0,,[SMOKER] Stop clowning\Naround and get over here!
+Dialogue: 105,0:09:40.91,0:09:42.71,Main-207-,Smoker,0,0,0,,I need you to listen to this!
+Dialogue: 105,0:09:43.75,0:09:44.71,Main-207-,Luffy,0,0,0,,Listen close...
+Dialogue: 105,0:09:44.71,0:09:47.30,Main-207-,Luffy,0,0,0,,We just picked up\Nthis conversation minutes ago...
+Dialogue: 105,0:09:47.30,0:09:48.55,Main-207-,Sanji,0,0,0,,I've got it all queued up...
+Dialogue: 105,0:09:48.55,0:09:49.67,Main-207-,Sanji,0,0,0,,Ready, Sergeant Major?
+Dialogue: 105,0:09:49.67,0:09:50.84,Main-207-,Nami,0,0,0,,Uh... Yes...
+Dialogue: 105,0:09:50.84,0:09:51.80,Main-207-,Nami,0,0,0,,Play it back, please...
+Dialogue: 105,0:09:51.80,0:09:55.85,Main-207-,Mr. 0,0,0,0,,[MR. 0] {\i1}It's Mr. 0. Now quit\Nfooling around, you jackass{\i0}...
+Dialogue: 105,0:09:55.85,0:09:59.22,Main-207-,Mr,0,0,0,,{\i1}Have you eliminated Princess\NVivi and the Straw Hats{\i0}...
+Dialogue: 105,0:09:59.22,0:10:01.02,Main-207-,Sanji,0,0,0,,Straw Hats? Straw Hat Pirates!
+Dialogue: 105,0:10:01.02,0:10:02.23,Main-207-,Sanji,0,0,0,,[SANJI] {\i1}Oh, yeah{\i0}...
+Dialogue: 105,0:10:02.23,0:10:04.23,Main-207-,Mr,0,0,0,,{\i1}The mission was successful{\i0}...
+Dialogue: 105,0:10:04.23,0:10:05.44,Main-207-,Mr. 0,0,0,0,,[MR. 0] {\i1}From this point on{\i0},
+Dialogue: 105,0:10:05.44,0:10:07.36,Main-207-,Sanji,0,0,10,,{\i1}all my orders will\Nbe sent via letter{\i0}
+Dialogue: 105,0:10:07.36,0:10:09.57,Main-207-,Sanji,0,0,10,,{\i1}following the usual protocol{\i0}...
+Dialogue: 105,0:10:09.57,0:10:11.49,Main-207-,Sanji,0,0,10,,{\i1}That will be all, Mr. 3{\i0}...
+Dialogue: 105,0:10:11.49,0:10:14.16,Main-207-,Sanji,0,0,0,,And the rest of the message\Nis undecipherable static.
+Dialogue: 105,0:10:14.16,0:10:16.03,Main-207-,Mr,0,0,0,,It's a faint signal...
+Dialogue: 105,0:10:16.03,0:10:17.58,Main-207-,Nami,0,0,0,,But there are key\Nnames and phrases
+Dialogue: 105,0:10:17.58,0:10:20.79,Main-207-,Nami,0,0,0,,laced in their conversation\Nthat clearly stood out.
+Dialogue: 105,0:10:20.79,0:10:22.04,Main-207-,Luffy,0,0,0,,Princess Vivi...
+Dialogue: 105,0:10:22.04,0:10:23.46,Main-207-,Luffy,0,0,0,,Straw Hats...
+Dialogue: 105,0:10:23.46,0:10:25.12,Main-207-,Luffy,0,0,0,,Orders via letter...
+Dialogue: 105,0:10:25.12,0:10:26.75,Main-207-,Sanji,0,0,0,,And Mr. 0.
+Dialogue: 105,0:10:26.75,0:10:30.26,Main-207-,Tashigi,0,0,0,,Mr. 0? Could that be\Na codename for somebody?!
+Dialogue: 105,0:10:30.26,0:10:32.51,Main-207-,Tashigi,0,0,0,,In fact, it's quite possible\Nhe could be connected
+Dialogue: 105,0:10:32.51,0:10:35.22,Main-207-,Tashigi,0,0,0,,to that suspicious swordsman\Nwe caught earlier in Runess.
+Dialogue: 105,0:10:35.59,0:10:38.26,Main-207-,Zoro,0,0,0,,{\an8}What'd he say\Nhis name was? Mr. 11?
+Dialogue: 105,0:10:38.26,0:10:39.56,Main-207-,Smoker,0,0,0,,{\an8}[SMOKER] Possibly...
+Dialogue: 105,0:10:39.56,0:10:43.85,Main-207-,Smoker,0,0,0,,{\an8}Part of a criminal organization\Nthat uses numbers for codenames
+Dialogue: 105,0:10:43.85,0:10:46.02,Main-207-,Smoker,0,0,0,,{\an8}and sends orders via letter...
+Dialogue: 105,0:10:46.02,0:10:47.40,Main-207-,Smoker,0,0,0,,{\an8}Sound about right?
+Dialogue: 105,0:10:47.40,0:10:50.57,Main-207-,Zoro,0,0,0,,Ha! Mr. 0...? Organization...?
+Dialogue: 105,0:10:50.57,0:10:52.69,Main-207-,Mr.11,0,0,0,,I have no idea what\Nyou're going on about.
+Dialogue: 105,0:10:52.69,0:10:55.49,Main-207-,Smoker,0,0,0,,Then how do you explain\Nthe letter of detailed orders
+Dialogue: 105,0:10:55.49,0:10:56.82,Main-207-,Smoker,0,0,0,,we found in your pocket?
+Dialogue: 105,0:10:56.82,0:10:58.78,Thoughts-207-,Mr. 11,0,0,0,,[MR. 11] Uh! Damn letter!
+Dialogue: 105,0:10:58.78,0:11:00.03,Thoughts-207-,Luffy,0,0,0,,I thought I burned it!
+Dialogue: 105,0:11:00.03,0:11:02.70,Main-207-,Sanji,0,0,0,,Wait... That's not... not mine!
+Dialogue: 105,0:11:03.08,0:11:04.66,Main-207-,Sanji,0,0,0,,That's funny...
+Dialogue: 105,0:11:04.66,0:11:07.63,Main-207-,Sanji,0,0,0,,Because we didn't actually\Nfind anything in your pocket.
+Dialogue: 105,0:11:07.63,0:11:09.42,Main-207-,Sanji,0,0,0,,Ah!
+Dialogue: 105,0:11:10.80,0:11:11.42,Main-207-,Smoker,0,0,0,,[SMOKER] Hmm...
+Dialogue: 105,0:11:14.30,0:11:15.59,Main-207-,Smoker,0,0,0,,All right, then...
+Dialogue: 105,0:11:15.59,0:11:16.97,Main-207-,Smoker,0,0,0,,Princess Vivi...
+Dialogue: 105,0:11:16.97,0:11:19.30,Main-207-,Smoker,0,0,0,,If I remember correctly,\Nshe's from Alabasta
+Dialogue: 105,0:11:19.30,0:11:21.64,Main-207-,Smoker,0,0,0,,and reports say\Nshe's currently missing...
+Dialogue: 105,0:11:21.64,0:11:23.47,Main-207-,Smoker,0,0,0,,Excuse me for interrupting,
+Dialogue: 105,0:11:23.47,0:11:26.27,Main-207-,Smoker,0,0,0,,but isn't the Alabasta Kingdom\Nin the middle of a coup...?
+Dialogue: 105,0:11:26.27,0:11:29.02,Main-207-,Mr,0,0,0,,I wonder if this mysterious\Ncriminal organization and the
+Dialogue: 105,0:11:29.02,0:11:32.23,Main-207-,Mr,0,0,0,,Straw Hat Pirates could somehow\Nbe involved in the uprising?
+Dialogue: 105,0:11:32.23,0:11:33.28,Main-207-,Mr,0,0,0,,Who knows...
+Dialogue: 105,0:11:33.28,0:11:36.45,Main-207-,Mr,0,0,0,,All I know for certain\Nis that this is the only clue we have
+Dialogue: 105,0:11:36.45,0:11:38.74,Main-207-,Mr,0,0,0,,to the Straw Hats' whereabouts.
+Dialogue: 105,0:11:38.74,0:11:39.70,Main-207-,Mr,0,0,0,,This means...
+Dialogue: 105,0:11:39.70,0:11:40.70,Main-207-,Mr,0,0,0,,We're going...?
+Dialogue: 105,0:11:41.03,0:11:41.91,Main-207-,Smoker,0,0,0,,[SMOKER] Yes...
+Dialogue: 105,0:11:41.91,0:11:43.83,Main-207-,Smoker,0,0,0,,I want you to contact Headquarters
+Dialogue: 105,0:11:43.83,0:11:45.79,Main-207-,Smoker,0,0,0,,and get an Eternal Pose!
+Dialogue: 105,0:11:45.79,0:11:46.62,Main-207-,Smoker,0,0,0,,[SUBORDINATE] Yes, sir!
+Dialogue: 105,0:11:47.79,0:11:50.13,Main-207-,Smoker,0,0,0,,It's time we pay a little visit...
+Dialogue: 105,0:11:50.67,0:11:53.84,Main-207-,Smoker,0,0,0,,...to Alabasta,\Nthe Kingdom of Sand.
+Dialogue: 105,0:12:05.10,0:12:07.85,Main-207-,Vivi,0,0,0,,We've been fighting so long\Nthat we'd completely forgotten
+Dialogue: 105,0:12:07.85,0:12:09.69,Main-207-,Vivi,0,0,0,,about the bounties\Nthat were put on our heads.
+Dialogue: 105,0:12:09.69,0:12:11.81,Main-207-,Vivi,0,0,0,,It has been a long time.
+Dialogue: 105,0:12:11.81,0:12:13.78,Main-207-,Vivi,0,0,0,,But I'm the whole reason\Nthat the Baroque Works agents
+Dialogue: 105,0:12:13.78,0:12:15.03,Main-207-,Vivi,0,0,0,,came here in the first place...
+Dialogue: 105,0:12:15.03,0:12:16.82,Main-207-,Vivi,0,0,0,,It's my fault.
+Dialogue: 105,0:12:16.82,0:12:18.86,Main-207-,Luffy,0,0,0,,None of that anymore... Okay...?
+Dialogue: 105,0:12:18.86,0:12:20.16,Main-207-,Luffy,0,0,0,,Yeah, come on, Vivi.
+Dialogue: 105,0:12:20.16,0:12:21.74,Main-207-,Luffy,0,0,0,,Why are you so sad?
+Dialogue: 105,0:12:22.45,0:12:23.49,Main-207-,Luffy,0,0,0,,Here, have a rice cracker.
+Dialogue: 105,0:12:23.49,0:12:25.87,Main-207-,Nami,0,0,0,,[NAMI] Uh, guys, where did\Nyou get those?
+Dialogue: 105,0:12:25.87,0:12:28.83,Main-207-,Luffy,0,0,0,,[LUFFY] I know!\NLet's have a rice cracker party!
+Dialogue: 105,0:12:28.83,0:12:30.96,Main-207-,Luffy,0,0,0,,Rice crackers aren't\Nthat exciting, though.
+Dialogue: 105,0:12:30.96,0:12:32.96,Main-207-,Luffy,0,0,0,,[LUFFY] Sure they are!\NWe can even toast with them.
+Dialogue: 105,0:12:32.96,0:12:35.30,Main-207-,Luffy,0,0,0,,You see...?\NNobody's blaming you.
+Dialogue: 105,0:12:35.30,0:12:37.05,Main-207-,Luffy,0,0,0,,[LUFFY] Cheers!
+Dialogue: 105,0:12:38.01,0:12:39.76,Main-207-,Usopp,0,0,0,,[USOPP] Hey, Luffy, don't do that!
+Dialogue: 105,0:12:40.30,0:12:42.30,Main-207-,Luffy,0,0,0,,You can't just go\Nwasting food like that.
+Dialogue: 105,0:12:42.30,0:12:44.10,Main-207-,Luffy,0,0,0,,Seriously, you\Nshould know better.
+Dialogue: 105,0:12:44.10,0:12:45.89,Main-207-,Luffy,0,0,0,,[LUFFY] Hey, what are you doing?!
+Dialogue: 105,0:12:45.89,0:12:47.43,Main-207-,Luffy,0,0,0,,Who said you could\Nhave my cracker?
+Dialogue: 105,0:12:47.43,0:12:48.27,Main-207-,Luffy,0,0,0,,Give it here!
+Dialogue: 105,0:12:48.27,0:12:50.23,Main-207-,Usopp,0,0,0,,[USOPP] It's done! It's mine now!
+Dialogue: 105,0:12:50.23,0:12:50.69,Main-207-,Luffy,0,0,0,,[LUFFY] No, it's not!
+Dialogue: 105,0:12:51.40,0:12:52.23,Main-207-,Nami,0,0,0,,What's with you?
+Dialogue: 105,0:12:52.23,0:12:55.07,Main-207-,Nami,0,0,0,,[NAMI] Nothing... Just a bug bite.
+Dialogue: 105,0:12:55.07,0:12:57.74,Main-207-,Nami,0,0,0,,All right, I still can't believe\Nwe have to wait here a year
+Dialogue: 105,0:12:57.74,0:12:59.45,Main-207-,Nami,0,0,0,,just for the Log Pose to reset.
+Dialogue: 105,0:12:59.45,0:13:00.07,Main-207-,Nami,0,0,0,,I know...
+Dialogue: 105,0:13:00.07,0:13:02.53,Main-207-,Nami,0,0,0,,It's definitely something\Nwe should be worried about!
+Dialogue: 105,0:13:02.53,0:13:05.16,Main-207-,Brogy,0,0,0,,All of you helped save us\Nfrom those other guys.
+Dialogue: 105,0:13:05.16,0:13:07.91,Main-207-,Brogy,0,0,0,,If we can, we would really\Nlike to return the favor.
+Dialogue: 105,0:13:09.04,0:13:11.42,Main-207-,Brogy,0,0,0,,Well, maybe you guys could do\Nsomething about our Log Pose,
+Dialogue: 105,0:13:11.42,0:13:12.71,Main-207-,Brogy,0,0,0,,so we won't be stuck here.
+Dialogue: 105,0:13:12.71,0:13:14.04,Main-207-,Brogy,0,0,0,,Huh...
+Dialogue: 105,0:13:14.04,0:13:16.13,Main-207-,Brogy,0,0,0,,I'm afraid the Log Pose\Nis the one thing
+Dialogue: 105,0:13:16.13,0:13:17.34,Main-207-,Brogy,0,0,0,,that we can't help you with.
+Dialogue: 105,0:13:17.34,0:13:19.17,Main-207-,Sanji,0,0,0,,[SANJI] Ahhh!
+Dialogue: 105,0:13:19.17,0:13:23.93,Main-207-,Sanji,0,0,0,,Nami, dear! Vivi, my love!\NAnd all the rest of you!
+Dialogue: 105,0:13:23.93,0:13:26.39,Main-207-,Sanji,0,0,0,,Hey...! Sanji!
+Dialogue: 105,0:13:27.10,0:13:30.64,Main-207-,Sanji,0,0,0,,You're all still okay...!\NI'm so happy, so happy!
+Dialogue: 105,0:13:30.64,0:13:32.23,Main-207-,Sanji,0,0,0,,Of course, he's happy,\Nthe big useless jerk...!
+Dialogue: 105,0:13:32.23,0:13:34.61,Main-207-,Sanji,0,0,0,,He shows up after we've\Ntaken care of everything!
+Dialogue: 105,0:13:34.61,0:13:36.15,Main-207-,Sanji,0,0,0,,[laughs]
+Dialogue: 105,0:13:36.61,0:13:37.69,Main-207-,Sanji,0,0,0,,{\an8}[shrieks]
+Dialogue: 105,0:13:37.48,0:13:39.36,Main-207-,Sanji,0,0,0,,[SANJI] What the hell is going on?!
+Dialogue: 105,0:13:39.36,0:13:41.11,Main-207-,Sanji,0,0,0,,Is one of you guys Mr. 3?
+Dialogue: 105,0:13:41.53,0:13:45.66,Main-207-,Sanji,0,0,0,,Wait... and just how do you\Nknow about Mr. 3, anyway?
+Dialogue: 105,0:13:45.66,0:13:46.62,Main-207-,Sanji,0,0,0,,Nami...
+Dialogue: 105,0:13:46.99,0:13:49.33,Main-207-,Nami,0,0,0,,You look absolutely\Namazing in that outfit!
+Dialogue: 105,0:13:49.33,0:13:50.37,Main-207-,Nami,0,0,0,,[NAMI] Say that again.
+Dialogue: 105,0:13:50.37,0:13:51.96,Main-207-,Sanji,0,0,0,,[SANJI] Now, Nami...
+Dialogue: 105,0:13:51.96,0:13:55.71,Main-207-,Sanji,0,0,0,,If you stand around dressed like\Nthat all day, you'll catch cold.
+Dialogue: 105,0:13:55.71,0:13:56.96,Main-207-,Sanji,0,0,0,,Here... Take my coat...
+Dialogue: 105,0:13:56.96,0:13:58.46,Main-207-,Sanji,0,0,0,,Oh, thank you...
+Dialogue: 105,0:13:58.46,0:13:59.76,Main-207-,Sanji,0,0,0,,[SANJI] So, I've been a little busy.
+Dialogue: 105,0:13:59.76,0:14:00.76,Main-207-,Sanji,0,0,0,,I just finished talking
+Dialogue: 105,0:14:00.76,0:14:04.47,Main-207-,Sanji,0,0,0,,to that Mr. 0 guy over\Na transponder snail.
+Dialogue: 105,0:14:04.47,0:14:05.84,Main-207-,Sanji,0,0,0,,Mr. 0?!
+Dialogue: 105,0:14:05.84,0:14:06.97,Main-207-,Sanji,0,0,0,,[SANJI] Yeah, that guy...
+Dialogue: 105,0:14:06.97,0:14:09.26,Main-207-,Sanji,0,0,0,,I was talking to him\Nin this weird hideout place
+Dialogue: 105,0:14:09.26,0:14:10.56,Main-207-,Sanji,0,0,0,,I found in the jungle.
+Dialogue: 105,0:14:10.56,0:14:12.98,Main-207-,Sanji,0,0,0,,He thought I was some\Nguy called Mr. 3,
+Dialogue: 105,0:14:12.98,0:14:15.73,Main-207-,Sanji,0,0,0,,and I thought it would be a good\Nidea to let him believe it.
+Dialogue: 105,0:14:15.73,0:14:17.19,Main-207-,Sanji,0,0,0,,And since I had him on the line,
+Dialogue: 105,0:14:17.19,0:14:20.11,Main-207-,Sanji,0,0,0,,I went ahead and told him\Nthat we were all dead.
+Dialogue: 105,0:14:20.11,0:14:22.99,Main-207-,Sanji,0,0,0,,So he thinks he doesn't\Nhave to send people after us anymore.
+Dialogue: 105,0:14:20.11,0:14:20.94,Main-207-,Sanji,0,0,0,,{\an8}[gasps]
+Dialogue: 105,0:14:22.99,0:14:24.53,Main-207-,Sanji,0,0,0,,So you're saying\Nthat we're finally free
+Dialogue: 105,0:14:24.53,0:14:27.41,Main-207-,Sanji,0,0,0,,of people chasing us now that we\Ncan't go anywhere anyway?
+Dialogue: 105,0:14:27.41,0:14:28.87,Main-207-,Sanji,0,0,0,,Oh... That is just perfect...
+Dialogue: 105,0:14:28.87,0:14:30.24,Main-207-,Sanji,0,0,0,,We can't go? Why?
+Dialogue: 105,0:14:30.24,0:14:33.04,Main-207-,Sanji,0,0,0,,Is there still something we\Nneed to take care of here?
+Dialogue: 105,0:14:33.04,0:14:34.79,Main-207-,Sanji,0,0,0,,That's a real shame\Nafter I managed
+Dialogue: 105,0:14:34.79,0:14:36.67,Main-207-,Sanji,0,0,0,,to get hold of this thing.
+Dialogue: 105,0:14:43.22,0:14:44.09,Main-207-,Sanji,0,0,0,,Uh... what...?
+Dialogue: 105,0:14:44.68,0:14:48.14,Main-207-,Luffy,0,0,0,,An Eternal Pose\Nto Alabasta...! All right!
+Dialogue: 105,0:14:48.14,0:14:50.93,Main-207-,Luffy,0,0,0,,Now, we can set sail! Woo-hoo!
+Dialogue: 105,0:14:50.93,0:14:52.52,Main-207-,Nami,0,0,0,,[NAMI] Yes! Good job!
+Dialogue: 105,0:14:52.52,0:14:54.73,Main-207-,Nami,0,0,0,,I knew something would happen!
+Dialogue: 105,0:14:54.73,0:14:57.40,Main-207-,Nami,0,0,0,,Ohh...! Thank you!\NThank you so much!
+Dialogue: 105,0:14:57.40,0:14:58.69,Main-207-,Luffy,0,0,0,,Thank you, Sanji!
+Dialogue: 105,0:14:58.69,0:15:00.52,Main-207-,Luffy,0,0,0,,I was getting really\Nworried, thank you!
+Dialogue: 105,0:15:00.52,0:15:03.44,Main-207-,Luffy,0,0,0,,No, no!\NIt was all my pleasure.
+Dialogue: 105,0:15:03.44,0:15:05.66,Main-207-,Luffy,0,0,0,,I'm just glad I could\Nmake you happy, Vivi.
+Dialogue: 105,0:15:05.66,0:15:06.86,Main-207-,Luffy,0,0,0,,[LUFFY] All right, everyone!
+Dialogue: 105,0:15:06.86,0:15:08.99,Main-207-,Luffy,0,0,0,,Now we're having\Na rice cracker party!
+Dialogue: 105,0:15:08.99,0:15:11.37,Main-207-,Luffy,0,0,0,,No way. Look, Luffy,
+Dialogue: 105,0:15:11.37,0:15:13.37,Main-207-,Luffy,0,0,0,,we don't have\Nenough left for a party.
+Dialogue: 105,0:15:13.37,0:15:14.54,Main-207-,Luffy,0,0,0,,There's only three.
+Dialogue: 105,0:15:14.54,0:15:15.00,Main-207-,Luffy,0,0,0,,[LUFFY] What?!
+Dialogue: 105,0:15:15.79,0:15:16.75,Main-207-,Luffy,0,0,0,,It doesn't matter.
+Dialogue: 105,0:15:16.75,0:15:18.58,Main-207-,Luffy,0,0,0,,We don't have time\Nfor that anyway.
+Dialogue: 105,0:15:18.58,0:15:19.96,Main-207-,Luffy,0,0,0,,Come on now, Captain.
+Dialogue: 105,0:15:19.96,0:15:22.88,Main-207-,Luffy,0,0,0,,We don't have time\Nto be sitting here.
+Dialogue: 105,0:15:22.88,0:15:24.97,Main-207-,Luffy,0,0,0,,Zoro! Hold on a sec.
+Dialogue: 105,0:15:26.01,0:15:29.30,Main-207-,Zoro,0,0,0,,So, uh, you forget\Nabout our hunting contest?
+Dialogue: 105,0:15:29.30,0:15:32.14,Main-207-,Zoro,0,0,0,,[ZORO] Nope. Hate to tell\Nyou this, but you lost.
+Dialogue: 105,0:15:32.14,0:15:34.14,Main-207-,Zoro,0,0,0,,I caught a rhino\Nthat was this big.
+Dialogue: 105,0:15:34.48,0:15:37.90,Main-207-,Zoro,0,0,0,,That doesn't sound very tasty,\Nbut I guess you can eat it.
+Dialogue: 105,0:15:37.90,0:15:39.86,Main-207-,Zoro,0,0,0,,Sounds just fine to me.
+Dialogue: 105,0:15:39.86,0:15:41.61,Thoughts-207-,Brogy,0,0,0,,[BROGY] Hunting contest?
+Dialogue: 105,0:15:41.61,0:15:43.07,Thoughts-207-,Dorry,0,0,0,,[DORRY] Hunting contest?
+Dialogue: 105,0:15:43.07,0:15:46.24,Main-207-,Dorry,0,0,0,,Something about\Nthat sounds familiar somehow.
+Dialogue: 105,0:15:46.24,0:15:47.53,Main-207-,Dorry,0,0,0,,[DORRY] Hmm...
+Dialogue: 105,0:15:50.32,0:15:51.16,Main-207-,Dorry,0,0,0,,'Kay... Giant old guys,
+Dialogue: 105,0:15:51.16,0:15:53.95,Main-207-,Brogy,0,0,0,,it's really been a lot of fun,\Nbut we gotta go.
+Dialogue: 105,0:15:53.95,0:15:54.62,Main-207-,Brogy,0,0,0,,[BROGY] Hm?
+Dialogue: 105,0:15:54.91,0:15:55.58,Main-207-,Dorry,0,0,0,,[DORRY] Hmm?
+Dialogue: 105,0:15:55.58,0:15:57.66,Main-207-,Both,0,0,0,,Of course... Right...
+Dialogue: 105,0:15:57.66,0:15:59.21,Main-207-,Both,0,0,0,,We can tell you\Nneed to get going.
+Dialogue: 105,0:15:59.21,0:16:01.79,Main-207-,Both,0,0,0,,It's too bad that you\Nhave to leave so soon.
+Dialogue: 105,0:16:01.79,0:16:03.55,Main-207-,Both,0,0,0,,I hope you get\Nto your homeland in time.
+Dialogue: 105,0:16:03.55,0:16:05.55,Main-207-,Both,0,0,0,,Me too. Thank you.
+Dialogue: 105,0:16:05.92,0:16:08.97,Main-207-,Luffy,0,0,0,,[LUFFY] See ya...!\NTry not to die anymore, okay?
+Dialogue: 105,0:16:08.97,0:16:10.01,Main-207-,Both,0,0,0,,Quaaaack!
+Dialogue: 105,0:16:10.01,0:16:10.68,Main-207-,Both,0,0,0,,Master...
+Dialogue: 105,0:16:10.68,0:16:12.97,Main-207-,Both,0,0,0,,I'm going to go\Nvisit Elbaph someday!
+Dialogue: 105,0:16:13.31,0:16:14.52,Main-207-,Zoro,0,0,0,,You just wait and see.
+Dialogue: 105,0:16:14.52,0:16:17.14,Main-207-,Zoro,0,0,0,,My catch is much\Nbigger than yours.
+Dialogue: 105,0:16:17.14,0:16:18.52,Main-207-,Zoro,0,0,0,,[ZORO] Hmph! You wish.
+Dialogue: 105,0:16:18.52,0:16:20.56,Main-207-,Zoro,0,0,0,,I'm gonna be a brave\Nwarrior of the sea!
+Dialogue: 105,0:16:25.28,0:16:27.70,Main-207-,Brogy,0,0,0,,Our friends are setting sail.
+Dialogue: 105,0:16:27.70,0:16:30.32,Main-207-,Brogy,0,0,0,,That's right, and we\Ncan't just sit here,
+Dialogue: 105,0:16:30.32,0:16:33.49,Main-207-,Brogy,0,0,0,,not when there's a monster\Nwaiting for them in the sea.
+Dialogue: 105,0:16:33.49,0:16:36.41,Main-207-,Brogy,0,0,0,,So, Dorry, how\Nare your wounds doing?
+Dialogue: 105,0:16:37.04,0:16:39.42,Main-207-,Brogy,0,0,0,,These...? I think\NI can live with them.
+Dialogue: 105,0:16:42.84,0:16:46.26,Main-207-,Brogy,0,0,0,,It's safe to say that our weapons\Nare about worn through.
+Dialogue: 105,0:16:48.88,0:16:50.13,Main-207-,Brogy,0,0,0,,Any regrets?
+Dialogue: 105,0:16:50.13,0:16:51.76,Main-207-,Brogy,0,0,0,,[BROGY] It's difficult to give up...
+Dialogue: 105,0:16:51.76,0:16:53.85,Main-207-,Brogy,0,0,0,,I've fought with this axe\Nfor more than 100 years,
+Dialogue: 105,0:16:55.76,0:16:59.18,Main-207-,Brogy,0,0,0,,but if it's a sacrifice\Nfor our friends, then it's worth it.
+Dialogue: 105,0:16:59.18,0:17:00.94,Main-207-,Brogy,0,0,0,,Yeah, I agree...
+Dialogue: 105,0:17:10.66,0:17:12.49,Main-207-,Zoro,0,0,0,,[ZORO] See, I told you mine\Nwas bigger than yours.
+Dialogue: 105,0:17:12.49,0:17:13.78,Main-207-,Zoro,0,0,0,,I win!
+Dialogue: 105,0:17:13.78,0:17:16.29,Main-207-,Zoro,0,0,0,,You should look closer!\NMy lizard is much bigger!
+Dialogue: 105,0:17:16.29,0:17:18.04,Main-207-,Zoro,0,0,0,,[ZORO] What, are you\Nblind or something...?
+Dialogue: 105,0:17:18.04,0:17:20.21,Main-207-,Zoro,0,0,0,,My rhino is obviously\Nso much larger
+Dialogue: 105,0:17:20.21,0:17:21.33,Main-207-,Zoro,0,0,0,,than your stupid lizard is.
+Dialogue: 105,0:17:21.33,0:17:23.04,Main-207-,Zoro,0,0,0,,It doesn't really matter...
+Dialogue: 105,0:17:23.04,0:17:24.34,Main-207-,Zoro,0,0,0,,They both look yummy.
+Dialogue: 105,0:17:24.34,0:17:26.38,Main-207-,Zoro & Sanji,0,0,0,,[ZORO, SANJI]\N– Just shut up, Luffy!\N– Just shut up, Luffy!
+Dialogue: 105,0:17:26.38,0:17:26.88,Main-207-,Zoro,0,0,0,,[ZORO] Yours doesn't\Neven have horns...
+Dialogue: 105,0:17:26.88,0:17:28.55,Main-207-,Sanji,0,0,0,,[SANJI] What does that have\Nto do with anything...?
+Dialogue: 105,0:17:28.55,0:17:30.55,Main-207-,Zoro,0,0,0,,[ZORO] Size! Yours is puny...
+Dialogue: 105,0:17:30.55,0:17:33.47,Main-207-,Zoro,0,0,0,,Children, how long\Nare you going to fight...?
+Dialogue: 105,0:17:33.47,0:17:34.97,Main-207-,Sanji,0,0,0,,We don't need all of it, anyway,
+Dialogue: 105,0:17:34.97,0:17:38.27,Main-207-,Sanji,0,0,0,,just cut up what we do need,\Nso we can get out of here, already.
+Dialogue: 105,0:17:38.27,0:17:40.35,Main-207-,Sanji,0,0,0,,Right...! Of course, Nami!
+Dialogue: 105,0:17:40.35,0:17:43.94,Main-207-,Sanji,0,0,0,,Hey, Usopp! Would you tell him\Nthat I'm clearly the winner?
+Dialogue: 105,0:17:43.94,0:17:45.19,Main-207-,Sanji,0,0,0,,No, I really don't care.
+Dialogue: 105,0:17:45.19,0:17:47.19,Main-207-,Sanji,0,0,0,,Can't you just agree it's a tie?
+Dialogue: 105,0:17:47.19,0:17:48.32,Main-207-,Sanji,0,0,0,,I don't believe in ties.
+Dialogue: 105,0:17:48.32,0:17:49.03,Main-207-,Sanji,0,0,0,,I fight to win.
+Dialogue: 105,0:17:49.03,0:17:51.36,Main-207-,Sanji,0,0,0,,Just hurry up, you two!
+Dialogue: 105,0:17:51.36,0:17:52.53,Main-207-,SDH,0,0,0,,[shuddering]
+Dialogue: 105,0:17:52.53,0:17:53.03,Main-207-,Sanji,0,0,0,,[SANJI] Yeah!
+Dialogue: 105,0:17:57.87,0:18:00.20,Main-207-,Luffy,0,0,0,,[LUFFY] Set sail!
+Dialogue: 105,0:18:04.79,0:18:06.92,Main-207-,Nami,0,0,0,,[NAMI] The giants said that going\Nstraight would take us
+Dialogue: 105,0:18:06.92,0:18:08.50,Main-207-,Nami,0,0,0,,to the western end\Nof the island...
+Dialogue: 105,0:18:08.50,0:18:09.63,Main-207-,Luffy,0,0,0,,[LUFFY] Hey! Couldn't you guys
+Dialogue: 105,0:18:09.63,0:18:11.22,Main-207-,Luffy,0,0,0,,have gotten any\Nmore meat on board?
+Dialogue: 105,0:18:11.22,0:18:12.34,Main-207-,Zoro,0,0,0,,[ZORO] Yeah, right.
+Dialogue: 105,0:18:12.34,0:18:14.72,Main-207-,Sanji,0,0,0,,[SANJI] We can't possibly\Npreserve any more than this.
+Dialogue: 105,0:18:14.72,0:18:16.93,Main-207-,Nami,0,0,0,,It would just spoil\Nbefore we could eat it.
+Dialogue: 105,0:18:16.93,0:18:20.47,Main-207-,Nami,0,0,0,,[NAMI] Are you actively\Ntrying to sink the ship?
+Dialogue: 105,0:18:21.85,0:18:24.19,Main-207-,Brogy,0,0,0,,Hey! Look at that;\Nit's the giants!
+Dialogue: 105,0:18:24.19,0:18:26.02,Main-207-,Brogy,0,0,0,,They must have come\Ndown here to say goodbye.
+Dialogue: 105,0:18:31.28,0:18:34.24,Main-207-,Brogy,0,0,0,,[BROGY] A great danger\Nstill lies ahead of you.
+Dialogue: 105,0:18:34.24,0:18:36.57,Main-207-,Dorry,0,0,0,,[DORRY] It is an obstacle\Nthat has always been here.
+Dialogue: 105,0:18:36.57,0:18:38.91,Main-207-,Dorry,0,0,0,,Trying to prevent people\Nfrom reaching the next island.
+Dialogue: 105,0:18:38.91,0:18:39.99,Main-207-,Nami,0,0,0,,[NAMI] Uhh...
+Dialogue: 105,0:18:41.00,0:18:43.12,Main-207-,Luffy,0,0,0,,Every one of you\Nfought like true warriors
+Dialogue: 105,0:18:43.12,0:18:45.46,Main-207-,Luffy,0,0,0,,in order to protect\Nthe pride of our duel...
+Dialogue: 105,0:18:45.46,0:18:47.04,Main-207-,Luffy,0,0,0,,And because you\Nwere willing to do that,
+Dialogue: 105,0:18:47.04,0:18:49.30,Main-207-,Luffy,0,0,0,,no matter what\Nenemy you may face...
+Dialogue: 105,0:18:52.13,0:18:55.09,Main-207-,Luffy,0,0,0,,We will never let them\Ndestroy your pride, friends.
+Dialogue: 105,0:18:57.14,0:18:59.97,Main-207-,Luffy,0,0,0,,You must have faith\Nin what we say. Go straight...
+Dialogue: 105,0:18:59.97,0:19:02.22,Main-207-,Luffy,0,0,0,,No matter what happens,\Nkeep going straight.
+Dialogue: 105,0:19:02.22,0:19:04.14,Main-207-,Luffy,0,0,0,,Understand?
+Dialogue: 105,0:19:04.14,0:19:05.64,Main-207-,Luffy,0,0,0,,Yeah, got it...
+Dialogue: 105,0:19:06.23,0:19:07.73,Main-207-,Luffy,0,0,0,,What was that about?
+Dialogue: 105,0:19:08.52,0:19:10.02,Main-207-,Luffy,0,0,0,,I don't get it.\NWhat'd he say?
+Dialogue: 105,0:19:10.02,0:19:12.65,Main-207-,Luffy,0,0,0,,No matter what happens,\Nwe just go straight!
+Dialogue: 105,0:19:20.08,0:19:21.99,Main-207-,Brogy,0,0,0,,This is goodbye.
+Dialogue: 105,0:19:21.99,0:19:23.50,Main-207-,Brogy,0,0,0,,Let's meet again someday.
+Dialogue: 105,0:19:23.50,0:19:24.37,Main-207-,Brogy,0,0,0,,Absolutely.
+Dialogue: 105,0:19:24.96,0:19:26.46,Main-207-,Brogy,0,0,0,,Look! Over there!
+Dialogue: 105,0:19:32.67,0:19:34.22,Main-207-,Brogy,0,0,0,,Hello, Island-Eater.
+Dialogue: 105,0:19:34.55,0:19:36.18,Main-207-,Brogy,0,0,0,,You will open the path...
+Dialogue: 105,0:19:36.18,0:19:38.18,Main-207-,Brogy,0,0,0,,In the name of Elbaph,\Nyou will open it!
+Dialogue: 105,0:19:38.76,0:19:41.64,Main-207-,Brogy,0,0,0,,[roars]
+Dialogue: 105,0:19:41.64,0:19:43.77,Main-207-,Brogy,0,0,0,,[roars]
+Dialogue: 105,0:19:50.52,0:19:52.15,Main-207-,Crew,0,0,0,,[CREW screaming]
+Dialogue: 105,0:19:59.91,0:20:01.08,Main-207-,Crew,0,0,0,,Quaaack!
+Dialogue: 105,0:20:01.95,0:20:04.16,Main-207-,Usopp,0,0,0,,It's a monster!
+Dialogue: 105,0:20:05.33,0:20:08.29,Main-207-,Usopp,0,0,0,,What the heck\Nis that guy? A goldfish?
+Dialogue: 105,0:20:09.38,0:20:13.25,Main-207-,Nami,0,0,0,,It's a... giant goldfish?
+Dialogue: 105,0:20:13.25,0:20:14.26,Main-207-,Nami,0,0,0,,Usopp, hey!
+Dialogue: 105,0:20:14.26,0:20:16.51,Main-207-,Nami,0,0,0,,Start working the rudder\Nor we're gonna be eaten!
+Dialogue: 105,0:20:16.51,0:20:17.76,Main-207-,Nami,0,0,0,,Hurry it up!
+Dialogue: 105,0:20:17.76,0:20:21.10,Main-207-,Nami,0,0,0,,Yeah... I know but,\Nwe have to go straight ahead...
+Dialogue: 105,0:20:21.10,0:20:22.43,Main-207-,Nami,0,0,0,,Isn't that right, Luffy?
+Dialogue: 105,0:20:22.43,0:20:22.97,Main-207-,Luffy,0,0,0,,[LUFFY] Mm-hmm.
+Dialogue: 105,0:20:23.56,0:20:25.35,Main-207-,Luffy,0,0,0,,We sure do.
+Dialogue: 105,0:20:30.40,0:20:32.06,Main-207-,Luffy,0,0,0,,Don't be a moron, Luffy!
+Dialogue: 105,0:20:32.06,0:20:34.61,Main-207-,Luffy,0,0,0,,This isn't going to be anything\Nlike what happened with Laboon.
+Dialogue: 105,0:20:35.15,0:20:36.19,Main-207-,Luffy,0,0,0,,Yeah, I know...
+Dialogue: 105,0:20:36.19,0:20:37.61,Main-207-,Luffy,0,0,0,,Now, calm down...
+Dialogue: 105,0:20:37.61,0:20:39.74,Main-207-,Luffy,0,0,0,,Here... I'll let you\Nhave the last rice cracker.
+Dialogue: 105,0:20:39.74,0:20:41.45,Main-207-,Zoro,0,0,0,,I don't want a cracker!
+Dialogue: 105,0:20:41.45,0:20:43.12,Main-207-,Zoro,0,0,0,,If we don't turn\Nthe ship around right now,
+Dialogue: 105,0:20:43.12,0:20:44.20,Main-207-,Zoro,0,0,0,,that thing is gonna eat us.
+Dialogue: 105,0:20:44.20,0:20:45.95,Main-207-,Zoro,0,0,0,,Quaaack!
+Dialogue: 105,0:20:45.95,0:20:47.16,Main-207-,Zoro,0,0,0,,Nami, just give it up.
+Dialogue: 105,0:20:52.04,0:20:53.50,Main-207-,Zoro,0,0,0,,Luffy! You really sure
+Dialogue: 105,0:20:53.50,0:20:55.71,Main-207-,Zoro,0,0,0,,we can trust those\Nlittle pals of yours?
+Dialogue: 105,0:20:55.71,0:20:56.05,Main-207-,Luffy,0,0,0,,[LUFFY] Yup!
+Dialogue: 105,0:20:56.42,0:20:57.84,Main-207-,Luffy,0,0,0,,Are we actually\Ngoing to willingly
+Dialogue: 105,0:20:57.84,0:20:59.84,Main-207-,Luffy,0,0,0,,head straight\Ninto that beast's belly?!
+Dialogue: 105,0:20:59.84,0:21:03.22,Main-207-,Luffy,0,0,0,,Uh-huh! It's too\Nlate to turn now!
+Dialogue: 105,0:21:11.48,0:21:14.52,Main-207-,Dorry,0,0,0,,You've sure gotten\Na lot bigger, Island-Eater...
+Dialogue: 105,0:21:14.52,0:21:16.40,Main-207-,Dorry,0,0,0,,Filthy goldfish.
+Dialogue: 105,0:21:16.40,0:21:17.48,Main-207-,Dorry,0,0,0,,And his size isn't
+Dialogue: 105,0:21:17.48,0:21:19.86,Main-207-,Dorry,0,0,0,,the only surprising\Nthing about him, either.
+Dialogue: 105,0:21:19.86,0:21:21.82,Main-207-,Dorry,0,0,0,,There's also the dung\Nthat he produces
+Dialogue: 105,0:21:21.82,0:21:23.66,Main-207-,Dorry,0,0,0,,after he devours an island.
+Dialogue: 105,0:21:23.66,0:21:26.28,Main-207-,Dorry,0,0,0,,The size of that stuff\Nis quite impressive...
+Dialogue: 105,0:21:26.28,0:21:29.54,Main-207-,Dorry,0,0,0,,I recall one specimen that's\Nknown as Nothing At All Island.
+Dialogue: 105,0:21:31.87,0:21:34.50,Main-207-,Dorry,0,0,0,,Yes... We landed\Non it a long time ago
+Dialogue: 105,0:21:34.50,0:21:37.17,Main-207-,Dorry,0,0,0,,and thought it was real\Nland we were standing on.
+Dialogue: 105,0:21:37.17,0:21:38.80,Main-207-,Dorry,0,0,0,,I'm beginning\Nto feel nostalgic...
+Dialogue: 105,0:21:38.80,0:21:40.01,Main-207-,Dorry,0,0,0,,Watching them sail in,
+Dialogue: 105,0:21:40.01,0:21:42.30,Main-207-,Dorry,0,0,0,,I remember my old\Nadventurous days.
+Dialogue: 105,0:21:47.43,0:21:49.93,Main-207-,Dorry,0,0,0,,[DORRY] The only thing that we\Ncan't pierce with this weapon,
+Dialogue: 105,0:21:49.93,0:21:52.14,Main-207-,Dorry,0,0,0,,is the great bloodstained snake.
+Dialogue: 105,0:21:52.14,0:21:53.19,Main-207-,Brogy,0,0,0,,[BROGY] Together our weapons
+Dialogue: 105,0:21:53.19,0:21:55.65,Main-207-,Brogy,0,0,0,,form the most powerful\Nweapon Elbaph can offer.
+Dialogue: 105,0:21:55.65,0:21:57.52,Main-207-,Brogy,0,0,0,,The giant spear...
+Dialogue: 105,0:22:01.11,0:22:03.53,Main-207-,Luffy,0,0,0,,Just go straight...!\NGo straight!
+Dialogue: 105,0:22:03.91,0:22:06.83,Main-207-,Luffy,0,0,0,,What does it matter...?!\NWe've already been eaten here!
+Dialogue: 105,0:22:06.83,0:22:09.87,Main-207-,Luffy,0,0,0,,Straight, okay?!\NJust keep going!
+Dialogue: 105,0:22:14.62,0:22:15.54,Main-207-,Luffy,0,0,0,,[LUFFY laughs]
+Dialogue: 105,0:22:17.13,0:22:20.13,Main-207-,Brogy,0,0,0,,{\fad(150,150)}[BROGY, DORRY]\N– Hakoku!\N– Hakoku!
+Dialogue: 105,0:22:22.47,0:22:24.27,Main-207-,Luffy,0,0,0,,[LUFFY laughs]
+Dialogue: 105,0:22:24.32,0:22:26.83,Main-207-,Luffy,0,0,0,,{\3c&HFFFFFF&\4c&HFFFFFF&\t(19,978,\3c&H000000&\4c&H000000&)}[LUFFY] We're flying!
+Dialogue: 105,0:22:32.94,0:22:33.98,Main-207-,Zoro,0,0,0,,[ZORO] Hmph.
+Dialogue: 105,0:22:33.98,0:22:35.48,Main-207-,Luffy,0,0,0,,[LUFFY] Don't bother lookin' back!
+Dialogue: 105,0:22:35.48,0:22:37.44,Main-207-,Luffy,0,0,0,,'Cause we're goin' straight ahead!
+Dialogue: 105,0:22:40.90,0:22:44.24,Main-207-,Luffy,0,0,0,,Look at us! This is so incredible!
+Dialogue: 105,0:22:44.82,0:22:49.62,Main-207-,Luffy,0,0,0,,They cut... the sea... itself!
+Dialogue: 105,0:22:49.62,0:22:54.83,Main-207-,Luffy,0,0,0,,The strength of... the Elbaph\Nwarriors... is amazing!
+Dialogue: 105,0:23:08.43,0:23:09.68,Main-207-,Luffy,0,0,0,,Friends!
+Dialogue: 105,0:23:14.81,0:23:16.90,Main-207-,Brogy,0,0,0,,Go... Good luck!
+Dialogue: 105,0:23:27.36,0:23:29.58,Narrator-207-,Louis,0,0,0,,[LOUIS] Long ago, the sea\Nwas ruled by colossal,
+Dialogue: 105,0:23:29.58,0:23:33.00,Narrator-207-,Louis,0,0,0,,swashbuckling ruffians known\Nas the Giant Warrior Pirates...
+Dialogue: 105,0:23:33.00,0:23:35.08,Narrator-207-,Louis,0,0,0,,Living only for the thrill\Nof battle and conquest,
+Dialogue: 105,0:23:35.08,0:23:37.92,Narrator-207-,Louis,0,0,0,,these pirates laid waste\Nto all who opposed them.
+Dialogue: 105,0:23:37.92,0:23:42.49,Narrator-207-,Louis,0,0,0,,{\q2}They were presided over by two bosses,\NRed Ogre Brogy and Blue Ogre Dorry,
+Dialogue: 105,0:23:42.49,0:23:44.36,Narrator-207-,Louis,0,0,0,,both exceptionally strong...
+Dialogue: 105,0:23:44.36,0:23:47.00,Narrator-207-,Louis,0,0,0,,The power and influence they\Nheld went largely unchecked,
+Dialogue: 105,0:23:47.00,0:23:48.86,Narrator-207-,Louis,0,0,0,,for no other giant was their equal
+Dialogue: 105,0:23:48.86,0:23:51.53,Narrator-207-,Louis,0,0,0,,and ordinary men cowered\Nin their massive shadows.
+Dialogue: 105,0:23:51.53,0:23:53.97,Narrator-207-,Louis,0,0,0,,This made the fact that a lone\Nlittle girl single-handedly
+Dialogue: 105,0:23:53.97,0:23:57.11,Narrator-207-,Louis,0,0,0,,put an end to their attacks\Nall the more surprising.
+Dialogue: 105,0:23:59.94,0:24:01.94,Flashbacks-207-,Giant A,0,0,0,,Our two bosses are truly great!
+Dialogue: 105,0:24:01.94,0:24:03.48,Flashbacks-207-,Giant A,0,0,0,,Did you hear about their catch?!
+Dialogue: 105,0:24:03.48,0:24:04.15,Flashbacks-207-,Giant B,0,0,0,,Yeah!
+Dialogue: 105,0:24:04.15,0:24:06.24,Flashbacks-207-,Giant B,0,0,0,,I can hardly think about anything else!
+Dialogue: 105,0:24:06.24,0:24:07.78,Flashbacks-207-,Giant B,0,0,0,,It's so exciting!
+Dialogue: 105,0:24:07.78,0:24:11.28,Flashbacks-207-,Giant B,0,0,0,,It's not every day someone\Nbags a huge sea king!
+Dialogue: 105,0:24:11.28,0:24:12.66,Flashbacks-207-,Giant B,0,0,0,,And they each got one...
+Dialogue: 105,0:24:12.66,0:24:13.79,Flashbacks-207-,Giant B,0,0,0,,Now, that's impressive...
+Dialogue: 105,0:24:13.79,0:24:16.75,Flashbacks-207-,Giant B,0,0,0,,Yeah. Take us, for example—\Nwe're Elbaph giants.
+Dialogue: 105,0:24:16.75,0:24:19.92,Flashbacks-207-,Giant B,0,0,0,,No greater warrior exists,\Nbut even we don't come close
+Dialogue: 105,0:24:19.92,0:24:22.42,Flashbacks-207-,Giant B,0,0,0,,to taking down one\Nof those massive beasts...
+Dialogue: 105,0:24:22.42,0:24:24.00,Flashbacks-207-,Giant B,0,0,0,,Wouldn't you say that's fair, men?!
+Dialogue: 105,0:24:24.00,0:24:25.17,Flashbacks-207-,Giant B,0,0,0,,Yeah!
+Dialogue: 105,0:24:26.05,0:24:27.76,Flashbacks-207-,Brogy,0,0,0,,Our bosses are the best!
+Dialogue: 105,0:24:27.76,0:24:34.10,Flashbacks-207-,Brogy,0,0,0,,I bet... that no one's ever\Nslain a bigger sea king than us!
+Dialogue: 105,0:24:36.85,0:24:39.73,Flashbacks-207-,Brogy,0,0,0,,A conquest destined\Nto become legend!
+Dialogue: 105,0:24:41.69,0:24:44.11,Flashbacks-207-,Brogy,0,0,0,,Awesome! So which one was bigger?!
+Dialogue: 105,0:24:44.11,0:24:44.61,Flashbacks-207-,Brogy,0,0,0,,[BROGY] Hm?
+Dialogue: 105,0:24:46.32,0:24:47.24,Flashbacks-207-,Brogy,0,0,0,,What?
+Dialogue: 105,0:24:47.24,0:24:48.07,Flashbacks-207-,Brogy,0,0,0,,Which one?
+Dialogue: 105,0:24:48.07,0:24:49.28,Flashbacks-207-,Little Girl A,0,0,0,,[LITTLE GIRL] Mm-hm!
+Dialogue: 105,0:24:49.28,0:24:51.24,Flashbacks-207-,Dorry,0,0,0,,Who won the contest, you or Brogy?
+Dialogue: 105,0:24:52.28,0:24:53.91,Flashbacks-207-,Dorry & Brogy,0,0,0,,[DORRY, BROGY]\N– Hmm...\N– Hmm...
+Dialogue: 105,0:24:56.00,0:24:57.91,Flashbacks-207-,Dorry,0,0,0,,[DORRY] Look at them side-by-side,\NBrogy!
+Dialogue: 105,0:24:57.91,0:24:59.54,Flashbacks-207-,Dorry,0,0,0,,Mine is slightly bigger, see?!
+Dialogue: 105,0:24:59.54,0:25:00.54,Flashbacks-207-,Brogy,0,0,0,,[BROGY] Keep dreaming!
+Dialogue: 105,0:25:00.54,0:25:03.21,Flashbacks-207-,Dorry,0,0,0,,Mine beats yours\Nby three whole centimeters!
+Dialogue: 105,0:25:03.21,0:25:04.75,Flashbacks-207-,Dorry,0,0,0,,[DORRY] What?! You're joking!
+Dialogue: 105,0:25:04.75,0:25:05.55,Flashbacks-207-,Brogy,0,0,0,,[BROGY] No!
+Dialogue: 105,0:25:05.55,0:25:09.17,Flashbacks-207-,Giant Pirate,0,0,0,,[GIANT A] Bosses,\Nplease! Stop bickering!
+Dialogue: 105,0:25:15.68,0:25:17.85,Main-207-,Dorry,0,0,0,,I suppose I should mention, Brogy...
+Dialogue: 105,0:25:17.85,0:25:22.19,Main-207-,Dorry,0,0,0,,{\q2}I recall something about a hunting\Ncontest, but I can't exactly remember...
+Dialogue: 105,0:25:22.19,0:25:23.19,Main-207-,Dorry,0,0,0,,Don't worry, Dorry.
+Dialogue: 105,0:25:23.19,0:25:25.32,Main-207-,Dorry,0,0,0,,The same thing goes for me.
+Dialogue: 105,0:25:27.32,0:25:28.44,Main-207-,Dorry & Brogy,0,0,0,,[DORRY, BROGY]\N– Hmm?\N– Hmm?
+Dialogue: 105,0:25:28.44,0:25:29.78,Main-207-,Brogy,0,0,0,,It's Middle Mountain!
+Dialogue: 105,0:25:30.49,0:25:31.45,Main-207-,Brogy,0,0,0,,So...
+Dialogue: 105,0:25:31.45,0:25:34.45,Main-207-,Brogy,0,0,0,,What do ya say...\Nyou and I go ahead and finish this?!
+Dialogue: 105,0:25:34.45,0:25:35.62,Main-207-,Brogy,0,0,0,,Sure...!
+Dialogue: 105,0:25:35.62,0:25:38.00,Main-207-,Brogy,0,0,0,,We can always think\Nthings through after that!
+Dialogue: 105,0:25:38.45,0:25:41.83,Main-207-,SDH,0,0,0,,[fighting sounds]
+Dialogue: 100,0:00:30.84,0:00:34.84,Main-207-,Music,0,0,0,,{\an8}[♪ "Believe" by Meredith McCoy]
+Dialogue: 100,0:25:48.29,0:25:52.19,Main-207-,Brogy,0,0,0,,{\an8}[♪ "That's a Fact!"\Nby Stephanie Young]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}============================SIGNS AND TITLE=========================
+Dialogue: 50,0:01:49.96,0:01:56.01,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(984,978)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(942,984,\1a&H00&)\t(5072,5113,\1a&HFF&)}Straight Ahead!
+Dialogue: 51,0:01:49.96,0:01:56.01,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(984,978)\c&HE7E6E6&\bord0\4a&HFF&}Straight Ahead!
+Dialogue: 50,0:09:03.90,0:09:09.70,Captions-207-,,0,0,0,,{\blur0.7\fad(978,0)\an2\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&H000000&\3c&H000000&\1a&HFF&\t(936,978,\1a&H00&)}At Sea (The Grand Line)
+Dialogue: 51,0:09:03.90,0:09:09.70,Captions-207-,,0,0,0,,{\blur0.7\fad(978,0)\an2\bord0.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\3c&HF9F9FA&\c&HF9F9FA&\1a&HFF&\t(936,978,\1a&H00&)\4a&HFF&}At Sea (The Grand Line)
+Dialogue: 52,0:09:03.90,0:09:09.70,Captions-207-,,0,0,0,,{\blur0.7\fad(978,0)\an2\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&HF9F9FA&\4a&HFF&}At Sea (The Grand Line)
+Dialogue: 50,0:11:53.86,0:11:58.07,Captions-207-,,0,0,0,,{\blur0.7\fad(479,478)\an2\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&H000000&\3c&H000000&\1a&HFF&\t(437,479,\1a&H00&)\t(3732,3774,\1a&HFF&)}Little Garden, Island of Giants
+Dialogue: 51,0:11:53.86,0:11:58.07,Captions-207-,,0,0,0,,{\blur0.7\fad(479,478)\an2\bord0.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\3c&HF9F9FA&\c&HF9F9FA&\1a&HFF&\t(437,479,\1a&H00&)\t(3732,3774,\1a&HFF&)\4a&HFF&}Little Garden, Island of Giants
+Dialogue: 52,0:11:53.86,0:11:58.07,Captions-207-,,0,0,0,,{\blur0.7\fad(479,478)\an2\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&HF9F9FA&\4a&HFF&}Little Garden, Island of Giants
+Dialogue: 50,0:10:05.46,0:10:10.13,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an2\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&H000000&\3c&H000000&\1a&HFF&\t(437,479,\1a&H00&)}Black Wiretapper Snail
+Dialogue: 51,0:10:05.46,0:10:10.13,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an2\bord0.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\3c&HF9F9FA&\c&HF9F9FA&\1a&HFF&\t(437,479,\1a&H00&)\4a&HFF&}Black Wiretapper Snail
+Dialogue: 52,0:10:05.46,0:10:10.13,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an2\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&HF9F9FA&\4a&HFF&}Black Wiretapper Snail
+Dialogue: 50,0:10:35.24,0:10:43.16,Captions-207-,,0,0,0,,{\blur0.7\fad(478,476)\an8\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,450)\c&H000000&\3c&H000000&\1a&HFF&\t(437,478,\1a&H00&)\t(7444,7485,\1a&HFF&)}Mr. 11\NFrontier Agent, Baroque Works
+Dialogue: 51,0:10:35.24,0:10:43.16,Captions-207-,,0,0,0,,{\blur0.7\fad(478,476)\an8\bord0.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,450)\3c&HFAFAFB&\c&HFAFAFB&\1a&HFF&\t(437,478,\1a&H00&)\4a&HFF&\t(7444,7485,\1a&HFF&)}Mr. 11\NFrontier Agent, Baroque Works
+Dialogue: 52,0:10:35.24,0:10:43.16,Captions-207-,,0,0,0,,{\blur0.7\fad(478,476)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,450)\c&HFAFAFB&\4a&HFF&}Mr. 11\NFrontier Agent, Baroque Works
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}===============================CREDITS==============================
+Dialogue: 50,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Video Editing
+Dialogue: 51,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 50,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Gigglebot
+Dialogue: 51,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}Gigglebot
+Dialogue: 50,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Timing
+Dialogue: 51,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\bord0\4a&HFF&}Timing
+Dialogue: 50,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Typesetting
+Dialogue: 51,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Typesetting
+Dialogue: 50,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Gab
+Dialogue: 51,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Gab
+Dialogue: 50,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3400,3445,\1a&HFF&)}Quality Control
+Dialogue: 51,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 50,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3400,3445,\1a&HFF&)}FishyBusyness\NGab\NGalaxy 9000\NPepperjack\NNateTheBird
+Dialogue: 51,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}FishyBusyness\NGab\NGalaxy 9000\NPepperjack\NNateTheBird
+Dialogue: 50,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Soundtracking
+Dialogue: 51,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Soundtracking
+Dialogue: 50,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Halee
+Dialogue: 51,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}Halee
+Dialogue: 50,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Graphics
+Dialogue: 51,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 50,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Datenshi\NHayden
+Dialogue: 51,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}Datenshi\NHayden
+Dialogue: 50,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Karaoke
+Dialogue: 51,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 50,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}KaitouYahiko
+Dialogue: 51,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}KaitouYahiko
+Dialogue: 50,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Closed Captioning
+Dialogue: 51,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Closed Captioning
+Dialogue: 50,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Translation
+Dialogue: 51,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Translation
+Dialogue: 50,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Funimation\NGaijin
+Dialogue: 51,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}Funimation\NGaijin
+Dialogue: 50,0:00:19.73,0:00:21.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Raws
+Dialogue: 51,0:00:19.73,0:00:21.73,Episode-Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,600)\blur0.6\bord0\4a&HFF&}Raws
+Dialogue: 50,0:00:19.73,0:00:21.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1400,1445,\1a&HFF&)}Neo-Raws
+Dialogue: 51,0:00:19.73,0:00:21.73,Episode-Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,600)\blur0.6\bord0\fscx115\fscy120\4a&HFF&}Neo-Raws
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}===============================CREDITS==============================
+Dialogue: 0,0:00:12.87,0:00:14.74,OnePaceLyrics,,0,0,0,,Inherited will...
+Dialogue: 0,0:00:14.74,0:00:17.62,OnePaceLyrics,,0,0,0,,the tides of time, and people's dreams...
+Dialogue: 0,0:00:17.62,0:00:20.33,OnePaceLyrics,,0,0,0,,They cannot be stopped.
+Dialogue: 0,0:00:20.33,0:00:23.50,OnePaceLyrics,,0,0,0,,As long as people seek freedom,
+Dialogue: 0,0:00:23.50,0:00:26.30,OnePaceLyrics,,0,0,0,,these things will never cease to be.
+Dialogue: 0,0:00:34.86,0:00:41.08,OnePaceLyrics,,0,0,0,,I only believe in the future -- I don't care if anyone laughs
+Dialogue: 0,0:00:41.12,0:00:46.60,OnePaceLyrics,,0,0,0,,That racing passion makes you shine
+Dialogue: 0,0:00:46.62,0:00:52.14,OnePaceLyrics,,0,0,0,,It's too bright, but I want to gaze at it
+Dialogue: 0,0:00:52.48,0:00:56.12,OnePaceLyrics,,0,0,0,,I sense "aesthetics" somewhere
+Dialogue: 0,0:00:59.48,0:01:02.74,OnePaceLyrics,,0,0,0,,I follow, follow in the footsteps
+Dialogue: 0,0:01:02.74,0:01:06.03,OnePaceLyrics,,0,0,0,,of a dream that resembles no one
+Dialogue: 0,0:01:06.03,0:01:09.26,OnePaceLyrics,,0,0,0,,Until I dramatically get it
+Dialogue: 0,0:01:18.12,0:01:21.16,OnePaceLyrics,,0,0,0,,I'm going to catch, catch the shape
+Dialogue: 0,0:01:21.26,0:01:24.24,OnePaceLyrics,,0,0,0,,of a dream no one can see
+Dialogue: 0,0:01:24.52,0:01:30.26,OnePaceLyrics,,0,0,0,,I'm going to go with you, so passionate feelings
+Dialogue: 0,0:01:30.50,0:01:33.62,OnePaceLyrics,,0,0,0,,I don't really need everything to add up
+Dialogue: 0,0:01:33.60,0:01:36.79,OnePaceLyrics,,0,0,0,,Rather than run-of-the-mill daily life,
+Dialogue: 0,0:01:36.80,0:01:40.39,OnePaceLyrics,,0,0,0,,run for paradise instead
+Dialogue: 0,0:25:46.58,0:25:50.15,OnePaceLyrics,,0,0,0,,The scope of this planet's so vast and so grand
+Dialogue: 0,0:25:50.11,0:25:53.50,OnePaceLyrics,,0,0,0,,That if treasure's out there, well where do you start?
+Dialogue: 0,0:25:53.45,0:25:56.79,OnePaceLyrics,,0,0,0,,Keep your wits about you, don’t leave it to chance
+Dialogue: 0,0:25:56.81,0:26:00.89,OnePaceLyrics,,0,0,0,,that in the end you’re still rolling the dice
+Dialogue: 0,0:25:56.81,0:26:00.89,OnePaceLyrics,,0,0,0,,Yeah play it smart but don’t forget
+Dialogue: 0,0:26:02.93,0:26:04.06,OnePaceLyrics,,0,0,0,,And that's why...
+Dialogue: 0,0:26:06.80,0:26:10.09,OnePaceLyrics,,0,0,0,,If someone gets in our way, well who cares?
+Dialogue: 0,0:26:10.14,0:26:13.48,OnePaceLyrics,,0,0,0,,If someone’s running their mouth, well who cares?
+Dialogue: 0,0:26:13.46,0:26:18.97,OnePaceLyrics,,0,0,0,,Let's sail out, yeah we'll tell all the losers here "bon voyage"
+Dialogue: 0,0:26:18.73,0:26:20.66,OnePaceLyrics,,0,0,0,,Get lost and stay
+Dialogue: 0,0:26:20.42,0:26:26.78,OnePaceLyrics,,0,0,0,,is dumb, I'm gonna get it done
+Dialogue: 0,0:26:20.42,0:26:26.78,OnePaceLyrics,,0,0,0,,Cause even if you think what I'm doing
+Dialogue: 0,0:26:26.79,0:26:33.36,OnePaceLyrics,,0,0,0,,The more impossible the impressive, reach for the stars
+Dialogue: 0,0:26:33.47,0:26:40.08,OnePaceLyrics,,0,0,0,,is dumb, I'm gonna take you on
+Dialogue: 0,0:26:33.47,0:26:40.08,OnePaceLyrics,,0,0,0,,Yeah, even if you think what I'm doing
+Dialogue: 0,0:26:40.11,0:26:46.75,OnePaceLyrics,,0,0,0,,If we can sail across this vast sea we’ll find a paradise
+Dialogue: 0,0:26:47.10,0:26:52.46,OnePaceLyrics,,0,0,0,,next time you look out your telescope
+Dialogue: 0,0:26:47.10,0:26:52.46,OnePaceLyrics,,0,0,0,,Go ahead and give it your best,
+Dialogue: 0,0:26:52.22,0:26:54.26,OnePaceLyrics,,0,0,0,,You’ll find you’re one step closer
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e0;1;2
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e1;1;2
+Data: 7,_aegi_folddata,e1;1;1
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e1;1;9
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e1;1;11
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e1;1;13

@@ -1,0 +1,383 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1912
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.49375,0,1,3.7,0,7,15,15,15,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:38.75,0:01:38.77,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:04.46,0:00:04.48,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:38.75,0:01:48.75,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:45.80,0:01:49.97,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Far away, but not long ago,\NZoro found himself trapped
+Dialogue: 100,0:01:49.97,0:01:53.48,Narrator-207+,Narrator,0,0,0,,on a certain gloomy island with Perona.
+Dialogue: 100,0:01:57.33,0:01:58.80,Main-207+,Narrator,0,0,0,,The heck is this?
+Dialogue: 100,0:01:59.60,0:02:01.10,Main-207+,Narrator,0,0,0,,It looks like a grave.
+Dialogue: 100,0:02:01.10,0:02:02.94,Main-207+,Narrator,0,0,0,,The question's who made it?
+Dialogue: 100,0:02:03.51,0:02:05.61,Main-207+,Zoro,0,0,0,,[ZORO] Whoever they are,\Nthey've got some skill.
+Dialogue: 100,0:02:05.61,0:02:07.81,Main-207+,Narrator,0,0,0,,It was carved straight\Nout of that tree.
+Dialogue: 100,0:02:07.81,0:02:10.65,Main-207+,Perona,0,0,0,,[PERONA] I dunno if this is\N"good creepy" or "bad creepy."
+Dialogue: 100,0:02:11.51,0:02:12.18,Main-207-,Narrator,0,0,0,,[ZORO growls]
+Dialogue: 100,0:02:19.06,0:02:20.12,Main-207-,Luffy,0,0,0,,[ZORO gasps]
+Dialogue: 100,0:02:21.66,0:02:23.03,Main-207+,Luffy,0,0,0,,They're fast.
+Dialogue: 100,0:02:40.24,0:02:42.15,Main-207+,Narrator,0,0,0,,Damn it. He's strong, too!
+Dialogue: 100,0:02:42.15,0:02:44.78,Main-207+,Narrator,0,0,0,,Uh-oh! Look out!
+Dialogue: 100,0:02:44.78,0:02:45.62,Main-207-,Narrator,0,0,0,,[ZORO grunts]
+Dialogue: 100,0:02:47.82,0:02:49.45,Main-207-,Narrator,0,0,0,,[PERONA gasping]
+Dialogue: 100,0:02:59.46,0:03:01.23,Main-207+,Narrator,0,0,0,,What are those things?
+Dialogue: 100,0:03:16.28,0:03:19.85,Narrator-207+,Narrator,0,0,0,,{\an8}[NARRATOR] This is Lazy Bones Island\Nin the Land of Poverty, Hungeria.
+Dialogue: 100,0:03:19.85,0:03:21.32,Narrator-207+,Narrator,0,0,0,,{\an8}Sent here by Kuma,
+Dialogue: 100,0:03:21.33,0:03:25.80,Narrator-207+,Narrator,0,0,0,,Brook was mistaken for Satan\Nby the island's inhabitants.
+Dialogue: 100,0:03:35.23,0:03:38.10,Main-207+,Brook,0,0,0,,[yawns] How lovely!\NAnother perfect day!
+Dialogue: 100,0:03:41.34,0:03:42.21,Main-207-,Worshipper D,0,0,0,,[screams]
+Dialogue: 100,0:03:42.91,0:03:44.74,Main-207+,Worshipper D,0,0,0,,[WORSHIPPER D] It's the Longarm Tribe!
+Dialogue: 100,0:03:44.74,0:03:45.71,Main-207+,Sanji,0,0,0,,Oh, no.
+Dialogue: 100,0:03:48.51,0:03:50.55,Main-207-,Sanji,0,0,0,,[groans]
+Dialogue: 100,0:03:50.55,0:03:52.62,Main-207-,Sanji,0,0,0,,[gags]
+Dialogue: 100,0:03:54.12,0:03:56.65,Main-207+,Girl A,0,0,0,,[GIRL A] No! Help me!
+Dialogue: 100,0:03:55.85,0:03:56.65,Main-207-,Satan,0,0,0,,{\an8}[SATAN worshipper g screams]
+Dialogue: 100,0:03:56.65,0:03:57.99,Main-207-,Brook,0,0,0,,[BROOK gasps]
+Dialogue: 100,0:03:57.99,0:04:00.76,Main-207+,Brook,0,0,0,,You're in trouble\Nthis time! You hear me?
+Dialogue: 100,0:04:00.76,0:04:02.86,Main-207+,Worshipper I,0,0,0,,[WORSHIPPER I] Put her down now!
+Dialogue: 100,0:04:02.86,0:04:04.89,Main-207+,Worshipper J,0,0,0,,[WORSHIPPER J] We're\Nnot gonna warn you again!
+Dialogue: 100,0:04:04.89,0:04:06.70,Main-207+,Sanji,0,0,0,,Let my daughter go!
+Dialogue: 100,0:04:06.70,0:04:10.30,Main-207+,Sanji,0,0,0,,We've had enough of this!\NWe'll give you a taste of hell!
+Dialogue: 100,0:04:11.20,0:04:16.14,Main-207-,Brook,0,0,0,,[BROOK gasping]
+Dialogue: 100,0:04:17.87,0:04:20.14,Main-207+,Franky,0,0,0,,[screams] Don't let them take me away!
+Dialogue: 100,0:04:20.84,0:04:23.18,Main-207+,Luffy,0,0,0,,Uh, they're really kidnapping\Nher, aren't they?
+Dialogue: 100,0:04:23.18,0:04:24.75,Main-207+,Worshipper L,0,0,0,,[WORSHIPPER L] Uh-huh.
+Dialogue: 100,0:04:24.75,0:04:26.28,Main-207+,Pekkori,0,0,0,,[PEKKORI] Unless you curse them!
+Dialogue: 100,0:04:26.28,0:04:27.88,Main-207+,Narrator,0,0,0,,Yes, now is the time!
+Dialogue: 100,0:04:27.88,0:04:29.55,Main-207+,Worshippers,0,0,0,,[WORSHIPPERS] Mm-hm. Mm-hm.
+Dialogue: 100,0:04:29.55,0:04:32.26,Main-207+,Brook,0,0,0,,[BROOK] Never mind that!\NShouldn't we be chasing them?
+Dialogue: 100,0:04:32.26,0:04:33.52,Main-207+,Girl A,0,0,0,,[GIRL A] Lord Satan!
+Dialogue: 100,0:04:33.52,0:04:34.06,Main-207+,Brook,0,0,0,,[BROOK] Uh?!
+Dialogue: 100,0:04:37.93,0:04:40.03,Main-207+,Brook,0,0,0,,We're too late.
+Dialogue: 100,0:04:40.03,0:04:41.26,Main-207+,Brook,0,0,0,,Did you hear us, Satan?
+Dialogue: 100,0:04:41.26,0:04:42.06,Main-207+,Brook,0,0,0,,[BROOK] Huh?
+Dialogue: 100,0:04:42.06,0:04:44.27,Main-207+,Pekkori,0,0,0,,[PEKKORI] Did you?\NWe were cheering extra hard!
+Dialogue: 100,0:04:44.27,0:04:46.67,Main-207+,Brook,0,0,0,,You can save us now, oh Dark Lord!
+Dialogue: 100,0:04:46.67,0:04:48.47,Main-207+,Worshippers,0,0,0,,[WORSHIPPERS]\N– Give it your best!\N– Give it your best!
+Dialogue: 100,0:04:48.47,0:04:53.11,Main-207+,Brook,0,0,0,,[BROOK] Oh... I see what got\Nthem in this situation now.
+Dialogue: 100,0:04:53.11,0:04:54.41,Main-207+,Brook,0,0,0,,They're lazy!
+Dialogue: 100,0:04:56.75,0:04:59.05,Thoughts-207+,Brook,0,0,0,,[BROOK] But that young lady is still a victim.
+Dialogue: 100,0:04:59.05,0:05:02.32,Thoughts-207+,Sanji,0,0,0,,I can't allow her to suffer\Nsuch a cruel fate.
+Dialogue: 100,0:05:02.32,0:05:04.69,Main-207+,Sanji,0,0,0,,I will save her. At the very least,
+Dialogue: 100,0:05:04.69,0:05:08.39,Main-207+,Sanji,0,0,0,,I owe you for the food.\NNot to mention the panties.
+Dialogue: 100,0:05:08.39,0:05:10.83,Main-207-,Sanji,0,0,0,,{\t(1920,2910,1,\c&H000000&)}[WORSHIPPERS cheer]
+Dialogue: 100,0:05:12.33,0:05:18.37,Main-207+,Sanji,0,0,0,,[WORSHIPPERS]\N– Lord Satan! Lord Satan!\N– Lord Satan! Lord Satan!
+Dialogue: 100,0:05:18.37,0:05:20.87,Main-207+,Worshippers,0,0,0,,Lord Satan! Lord Satan!
+Dialogue: 100,0:05:21.67,0:05:25.34,Thoughts-207+,Brook,0,0,0,,[BROOK] You must forgive me,\NLuffy. Everyone.
+Dialogue: 100,0:05:25.34,0:05:29.51,Thoughts-207+,Sanji,0,0,0,,Right now I'm rather busy\Nbeing Satan in a sea of underwear.
+Dialogue: 100,0:05:29.51,0:05:32.72,Thoughts-207+,Sanji,0,0,0,,I'm afraid our reunion\Nwill have to wait.
+Dialogue: 100,0:05:32.72,0:05:36.12,Thoughts-207+,Sanji,0,0,0,,I owe my odd new friends\Na debt of gratitude.
+Dialogue: 100,0:05:36.12,0:05:38.96,Thoughts-207+,Sanji,0,0,0,,But I am confident that I\Nshall resolve this quickly,
+Dialogue: 100,0:05:38.96,0:05:41.26,Thoughts-207+,Sanji,0,0,0,,and I hope you keep safe until then.
+Dialogue: 100,0:05:50.67,0:05:53.87,Narrator-207+,Narrator,0,0,0,,{\an8}[NARRATOR] Deep in the South Blue\Nlies Birdie Kingdom,
+Dialogue: 100,0:05:53.87,0:05:57.36,Narrator-207+,Narrator,0,0,0,,{\an8}where a race of giant\Nbirds reign supreme.
+Dialogue: 100,0:06:08.82,0:06:12.09,Main-207+,Narrator,0,0,0,,[sighs] Oh, man, I really\Nwant off this stinking island.
+Dialogue: 100,0:06:12.96,0:06:15.50,Main-207+,Narrator,0,0,0,,{\t(2015,2500,1,\3c&HFFFFFF&\4c&HFFFFFF&)}This place is seriously the worst.
+Dialogue: 100,0:06:16.99,0:06:19.40,Main-207+,Chopper,0,0,0,,[CHOPPER] Birds treating me like I'm their toy.
+Dialogue: 100,0:06:20.73,0:06:24.27,Main-207+,Narrator,0,0,0,,And humans constantly trying\Nto eat me in a hot pot.
+Dialogue: 100,0:06:26.17,0:06:29.91,Main-207+,Chopper,0,0,0,,[CHOPPER] If that's not bad enough,\Nand it really is,
+Dialogue: 100,0:06:31.17,0:06:34.58,Main-207+,Narrator,0,0,0,,the birds and the humans won't\Nstop fighting each other.
+Dialogue: 100,0:06:39.45,0:06:41.32,Main-207+,Narrator,0,0,0,,There's gotta be a way out of here.
+Dialogue: 100,0:06:41.65,0:06:44.39,Main-207-,SDH,0,0,0,,[chirps]
+Dialogue: 100,0:06:50.16,0:06:52.13,Main-207-,SDH,0,0,0,,[birdie chirps]
+Dialogue: 100,0:06:53.06,0:06:55.20,Narrator-207+,Narrator,0,0,0,,[NARRATOR] positioned\Ndeep in the Grand Line,
+Dialogue: 100,0:06:55.20,0:06:59.87,Narrator-207+,Narrator,0,0,0,,{\an8}we find Peachy Island, home\Nof the Kamabakka Kingdom.
+Dialogue: 100,0:07:02.51,0:07:03.81,Main-207+,Narrator,0,0,0,,[SANJI pants] Where am I?
+Dialogue: 100,0:07:03.81,0:07:05.24,Main-207+,Narrator,0,0,0,,I wasn't even looking.
+Dialogue: 100,0:07:05.24,0:07:06.94,Main-207+,Narrator,0,0,0,,Am I safe in here?
+Dialogue: 100,0:07:08.01,0:07:10.31,Main-207+,Narrator,0,0,0,,What the hell is wrong\Nwith you psychos?!
+Dialogue: 100,0:07:11.25,0:07:12.05,Main-207-,Sanji,0,0,0,,[laughs]
+Dialogue: 100,0:07:12.05,0:07:14.05,Main-207-,Sanji,0,0,0,,[SANJI screams]
+Dialogue: 100,0:07:26.03,0:07:26.66,Main-207+,Narrator,0,0,0,,[groaning] Ow.
+Dialogue: 100,0:07:26.66,0:07:28.43,Main-207+,Caroline,0,0,0,,[CAROLINE] I've been waitin' for you.
+Dialogue: 100,0:07:28.43,0:07:29.13,Main-207+,Sanji,0,0,0,,[SANJI] Uh...
+Dialogue: 100,0:07:37.51,0:07:39.38,Main-207+,Sanji,0,0,0,,You do not disrespect her like that.
+Dialogue: 100,0:07:39.38,0:07:42.35,Main-207+,Sanji,0,0,0,,Hey, hold on. Who is this bastard?
+Dialogue: 100,0:07:52.46,0:07:58.53,Thoughts-207+,Sanji,0,0,0,,[SANJI] "Dear Nami and Robin, how are you?\NI hope this finds you well.
+Dialogue: 100,0:07:58.53,0:08:02.26,Thoughts-207+,Sanji,0,0,0,,I do so look forward\Nto seeing the two of you again.
+Dialogue: 100,0:08:02.26,0:08:07.44,Thoughts-207+,Sanji,0,0,0,,I'm certain when that time comes,\Nwe'll be better friends than ever before!"
+Dialogue: 100,0:08:23.72,0:08:28.12,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Far away, but not long ago,\Non a Sky Island known as Weatheria.
+Dialogue: 100,0:08:28.12,0:08:34.01,Narrator-207+,Narrator,0,0,0,,A weather wizard, or rather a weather\Nscientist, continued his studies.
+Dialogue: 100,0:08:38.94,0:08:40.44,Main-207+,Jinbe,0,0,0,,[HAREDAS] Young lady!
+Dialogue: 100,0:08:40.44,0:08:41.24,Main-207-,Jinbe,0,0,0,,[NAMI gasps]
+Dialogue: 100,0:08:41.64,0:08:43.74,Main-207+,Jinbe,0,0,0,,Over here!
+Dialogue: 100,0:08:43.74,0:08:45.04,Main-207+,Nami,0,0,0,,[NAMI] A ship?
+Dialogue: 100,0:08:47.48,0:08:51.58,Main-207+,Nami,0,0,0,,[NAMI] Whoa. What the heck? It flies?
+Dialogue: 100,0:08:55.32,0:08:57.35,Main-207+,Luffy,0,0,0,,[yelps] Uh, no! No!
+Dialogue: 100,0:09:00.42,0:09:01.86,Main-207+,Luffy,0,0,0,,Here we go!
+Dialogue: 100,0:09:01.86,0:09:02.93,Main-207+,Nami,0,0,0,,[NAMI] Huh? [screams]
+Dialogue: 100,0:09:12.44,0:09:16.34,Main-207+,Nami,0,0,0,,That's the island I was looking for;\Nlet's land there!
+Dialogue: 100,0:09:20.04,0:09:21.58,Main-207+,Nami,0,0,0,,[NAMI] It's so dry.
+Dialogue: 100,0:09:25.92,0:09:29.15,Main-207+,Mayor,0,0,0,,[MAYOR] You can save our island?\NAnd we're to believe that?
+Dialogue: 100,0:09:29.15,0:09:30.49,Main-207+,Haredas,0,0,0,,[HAREDAS] Why not?
+Dialogue: 100,0:09:30.49,0:09:33.26,Main-207+,Perona,0,0,0,,Thankfully, I'm\Nan expert with the weather.
+Dialogue: 100,0:09:33.26,0:09:35.59,Main-207+,Perona,0,0,0,,I'll gladly summon a shower or two!
+Dialogue: 100,0:09:35.59,0:09:36.86,Main-207+,Villagers,0,0,0,,{\an1\pos(421.5,1053)}[VILLAGERS gasp] [MAYOR] You jest!
+Dialogue: 100,0:09:39.00,0:09:41.96,Main-207+,Perona,0,0,0,,So, how about we make a little deal?
+Dialogue: 100,0:09:41.96,0:09:44.63,Main-207+,Nami,0,0,0,,Does a hundred million\Nberries sound fair?
+Dialogue: 100,0:09:44.63,0:09:46.04,Main-207+,Nami,0,0,0,,That's a lot!
+Dialogue: 100,0:09:46.04,0:09:48.14,Main-207-,Prisoners,0,0,0,,– [VILLAGERS gasp]\N– [MAYOR sighs]
+Dialogue: 100,0:09:48.47,0:09:51.71,Main-207+,Haredas,0,0,0,,[HAREDAS] Hm? Did I highball it a bit?
+Dialogue: 100,0:09:51.71,0:09:54.78,Main-207+,Nami,0,0,0,,Are you kidding me?!\NDo they look rich to you?!
+Dialogue: 100,0:09:57.18,0:10:01.02,Main-207+,Nami,0,0,0,,I see. Well, how does a hundred sound?
+Dialogue: 100,0:10:01.02,0:10:02.99,Main-207+,Nami / Zoro,0,0,0,,– [NAMI] Huh?\N– [VILLAGERS] So cheap!
+Dialogue: 100,0:10:10.99,0:10:15.63,Main-207+,Narrator,0,0,0,,What's that? Soap bubbles, maybe?
+Dialogue: 100,0:10:16.57,0:10:18.63,Main-207+,Narrator,0,0,0,,Looks like there's something inside.
+Dialogue: 100,0:10:20.24,0:10:21.50,Main-207+,Narrator,0,0,0,,[HAREDAS laughs] One more thing.
+Dialogue: 100,0:10:21.50,0:10:24.97,Main-207+,Prisoners,0,0,0,,Could you take this and generate\Nsome wind for me, please?
+Dialogue: 100,0:10:25.91,0:10:30.91,Main-207+,Luffy,0,0,0,,Oh, I see... Do you want it full power?
+Dialogue: 100,0:10:30.91,0:10:32.38,Main-207+,Haredas,0,0,0,,[HAREDAS] But of course!
+Dialogue: 100,0:10:59.61,0:11:01.31,Main-207-,Nami,0,0,0,,{\an8}[VILLAGERS gasp]
+Dialogue: 100,0:11:01.08,0:11:03.41,Main-207+,Nami,0,0,0,,Rain clouds? But that can't be!
+Dialogue: 100,0:11:20.66,0:11:23.17,Main-207-,Narrator,0,0,0,,[VILLAGERS cheer]
+Dialogue: 100,0:11:23.17,0:11:25.67,Main-207+,Villager B,0,0,0,,[VILLAGER B] It's raining!
+Dialogue: 100,0:11:25.67,0:11:27.90,Main-207+,Villager C,0,0,0,,[VILLAGER C] Yeah!
+Dialogue: 100,0:11:28.50,0:11:30.47,Main-207-,Narrator,0,0,0,,[CHILDREN laugh]
+Dialogue: 100,0:11:39.05,0:11:40.52,Main-207+,Haredas,0,0,0,,[HAREDAS] What did I tell you?
+Dialogue: 100,0:11:40.98,0:11:43.99,Main-207-,Narrator,0,0,0,,[laughs]
+Dialogue: 100,0:11:45.19,0:11:47.69,Main-207+,Luffy,0,0,0,,They sure are happy, aren't they?
+Dialogue: 100,0:11:47.69,0:11:51.96,Main-207+,Haredas,0,0,0,,[HAREDAS] The science of weather\Nhas many wonderful applications!
+Dialogue: 100,0:12:01.64,0:12:03.07,Narrator-207+,Narrator,0,0,0,,[NARRATOR] This is the Mechanical Island,
+Dialogue: 100,0:12:03.07,0:12:04.77,Narrator-207+,Narrator,0,0,0,,Futureland Baldimore,
+Dialogue: 100,0:12:04.77,0:12:08.04,Narrator-207+,Narrator,0,0,0,,also known as the birthplace\Nof the genius.
+Dialogue: 100,0:12:13.28,0:12:14.98,Main-207+,Narrator,0,0,0,,We better get him\Nto the hospital, Kitton.
+Dialogue: 100,0:12:14.98,0:12:15.92,Main-207+,Kitton,0,0,0,,[KITTON] Yeah.
+Dialogue: 100,0:12:38.17,0:12:41.21,Main-207+,Surgeon 418A,0,0,0,,[SURGEON 418A] Well,\Nhe's definitely a cyborg.
+Dialogue: 100,0:12:41.21,0:12:43.75,Main-207+,Surgeon 418B,0,0,0,,[SURGEON 418B] I can't\Nbelieve he runs on cola.
+Dialogue: 100,0:12:43.75,0:12:44.95,Main-207+,Surgeon 418C,0,0,0,,[SURGEON 418C] What should we do?
+Dialogue: 100,0:12:44.95,0:12:47.45,Main-207+,Surgeon 418B,0,0,0,,We don't have any sodas to refuel him.
+Dialogue: 100,0:12:48.25,0:12:49.72,Main-207+,Surgeon 418B,0,0,0,,[SURGEON 418B] There's no time to lose.
+Dialogue: 100,0:12:49.72,0:12:50.75,Main-207+,Surgeon 418B,0,0,0,,We need to begin.
+Dialogue: 100,0:12:50.75,0:12:51.49,Main-207+,Surgeon 418A,0,0,0,,[SURGEON 418A] Right.
+Dialogue: 100,0:13:10.61,0:13:11.87,Main-207+,Franky,0,0,0,,Hey, mister!
+Dialogue: 100,0:13:17.78,0:13:20.82,Main-207+,Franky,0,0,0,,Hello. You're the young\Nlad from earlier, correct?
+Dialogue: 100,0:13:20.82,0:13:23.79,Main-207+,Franky,0,0,0,,I do hope that I haven't\Nkept you waiting for too long.
+Dialogue: 100,0:13:25.49,0:13:27.12,Main-207+,Franky,0,0,0,,Yeah, you're definitely different.
+Dialogue: 100,0:13:27.12,0:13:28.89,Main-207+,Franky,0,0,0,,What did they do to you?
+Dialogue: 100,0:13:28.89,0:13:31.89,Main-207+,Franky,0,0,0,,[FRANKY] Well, it seems that cola\Nis hard to come by here,
+Dialogue: 100,0:13:31.89,0:13:34.83,Main-207+,Franky,0,0,0,,so they brewed up\Nsome fine hot tea instead.
+Dialogue: 100,0:13:34.83,0:13:36.63,Main-207+,Franky,0,0,0,,Darjeeling, to be precise.
+Dialogue: 100,0:13:36.63,0:13:38.47,Main-207+,Franky,0,0,0,,Hot tea?
+Dialogue: 100,0:13:44.47,0:13:47.34,Main-207+,Franky,0,0,0,,The aroma and flavor are truly super.
+Dialogue: 100,0:13:50.91,0:13:54.35,Main-207+,Franky,0,0,0,,Lovely. There's really\Nnothing quite so relaxing.
+Dialogue: 100,0:13:54.35,0:13:56.89,Main-207+,Franky,0,0,0,,Okay. If you say so.
+Dialogue: 100,0:13:57.69,0:14:00.06,Main-207+,Franky,0,0,0,,I'm sorry, where are my manners?
+Dialogue: 100,0:14:03.36,0:14:06.53,Main-207+,Franky,0,0,0,,[FRANKY] Enjoy. Careful, it's hot.
+Dialogue: 100,0:14:13.74,0:14:16.17,Main-207+,Kitton,0,0,0,,No, no, this is weird! It's all wrong!
+Dialogue: 100,0:14:16.17,0:14:18.41,Main-207+,Kitton,0,0,0,,Hey, Mister! You're not funny now.
+Dialogue: 100,0:14:18.41,0:14:20.01,Main-207+,Kitton,0,0,0,,I liked you more the way you were!
+Dialogue: 100,0:14:20.01,0:14:21.91,Main-207+,Franky,0,0,0,,Oh? Is that so?
+Dialogue: 100,0:14:33.86,0:14:37.26,Main-207-,Taroimo,0,0,0,,[TAROIMO howling]
+Dialogue: 100,0:14:46.94,0:14:48.44,Main-207+,Franky,0,0,0,,[FRANKY] It's cold!
+Dialogue: 100,0:14:48.44,0:14:51.51,Main-207+,Franky,0,0,0,,How on earth did I end up\Nout here in the elements?
+Dialogue: 100,0:14:53.58,0:14:58.15,Main-207+,Franky,0,0,0,,Ah! How lovely, a scarf for me? Thanks.
+Dialogue: 100,0:15:05.55,0:15:07.79,Main-207+,Franky,0,0,0,,[FRANKY] Oh my, oh my, oh my, oh my!
+Dialogue: 100,0:15:07.79,0:15:08.72,Main-207+,Franky,0,0,0,,Goodness!
+Dialogue: 100,0:15:08.72,0:15:10.73,Main-207+,Franky,0,0,0,,This... This is the nightmare!
+Dialogue: 100,0:15:14.53,0:15:19.94,Main-207+,Franky,0,0,0,,[FRANKY] "Keep Out, this is an enclosed\Nforest of mechanical animals."
+Dialogue: 100,0:15:21.50,0:15:24.51,Main-207-,Franky,0,0,0,,[cyborg animals clamor]
+Dialogue: 100,0:15:32.35,0:15:37.02,Main-207-,Franky,0,0,0,,[cyborg animals growl]
+Dialogue: 100,0:15:50.30,0:15:53.50,Main-207+,Kitton,0,0,0,,Ready for plan A: Surprise\NAwakening in the Jungle!
+Dialogue: 100,0:15:53.50,0:15:54.34,Main-207-,Taroimo,0,0,0,,[TAROIMO pants]
+Dialogue: 100,0:15:54.80,0:15:56.81,Main-207+,Kitton,0,0,0,,[KITTON] Nothing's more\Nwild than mecha animals!
+Dialogue: 100,0:15:56.81,0:15:59.01,Main-207+,Kitton,0,0,0,,This'll get him back\Non track for sure! [laughs]
+Dialogue: 100,0:15:59.01,0:16:02.24,Main-207+,Franky,0,0,0,,Now, now, let's all calm\Ndown, shall we be friends?
+Dialogue: 100,0:16:02.24,0:16:04.78,Main-207+,Franky,0,0,0,,Because you seem agitated this morning.
+Dialogue: 100,0:16:04.78,0:16:06.75,Main-207+,Franky,0,0,0,,Did you remember to eat your breakfast?
+Dialogue: 100,0:16:06.75,0:16:09.02,Main-207+,Franky,0,0,0,,It is the most important\Nmeal of the day, you know.
+Dialogue: 100,0:16:09.02,0:16:12.12,Main-207+,Franky,0,0,0,,Let's work on getting\Nthose blood sugar levels up!
+Dialogue: 100,0:16:12.52,0:16:16.93,Main-207+,Franky,0,0,0,,Huh? Hold on a second, that means\Nit's breakfast time for me, too!
+Dialogue: 100,0:16:12.52,0:16:13.22,Main-207-,Franky,0,0,0,,{\an8}[cyborg animals growl]
+Dialogue: 100,0:16:16.93,0:16:20.23,Main-207+,Franky,0,0,0,,Ahhh, you silly goose! Ha, ha, ha.
+Dialogue: 100,0:16:24.77,0:16:29.47,Main-207+,Franky,0,0,0,,Delicious! No better way to start\Nthe day than with a cup of tea! Ha!
+Dialogue: 100,0:16:30.34,0:16:31.94,Main-207+,Franky,0,0,0,,Would you care for some tea, too?
+Dialogue: 100,0:16:37.55,0:16:40.55,Main-207+,Franky,0,0,0,,Ah! Let's cherish\Nevery moment, friends!
+Dialogue: 100,0:16:40.55,0:16:42.89,Main-207+,Kitton,0,0,0,,[KITTON] Ah... It's not working!
+Dialogue: 100,0:16:44.62,0:16:45.35,Main-207-,Kitton & Taroimo,0,0,0,,[KITTON, TAROIMO gasp]
+Dialogue: 100,0:16:49.02,0:16:49.69,Main-207-,Kitton,0,0,0,,– [cyborg ape whoops]\N– [KITTON screams]
+Dialogue: 100,0:16:55.66,0:16:57.37,Main-207-,Kitton,0,0,0,,[KITTON screaming]
+Dialogue: 100,0:17:09.01,0:17:10.38,Main-207-,Captain,0,0,0,,[TAROIMO barks]
+Dialogue: 100,0:17:10.38,0:17:12.41,Main-207+,Kitton,0,0,0,,Someone help us!
+Dialogue: 100,0:17:16.79,0:17:18.39,Main-207+,Franky,0,0,0,,Violence is never the a–
+Dialogue: 100,0:17:18.39,0:17:19.36,Main-207-,Franky,0,0,0,,[FRANKY groans]
+Dialogue: 100,0:17:20.69,0:17:22.79,Main-207+,Franky,0,0,0,,I know that you're at an age\Nwhen you want to be naughty.
+Dialogue: 100,0:17:24.39,0:17:29.77,Main-207+,Franky,0,0,0,,But listen... we can...\Nsort this out...
+Dialogue: 100,0:17:29.77,0:17:31.60,Main-207+,Franky,0,0,0,,like gentlemen, right?
+Dialogue: 100,0:17:32.10,0:17:36.81,Main-207+,Franky,0,0,0,,Nothing... good... ever\Ncomes... from violence!
+Dialogue: 100,0:17:36.81,0:17:39.48,Main-207+,Kitton,0,0,0,,Come on, just fight back! Please!
+Dialogue: 100,0:17:39.48,0:17:41.64,Main-207+,Kitton,0,0,0,,You can't reason with gorillas!
+Dialogue: 100,0:17:41.64,0:17:42.98,Main-207+,Franky,0,0,0,,Rela...
+Dialogue: 100,0:17:43.68,0:17:46.85,Main-207+,Franky,0,0,0,,Listen to... Listen\Nto what I have to...
+Dialogue: 100,0:17:46.85,0:17:51.75,Main-207+,Franky,0,0,0,,If you'd let me talk... I\Nhave... wisdom to impart!
+Dialogue: 100,0:17:53.69,0:17:54.69,Main-207+,Franky,0,0,0,,To...
+Dialogue: 100,0:17:55.46,0:17:59.23,Main-207+,Franky,0,0,0,,My friend... we must... not...
+Dialogue: 100,0:18:00.90,0:18:02.23,Main-207+,Franky,0,0,0,,We...
+Dialogue: 100,0:18:05.13,0:18:05.97,Main-207-,Franky,0,0,0,,[cyborg animals growl]
+Dialogue: 100,0:18:11.07,0:18:12.14,Main-207-,Franky,0,0,0,,[cyborg animals growl]
+Dialogue: 100,0:18:14.74,0:18:21.48,Main-207+,Franky,0,0,0,,[FRANKY] Ohh, yeah! Super!
+Dialogue: 100,0:18:21.48,0:18:26.82,Main-207-,Franky,0,0,0,,[FRANKY yells]
+Dialogue: 100,0:18:27.99,0:18:30.73,Main-207+,Franky,0,0,0,,Who do you think I am,\Nyou punks, chopped liver?
+Dialogue: 100,0:18:30.73,0:18:33.36,Main-207+,Franky,0,0,0,,You can't step to Franky!
+Dialogue: 100,0:18:33.36,0:18:37.27,Main-207+,Franky,0,0,0,,He's back! You were seriously\Nstarting to scare me!
+Dialogue: 100,0:18:37.27,0:18:40.10,Main-207+,Franky,0,0,0,,[FRANKY] Oh yeah, wow!
+Dialogue: 100,0:18:41.97,0:18:43.37,Main-207+,Kitton,0,0,0,,[KITTON] What's wrong?
+Dialogue: 100,0:18:44.41,0:18:47.88,Main-207+,Franky,0,0,0,,[FRANKY] I cooled off a bit\Nand ran out of steam, literally.
+Dialogue: 100,0:18:47.88,0:18:51.28,Main-207+,Kitton,0,0,0,,Huh? You mean... you're\Ngonna turn back?
+Dialogue: 100,0:18:53.28,0:18:55.85,Main-207+,Kitton,0,0,0,,Oh, I know just the place to go!
+Dialogue: 100,0:19:03.43,0:19:06.30,Main-207+,Kitton,0,0,0,,My Grandpa told me there's\Nsome dangerous stuff in there.
+Dialogue: 100,0:19:06.30,0:19:09.73,Main-207+,Kitton,0,0,0,,But it's an emergency and I have you\Nto protect me, so it should be okay.
+Dialogue: 100,0:19:11.20,0:19:14.60,Main-207-,SDH,0,0,0,,[thud]
+Dialogue: 100,0:19:30.69,0:19:32.96,Main-207+,Guard 1,0,0,0,,Here's your breakfast,\Nlunch, and dinner.
+Dialogue: 100,0:19:32.96,0:19:35.32,Main-207+,Guard 1,0,0,0,,Once you finish that, we'll\Nget back to our questioning.
+Dialogue: 100,0:19:35.32,0:19:36.99,Main-207+,Robin,0,0,0,,Oh, I can hardly wait.
+Dialogue: 100,0:19:36.99,0:19:39.06,Main-207-,Captain Jerk,0,0,0,,[CAPTAIN JERK chuckles]
+Dialogue: 100,0:19:39.06,0:19:40.10,Main-207-,Robin,0,0,0,,[ROBIN gasps]
+Dialogue: 100,0:19:43.83,0:19:47.97,Main-207+,Man A,0,0,0,,[MAN A] Not to intrude, but it sounds like\Nyou've been hurt pretty bad, young lady.
+Dialogue: 100,0:19:47.97,0:19:48.64,Main-207+,Man a,0,0,0,,Who...
+Dialogue: 100,0:19:48.64,0:19:50.87,Main-207+,Man A,0,0,0,,[MAN A] Just a decrepit old man.
+Dialogue: 100,0:19:50.87,0:19:53.41,Main-207+,Man a,0,0,0,,I've only been in this country\Nfor a single day now,
+Dialogue: 100,0:19:52.14,0:19:54.01,Main-207-,Man a,0,0,0,,{\an8}[slaver h yawns]
+Dialogue: 100,0:19:53.41,0:19:56.01,Main-207+,Man a,0,0,0,,but the guards in charge said\Nthe elderly are useless,
+Dialogue: 100,0:19:55.78,0:19:57.58,Main-207-,Man a,0,0,0,,{\an8}[SORAN gasps]
+Dialogue: 100,0:19:56.01,0:19:57.85,Main-207+,Man a,0,0,0,,so they promptly threw me in here.
+Dialogue: 100,0:19:57.85,0:20:01.85,Main-207+,Man a,0,0,0,,I'm so sorry to hear that.\NBut I know how you feel.
+Dialogue: 100,0:19:57.85,0:19:59.95,Main-207-,Man a,0,0,0,,{\an8}[SORAN panting]
+Dialogue: 100,0:20:01.85,0:20:03.75,Main-207+,Soran,0,0,0,,[explosion]\NWhat the...?
+Dialogue: 100,0:20:03.75,0:20:04.85,Main-207+,Soran,0,0,0,,[SORAN] Ah!
+Dialogue: 100,0:20:06.19,0:20:08.56,Main-207+,Army Agent A,0,0,0,,[ARMY AGENT A] There's a band\Nof dissidents running wild!
+Dialogue: 100,0:20:11.29,0:20:12.90,Main-207+,Guard,0,0,0,,The warden called for backup!
+Dialogue: 100,0:20:12.90,0:20:14.60,Main-207+,Guard,0,0,0,,He ordered all of us to get over there!
+Dialogue: 100,0:20:14.60,0:20:15.46,Main-207+,Slavers,0,0,0,,[SLAVERS]\N– Sir!\N– Sir!
+Dialogue: 100,0:20:20.04,0:20:21.70,Main-207+,Captain Jerk,0,0,0,,A band of dissidents?
+Dialogue: 100,0:20:21.70,0:20:22.37,Main-207+,Captain Jerk,0,0,0,,[CAPTAIN JERK] Yes, sir.
+Dialogue: 100,0:20:22.37,0:20:24.44,Main-207+,Guard,0,0,0,,But we were quick\Nto follow your orders, sir.
+Dialogue: 100,0:20:24.44,0:20:27.74,Main-207+,Guard,0,0,0,,All teams descended on the group,\Nso it didn't get out of hand.
+Dialogue: 100,0:20:29.85,0:20:32.72,Main-207+,Slaver Captain,0,0,0,,[SLAVER CAPTAIN] What're you talking about,\NI didn't give any orders!
+Dialogue: 100,0:20:33.15,0:20:35.35,Main-207+,Warden,0,0,0,,Don\'t tell me when you say "all teams,"
+Dialogue: 100,0:20:35.35,0:20:38.35,Main-207+,Warden,0,0,0,,do you mean the soldiers\Nstationed at the prison tower?
+Dialogue: 100,0:20:38.35,0:20:39.82,Main-207+,Soran,0,0,0,,[SORAN] Hey!
+Dialogue: 100,0:20:43.33,0:20:46.76,Main-207+,Army Agent A,0,0,0,,I'm an agent working\Nfor the revolutionary army.
+Dialogue: 100,0:20:47.33,0:20:48.60,Main-207+,Army Agent A,0,0,0,,You fool!
+Dialogue: 100,0:20:48.60,0:20:51.03,Main-207+,Army Agent A,0,0,0,,You really think I give\Na damn about the dissidents?
+Dialogue: 100,0:20:51.03,0:20:53.70,Main-207+,Army Agent A,0,0,0,,Take down Nico Robin\Non sight, men!
+Dialogue: 100,0:20:56.00,0:20:56.91,Main-207+,Army Agent A,0,0,0,,Then good work.
+Dialogue: 100,0:20:56.91,0:21:00.11,Main-207+,Army Agent A,0,0,0,,[ARMY AGENT A] With your command\Nof our forces, I know we can win.
+Dialogue: 100,0:21:00.11,0:21:01.98,Main-207+,Man A,0,0,0,,[MAN A] Well. You can count on me.
+Dialogue: 100,0:21:01.98,0:21:03.88,Main-207+,Man a,0,0,0,,Oh, before we go, release\Nthe young lady from her cell.
+Dialogue: 100,0:21:03.88,0:21:05.95,Main-207+,Man a,0,0,0,,She's already been\Nthrough enough as it is.
+Dialogue: 100,0:21:11.79,0:21:15.42,Main-207+,Man a,0,0,0,,Nico Robin! Kill her!
+Dialogue: 100,0:21:18.86,0:21:20.60,Main-207+,Robin,0,0,0,,{\fad(150,150)}And Clutch!
+Dialogue: 100,0:21:25.53,0:21:28.94,Main-207-,Slavers,0,0,0,,[SLAVERS groaning]
+Dialogue: 100,0:21:28.94,0:21:29.74,Main-207-,Woman,0,0,0,,[MEN gasps]
+Dialogue: 100,0:21:30.07,0:21:31.91,Main-207+,Man a,0,0,0,,The Nico Robin?
+Dialogue: 100,0:21:43.99,0:21:46.69,Main-207+,Usopp,0,0,0,,[USOPP sighs] Whoa!\NWhat the hell is this place?
+Dialogue: 100,0:21:49.22,0:21:51.06,Main-207+,Usopp,0,0,0,,It smells so good!
+Dialogue: 100,0:21:51.06,0:21:53.46,Main-207+,Usopp,0,0,0,,Who would eat bugs when\Nyou got stuff like this?!
+Dialogue: 100,0:21:53.46,0:21:56.80,Main-207+,Heracles,0,0,0,,[HERACLES] Ramen Falls'n!\NSpaghetti Patches'n!
+Dialogue: 100,0:21:57.20,0:21:58.70,Main-207+,Heracles,0,0,0,,Ham Fruits'n!
+Dialogue: 100,0:21:59.13,0:22:00.74,Main-207+,Heracles,0,0,0,,Chocolate Rocks'n.
+Dialogue: 100,0:22:01.84,0:22:05.14,Main-207+,Heracles,0,0,0,,Take whatever you want.\NIt's all safe to eat.
+Dialogue: 100,0:22:06.38,0:22:08.64,Main-207+,Heracles,0,0,0,,So I'm okay to eat this too, right?
+Dialogue: 100,0:22:11.25,0:22:13.98,Main-207+,Heracles,0,0,0,,[HERACLES] Right. Eat your fill!
+Dialogue: 100,0:22:13.98,0:22:15.95,Main-207+,Heracles,0,0,0,,Once you've had enough\Nto build up your stamina,
+Dialogue: 100,0:22:15.95,0:22:18.52,Main-207+,Heracles,0,0,0,,the man-eating plants'n\Nwon't mess with you!
+Dialogue: 100,0:22:18.52,0:22:20.42,Main-207+,Usopp,0,0,0,,[USOPP] Sure, right, good plan.
+Dialogue: 100,0:22:20.42,0:22:23.39,Main-207+,Usopp,0,0,0,,This stuff is so good I feel\Nlike I could eat forever!
+Dialogue: 100,0:22:23.39,0:22:25.19,Main-207+,Heracles,0,0,0,,[HERACLES] Eating's only the first step!
+Dialogue: 100,0:22:25.19,0:22:27.06,Main-207+,Heracles,0,0,0,,You've gotta exercise, too!
+Dialogue: 100,0:22:27.06,0:22:28.60,Main-207+,Usopp,0,0,0,,[USOPP] Well, yeah, obviously!
+Dialogue: 100,0:22:28.60,0:22:30.33,Main-207+,Usopp,0,0,0,,But I'm still on the first step here!
+Dialogue: 100,0:22:30.33,0:22:34.17,Main-207+,Usopp,0,0,0,,I've gotta bulk up so I can become a cool\Nhero of the forest like you, right?
+Dialogue: 100,0:22:30.83,0:22:33.24,Main-207-,Usopp,0,0,0,,{\an8}[island belches]
+Dialogue: 100,0:22:41.74,0:22:44.31,Main-207+,Heracles,0,0,0,,Oh, man, I can't eat another bite!
+Dialogue: 100,0:22:44.31,0:22:45.65,Main-207+,Heracles,0,0,0,,[HERACLES] Usopp'n.
+Dialogue: 100,0:22:45.65,0:22:49.85,Main-207+,Heracles,0,0,0,,Don't you realize fat things are the first\Ncreatures to be eaten on this island?
+Dialogue: 100,0:22:49.85,0:22:51.92,Main-207+,Heracles,0,0,0,,Wait, are you talking about me?
+Dialogue: 100,0:22:51.92,0:22:55.49,Main-207+,Heracles,0,0,0,,[HERACLES] It's impossible to\Nescape from the Bowin Islands!
+Dialogue: 100,0:22:55.49,0:22:57.93,Main-207+,Heracles,0,0,0,,Why didn't you tell me that before?
+Dialogue: 100,0:22:57.93,0:22:58.99,Main-207+,Heracles,0,0,0,,[HERACLES] As for me,
+Dialogue: 100,0:22:58.99,0:23:01.43,Main-207+,Heracles,0,0,0,,I'm the hero of the forest, Her–
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:45.96,0:01:48.96,Captions-207+,,0,0,0,,{\fad(513,0)\pos(956,705)\fnRoboto Bold\fscx110\fscy110\bord2.5\1a&HFF&\blur0.8\t(418,513,\1a&H00&)}Ruins of the Muggy Kingdom\NGloom Island
+Dialogue: 1,0:01:45.96,0:01:48.96,Captions-207+,,0,0,0,,{\fad(513,0)\pos(956,705)\fnRoboto Bold\fscx110\fscy110\bord0\blur0.8}Ruins of the Muggy Kingdom\NGloom Island
+Dialogue: 0,0:03:15.65,0:03:20.48,Captions-207+,,0,0,0,,{\fad(980,0)\pos(956,745)\fnRoboto Bold\bord2.2\1a&HFF&\blur0.8\t(880,980,\1a&H00&)}The Land of Poverty, Hungeria\NLazy Bones Island
+Dialogue: 1,0:03:15.65,0:03:20.48,Captions-207+,,0,0,0,,{\fad(980,0)\pos(956,745)\fnRoboto Bold\bord0\blur0.8}The Land of Poverty, Hungeria\NLazy Bones Island
+Dialogue: 0,0:05:53.10,0:05:57.11,Captions-207+,,0,0,0,,{\fad(954,0)\pos(956,720)\fnRoboto Bold\fscx110\fscy110\bord2.5\1a&HFF&\blur0.8\t(754,954,\1a&H00&)}Birdie Kingdom\NSouth Blue
+Dialogue: 1,0:05:53.10,0:05:57.11,Captions-207+,,0,0,0,,{\fad(954,0)\pos(956,720)\fnRoboto Bold\fscx110\fscy110\bord0\blur0.8}Birdie Kingdom\NSouth Blue
+Dialogue: 0,0:06:55.67,0:06:59.44,Captions-207+,,0,0,0,,{\fad(980,0)\pos(956,720)\fnRoboto Bold\fscx110\fscy110\bord2.5\1a&HFF&\blur0.8\t(813,980,\1a&H00&)}Kamabakka Queendom\NPeachy Island, Grand Line
+Dialogue: 1,0:06:55.67,0:06:59.44,Captions-207+,,0,0,0,,{\fad(980,0)\pos(956,720)\fnRoboto Bold\fscx110\fscy110\bord0\blur0.8}Kamabakka Queendom\NPeachy Island, Grand Line
+Dialogue: 0,0:08:35.93,0:08:38.94,Captions-207+,,0,0,0,,{\fad(486,0)\pos(1001,780)\fnRoboto Bold\fscx125\fscy125\bord2.5\1a&HFF&\blur0.8\t(452,486,\1a&H00&)}Weatheria
+Dialogue: 1,0:08:35.93,0:08:38.94,Captions-207+,,0,0,0,,{\fad(486,0)\pos(1001,780)\fnRoboto Bold\fscx125\fscy125\bord0\blur1}Weatheria
+Dialogue: 0,0:12:05.84,0:12:09.25,Captions-207+,,0,0,0,,{\fad(486,0)\pos(956,710)\fnRoboto Bold\fscx110\fscy110\bord2.5\1a&HFF&\blur0.8\t(452,486,\1a&H00&)}Mech Island\NFutureland Baldimore
+Dialogue: 1,0:12:05.84,0:12:09.25,Captions-207+,,0,0,0,,{\fad(486,0)\pos(956,710)\fnRoboto Bold\fscx110\fscy110\bord0\blur0.8}Mech Island\NFutureland Baldimore
+Dialogue: 0,0:12:36.24,0:12:38.17,Captions-207+,,0,0,0,,{\fnAbscissa\alpha&HFF&\c&HFFE7FD&\3c&H13011F&\blur0.3\fax-0.389\fscx65.55\fscy76.17\frz18.18\frx-0.458\fry-3.092\xbord0.7\ybord0.6\org(1076,494)\b700\pos(1090.099,537.53)}....{\alpha&H00&}Surgery in\NProgress
+Dialogue: 1,0:12:36.24,0:12:38.17,Captions-207+,,0,0,0,,{\fnAbscissa\alpha&HFF&\c&HFFE7FD&\blur0.8\fax-0.389\fscx65.55\fscy76.17\frz18.18\frx-0.458\fry-3.092\xbord0\ybord0\org(1076,494)\b700\pos(1090.099,537.53)}....{\alpha&H00&}Surgery in\NProgress
+Dialogue: 0,0:12:55.09,0:12:57.09,Captions-207+,,0,0,0,,{\fnAbscissa\alpha&HFF&\c&HFFE7FD&\3c&H13011F&\blur0.3\t(218,652,\c&H534990&\3c&H060716&)\fax-0.38\fscx65.2\fscy73.92\frz18.198\frx-0.459\fry-3.093\xbord0.7\ybord0.6\org(1075,493)\b700\move(1088.326,534.78,1087.53,534.58,218,652)}....{\alpha&H00&}Surgery in\NProgress
+Dialogue: 1,0:12:55.09,0:12:57.09,Captions-207+,,0,0,0,,{\fnAbscissa\alpha&HFF&\c&HFFE7FD&\blur0.8\t(218,652,\c&H7167A3&)\fax-0.38\fscx65.2\fscy73.92\frz18.198\frx-0.459\fry-3.093\xbord0\ybord0\org(1075,493)\b700\move(1088.326,534.78,1087.53,534.58,218,652)}....{\alpha&H00&}Surgery in\NProgress
+Dialogue: 0,0:19:23.45,0:19:29.45,Captions-207+,,0,0,0,,{\fad(980,1016)\pos(956,745)\fnRoboto Bold\bord2.2\1a&HFF&\blur0.8\t(846,980,\1a&H00&)\t(4984,5151,\1a&HFF&)}Tequila Wolf\NEast Blue
+Dialogue: 1,0:19:23.45,0:19:29.45,Captions-207+,,0,0,0,,{\fad(980,1016)\pos(956,745)\fnRoboto Bold\bord0\blur0.8}Tequila Wolf\NEast Blue
+Dialogue: 0,0:21:40.48,0:21:43.39,Captions-207+,,0,0,0,,{\fad(486,0)\pos(956,700)\fnRoboto Bold\fscx110\fscy110\bord2.5\1a&HFF&\blur0.8\t(453,486,\1a&H00&)}Bowin Archipelago\NGrand Line
+Dialogue: 1,0:21:40.48,0:21:43.39,Captions-207+,,0,0,0,,{\fad(486,0)\pos(956,700)\fnRoboto Bold\fscx110\fscy110\bord0\blur0.8}Bowin Archipelago\NGrand Line
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:00.22,0:00:03.35,Episode-Credits-207+,,0,0,0,,{\fscx90\fscy90\pos(65,65)}Video Editing
+Dialogue: 0,0:00:00.22,0:00:03.35,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(165,115)}fedew\NFeeso\NGalaxy 9000
+Dialogue: 0,0:00:16.33,0:00:21.57,Episode-Credits-207+,,0,0,0,,{\fscx90\fscy90\pos(65,65)}Timing
+Dialogue: 0,0:00:16.33,0:00:21.57,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}NateTheBird
+Dialogue: 0,0:00:22.37,0:00:26.41,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Typesetting
+Dialogue: 0,0:00:22.37,0:00:26.41,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}Gab
+Dialogue: 0,0:00:27.88,0:00:32.45,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Quality Control
+Dialogue: 0,0:00:27.88,0:00:32.45,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}Pepperjack\NPhosCity\NScolines\NZenef\NNateTheBird
+Dialogue: 0,0:00:34.39,0:00:38.76,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Karaoke
+Dialogue: 0,0:00:34.39,0:00:38.76,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}KaitouYahiko
+Dialogue: 0,0:00:39.49,0:00:45.50,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Soundtracking
+Dialogue: 0,0:00:39.49,0:00:45.50,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}Halee
+Dialogue: 0,0:00:58.14,0:01:01.31,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Graphics
+Dialogue: 0,0:00:58.14,0:01:01.31,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}Datenshi
+Dialogue: 0,0:01:04.75,0:01:09.72,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Closed Captioning
+Dialogue: 0,0:01:04.75,0:01:09.72,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}NateTheBird
+Dialogue: 0,0:01:12.22,0:01:16.29,Episode-Credits-207+,,0,0,0,,{\pos(65,65)}Translation
+Dialogue: 0,0:01:12.22,0:01:16.29,Episode-Credits-207+,,0,0,0,,{\fscy110\fscx110\pos(115,115)}Crunchyroll\NPamkinPenguin
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

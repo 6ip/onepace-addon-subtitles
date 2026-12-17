@@ -1,0 +1,376 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1440
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Note-207-,Impress BT Pace,57,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,0,0,1,3,3,8,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Episode-Captions-207-,Impress BT Pace,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00003FFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,2.8,0,7,16,16,16,1
+Style: Opening-Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.92,0:01:49.94,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:41.10,0:00:41.12,Default,Merged OP,0,0,0,,
+Dialogue: 50,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 50,0:01:49.92,0:01:59.92,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}============================= OPENING NARRATION ==============================
+Dialogue: 100,0:00:13.24,0:00:14.68,Opening-Roger-Monologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... {\alpha&HFF&}Fate... Dreams...
+Dialogue: 100,0:00:14.68,0:00:15.80,Opening-Roger-Monologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... {\alpha&HFF&}Dreams...
+Dialogue: 100,0:00:15.80,0:00:17.16,Opening-Roger-Monologue,Gold Roger,0,0,0,,[GOLD ROGER]\NDestiny... Fate... Dreams...
+Dialogue: 100,0:00:17.16,0:00:21.79,Opening-Roger-Monologue,Gold Roger,0,0,0,,These unstoppable ideals\Nare held deep in the heart of man.
+Dialogue: 100,0:00:21.79,0:00:25.25,Opening-Roger-Monologue,Gold Roger,0,0,0,,As long as there are people\Nwho seek freedom in this life,
+Dialogue: 100,0:00:25.25,0:00:28.63,Opening-Roger-Monologue,Gold Roger,0,0,0,,{\fad(0,400)}these things shall not vanish\Nfrom the earth!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================DIALOGUE============================
+Dialogue: 150,0:00:30.84,0:00:34.84,Main-207-,Music,0,0,0,,{\an8}[♪ "Believe" by Meredith McCoy]
+Dialogue: 150,0:02:02.10,0:02:03.31,Main-207-,Marine A,0,0,0,,Hey, quit slackin' off!
+Dialogue: 150,0:02:03.31,0:02:04.14,Main-207-,Marine A,0,0,0,,Ouch!
+Dialogue: 150,0:02:04.14,0:02:05.02,Main-207-,Marine B,0,0,0,,Hey, chore boys!
+Dialogue: 150,0:02:05.02,0:02:06.81,Main-207-,Marine B,0,0,0,,Wash the windows when\Nyou're finished here.
+Dialogue: 150,0:02:06.81,0:02:07.94,Main-207-,Marine B,0,0,0,,Sir!
+Dialogue: 150,0:02:07.94,0:02:11.11,Main-207-,Marines,0,0,0,,[MARINES] One, two, three, four.\NOne, two, three, four.
+Dialogue: 150,0:02:11.11,0:02:13.24,Main-207-,Marines,0,0,0,,One, two, three,\Nfour. One, two...
+Dialogue: 150,0:02:16.78,0:02:18.99,Main-207-,Helmeppo,0,0,0,,Uh... I can't stand this!
+Dialogue: 150,0:02:18.99,0:02:22.70,Main-207-,Helmeppo,0,0,0,,{\q2}Koby can be the model chore boy\Nif he wants, but why do I have to do it?
+Dialogue: 150,0:02:25.54,0:02:26.46,Main-207-,Helmeppo,0,0,0,,Damn it!
+Dialogue: 150,0:02:26.46,0:02:29.46,Main-207-,Helmeppo,0,0,0,,{\q2}If it weren't for that stupid straw hat guy,\Nnone of this would've happened!
+Dialogue: 150,0:02:29.46,0:02:32.05,Main-207-,Marines,0,0,0,,[MARINES] One, two, three, four.\NOne, two, three, four.
+Dialogue: 150,0:02:32.05,0:02:33.30,Main-207-,Helmeppo,0,0,0,,It's all his fault!
+Dialogue: 150,0:02:33.30,0:02:35.09,Main-207-,Helmeppo,0,0,0,,It's because of that\Nstraw hat guy that I'm here
+Dialogue: 150,0:02:35.09,0:02:38.05,Main-207-,Helmeppo,0,0,0,,doing stupid chores instead\Nof living the good life.
+Dialogue: 150,0:02:38.05,0:02:39.01,Main-207-,Coby,0,0,0,,[KOBY] Hey, Helmeppo.
+Dialogue: 150,0:02:39.39,0:02:41.52,Main-207-,Helmeppo,0,0,0,,What d'ya want?\NWhy are you touching me like that?
+Dialogue: 150,0:02:41.52,0:02:43.77,Main-207-,Helmeppo,0,0,0,,You shouldn't blame\Neverything on Luffy like that.
+Dialogue: 150,0:02:43.77,0:02:46.31,Main-207-,Helmeppo,0,0,0,,It isn't his fault; he was just\Ndoing the right thing.
+Dialogue: 150,0:02:46.31,0:02:48.65,Main-207-,Coby,0,0,0,,[KOBY] For a long time you could\Nuse your father's power
+Dialogue: 150,0:02:48.65,0:02:51.36,Main-207-,Coby,0,0,0,,to get through life.\NThings are different now.
+Dialogue: 150,0:02:51.36,0:02:55.20,Main-207-,Coby,0,0,0,,We've got to work long and hard\Non our own to accomplish our dreams!
+Dialogue: 150,0:02:55.20,0:02:56.49,Main-207-,Coby,0,0,0,,Oh, please.
+Dialogue: 150,0:02:56.91,0:02:58.45,Main-207-,Coby,0,0,0,,[KOBY] You know my dream?
+Dialogue: 150,0:02:58.45,0:03:01.45,Main-207-,Coby,0,0,0,,Someday I'm gonna become\Na great officer in the Marines!
+Dialogue: 150,0:03:01.45,0:03:03.91,Main-207-,Coby,0,0,0,,I'll chase bad guys and defend justice!
+Dialogue: 150,0:03:07.29,0:03:08.96,Main-207-,Helmeppo,0,0,0,,[HELMEPPO]\NHow stupid can you be?!
+Dialogue: 150,0:03:08.96,0:03:11.75,Main-207-,Helmeppo,0,0,0,,A wimp like you becoming\Na Marine officer like my dad?!
+Dialogue: 150,0:03:11.75,0:03:13.34,Main-207-,Coby,0,0,0,,No way that will ever happen!
+Dialogue: 150,0:03:13.34,0:03:14.67,Main-207-,Coby,0,0,0,,I know that it will!
+Dialogue: 150,0:03:14.67,0:03:17.64,Main-207-,Coby,0,0,0,,Thanks to Luffy, I know\Nthat I can do anything that I want!
+Dialogue: 150,0:03:17.55,0:03:20.51,Flashbacks-207-,,0,0,0,,{\c&H000000&\3c&H000000&\4c&H000000&\alpha&HFF&\t(22,606,1,\c&HFFFFFF&\3c&H525252&\4c&H000000&)\t(0,106,1,\alpha&HFF&)\t(106,106,1,\alpha&H00&)\t(2525,0,1.1,\c&H181918&\3c&H181918&\4c&H181918&)\pos(720,1053)}That's right! I'm gonna\Nbe King of the Pirates!
+Dialogue: 150,0:03:20.51,0:03:24.98,Flashbacks-207-,Coby,0,0,0,,{\c&H1A1A18&\3c&H1A1A18&\4c&H1A1A18&\t(23,500,1,\c&HFFFFFF&\3c&H525252&\4c&H000000&)\t(3944,0,1.1,\c&H1B1E1E&\3c&H1B1E1E&\4c&H1B1E1E&)}I decided that long ago, and if I die\Nfighting for it, it's all right!
+Dialogue: 150,0:03:25.35,0:03:27.64,Main-207-,Coby,0,0,0,,[KOBY] So I decided to be like Luffy\Nand do anything,
+Dialogue: 150,0:03:27.64,0:03:29.94,Main-207-,Coby,0,0,0,,even risk my life,\Nto achieve my final goal.
+Dialogue: 150,0:03:30.94,0:03:31.52,Main-207-,Coby,0,0,0,,Well?
+Dialogue: 150,0:03:31.52,0:03:34.44,Main-207-,Coby,0,0,0,,Now we can work hard\Nand reach our goals together!
+Dialogue: 150,0:03:34.44,0:03:36.74,Main-207-,Coby,0,0,0,,Forget it!\NYou think I'm going to listen to this?!
+Dialogue: 150,0:03:36.74,0:03:38.41,Main-207-,Coby,0,0,0,,What the heck makes you\Nthink you can tell me
+Dialogue: 150,0:03:38.41,0:03:40.91,Main-207-,Coby,0,0,0,,what I should do?! And what\Ncould you have possibly learned
+Dialogue: 150,0:03:40.91,0:03:42.95,Main-207-,Coby,0,0,0,,from that pathetic excuse\Nfor a pirate?
+Dialogue: 150,0:03:42.95,0:03:44.75,Main-207-,Coby,0,0,0,,[KOBY]\NDon't talk about Luffy like that!
+Dialogue: 150,0:03:44.75,0:03:47.29,Main-207-,Coby,0,0,0,,I haven't done anything\Nbut try to help you out!
+Dialogue: 150,0:03:47.29,0:03:50.13,Main-207-,Coby,0,0,0,,I don't remember asking for your help!
+Dialogue: 150,0:03:50.21,0:03:50.63,Main-207+,Coby,0,0,0,,[KOBY yells]
+Dialogue: 150,0:03:50.63,0:03:51.17,Main-207+,Helmeppo,0,0,0,,[HELMEPPO yelps]
+Dialogue: 150,0:03:51.17,0:03:54.00,Main-207-,Helmeppo,0,0,0,,Helmeppo, will you please\Njust stop acting foolish?!
+Dialogue: 150,0:03:54.00,0:03:55.72,Main-207-,Helmeppo,0,0,0,,Oh, please! You're calling me a fool?!
+Dialogue: 150,0:03:56.17,0:03:56.67,Main-207-,Coby,0,0,0,,Take that!
+Dialogue: 150,0:03:56.67,0:03:58.80,Main-207-,Coby,0,0,0,,[KOBY] Would you snap out of it?
+Dialogue: 150,0:03:59.43,0:04:00.64,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] What's going on here?
+Dialogue: 150,0:04:18.65,0:04:21.91,Main-207-,Coby,0,0,0,,[KOBY, HELMEPPO]\N– We're... We're sorry, sir!\N– We're... We're sorry, sir!
+Dialogue: 150,0:04:24.33,0:04:27.29,Main-207-,Rika,0,0,0,,[RIKA] Really? That explosion\Nearlier was from you guys?
+Dialogue: 150,0:04:27.29,0:04:30.17,Main-207-,Coby,0,0,0,,They didn't kick you out\Nof the Marines, did they, Koby?
+Dialogue: 150,0:04:30.17,0:04:31.25,Main-207-,Coby,0,0,0,,[KOBY] Thank you, ma'am.
+Dialogue: 150,0:04:31.25,0:04:34.25,Main-207-,Coby,0,0,0,,No, they actually allowed\Nus to stay enlisted.
+Dialogue: 150,0:04:35.59,0:04:38.88,Main-207-,Coby,0,0,0,,Yeah, but we had to agree\Nto work for free for fifty years.
+Dialogue: 150,0:04:39.38,0:04:42.05,Main-207-,Coby,0,0,0,,Getting kicked out would\Nhave been so much better.
+Dialogue: 150,0:04:43.47,0:04:44.89,Main-207-,Marine,0,0,0,,[MARINE 5] Attention!
+Dialogue: 150,0:04:47.02,0:04:49.98,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT]\NI will now inform you about\Nthe nature of our mission.
+Dialogue: 150,0:04:52.10,0:04:53.02,Main-207-,Lieutenant,0,0,0,,[screams] Look!
+Dialogue: 150,0:04:53.02,0:04:54.65,Main-207-,Lieutenant,0,0,0,,What do you want?
+Dialogue: 150,0:04:56.19,0:04:58.07,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] It's my dad!
+Dialogue: 150,0:04:58.07,0:05:00.99,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] Captain Morgan is being\Nsent to Marine Headquarters
+Dialogue: 150,0:05:00.99,0:05:04.66,Main-207-,Lieutenant,0,0,0,,to face a court-martial\Nfor the crimes of military exploitation
+Dialogue: 150,0:05:04.66,0:05:07.37,Main-207-,Lieutenant,0,0,0,,and the cruel and unusual\Ntreatment of civilians.
+Dialogue: 150,0:05:07.37,0:05:11.08,Main-207-,Lieutenant,0,0,0,,Our mission is to transfer\Nthe prisoner to Vice Admiral Garp.
+Dialogue: 150,0:05:11.83,0:05:13.67,Flashbacks-207-,Morgan,0,0,0,,[MORGAN] Rankless, low-life bums!
+Dialogue: 150,0:05:13.67,0:05:16.30,Flashbacks-207-,Morgan,0,0,0,,You have no right\Nto defy my superiority!
+Dialogue: 150,0:05:16.30,0:05:18.42,Flashbacks-207-,Morgan,0,0,0,,I am Marine Captain\NAxe-Hand Morgan.
+Dialogue: 150,0:05:22.65,0:05:25.49,Main-207+,Helmeppo & Coby,0,0,0,,[HELMEPPO, KOBY whimper]
+Dialogue: 150,0:05:32.06,0:05:34.69,Main-207-,Helmeppo,0,0,0,,[HELMEPPO]\NSo I guess it's really going to happen.
+Dialogue: 150,0:05:35.06,0:05:38.65,Main-207-,Helmeppo,0,0,0,,{\q2}I mean, I know that he deserves to get\Ncourt-martialed and all of that.
+Dialogue: 150,0:05:39.86,0:05:44.03,Main-207-,Coby,0,0,0,,I get it, given the stuff\Nthat he did, but honestly...
+Dialogue: 150,0:05:44.03,0:05:47.37,Main-207-,Coby,0,0,0,,even after all that,\NI still respected him.
+Dialogue: 150,0:05:56.79,0:05:57.92,Main-207-,Coby,0,0,0,,Damn it!
+Dialogue: 150,0:05:59.55,0:06:00.71,Main-207-,Coby,0,0,0,,Why? [cries]
+Dialogue: 150,0:06:03.26,0:06:06.89,Main-207-,Helmeppo,0,0,0,,Koby, do you think that they're\Ngoing to execute him?
+Dialogue: 150,0:06:06.89,0:06:08.68,Main-207-,Coby,0,0,0,,[KOBY] I don't know.
+Dialogue: 150,0:06:10.02,0:06:14.69,Main-207-,Helmeppo,0,0,0,,{\q2}[HELMEPPO] I guess I should probably be ready\Nfor something like that to happen, huh?
+Dialogue: 150,0:06:14.69,0:06:16.69,Main-207-,Coby,0,0,0,,But he's my dad.
+Dialogue: 150,0:06:22.32,0:06:24.03,Main-207-,Coby,0,0,0,,[KOBY] Helmeppo...
+Dialogue: 150,0:06:24.03,0:06:27.16,Main-207-,Marine,0,0,0,,[MARINE 6]\NMarines! All hands on deck!
+Dialogue: 150,0:06:27.66,0:06:28.87,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] Fall in!
+Dialogue: 150,0:06:32.62,0:06:34.37,Main-207-,Marine,0,0,0,,[MARINE 2] It's Vice Admiral Garp!
+Dialogue: 150,0:06:34.80,0:06:37.74,Main-207+,Marines,0,0,0,,[MARINES chattering]
+Dialogue: 150,0:06:39.88,0:06:42.63,Main-207-,Coby,0,0,0,,{\an8}[KOBY]\NSo that's Marine Vice Admiral Garp!
+Dialogue: 150,0:06:42.63,0:06:43.84,Main-207-,Coby,0,0,0,,{\an8}The man they call the Fist!
+Dialogue: 150,0:06:44.63,0:06:47.80,Main-207-,Coby,0,0,0,,He's a great hero of the seas\Nwho travels all over the Grand Line!
+Dialogue: 150,0:06:55.39,0:06:58.36,Main-207-,Lieutenant,0,0,0,,Vice Admiral Garp, thank you\Nfor coming all this way.
+Dialogue: 150,0:06:58.36,0:07:01.32,Main-207-,Lieutenant,0,0,0,,We are pleased to deliver\NCaptain Morgan to you.
+Dialogue: 150,0:07:05.03,0:07:06.53,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] Dad! No!
+Dialogue: 150,0:07:06.53,0:07:08.53,Secondary-207-,Lieutenant,0,0,0,,[LIEUTENANT]\NSir, did you hear me, Vice Admiral?
+Dialogue: 150,0:07:08.53,0:07:09.62,Main-207-,Lieutenant,0,0,0,,[HELMEPPO] Please, let him go!
+Dialogue: 150,0:07:09.62,0:07:10.91,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] Vice Admiral Garp, sir!
+Dialogue: 150,0:07:11.24,0:07:13.37,Main-207-,Garp,0,0,0,,Be quiet! I heard you.
+Dialogue: 150,0:07:14.29,0:07:17.33,Main-207-,Garp,0,0,0,,I'm a bit tired because I've\Nbeen up for five days now.
+Dialogue: 150,0:07:17.33,0:07:19.63,Main-207-,Garp,0,0,0,,You are indeed\Na dedicated Marine, sir!
+Dialogue: 150,0:07:19.63,0:07:21.21,Main-207-,Garp,0,0,0,,No, I've been trying to set a record
+Dialogue: 150,0:07:21.21,0:07:23.34,Main-207-,Garp,0,0,0,,for the most doughnuts eaten\Nin a single sitting.
+Dialogue: 150,0:07:23.34,0:07:24.34,Main-207-,Garp,0,0,0,,Sir?
+Dialogue: 150,0:07:24.67,0:07:27.72,Main-207-,Garp,0,0,0,,The sugar kept me going at first,\Nbut I've been at it for a while now,
+Dialogue: 150,0:07:27.72,0:07:30.89,Main-207-,Garp,0,0,0,,and I guess the lack of sleep\Nis starting to get to me.
+Dialogue: 150,0:07:32.72,0:07:34.68,Main-207-,Garp,0,0,0,,Old man. Cut the sleeping act already.
+Dialogue: 150,0:07:35.27,0:07:37.13,Main-207+,Garp,0,0,0,,[GARP snoring]
+Dialogue: 150,0:07:37.23,0:07:39.94,Main-207+,Helmeppo & Coby,0,0,0,,[HELMEPPO, KOBY whimper]
+Dialogue: 150,0:07:42.44,0:07:43.07,Main-207+,Marines,0,0,0,,[MARINES gasping]
+Dialogue: 150,0:07:43.07,0:07:45.07,Main-207-,Helmeppo,0,0,0,,No one move!
+Dialogue: 150,0:07:45.36,0:07:47.61,Main-207+,Helmeppo,0,0,0,,[HELMEPPO whimpering]
+Dialogue: 150,0:07:47.61,0:07:53.16,Main-207-,Helmeppo,0,0,0,,{\q2}If anyone moves a muscle, I'll hack\Nthis chore boy up and feed him to the sharks!
+Dialogue: 150,0:07:53.16,0:07:55.12,Main-207-,Helmeppo,0,0,0,,B-But Daddy,\Nwhy are you doing this?!
+Dialogue: 150,0:07:55.12,0:07:57.75,Main-207-,Helmeppo,0,0,0,,Sir, please stop this!\NHelmeppo is your son!
+Dialogue: 150,0:07:57.75,0:07:59.75,Main-207-,Morgan,0,0,0,,How could you do something\Nlike that to him?!
+Dialogue: 150,0:07:59.75,0:08:02.21,Main-207-,Morgan,0,0,0,,[MORGAN]\NMy son? What do I need with a son?!
+Dialogue: 150,0:08:02.59,0:08:04.55,Main-207-,Morgan,0,0,0,,What I want now is freedom!
+Dialogue: 150,0:08:04.55,0:08:06.22,Main-207-,Morgan,0,0,0,,I don't care about his life!
+Dialogue: 150,0:08:06.22,0:08:09.18,Main-207-,Morgan,0,0,0,,I'll cut him into a thousand\Npieces if I have to!
+Dialogue: 150,0:08:09.55,0:08:11.34,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] But... Daddy!
+Dialogue: 150,0:08:12.55,0:08:13.10,Main-207+,Morgan,0,0,0,,[MORGAN laughing]
+Dialogue: 150,0:08:13.10,0:08:16.52,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] Ah! Help me! Somebody\Nhelp me, please!
+Dialogue: 150,0:08:16.52,0:08:18.35,Main-207-,Morgan,0,0,0,,[MORGAN] Good riddance, you fools!
+Dialogue: 150,0:08:18.35,0:08:19.77,Main-207-,Coby,0,0,0,,[KOBY] Helmeppo!
+Dialogue: 150,0:08:19.77,0:08:21.31,Main-207-,Bogart,0,0,0,,[BOGART] Ready the cannon!
+Dialogue: 150,0:08:21.31,0:08:21.81,Main-207+,Coby,0,0,0,,[KOBY whimpers]
+Dialogue: 150,0:08:21.81,0:08:23.61,Main-207-,Coby,0,0,0,,Load the cannon! Take aim!
+Dialogue: 150,0:08:23.61,0:08:25.78,Main-207-,Lieutenant,0,0,0,,Target, sixteen degrees starboard.
+Dialogue: 150,0:08:25.78,0:08:28.24,Main-207-,Lieutenant,0,0,0,,Distance... eight-two-six-three.
+Dialogue: 150,0:08:28.24,0:08:29.49,Main-207-,Lieutenant,0,0,0,,Now, ready!
+Dialogue: 150,0:08:29.82,0:08:31.91,Main-207-,Coby,0,0,0,,[KOBY] N-N-No, please just wait!
+Dialogue: 150,0:08:32.16,0:08:34.39,Main-207+,Marines,0,0,0,,[MARINES chattering]
+Dialogue: 150,0:08:35.20,0:08:38.46,Main-207-,Coby,0,0,0,,I'm begging you not to shoot!\NPlease, stop!
+Dialogue: 150,0:08:38.46,0:08:40.62,Main-207-,Coby,0,0,0,,He has a hostage on that boat!
+Dialogue: 150,0:08:40.62,0:08:42.17,Main-207-,Coby,0,0,0,,Move it.
+Dialogue: 150,0:08:42.17,0:08:43.34,Main-207-,Coby,0,0,0,,[KOBY] I won't!
+Dialogue: 150,0:08:44.50,0:08:46.26,Main-207-,Coby,0,0,0,,In that case, you're dead.
+Dialogue: 150,0:08:48.17,0:08:51.93,Main-207-,Coby,0,0,0,,{\q2}Maybe so, but at least\NI won't be guilty of abandoning my friend!
+Dialogue: 150,0:08:51.93,0:08:54.85,Main-207-,Coby,0,0,0,,Please, I can fix this!\NI'll capture Morgan myself!
+Dialogue: 150,0:09:02.46,0:09:03.60,Main-207+,Coby,0,0,0,,[KOBY screams]
+Dialogue: 150,0:09:07.61,0:09:08.32,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] Come back!
+Dialogue: 150,0:09:08.32,0:09:09.03,Main-207-,Lieutenant,0,0,0,,You idiot!
+Dialogue: 150,0:09:09.03,0:09:11.74,Main-207-,Lieutenant,0,0,0,,You'll never be able\Nto capture him by yourself!
+Dialogue: 150,0:09:11.74,0:09:13.07,Main-207-,Marine,0,0,0,,Let's let him try.
+Dialogue: 150,0:09:13.57,0:09:17.45,Main-207-,Marine,0,0,0,,He's either brave\Nor dumb, or just... dumb.
+Dialogue: 150,0:09:19.50,0:09:21.08,Main-207-,Marine,0,0,0,,[MARINE 6] Well, what do we do?
+Dialogue: 150,0:09:22.50,0:09:24.71,Main-207+,Garp,0,0,0,,[GARP yawns]
+Dialogue: 150,0:09:24.71,0:09:26.71,Main-207+,Garp,0,0,0,,[GARP grunts]
+Dialogue: 150,0:09:26.71,0:09:28.09,Main-207+,Garp,0,0,0,,[yawns]
+Dialogue: 150,0:09:28.09,0:09:29.76,Main-207-,Garp,0,0,0,,All right, I'm awake again.
+Dialogue: 150,0:09:29.76,0:09:31.26,Main-207-,Garp,0,0,0,,Now, what's all this noise about?
+Dialogue: 150,0:09:31.26,0:09:32.68,Main-207-,Marines,0,0,0,,Vice Admiral Garp, you're alive!
+Dialogue: 150,0:09:32.68,0:09:34.43,Main-207-,Marines,0,0,0,,I was certain that\Nthat monster had killed you!
+Dialogue: 150,0:09:34.43,0:09:36.64,Main-207-,Marines,0,0,0,,What?! One of the men\Nhas been killed?!
+Dialogue: 150,0:09:37.68,0:09:41.35,Main-207-,Marines,0,0,0,,I can't believe I slept through\Nsomething like that! Who was it?
+Dialogue: 150,0:09:46.36,0:09:47.23,Main-207-,Marines,0,0,0,,Oh, right.
+Dialogue: 150,0:09:47.23,0:09:48.90,Main-207-,Marines,0,0,0,,[MARINES]\N– Aye!\N– Aye!
+Dialogue: 150,0:09:49.65,0:09:51.53,Main-207+,Morgan,0,0,0,,[MORGAN laughs]
+Dialogue: 150,0:09:51.53,0:09:52.86,Main-207-,Morgan,0,0,0,,[MORGAN] Free at last!
+Dialogue: 150,0:09:52.86,0:09:53.74,Main-207-,Morgan,0,0,0,,Just you watch!
+Dialogue: 150,0:09:53.74,0:09:56.83,Main-207-,Morgan,0,0,0,,The world will be kneeling\Nat my feet again in no time!
+Dialogue: 150,0:09:57.16,0:09:58.83,Main-207-,Morgan,0,0,0,,I will rule the seas!
+Dialogue: 150,0:09:58.83,0:10:00.70,Main-207-,Morgan,0,0,0,,The world will quake in terror!
+Dialogue: 150,0:10:00.70,0:10:03.16,Main-207-,Morgan,0,0,0,,Now set our course to the west, boy!
+Dialogue: 150,0:10:03.67,0:10:05.71,Main-207-,Helmeppo,0,0,0,,What are you doing?\NI said set our course!
+Dialogue: 150,0:10:05.71,0:10:06.21,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] No!
+Dialogue: 150,0:10:06.67,0:10:07.17,Main-207-,Helmeppo,0,0,0,,Huh?
+Dialogue: 150,0:10:07.63,0:10:09.71,Main-207-,Helmeppo,0,0,0,,[HELMEPPO]\NI won't have any part in your plans!
+Dialogue: 150,0:10:09.71,0:10:12.63,Main-207-,Helmeppo,0,0,0,,Koby put everything\Non the line trying to save me.
+Dialogue: 150,0:10:12.63,0:10:16.18,Main-207-,Helmeppo,0,0,0,,{\q2}He even risked getting kicked out of the\NMarines to help me, and they're his dream!
+Dialogue: 150,0:10:16.18,0:10:19.64,Main-207-,Helmeppo,0,0,0,,He fights for what he believes in,\Nno matter what, and so could I!
+Dialogue: 150,0:10:19.64,0:10:22.73,Main-207-,Helmeppo,0,0,0,,Dad, I'm going to capture you!\NYou might as well just give up...
+Dialogue: 150,0:10:25.02,0:10:25.31,Main-207+,Morgan,0,0,0,,[MORGAN grunts]
+Dialogue: 150,0:10:25.31,0:10:26.81,Main-207-,Morgan,0,0,0,,What do you think you're doing, brat?
+Dialogue: 150,0:10:26.81,0:10:29.78,Main-207-,Morgan,0,0,0,,Are you too stupid to know\Nwhat you're up against, huh?
+Dialogue: 150,0:10:29.78,0:10:32.82,Main-207-,Morgan,0,0,0,,What can a useless piece of scum\Nlike you hope to do to me?
+Dialogue: 150,0:10:33.99,0:10:35.03,Main-207-,Morgan,0,0,0,,Damn it!
+Dialogue: 150,0:10:35.03,0:10:37.49,Main-207-,Morgan,0,0,0,,[MORGAN] It's time you learned\Nyour place, you pathetic insect!
+Dialogue: 150,0:10:37.49,0:10:39.91,Main-207-,Morgan,0,0,0,,No, I'm not listening to you anymore!
+Dialogue: 150,0:10:39.91,0:10:43.20,Main-207-,Morgan,0,0,0,,From now on, I'm the one who's\Ngoing to decide how to live my life!
+Dialogue: 150,0:10:44.04,0:10:45.37,Main-207-,Morgan,0,0,0,,[MORGAN] Stop being such an idiot!
+Dialogue: 150,0:10:45.37,0:10:47.71,Main-207-,Morgan,0,0,0,,What can someone\Nlike you possibly do?
+Dialogue: 150,0:10:47.71,0:10:49.84,Main-207-,Coby,0,0,0,,[KOBY] He can do whatever he wants!
+Dialogue: 150,0:10:52.01,0:10:52.51,Main-207-,Coby,0,0,0,,You came!
+Dialogue: 150,0:10:52.51,0:10:54.88,Main-207-,Coby,0,0,0,,[KOBY] Stop right there, Morgan!
+Dialogue: 150,0:11:01.01,0:11:01.68,Main-207+,Helmeppo,0,0,0,,[HELMEPPO groans]
+Dialogue: 150,0:11:01.68,0:11:03.77,Main-207-,Helmeppo,0,0,0,,You two are absolutely pathetic!
+Dialogue: 150,0:11:03.77,0:11:07.77,Main-207-,Helmeppo,0,0,0,,{\q2}How can a couple of pitiful insects like you\Nexpect to capture someone like me?
+Dialogue: 150,0:11:07.77,0:11:11.02,Main-207-,Helmeppo,0,0,0,,If you even think about getting\Nin my way, I'll kill you both!
+Dialogue: 150,0:11:11.02,0:11:12.57,Main-207-,Helmeppo,0,0,0,,Thank you for coming to save me.
+Dialogue: 150,0:11:12.57,0:11:14.11,Main-207-,Coby,0,0,0,,I'm sorry it turned out like this.
+Dialogue: 150,0:11:14.11,0:11:16.07,Main-207-,Coby,0,0,0,,[KOBY] I'm glad I came!
+Dialogue: 150,0:11:16.07,0:11:17.57,Main-207-,Coby,0,0,0,,Aren't we friends, after all?
+Dialogue: 150,0:11:18.82,0:11:20.16,Main-207-,Coby,0,0,0,,Koby.
+Dialogue: 150,0:11:25.12,0:11:28.38,Main-207-,Morgan,0,0,0,,[MORGAN]\NYou little pests aren't worth\Nthe time it would take to kill you.
+Dialogue: 150,0:11:28.38,0:11:31.00,Main-207-,Helmeppo,0,0,0,,I'd better never see your faces again!
+Dialogue: 150,0:11:31.00,0:11:32.00,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] Morgan!
+Dialogue: 150,0:11:32.00,0:11:32.63,Main-207-,Morgan,0,0,0,,[MORGAN] Huh?
+Dialogue: 150,0:11:32.63,0:11:35.88,Main-207-,Helmeppo,0,0,0,,I may have let you sail away\Nfrom here alive today,
+Dialogue: 150,0:11:35.88,0:11:38.93,Main-207-,Helmeppo,0,0,0,,but someday I'm going to catch you!\NI promise you that!
+Dialogue: 150,0:11:38.93,0:11:42.14,Main-207-,Helmeppo,0,0,0,,Do you hear me?\NSomeday I'm going to capture you!
+Dialogue: 150,0:11:42.14,0:11:44.06,Main-207-,Helmeppo,0,0,0,,Just you wait!
+Dialogue: 150,0:11:47.77,0:11:50.02,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT] Please forgive\Nmy poor supervision, sir.
+Dialogue: 150,0:11:50.02,0:11:52.94,Main-207-,Lieutenant,0,0,0,,Allowing the prisoner\Nto escape was inexcusable.
+Dialogue: 150,0:11:52.94,0:11:55.03,Main-207-,Lieutenant / Helmeppo,0,0,0,,[HELMEPPO, KOBY]\N– We're very sorry, too, sir!\N– We're very sorry, too, sir!
+Dialogue: 150,0:11:55.03,0:11:57.99,Main-207-,Lieutenant,0,0,0,,[LIEUTENANT]\NAfter today, these two will be kicked\Nout of the Marines for good.
+Dialogue: 150,0:11:58.28,0:12:00.41,Main-207+,Lieutenant,0,0,0,,[HELMEPPO, KOBY whimper]
+Dialogue: 150,0:12:00.41,0:12:02.99,Main-207-,Garp,0,0,0,,[GARP]\NThe two of you are truly lost causes.
+Dialogue: 150,0:12:02.99,0:12:05.00,Main-207-,Garp,0,0,0,,I don't know anyone\Nwho would take you in now,
+Dialogue: 150,0:12:05.00,0:12:07.16,Main-207-,Garp,0,0,0,,but turning you loose would\Nonly burden the public.
+Dialogue: 150,0:12:08.54,0:12:12.09,Main-207-,Garp,0,0,0,,I have no choice but to take you\Nwith me to Marine Headquarters.
+Dialogue: 150,0:12:12.09,0:12:12.59,Main-207+,Coby,0,0,0,,[KOBY, HELMEPPO gasp]
+Dialogue: 150,0:12:12.59,0:12:13.84,Main-207-,Coby,0,0,0,,What, Vice Admiral?
+Dialogue: 150,0:12:13.84,0:12:17.05,Main-207-,Coby,0,0,0,,{\q2}Sir, you're actually going to take these two\Nchore boys with you to headquarters?
+Dialogue: 150,0:12:17.05,0:12:18.05,Main-207-,Garp,0,0,0,,[GARP] That a problem?
+Dialogue: 150,0:12:18.05,0:12:20.51,Main-207-,Lieutenant,0,0,0,,Of course not. No problem here, sir.
+Dialogue: 150,0:12:21.30,0:12:22.76,Main-207-,Lieutenant,0,0,0,,And do you two have a problem?
+Dialogue: 150,0:12:23.18,0:12:26.10,Main-207-,Lieutenant,0,0,0,,If you want to run away,\Nthis is your last chance.
+Dialogue: 150,0:12:26.10,0:12:29.23,Main-207-,Lieutenant,0,0,0,,Not that I'd allow you\Nto get very far, of course.
+Dialogue: 150,0:12:29.23,0:12:32.56,Main-207-,Lieutenant,0,0,0,,Well, now. It certainly has\Nbeen an interesting day.
+Dialogue: 150,0:12:32.75,0:12:36.06,Main-207+,Lieutenant,0,0,0,,[laughs]
+Dialogue: 150,0:12:49.46,0:12:50.75,Main-207-,Rika,0,0,0,,[RIKA] What?!
+Dialogue: 150,0:12:50.75,0:12:52.46,Main-207-,Rika,0,0,0,,Marine Headquarters?!
+Dialogue: 150,0:12:52.83,0:12:53.50,Main-207-,Rika,0,0,0,,Yeah.
+Dialogue: 150,0:12:53.50,0:12:56.80,Main-207-,Rika's Mom,0,0,0,,Vice Admiral Garp can be\Nvery unpredictable at times.
+Dialogue: 150,0:12:57.88,0:13:00.09,Main-207-,Rika's Mom,0,0,0,,[RIKA'S MOM] He's pretty high up\Non the food chain, though, right?
+Dialogue: 150,0:13:00.09,0:13:01.97,Main-207-,Rika's Mom,0,0,0,,Yes, very high up.
+Dialogue: 150,0:13:02.34,0:13:06.06,Main-207-,Rika,0,0,0,,{\q2}Then those two must have been very promising\Nto have caught his attention like that.
+Dialogue: 150,0:13:11.48,0:13:12.60,Main-207-,Rika,0,0,0,,[RIKA] Stupid! Stupid!
+Dialogue: 150,0:13:12.60,0:13:14.69,Main-207-,Rika,0,0,0,,– Stupid! Stupid! Stupid! Stupid!\N– [MARINES muttering]
+Dialogue: 150,0:13:14.69,0:13:17.40,Main-207-,Rika,0,0,0,,Why did you let them go\Nwithout saying goodbye?!
+Dialogue: 150,0:13:17.40,0:13:18.32,Main-207-,Rika,0,0,0,,Stupid! Stupid! Stupid!
+Dialogue: 150,0:13:19.82,0:13:22.49,Main-207-,Rika,0,0,0,,[RIKA] I still wanted to play\Nwith them some more.
+Dialogue: 150,0:13:23.95,0:13:26.28,Main-207-,Rika,0,0,0,,And I wanted to talk to them more.
+Dialogue: 150,0:13:26.28,0:13:30.46,Main-207-,Rika,0,0,0,,I was even learning how to cook.\NI wanted to make them a yummy
+Dialogue: 150,0:13:30.46,0:13:34.08,Main-207-,Rika,0,0,0,,lunch next time they came over,\Nbut... but now I can't!
+Dialogue: 150,0:13:35.08,0:13:39.30,Main-207-,Rika,0,0,0,,I didn't even get to...\Nto say goodbye before they left!
+Dialogue: 150,0:13:39.84,0:13:41.68,Main-207-,Marine A,0,0,0,,[MARINE A] Uh... I...
+Dialogue: 150,0:13:41.68,0:13:43.76,Main-207-,Rika,0,0,0,,[RIKA] Why did they have to leave?!
+Dialogue: 150,0:13:44.34,0:13:46.68,Main-207-,Marine A,0,0,0,,[MARINE A]\NAhh! I'm sorry. Please forgive me!
+Dialogue: 150,0:13:46.68,0:13:47.85,Main-207-,Rika's Mom,0,0,0,,[RIKA'S MOM] Rika, that's enough.
+Dialogue: 150,0:13:47.85,0:13:50.85,Main-207-,Rika's Mom,0,0,0,,Leave him alone now, dear.\NYou don't have to be so sad.
+Dialogue: 150,0:13:50.85,0:13:55.02,Main-207-,Helmeppo,0,0,0,,They'll come back after they've\Nbecome fine Marine officers.
+Dialogue: 150,0:14:00.94,0:14:02.32,Main-207-,Helmeppo,0,0,0,,[HELMEPPO] Uh, what good is this?
+Dialogue: 150,0:14:02.32,0:14:05.70,Main-207-,Helmeppo,0,0,0,,{\an8}How are we supposed to become\NMarines by mopping floors?
+Dialogue: 150,0:14:05.70,0:14:07.58,Main-207-,Helmeppo,0,0,0,,{\an8}Did you ever think\Nthat maybe this is just a hobby
+Dialogue: 150,0:14:07.58,0:14:08.87,Main-207-,Helmeppo,0,0,0,,{\an8}that old geezer has?
+Dialogue: 150,0:14:09.24,0:14:09.87,Main-207-,Helmeppo,0,0,0,,A hobby?
+Dialogue: 150,0:14:09.87,0:14:11.04,Main-207-,Helmeppo,0,0,0,,Yeah.
+Dialogue: 150,0:14:11.04,0:14:14.25,Main-207-,Helmeppo,0,0,0,,A new hobby called "tormenting\Npoor chore boys just for fun."
+Dialogue: 150,0:14:14.25,0:14:16.00,Main-207-,Helmeppo,0,0,0,,I'm telling you,\Nthe old man's crazy enough
+Dialogue: 150,0:14:16.00,0:14:18.00,Main-207-,Helmeppo,0,0,0,,that it might be true.\NThink about it for a sec.
+Dialogue: 150,0:14:18.00,0:14:19.30,Main-207-,Helmeppo,0,0,0,,Would you birds stop chirping?!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}============================SIGNS AND TITLE=========================
+Dialogue: 50,0:01:49.96,0:01:53.55,Episode-Captions-207-,,0,0,0,,{\blur0.6\fad(359,0)\fnDFPGiHi-W7-Strp\pos(720,205)\fscx80\fscy90\bord4.5\c&H000000&\3c&H000000&\1a&HFF&\t(0,359,\1a&H00&)}Marine Branch 153\NShells Town, East Blue
+Dialogue: 51,0:01:49.96,0:01:53.55,Episode-Captions-207-,,0,0,0,,{\blur0.6\fad(359,0)\fnDFPGiHi-W7-Strp\pos(720,205)\fscx80\fscy90\bord0.3\3c&HFFFFFF&\c&HFFFFFF&\4a&HFF&\1a&HFF&\t(0,359,\1a&H00&)}Marine Branch 153\NShells Town, East Blue
+Dialogue: 52,0:01:49.96,0:01:53.55,Episode-Captions-207-,,0,0,0,,{\blur0.6\fad(359,0)\fnDFPGiHi-W7-Strp\pos(720,205)\fscx80\fscy90\bord0\c&HFFFFFF&\4a&HFF&}Marine Branch 153\NShells Town, East Blue
+Dialogue: 100,0:01:53.55,0:01:54.80,Note-207-,,0,0,0,,{\an8}"Cabin Boy"
+Dialogue: 50,0:02:07.98,0:02:13.24,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(732,0)\bord1.9\c&H000000&\1a&HFF&\t(687,732,\1a&H00&)}The Trials of Koby-Meppo
+Dialogue: 51,0:02:07.98,0:02:13.24,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(732,0)\c&HE7E6E5&\bord0\4a&HFF&}The Trials of Koby-Meppo
+Dialogue: 50,0:06:39.92,0:06:43.84,Episode-Captions-207-,,0,0,0,,{\blur0.7\fad(188,0)\pos(720,623.4)\fnDFPGiHi-W7-Strp\fscx90\fscy90\bord4.9\3c&H000000&\1a&HFF&\t(143,188,\1a&H00&)}Vice Admiral Garp\NMarine Headquarters
+Dialogue: 51,0:06:39.92,0:06:43.84,Episode-Captions-207-,,0,0,0,,{\blur0.7\fad(188,0)\pos(720,623.4)\fnDFPGiHi-W7-Strp\fscx90\fscy90\bord0.3\3c&HFFFFFF&\c&HFFFFFF&\1a&HFF&\t(143,188,\1a&H00&)\4a&HFF&}Vice Admiral Garp\NMarine Headquarters
+Dialogue: 52,0:06:39.92,0:06:43.84,Episode-Captions-207-,,0,0,0,,{\blur0.7\fad(188,0)\pos(720,623.4)\fnDFPGiHi-W7-Strp\fscx90\fscy90\bord0\4a&HFF&}Vice Admiral Garp\NMarine Headquarters
+Dialogue: 100,0:06:56.06,0:07:01.32,Note-207-,,0,0,0,,{\an8}"Justice"
+Dialogue: 100,0:14:00.15,0:14:02.32,Note-207-,,0,0,0,,"The Marines"
+Dialogue: 50,0:14:02.36,0:14:07.91,Episode-Captions-207-,,0,0,0,,{\blur0.8\fad(732,855)\pos(720,727)\fnDFPGiHi-W7-Strp\bord4.9\3c&H000000&\1a&HFF&\t(0,732,\1a&H00&)\t(4695,5550,\1a&HFF&)}Marine Headquarters
+Dialogue: 51,0:14:02.36,0:14:07.91,Episode-Captions-207-,,0,0,0,,{\blur0.8\fad(732,855)\pos(720,727)\fnDFPGiHi-W7-Strp\bord0.3\3c&HFFFFFF&\c&HFFFFFF&\4a&HFF&\1a&HFF&\t(0,732,\1a&H00&)\t(4695,5550,\1a&HFF&)}Marine Headquarters
+Dialogue: 52,0:14:02.36,0:14:07.91,Episode-Captions-207-,,0,0,0,,{\blur0.8\fad(732,855)\pos(720,727)\fnDFPGiHi-W7-Strp\bord0\4a&HFF&}Marine Headquarters
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}===============================CREDITS==============================
+Dialogue: 50,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Video Editing
+Dialogue: 51,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Video Editing
+Dialogue: 50,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Feeso
+Dialogue: 51,0:00:01.73,0:00:03.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Feeso
+Dialogue: 50,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Timing
+Dialogue: 51,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Timing
+Dialogue: 50,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:03.73,0:00:05.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Typesetting
+Dialogue: 51,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Typesetting
+Dialogue: 50,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}PhosCity
+Dialogue: 51,0:00:05.73,0:00:07.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}PhosCity
+Dialogue: 50,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Quality Control
+Dialogue: 51,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Quality Control
+Dialogue: 50,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Galaxy 9000\NHonoka\NPepperjack\NScolines\NNateTheBird
+Dialogue: 51,0:00:07.73,0:00:09.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Galaxy 9000\NHonoka\NPepperjack\NScolines\NNateTheBird
+Dialogue: 50,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Soundtracking
+Dialogue: 51,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Soundtracking
+Dialogue: 50,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Halee
+Dialogue: 51,0:00:09.73,0:00:11.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Halee
+Dialogue: 50,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Graphics
+Dialogue: 51,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Graphics
+Dialogue: 50,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Datenshi
+Dialogue: 51,0:00:11.73,0:00:13.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Datenshi
+Dialogue: 50,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Karaoke
+Dialogue: 51,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Karaoke
+Dialogue: 50,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}KaitouYahiko
+Dialogue: 51,0:00:13.73,0:00:15.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}KaitouYahiko
+Dialogue: 50,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Closed Captioning
+Dialogue: 51,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Closed Captioning
+Dialogue: 50,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:15.73,0:00:17.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Translation
+Dialogue: 51,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Translation
+Dialogue: 50,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Funimation\NGaijin\NNoldorado\NPamkinPinguin
+Dialogue: 51,0:00:17.73,0:00:19.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Funimation\NGaijin\NNoldorado\NPamkinPinguin
+Dialogue: 50,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}Raws
+Dialogue: 51,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Raws
+Dialogue: 50,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}Neo-Raws
+Dialogue: 51,0:00:19.73,0:00:22.73,Episode-Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Neo-Raws
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e0;1;2
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e1;1;2
+Data: 7,_aegi_folddata,e1;1;1
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e1;1;9
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e1;1;11
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e1;1;13
+Data: 14,_aegi_folddata,e0;1;14
+Data: 15,_aegi_folddata,e1;1;14

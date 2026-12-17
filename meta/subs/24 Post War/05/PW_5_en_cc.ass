@@ -1,0 +1,646 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Title,Agency FB,94.5,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.75,0,1,2.7,0,2,15,15,15,1
+Style: Credits,FOT-Greco Std B,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,95,100,1.5,0,1,3.3,0,1,120,15,150,1
+Style: Country Sign (JP-EN),Berlin Sans FB,83,&H00454043,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,0,2,180,180,27,1
+Style: Captions-PTS,Roboto,59,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,15,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Dialogue: 0,0:00:00.00,0:00:10.00,Main-207+,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Brothers' Vow}
+Comment: 0,0:04:26.00,0:04:26.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:06:56.00,0:06:56.02,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:04:42.84,0:04:42.86,Default,Merged OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:00:16.13,0:00:18.60,Flashbacks-207+,Sabo,0,0,0,,[SABO] Ace, Luffy, listen!
+Dialogue: 100,0:00:18.60,0:00:21.74,Flashbacks-207+,Sabo,0,0,0,,The three of us, we're\Ngonna leave this country.
+Dialogue: 100,0:00:21.74,0:00:25.08,Flashbacks-207+,Sabo,0,0,0,,{\t(2384,2900,1,\3c&HFFFFFF&\4c&HFFFFFF&)}We're gonna sail the seas\Nand see the whole world.
+Dialogue: 100,0:00:26.78,0:00:29.58,Flashbacks-207+,Ace,0,0,0,,[ACE] From now on, we're\Nhonest to goodness brothers.
+Dialogue: 100,0:00:29.58,0:00:30.91,Flashbacks-207+,Ace,0,0,0,,Cheers to that!
+Dialogue: 100,0:00:31.85,0:00:33.98,Flashbacks-207+,Luffy & Ace & Sabo,0,0,0,,{\q2\t(1040,2440,1,\3c&HFFFFFF&\4c&HFFFFFF&)}[LUFFY, ACE, SABO]\N– Brothers!\N– Brothers!
+Dialogue: 100,0:00:53.04,0:00:55.14,Main-207+,Ace,0,0,0,,How long you gonna lay\Nthere like a moron?
+Dialogue: 100,0:00:57.84,0:01:00.94,Main-207+,Ace,0,0,0,,By the way, the treasure we\Nwere keeping in the forest is gone.
+Dialogue: 100,0:01:00.94,0:01:02.85,Main-207+,Ace,0,0,0,,Someone must have gotten to it.
+Dialogue: 100,0:01:02.85,0:01:06.28,Main-207+,Ace,0,0,0,,Meh. I don't care about\Nthe treasure, not anymore.
+Dialogue: 100,0:01:06.28,0:01:09.59,Main-207+,Ace,0,0,0,,I mean, those were pirate\Nsavings I was sharing with Sabo,
+Dialogue: 100,0:01:09.59,0:01:11.72,Main-207+,Ace,0,0,0,,and you, too, later on, I guess.
+Dialogue: 100,0:01:11.72,0:01:15.02,Main-207+,Ace,0,0,0,,But in the end, he didn't\Nneed money to set sail,
+Dialogue: 100,0:01:15.02,0:01:17.49,Main-207+,Ace,0,0,0,,so why should I get\Nbent out of shape about it?
+Dialogue: 100,0:01:17.49,0:01:22.37,Main-207+,Ace,0,0,0,,After all, what's the point in having\Ntreasure if you can't even protect it?
+Dialogue: 100,0:01:23.67,0:01:26.27,Main-207+,Luffy,0,0,0,,[LUFFY sniffs] Hey, Ace, I...
+Dialogue: 100,0:01:28.50,0:01:30.91,Main-207+,Luffy,0,0,0,,[LUFFY] I wanna get stronger!
+Dialogue: 100,0:01:32.58,0:01:38.62,Main-207+,Luffy,0,0,0,,[LUFFY] Stronger and stronger\Nand stronger and stronger
+Dialogue: 100,0:01:38.62,0:01:40.88,Main-207+,Luffy,0,0,0,,and stronger and stronger.
+Dialogue: 100,0:01:40.88,0:01:41.78,Main-207+,Luffy,0,0,0,,Stronger and stronger.
+Dialogue: 100,0:01:41.78,0:01:46.16,Main-207+,Luffy,0,0,0,,Stronger and stronger\Nand stronger and stronger!
+Dialogue: 100,0:01:46.96,0:01:50.03,Main-207+,Luffy,0,0,0,,I wanna be the strongest in the world!
+Dialogue: 100,0:01:50.03,0:01:53.36,Main-207+,Luffy,0,0,0,,And then, I'll protect everyone!
+Dialogue: 100,0:01:53.36,0:01:56.03,Main-207+,Luffy,0,0,0,,I won't lose anyone I care about!
+Dialogue: 100,0:01:57.37,0:01:59.74,Main-207+,Luffy,0,0,0,,[LUFFY] You gotta make me a promise!
+Dialogue: 100,0:01:59.74,0:02:01.84,Main-207+,Luffy,0,0,0,,I'm begging you.
+Dialogue: 100,0:02:01.84,0:02:04.07,Main-207+,Luffy,0,0,0,,Please don't die, 'kay, Ace?
+Dialogue: 100,0:02:04.07,0:02:05.94,Main-207+,Ace,0,0,0,,Cut it out!
+Dialogue: 100,0:02:05.94,0:02:08.78,Main-207+,Ace,0,0,0,,You ought to be worried\Nabout dying before I do!
+Dialogue: 100,0:02:08.78,0:02:10.98,Main-207+,Ace,0,0,0,,What, did you forget?\NYou're a lot weaker than me!
+Dialogue: 100,0:02:11.45,0:02:13.75,Main-207+,Ace,0,0,0,,Listen, and you listen up good!
+Dialogue: 100,0:02:14.88,0:02:16.62,Main-207+,Ace,0,0,0,,I'm never going to die!
+Dialogue: 100,0:02:21.89,0:02:25.16,Main-207+,Ace,0,0,0,,[ACE] Ya know, Sabo told\Nme to take care of you,
+Dialogue: 100,0:02:25.16,0:02:28.36,Main-207+,Ace,0,0,0,,so I promise, I'm not\Ngonna die, okay? Not ever!
+Dialogue: 100,0:02:29.27,0:02:33.37,Main-207+,Ace,0,0,0,,{\q2}At least not as long as I've got a wussy\Nlittle brother who needs me to protect him.
+Dialogue: 100,0:02:33.37,0:02:35.57,Main-207+,Ace,0,0,0,,Yeah, okay!
+Dialogue: 100,0:02:35.57,0:02:38.11,Main-207+,Ace,0,0,0,,Smarts aren't exactly my strong point,
+Dialogue: 100,0:02:38.11,0:02:42.05,Main-207+,Ace,0,0,0,,so I still don't really\Nunderstand why Sabo was killed.
+Dialogue: 100,0:02:42.51,0:02:47.38,Main-207+,Ace,0,0,0,,But whoever did it, they must be opposed\Nto freedom, because they shot him down
+Dialogue: 100,0:02:47.38,0:02:49.52,Main-207+,Ace,0,0,0,,before he ever got a taste of it.
+Dialogue: 100,0:02:50.89,0:02:55.12,Main-207+,Ace,0,0,0,,[ACE] But we shared that same cup of saké\Nwith him and we're still alive!
+Dialogue: 100,0:02:58.26,0:03:00.96,Main-207+,Ace,0,0,0,,Luffy, listen to me, okay?
+Dialogue: 100,0:03:00.96,0:03:05.60,Main-207+,Ace,0,0,0,,There's just one way to live\Nand that's without any regrets.
+Dialogue: 100,0:03:05.60,0:03:07.20,Main-207-,Luffy,0,0,0,,[LUFFY grunts]
+Dialogue: 100,0:03:20.42,0:03:22.55,Main-207+,Sabo,0,0,0,,[SABO] Boys from families like mine,
+Dialogue: 100,0:03:22.55,0:03:26.16,Main-207+,Sabo,0,0,0,,once they turn 18, they're\Nofficially registered as nobles.
+Dialogue: 100,0:03:26.66,0:03:27.19,Main-207+,Ace,0,0,0,,[ACE] Hm.
+Dialogue: 100,0:03:27.49,0:03:31.13,Main-207+,Sabo,0,0,0,,That's why I'm leaving.\NI gotta be gone before I'm 17.
+Dialogue: 100,0:03:34.06,0:03:39.04,Main-207+,Ace,0,0,0,,Someday, we're gonna\Nset sail, just like Sabo.
+Dialogue: 100,0:03:39.04,0:03:43.41,Main-207+,Ace,0,0,0,,We're gonna live the way we wanna\Nlive, more free than anyone else.
+Dialogue: 100,0:03:43.41,0:03:44.24,Main-207+,Luffy,0,0,0,,[LUFFY] Mm.
+Dialogue: 100,0:03:46.28,0:03:48.08,Main-207+,Ace,0,0,0,,[ACE] But you know what that means.
+Dialogue: 100,0:03:48.08,0:03:50.65,Main-207+,Ace,0,0,0,,We'll make plenty\Nof enemies along the way.
+Dialogue: 100,0:03:50.65,0:03:53.52,Main-207+,Ace,0,0,0,,We're gonna have to fight\NGarp someday, I bet.
+Dialogue: 100,0:03:53.52,0:03:55.92,Main-207+,Ace,0,0,0,,We gotta be willing to risk everything.
+Dialogue: 100,0:03:55.92,0:03:59.59,Main-207+,Ace,0,0,0,,Let's go out to sea at 17,\Njust like Sabo planned.
+Dialogue: 100,0:03:59.59,0:04:02.43,Main-207+,Ace,0,0,0,,Then, we'll be pirates!
+Dialogue: 100,0:06:58.25,0:07:00.68,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The World Noble's\Nvisit to the Goa Kingdom
+Dialogue: 100,0:07:00.68,0:07:05.15,Narrator-207+,Narrator,0,0,0,,{\an8}has come and gone,\Nbut another visitor lingers.
+Dialogue: 100,0:07:05.15,0:07:09.22,Narrator-207+,Narrator,0,0,0,,{\an8}At a small village in the East Blue,\Na group of aspiring swordsmen
+Dialogue: 100,0:07:09.22,0:07:12.26,Narrator-207+,Narrator,0,0,0,,{\an8}chat about the strange encounter.
+Dialogue: 100,0:07:12.05,0:07:15.62,Main-207-,SDH,0,0,0,,[thudding]
+Dialogue: 100,0:07:23.06,0:07:25.90,Main-207+,Student A,0,0,0,,Did you see that weird\Nguy with the big head?
+Dialogue: 100,0:07:25.90,0:07:28.10,Main-207+,Student A,0,0,0,,Yeah, his face was totally crazy, too!
+Dialogue: 100,0:07:28.10,0:07:31.73,Main-207+,Student A,0,0,0,,[STUDENT A] I bet he needs that giant\Nship to fit his giant head!
+Dialogue: 100,0:07:31.73,0:07:35.84,Main-207+,Luffy,0,0,0,,580, 581,
+Dialogue: 100,0:07:35.84,0:07:39.94,Main-207+,Luffy,0,0,0,,582, 583...
+Dialogue: 100,0:07:41.38,0:07:42.71,Main-207+,Luffy,0,0,0,,...584... [grunts]
+Dialogue: 100,0:07:46.75,0:07:48.62,Main-207+,Ivankov,0,0,0,,[IVANKOV] You certainly kept me waiting!
+Dialogue: 100,0:07:48.62,0:07:52.06,Main-207+,Ivankov,0,0,0,,What could possibly be\Nmore important than me?
+Dialogue: 100,0:07:53.96,0:07:54.56,Main-207+,Dragon,0,0,0,,Sorry.
+Dialogue: 100,0:07:55.76,0:07:57.39,Main-207+,Ivankov,0,0,0,,[gasps] Goodness... is that?
+Dialogue: 100,0:07:57.39,0:07:59.06,Main-207+,Revolutionary B,0,0,0,,[REVOLUTIONARY B] Someone get help!
+Dialogue: 100,0:07:59.06,0:08:00.30,Main-207+,Revolutionary C,0,0,0,,[REVOLUTIONARY C] This doesn't look good.
+Dialogue: 100,0:08:00.30,0:08:01.60,Main-207+,Revolutionary C,0,0,0,,Let's prepare treatment!
+Dialogue: 100,0:08:01.60,0:08:02.53,Main-207+,Revolutionary D,0,0,0,,[REVOLUTIONARY D] Roger!
+Dialogue: 100,0:08:02.53,0:08:05.00,Main-207-,SDH,0,0,0,,[revolutionaries chattering]
+Dialogue: 100,0:08:05.30,0:08:06.27,Main-207+,Ivankov,0,0,0,,Honestly!
+Dialogue: 100,0:08:06.27,0:08:09.41,Main-207+,Ivankov,0,0,0,,What in the world have\Nyou been up to all day?
+Dialogue: 100,0:08:09.41,0:08:12.84,Main-207+,Dragon,0,0,0,,[DRAGON] I was watching the ceremony\Nthey held for the World Noble.
+Dialogue: 100,0:08:13.24,0:08:14.71,Main-207-,Ivankov,0,0,0,,[gasps]
+Dialogue: 100,0:08:14.71,0:08:19.45,Main-207+,Ivankov,0,0,0,,One, that's some risky business\Nand two, why didn't you take me?
+Dialogue: 100,0:08:19.45,0:08:22.69,Main-207+,Dragon,0,0,0,,[DRAGON] Because you would attract too\Nmuch attention, obviously.
+Dialogue: 100,0:08:22.69,0:08:23.69,Main-207-,Dragon,0,0,0,,[gasps]
+Dialogue: 100,0:08:23.69,0:08:25.82,Main-207+,Ivankov,0,0,0,,[IVANKOV] Could it be I'm too fabulous?
+Dialogue: 100,0:08:27.29,0:08:29.83,Main-207+,Dragon,0,0,0,,[DRAGON] At any rate,\Nwe've tarried for long enough.
+Dialogue: 100,0:08:29.83,0:08:32.23,Main-207+,Dragon,0,0,0,,We've got business to attend to.
+Dialogue: 100,0:08:33.46,0:08:34.73,Main-207+,Dragon,0,0,0,,Do we have supplies?
+Dialogue: 100,0:08:35.36,0:08:38.57,Main-207+,Dragon,0,0,0,,The training hall at the village\Ngave us just enough food for now.
+Dialogue: 100,0:08:38.57,0:08:39.94,Main-207+,Dragon,0,0,0,,Very well.
+Dialogue: 100,0:08:41.44,0:08:43.41,Main-207+,Dragon,0,0,0,,Set sail!
+Dialogue: 100,0:08:43.41,0:08:45.68,Main-207+,Dragon,0,0,0,,We're heading back to Baltigo!
+Dialogue: 100,0:08:52.02,0:08:55.85,Narrator-207+,Narrator,0,0,0,,[NARRATOR] A short time later,\Nin the nearby Goa Kingdom...
+Dialogue: 100,0:09:01.19,0:09:03.56,Main-207+,Man a,0,0,0,,[MAN A] Ah, finally, some junk!
+Dialogue: 100,0:09:05.93,0:09:09.90,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Although the fire razed Gray\NTerminal and its people to the ground,
+Dialogue: 100,0:09:09.90,0:09:12.44,Narrator-207+,Narrator,0,0,0,,another sea of trash and another sea
+Dialogue: 100,0:09:12.44,0:09:14.10,Narrator-207+,Narrator,0,0,0,,of scavengers appeared.
+Dialogue: 100,0:09:18.91,0:09:20.84,Main-207+,Luffy,0,0,0,,[LUFFY] You're in for it this time!
+Dialogue: 100,0:09:20.84,0:09:22.18,Main-207+,Luffy,0,0,0,,Here it goes!
+Dialogue: 100,0:09:22.48,0:09:24.75,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Now, Gum-Gum...
+Dialogue: 100,0:09:25.35,0:09:26.85,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Pistol!
+Dialogue: 100,0:09:26.85,0:09:27.35,Main-207-,Luffy,0,0,0,,[gasps]
+Dialogue: 100,0:09:32.29,0:09:33.09,Main-207+,Luffy,0,0,0,,[LUFFY] Heh.
+Dialogue: 100,0:09:34.89,0:09:36.36,Main-207-,Luffy,0,0,0,,[yelps]
+Dialogue: 100,0:09:36.36,0:09:38.80,Main-207-,Luffy,0,0,0,,– [gasps]\N– [LUFFY grunting]
+Dialogue: 100,0:09:38.80,0:09:40.10,Main-207-,Ace,0,0,0,,[ACE laughing]
+Dialogue: 100,0:09:41.30,0:09:42.57,Main-207+,Ace,0,0,0,,Are you kidding me?
+Dialogue: 100,0:09:42.57,0:09:44.23,Main-207+,Ace,0,0,0,,You still suck butt!
+Dialogue: 100,0:09:46.80,0:09:50.07,Main-207+,Ace,0,0,0,,[ACE] It doesn't matter how hard you\Npunch if you can't hit anything!
+Dialogue: 100,0:09:50.07,0:09:52.34,Main-207+,Ace,0,0,0,,I told you, rubber's a crappy power.
+Dialogue: 100,0:09:52.34,0:09:54.04,Main-207+,Ace,0,0,0,,It's no good for fighting!
+Dialogue: 100,0:09:55.85,0:09:59.12,Main-207+,Ace,0,0,0,,You're the dumb one!\NI'm honest, that's all!
+Dialogue: 100,0:09:59.12,0:10:02.45,Main-207+,Ace,0,0,0,,I'm trying to save you from falling\Non your stupid rubber ass all day!
+Dialogue: 100,0:10:03.12,0:10:05.99,Main-207+,Luffy,0,0,0,,You're just jealous 'cause you\Ncan't do awesome stuff like me!
+Dialogue: 100,0:10:05.99,0:10:10.39,Main-207+,Luffy,0,0,0,,All you've got are jerk powers and I'm\Nworking on all kinds of cool moves!
+Dialogue: 100,0:10:10.39,0:10:12.40,Main-207+,Sabo,0,0,0,,Luffy! That was great!
+Dialogue: 100,0:10:12.73,0:10:16.47,Main-207+,Sabo,0,0,0,,Man, that punch of yours flies\Nfurther and further every day!
+Dialogue: 100,0:10:16.77,0:10:17.73,Main-207+,Ace,0,0,0,,Come on!
+Dialogue: 100,0:10:17.73,0:10:19.87,Main-207+,Ace,0,0,0,,If you go easy on him,\Nhe'll get a big head!
+Dialogue: 100,0:10:19.87,0:10:23.51,Main-207+,Luffy,0,0,0,,I got stronger today and I'm\Ngonna be even stronger tomorrow!
+Dialogue: 100,0:10:23.51,0:10:25.04,Main-207+,Both,0,0,0,,{\q2}[BOTH]\N– Right, Sabo?\N– Right, Sabo?
+Dialogue: 100,0:10:42.12,0:10:45.19,Main-207+,Luffy,0,0,0,,[LUFFY sighs] Sabo was a nice brother,\Nnot like you.
+Dialogue: 100,0:10:45.19,0:10:48.00,Main-207+,Ace,0,0,0,,You're trying to say it'd be\Nbetter if I'd died, aren't you?
+Dialogue: 100,0:11:07.72,0:11:10.39,Main-207+,Ace,0,0,0,,I'm hereby establishing my own country.
+Dialogue: 100,0:11:10.39,0:11:12.16,Main-207+,Dadan,0,0,0,,He's doing what now?
+Dialogue: 100,0:11:15.32,0:11:15.99,Main-207-,Dogra,0,0,0,,[DOGRA grunts]
+Dialogue: 100,0:11:17.76,0:11:18.86,Main-207+,Luffy,0,0,0,,Me, too!
+Dialogue: 100,0:11:25.10,0:11:27.34,Main-207+,Dadan,0,0,0,,[DADAN] What're you little idiots up to now?
+Dialogue: 100,0:11:27.34,0:11:30.04,Main-207+,Luffy,0,0,0,,We need to be strong enough\Nto live on our own!
+Dialogue: 100,0:11:30.04,0:11:32.38,Main-207+,Luffy,0,0,0,,You're from the Dadan\NKingdom, by the way.
+Dialogue: 100,0:11:33.11,0:11:34.61,Main-207+,Ace,0,0,0,,We still need to use your bath, though.
+Dialogue: 100,0:11:35.61,0:11:36.31,Main-207+,Luffy & Ace,0,0,0,,[LUFFY, ACE] Hmph!
+Dialogue: 100,0:11:37.08,0:11:38.51,Main-207-,Dadan,0,0,0,,[DADAN sighs]
+Dialogue: 100,0:11:46.86,0:11:48.92,Main-207-,Luffy,0,0,0,,– [LUFFY grunting]\N– [bear growling]
+Dialogue: 100,0:11:57.93,0:11:59.34,Main-207-,Luffy,0,0,0,,[bear snarling]
+Dialogue: 100,0:11:59.34,0:12:01.17,Main-207+,Luffy,0,0,0,,Ace! This one is way too big.
+Dialogue: 100,0:12:01.17,0:12:02.67,Main-207+,Luffy,0,0,0,,I need your help!
+Dialogue: 100,0:12:02.67,0:12:06.21,Main-207+,Ace,0,0,0,,[ACE] You? The "Mighty\NKing Luffy" needs help?
+Dialogue: 100,0:12:06.41,0:12:08.64,Main-207-,Luffy,0,0,0,,[roars]
+Dialogue: 100,0:12:09.01,0:12:10.31,Main-207+,Luffy,0,0,0,,Here goes!
+Dialogue: 100,0:12:10.31,0:12:13.78,Main-207-,Luffy,0,0,0,,[LUFFY grunting]
+Dialogue: 100,0:12:14.68,0:12:15.48,Main-207-,Luffy,0,0,0,,[gasping]
+Dialogue: 100,0:12:16.92,0:12:18.52,Main-207-,Luffy,0,0,0,,[LUFFY yells]
+Dialogue: 100,0:12:20.19,0:12:21.59,Main-207+,Ace,0,0,0,,No!
+Dialogue: 100,0:12:23.73,0:12:25.56,Main-207-,Ace,0,0,0,,[ACE panting]
+Dialogue: 100,0:12:34.10,0:12:35.50,Main-207+,Ace,0,0,0,,[ACE] Hey, Dadan Kingdom!
+Dialogue: 100,0:12:35.50,0:12:37.97,Main-207+,Ace,0,0,0,,We need help! Luffy got hurt!
+Dialogue: 100,0:12:37.97,0:12:39.24,Main-207+,Ace,0,0,0,,He's in trouble!
+Dialogue: 100,0:12:41.01,0:12:44.31,Main-207+,Ace,0,0,0,,Magra! Hurry up! This is bad!
+Dialogue: 100,0:12:44.31,0:12:47.22,Main-207+,Magra,0,0,0,,Okay, Ace. Hurry, bring him inside!
+Dialogue: 100,0:12:49.45,0:12:50.02,Main-207-,SDH,0,0,0,,[ribbitting]
+Dialogue: 100,0:12:59.33,0:13:00.73,Main-207+,Magra,0,0,0,,Okay, wow.
+Dialogue: 100,0:13:00.73,0:13:03.03,Main-207+,Magra,0,0,0,,It's a good thing you brought\Nhim here when you did.
+Dialogue: 100,0:13:03.03,0:13:07.20,Main-207+,Magra,0,0,0,,Also, if this cut had been any deeper,\Nhe probably would've died on the spot.
+Dialogue: 100,0:13:09.54,0:13:12.94,Main-207+,Magra,0,0,0,,I hate to say it, but this is no\Ngood with only two of you.
+Dialogue: 100,0:13:14.98,0:13:16.11,Main-207+,Ace,0,0,0,,It's all my fault.
+Dialogue: 100,0:13:17.55,0:13:18.88,Main-207+,Ace,0,0,0,,I knew better.
+Dialogue: 100,0:13:18.88,0:13:23.22,Main-207+,Ace,0,0,0,,Even if you're a captain, fighting\Nalone doesn't make you any stronger.
+Dialogue: 100,0:13:24.45,0:13:27.39,Main-207+,Ace,0,0,0,,I'm still no good.
+Dialogue: 100,0:13:27.39,0:13:29.56,Main-207+,Ace,0,0,0,,I'm still not good enough.
+Dialogue: 100,0:13:29.56,0:13:30.43,Main-207-,Ace,0,0,0,,[crying]
+Dialogue: 100,0:13:33.06,0:13:34.20,Main-207+,Ace,0,0,0,,Now, now...
+Dialogue: 100,0:13:34.70,0:13:36.70,Main-207+,Ace,0,0,0,,[ACE] I'm sorry, Luffy.
+Dialogue: 100,0:13:37.97,0:13:39.80,Main-207+,Ace,0,0,0,,I let you down.
+Dialogue: 100,0:13:39.80,0:13:42.81,Main-207-,Ace,0,0,0,,[ACE crying]
+Dialogue: 100,0:13:48.74,0:13:50.48,Main-207+,Bandit C,0,0,0,,[BANDIT C] Guys, come see!
+Dialogue: 100,0:13:50.85,0:13:54.08,Main-207+,Bandit C,0,0,0,,Makino came to visit\Nand she brought booze!
+Dialogue: 100,0:13:55.45,0:13:58.09,Main-207+,Makino,0,0,0,,[MAKINO] You want to know how\Nto properly say "thank you"?
+Dialogue: 100,0:13:58.95,0:14:00.09,Main-207+,Ace,0,0,0,,[ACE] Mm-hm.
+Dialogue: 100,0:14:00.09,0:14:02.22,Main-207+,Makino,0,0,0,,[MAKINO] And what's this\Nabout "paying respects"?
+Dialogue: 100,0:14:02.22,0:14:04.73,Main-207+,Ace,0,0,0,,As a pirate and as Luffy's big brother,
+Dialogue: 100,0:14:04.73,0:14:07.63,Main-207+,Ace,0,0,0,,I need to pay my respects\Nto this Shanks guy.
+Dialogue: 100,0:14:07.63,0:14:11.47,Main-207+,Ace,0,0,0,,Luffy says he owes the man his life,\Nso it's kinda the least I can do.
+Dialogue: 100,0:14:14.40,0:14:14.94,Main-207+,Ace,0,0,0,,Uh...
+Dialogue: 100,0:14:20.54,0:14:22.78,Main-207+,Ace,0,0,0,,Got something to say to me?!
+Dialogue: 100,0:14:24.05,0:14:25.72,Main-207+,Makino,0,0,0,,[MAKINO chuckles] Sorry, sorry.
+Dialogue: 100,0:14:25.72,0:14:28.18,Main-207+,Makino,0,0,0,,Okay, I think I can give you some tips.
+Dialogue: 100,0:14:28.18,0:14:30.55,Main-207+,Makino,0,0,0,,For starters, after a meal...
+Dialogue: 100,0:14:30.55,0:14:32.76,Main-207+,Ace,0,0,0,,[CHEF A] It's a dine and dash!
+Dialogue: 100,0:14:32.76,0:14:34.59,Main-207+,Ace,0,0,0,,Come back! [pants]
+Dialogue: 100,0:14:37.19,0:14:39.20,Main-207+,Ace,0,0,0,,Wait a sec, we almost forgot!
+Dialogue: 100,0:14:39.20,0:14:40.73,Main-207+,Ace,0,0,0,,Gotta pay respect!
+Dialogue: 100,0:14:40.73,0:14:42.43,Main-207+,Luffy,0,0,0,,Oops! Yeah, you're right!
+Dialogue: 100,0:14:44.23,0:14:44.93,Main-207+,Ace,0,0,0,,Huh?
+Dialogue: 100,0:14:45.74,0:14:48.77,Main-207+,Ace & Luffy,0,0,0,,{\q2}[ACE, LUFFY]\N– Thank you for the meal, sir!\N– Thank you for the meal, sir!
+Dialogue: 100,0:14:48.77,0:14:51.81,Main-207+,Ace,0,0,0,,Ah! Keep your thanks. Are you\Nbrats gonna pay me or what?
+Dialogue: 100,0:14:51.81,0:14:52.54,Main-207-,Luffy,0,0,0,,[LUFFY yelling]
+Dialogue: 100,0:14:54.78,0:14:57.58,Main-207+,Luffy,0,0,0,,I'm not losin' today! No way!
+Dialogue: 100,0:14:57.58,0:14:58.51,Main-207-,Luffy,0,0,0,,[yells, groans]
+Dialogue: 100,0:15:01.48,0:15:03.45,Main-207-,Ace,0,0,0,,[ACE grunting]
+Dialogue: 100,0:15:03.45,0:15:06.49,Main-207-,Luffy,0,0,0,,[LUFFY groaning]
+Dialogue: 100,0:15:06.49,0:15:09.79,Main-207-,Luffy,0,0,0,,[bear snarling]
+Dialogue: 100,0:15:13.63,0:15:15.36,Main-207-,Ace,0,0,0,,[bear growls]
+Dialogue: 100,0:15:15.36,0:15:15.96,Main-207-,Ace & Luffy,0,0,0,,[ACE, LUFFY grunt]
+Dialogue: 100,0:15:19.03,0:15:20.14,Main-207-,Ace,0,0,0,,[ACE grunts]
+Dialogue: 100,0:15:29.45,0:15:30.75,Main-207-,Ace & Luffy,0,0,0,,[ACE, LUFFY grunt]
+Dialogue: 100,0:15:32.28,0:15:33.92,Main-207+,Ace / Both,0,0,0,,{\q2}[BOTH]\N– All right!\N– All right!
+Dialogue: 100,0:15:33.92,0:15:36.19,Main-207+,Ace,0,0,0,,[ACE] Now for some bear meat stew!
+Dialogue: 100,0:17:04.31,0:17:06.21,Main-207+,Luffy,0,0,0,,[LUFFY] Take care, Ace! See ya!
+Dialogue: 100,0:17:06.21,0:17:10.15,Main-207+,Ace,0,0,0,,Yeah. See you soon! Keep training hard!
+Dialogue: 100,0:17:11.45,0:17:13.05,Main-207+,Luffy,0,0,0,,Just gimme three years\Nand before you know it,
+Dialogue: 100,0:17:13.05,0:17:16.05,Main-207+,Luffy,0,0,0,,my wanted poster's gonna\Nbe everywhere you go!
+Dialogue: 100,0:17:16.05,0:17:18.45,Main-207-,Ace,0,0,0,,[ACE laughing]
+Dialogue: 100,0:17:21.99,0:17:25.53,Main-207+,Luffy,0,0,0,,Kick some ass! Bon voyage!
+Dialogue: 100,0:17:26.73,0:17:28.80,Main-207+,Makino,0,0,0,,Don't catch a cold out there!
+Dialogue: 100,0:17:28.80,0:17:32.13,Main-207+,Ace,0,0,0,,Look for me in the papers.\NIt won't take long, okay?
+Dialogue: 100,0:17:34.40,0:17:38.81,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The world did not know that the\Nson of Gold Roger had grown up in secret,
+Dialogue: 100,0:17:38.81,0:17:44.08,Narrator-207+,Narrator,0,0,0,,{\q2}nor did they know that he set sail that\Nday, determined to make a name of his own.
+Dialogue: 100,0:17:59.50,0:18:01.16,Main-207+,Luffy,0,0,0,,[LUFFY laughs] Guess that's it, huh?
+Dialogue: 100,0:18:02.13,0:18:05.40,Main-207+,Woop Slap,0,0,0,,Honestly! If Garp were here,\Nthink of what he'd say.
+Dialogue: 100,0:18:23.89,0:18:26.16,Flashbacks-207+,Garp,0,0,0,,[GARP] Gonna need you\Nto raise this baby for me!
+Dialogue: 100,0:18:26.16,0:18:28.99,Flashbacks-207+,Dadan,0,0,0,,[DADAN] What? Why? Is it even yours?
+Dialogue: 100,0:18:30.16,0:18:31.96,Main-207+,Bandit A,0,0,0,,So there you are, Boss!
+Dialogue: 100,0:18:31.96,0:18:35.30,Main-207+,Bandit A,0,0,0,,Hey! Believe it or not, Ace is gone!
+Dialogue: 100,0:18:36.06,0:18:37.03,Main-207+,Dadan,0,0,0,,[DADAN] That so?
+Dialogue: 100,0:18:37.03,0:18:41.47,Main-207+,Dadan,0,0,0,,Well, one less brat to worry about,\Nthough I'm sure Garp'll gimme hell for it.
+Dialogue: 100,0:18:41.47,0:18:44.27,Main-207+,Dadan,0,0,0,,Kid left and he's still\Ncausin' me trouble.
+Dialogue: 100,0:18:44.27,0:18:48.08,Main-207+,Bandit A,0,0,0,,Oh, I almost forgot, there's\Na message he asked us to give to you.
+Dialogue: 100,0:18:48.08,0:18:49.75,Main-207+,Dadan,0,0,0,,[DADAN] Yeah, why should I care?
+Dialogue: 100,0:18:49.75,0:18:52.68,Main-207+,Dadan,0,0,0,,He probably just wants to tell\Nme my feet smell or somethin'.
+Dialogue: 100,0:18:53.28,0:18:56.22,Main-207+,Bandit A,0,0,0,,[BANDIT A] He said, "thank\Nyou for taking care of me."
+Dialogue: 100,0:18:56.22,0:18:57.59,Main-207-,Bandit A,0,0,0,,[gasps, crying]
+Dialogue: 100,0:19:00.99,0:19:04.23,Main-207+,Dadan,0,0,0,,How could you do that to me, you beast?
+Dialogue: 100,0:19:05.73,0:19:06.66,Main-207+,Bandit A,0,0,0,,[BANDIT A] What's wrong, Boss?
+Dialogue: 100,0:19:06.66,0:19:08.16,Main-207+,Bandit A,0,0,0,,You're not crying, are you?
+Dialogue: 100,0:19:08.16,0:19:10.97,Main-207+,Dadan,0,0,0,,[DADAN] If you don't\Nshut up, I'll make you cry!
+Dialogue: 100,0:19:23.28,0:19:25.71,Main-207+,Luffy,0,0,0,,Three more years, that's the rule.
+Dialogue: 100,0:19:26.22,0:19:27.98,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Now, Gum-Gum...
+Dialogue: 100,0:19:27.98,0:19:29.85,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Pistol!
+Dialogue: 100,0:19:29.85,0:19:31.45,Main-207-,Luffy,0,0,0,,[gasps]
+Dialogue: 100,0:19:32.32,0:19:36.16,Main-207+,Luffy,0,0,0,,So close! I just need a little more.
+Dialogue: 100,0:19:37.96,0:19:40.00,Main-207+,Sabo,0,0,0,,You almost got it now, Luffy.
+Dialogue: 100,0:19:40.00,0:19:42.83,Main-207+,Sabo,0,0,0,,Bend your legs a little\Nand aim straight ahead!
+Dialogue: 100,0:19:43.43,0:19:44.07,Main-207+,Luffy,0,0,0,,[LUFFY] Heh.
+Dialogue: 100,0:19:46.70,0:19:50.21,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Now, Gum-Gum... Pistol!
+Dialogue: 100,0:19:50.57,0:19:52.01,Main-207-,Luffy,0,0,0,,[LUFFY grunts]
+Dialogue: 100,0:19:54.34,0:19:56.04,Main-207-,Luffy,0,0,0,,[LUFFY chuckles]
+Dialogue: 100,0:19:56.91,0:19:58.85,Main-207-,Sabo,0,0,0,,[SABO chuckles]
+Dialogue: 100,0:20:00.42,0:20:02.08,Main-207-,Luffy,0,0,0,,[LUFFY grunts]
+Dialogue: 100,0:20:03.45,0:20:05.12,Main-207+,Luffy,0,0,0,,Gotta keep getting stronger!
+Dialogue: 100,0:20:05.69,0:20:09.46,Main-207+,Luffy,0,0,0,,Hang on, Ace! I'm comin' for you!
+Dialogue: 100,0:20:17.03,0:20:17.83,Main-207+,Dogra,0,0,0,,[DOGRA] Luffy!
+Dialogue: 100,0:20:17.83,0:20:18.40,Main-207+,Luffy,0,0,0,,[LUFFY] Hm?
+Dialogue: 100,0:20:18.40,0:20:20.87,Main-207+,Dogra,0,0,0,,[DOGRA] You gotta see the paper! Look!
+Dialogue: 100,0:20:20.87,0:20:21.67,Main-207+,Luffy,0,0,0,,Oh? What's up?
+Dialogue: 100,0:20:21.67,0:20:23.74,Main-207+,Dogra,0,0,0,,[DOGRA] It's just like he said!
+Dialogue: 100,0:20:24.14,0:20:26.71,Main-207+,Luffy,0,0,0,,[LUFFY] Whoa, you're right!\NAce made the news!
+Dialogue: 100,0:20:26.71,0:20:29.11,Main-207+,Luffy,0,0,0,,He's got a ship and a crew\Nand everything!
+Dialogue: 100,0:20:29.11,0:20:32.28,Main-207+,Luffy,0,0,0,,Aw, man. I'm so jealous! Wow!
+Dialogue: 100,0:20:32.28,0:20:33.55,Main-207-,Luffy,0,0,0,,[LUFFY chuckles]
+Dialogue: 100,0:20:34.38,0:20:36.62,Main-207+,Luffy,0,0,0,,[LUFFY] But I'm gonna do even better!
+Dialogue: 100,0:20:44.73,0:20:46.60,Main-207+,Luffy,0,0,0,,Hey, you guys!
+Dialogue: 100,0:20:46.90,0:20:50.70,Main-207+,Luffy,0,0,0,,I'm leaving now! You're not\Ngonna see me off? Hey!
+Dialogue: 100,0:20:51.33,0:20:52.90,Main-207+,Dadan,0,0,0,,[DADAN] Use your head for once.
+Dialogue: 100,0:20:52.90,0:20:55.54,Main-207+,Dadan,0,0,0,,The mayor and Makino\Nwouldn't mind us stopping by,
+Dialogue: 100,0:20:55.54,0:20:57.97,Main-207+,Dadan,0,0,0,,but as for everyone else\Nin Windmill Village?
+Dialogue: 100,0:20:57.97,0:21:00.21,Main-207+,Dadan,0,0,0,,We'd probably scare\Nthe pants right off 'em.
+Dialogue: 100,0:21:00.21,0:21:01.41,Main-207+,Luffy,0,0,0,,I dunno...
+Dialogue: 100,0:21:01.41,0:21:04.58,Main-207+,Dadan,0,0,0,,Ugh, don't make it\Nawkward, just go already!
+Dialogue: 100,0:21:04.58,0:21:07.32,Main-207+,Luffy,0,0,0,,Okay, well, goodbye, you guys.
+Dialogue: 100,0:21:07.32,0:21:09.78,Main-207+,Luffy,0,0,0,,Thanks for everything.\NI'm sure gonna miss you!
+Dialogue: 100,0:21:09.78,0:21:12.82,Main-207+,Bandits,0,0,0,,[BANDITS] Aw, now don't say that,\Nyou're gonna make us blush!
+Dialogue: 100,0:21:12.82,0:21:14.69,Main-207+,Magra,0,0,0,,Well, bye. Take it easy!
+Dialogue: 100,0:21:14.69,0:21:17.99,Main-207+,Luffy,0,0,0,,Heh. I will! You guys, too, okay?
+Dialogue: 100,0:21:19.39,0:21:20.63,Main-207+,Luffy,0,0,0,,Oh! One last thing!
+Dialogue: 100,0:21:20.63,0:21:21.83,Main-207+,Luffy,0,0,0,,[BANDITS] Huh?
+Dialogue: 100,0:21:21.83,0:21:24.23,Main-207+,Luffy,0,0,0,,Dadan, I still think mountain\Nbandits are super lame!
+Dialogue: 100,0:21:24.23,0:21:25.90,Main-207+,Dadan,0,0,0,,[DADAN] Shut up and leave, damn it!
+Dialogue: 100,0:21:27.24,0:21:29.81,Main-207+,Luffy,0,0,0,,But you guys, you're great!
+Dialogue: 100,0:21:29.81,0:21:30.44,Main-207-,Luffy,0,0,0,,[gasps, crying]
+Dialogue: 100,0:21:33.21,0:21:36.91,Main-207+,Dadan,0,0,0,,It's not enough to ruin my life,\Nnow you gotta break my heart, too?
+Dialogue: 100,0:21:37.61,0:21:38.85,Main-207+,Dadan,0,0,0,,You're awful, I tell ya!
+Dialogue: 100,0:21:38.85,0:21:41.32,Main-207+,Dadan,0,0,0,,All of you are good\Nfor nothin'! [cries]
+Dialogue: 100,0:21:42.18,0:21:43.72,Main-207+,Luffy,0,0,0,,[LUFFY] Sorry I made you cry.
+Dialogue: 100,0:21:43.72,0:21:45.99,Main-207+,Dadan,0,0,0,,[DADAN] Shut up or I'll make you cry!
+Dialogue: 100,0:21:48.56,0:21:51.23,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Now,\Nto Windmill Village on Dawn Island
+Dialogue: 100,0:21:51.23,0:21:52.69,Main-207+,Narrator,0,0,0,,{\an8}at the edge of the Goa Kingdom.
+Dialogue: 100,0:21:52.69,0:21:56.90,Main-207+,Man B,0,0,0,,[MAN B] No offense, but why don't you take\Nmy old fishing boat instead, Luffy?
+Dialogue: 100,0:21:56.90,0:21:59.77,Main-207+,Man,0,0,0,,That thing is gonna sink\Nas soon as you get out to sea!
+Dialogue: 100,0:21:59.77,0:22:02.30,Main-207+,Man,0,0,0,,That's too small, even for you!
+Dialogue: 100,0:22:02.30,0:22:06.61,Main-207+,Luffy,0,0,0,,I wanna start small, but I'll get\Na real big one soon, don't worry!
+Dialogue: 100,0:22:06.61,0:22:08.01,Main-207-,Luffy,0,0,0,,[laughs]
+Dialogue: 100,0:22:10.15,0:22:12.11,Main-207+,Luffy,0,0,0,,[LUFFY] Sabo!
+Dialogue: 100,0:22:12.82,0:22:14.88,Main-207+,Luffy,0,0,0,,Here I go!
+Dialogue: 100,0:22:14.88,0:22:17.65,Main-207+,Luffy,0,0,0,,Watch out for me\Nout there, okay? [laughs]
+Dialogue: 100,0:22:20.22,0:22:23.23,Main-207+,Luffy,0,0,0,,[LUFFY] Sabo was first and Ace was second.
+Dialogue: 100,0:22:24.33,0:22:27.13,Main-207+,Luffy,0,0,0,,I may be the last to go,\Nbut I'm gonna be the best!
+Dialogue: 100,0:22:27.13,0:22:28.96,Main-207+,Luffy,0,0,0,,I'm comin' for you, Ace!
+Dialogue: 100,0:22:28.96,0:22:31.63,Main-207+,Luffy,0,0,0,,And all my special moves work now, too!
+Dialogue: 100,0:22:31.63,0:22:33.10,Main-207+,Man,0,0,0,,Why are you talking to yourself?
+Dialogue: 100,0:22:33.10,0:22:36.34,Main-207+,Man,0,0,0,,Is this some kind of pirate\Nritual I don't get?
+Dialogue: 100,0:22:36.34,0:22:37.74,Main-207+,Luffy,0,0,0,,No, it's a challenge!
+Dialogue: 100,0:22:37.74,0:22:39.41,Main-207+,Luffy,0,0,0,,To my brother, Ace!
+Dialogue: 100,0:22:39.41,0:22:40.84,Main-207+,Man,0,0,0,,Ace? Who is that?
+Dialogue: 100,0:22:40.84,0:22:41.78,Main-207+,Man E,0,0,0,,[MAN E] I dunno.
+Dialogue: 100,0:22:42.11,0:22:44.68,Main-207+,Luffy,0,0,0,,Okay! I'm goin' for real now!
+Dialogue: 100,0:22:49.02,0:22:52.35,Main-207-,Crowd,0,0,0,,[CROWD shouting]
+Dialogue: 100,0:22:53.49,0:22:56.52,Main-207+,Makino,0,0,0,,I knew this day would come,\Nbut I'm still a bit sad.
+Dialogue: 100,0:22:56.52,0:22:58.46,Main-207+,Makino,0,0,0,,I'll sure miss him.
+Dialogue: 100,0:22:58.46,0:23:01.66,Main-207+,Luffy,0,0,0,,Sad is right, like the world\Nneeds another pirate!
+Dialogue: 100,0:23:04.73,0:23:05.37,Main-207-,Luffy,0,0,0,,[sighs]
+Dialogue: 100,0:23:06.03,0:23:08.74,Main-207+,Luffy,0,0,0,,[LUFFY] Perfect weather today! Lucky me!
+Dialogue: 100,0:23:12.88,0:23:13.41,Main-207-,Luffy,0,0,0,,[LUFFY chuckles]
+Dialogue: 100,0:23:16.14,0:23:17.35,Main-207-,Luffy,0,0,0,,[gasping]
+Dialogue: 100,0:23:21.85,0:23:22.65,Main-207+,Luffy,0,0,0,,Oh, no!
+Dialogue: 100,0:23:27.22,0:23:29.56,Main-207+,Luffy,0,0,0,,Hey, pal. It's been a while, huh?
+Dialogue: 100,0:23:35.13,0:23:37.67,Main-207+,Luffy,0,0,0,,This won't play out like last time.
+Dialogue: 100,0:23:37.67,0:23:41.80,Main-207+,Luffy,0,0,0,,I've been practicing this\Nmove for ten whole years!
+Dialogue: 100,0:23:41.80,0:23:44.51,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Now, Gum-Gum...
+Dialogue: 100,0:23:48.28,0:23:49.28,Main-207-,Luffy,0,0,0,,[roars]
+Dialogue: 100,0:23:50.11,0:23:52.71,Main-207+,Luffy,0,0,0,,{\fad(150,150)}...Pistol!
+Dialogue: 100,0:24:08.03,0:24:09.10,Main-207+,Luffy,0,0,0,,Heh.
+Dialogue: 100,0:24:09.10,0:24:11.70,Main-207+,Luffy,0,0,0,,Been waitin' a long time to do that.
+Dialogue: 100,0:24:11.70,0:24:12.47,Main-207-,Crowd,0,0,0,,[CROWD cheering]
+Dialogue: 100,0:24:17.74,0:24:18.81,Main-207-,Magra & Dadan,0,0,0,,[MAGRA, DADAN gasp]
+Dialogue: 100,0:24:18.81,0:24:22.48,Main-207+,Dogra,0,0,0,,He just... took out that sea\Nmonster in one punch!
+Dialogue: 100,0:24:24.11,0:24:26.48,Main-207+,Dadan,0,0,0,,I gotta admit... I'm proud.
+Dialogue: 100,0:24:28.15,0:24:30.29,Main-207+,Luffy,0,0,0,,[LUFFY] First, I need a crew.
+Dialogue: 100,0:24:30.29,0:24:33.46,Main-207+,Luffy,0,0,0,,About ten people should be enough.
+Dialogue: 100,0:24:33.46,0:24:36.62,Main-207+,Luffy,0,0,0,,After that, pirate flag!
+Dialogue: 100,0:24:36.62,0:24:40.30,Main-207+,Luffy,0,0,0,,All right! Let's get going!
+Dialogue: 100,0:24:41.96,0:24:43.83,Main-207+,Luffy,0,0,0,,Someday I'm gonna be...
+Dialogue: 100,0:24:45.67,0:24:48.90,Main-207+,Luffy,0,0,0,,[LUFFY] ...King of the Pirates!
+Dialogue: 100,0:24:58.08,0:25:03.55,Narrator-207+,Narrator,0,0,0,,[NARRATOR] But time has not been kind,\Nand after the death of Ace,
+Dialogue: 100,0:25:03.55,0:25:07.86,Narrator-207+,Narrator,0,0,0,,Luffy's optimism from\Nthat day is nowhere in sight.
+Dialogue: 100,0:25:07.86,0:25:11.16,Main-207-,Luffy,0,0,0,,[LUFFY crying]
+Dialogue: 100,0:25:20.84,0:25:22.67,Main-207+,Jinbe,0,0,0,,Please, Luffy...
+Dialogue: 100,0:25:22.67,0:25:26.21,Main-207+,Luffy,0,0,0,,the King of the Pirates someday, too!
+Dialogue: 100,0:25:26.21,0:25:27.44,Main-207+,Narrator,0,0,0,,I'm so...
+Dialogue: 100,0:25:28.51,0:25:31.21,Main-207+,Narrator,0,0,0,,I'm so weak!
+Dialogue: 100,0:25:31.21,0:25:32.31,Main-207+,Bandit A,0,0,0,,[BANDIT A] It's Garp!
+Dialogue: 100,0:25:32.31,0:25:34.95,Main-207+,Bandit B,0,0,0,,[BANDIT B] Garp is back and\Nhe brought his battleship!
+Dialogue: 100,0:25:34.95,0:25:35.88,Main-207+,Bandit C,0,0,0,,[BANDIT C] Should we run?
+Dialogue: 100,0:25:36.42,0:25:38.82,Main-207+,Man H,0,0,0,,[MAN H] I read about the battle\Nat Marineford in the paper!
+Dialogue: 100,0:25:38.82,0:25:41.02,Main-207+,Garp,0,0,0,,Congratulations on your victory!
+Dialogue: 100,0:25:41.02,0:25:43.43,Main-207+,Garp,0,0,0,,[GARP] Word travels fast these days, huh?
+Dialogue: 100,0:25:43.43,0:25:44.83,Main-207+,Man I,0,0,0,,[MAN I] Is Luffy okay?
+Dialogue: 100,0:25:44.83,0:25:48.13,Main-207+,Villager,0,0,0,,Now that Whitebeard's dead,\Nthe pirates are going out of control.
+Dialogue: 100,0:25:48.13,0:25:49.40,Main-207+,Villager,0,0,0,,Is that why you're here?
+Dialogue: 100,0:25:49.40,0:25:50.90,Main-207+,Villager,0,0,0,,Things have gotten bad.
+Dialogue: 100,0:25:50.90,0:25:54.50,Main-207+,Villager,0,0,0,,We're afraid to go out. They're\Nlike vultures staring us down.
+Dialogue: 100,0:25:55.37,0:25:58.77,Main-207+,Villager,0,0,0,,I don't mean to complain, but I'm\Nafraid they could invade any second now.
+Dialogue: 100,0:25:58.77,0:26:00.38,Main-207+,Garp,0,0,0,,Not likely!
+Dialogue: 100,0:26:00.38,0:26:03.98,Main-207+,Garp,0,0,0,,I just sunk three of 'em\Nwith cannonballs on the way out here.
+Dialogue: 100,0:26:03.98,0:26:06.11,Main-207+,Garp,0,0,0,,Really? Whew!
+Dialogue: 100,0:26:06.11,0:26:08.82,Main-207+,Garp,0,0,0,,[GARP] Eh, they we're nothing\Nbut a bunch of blowhards.
+Dialogue: 100,0:26:08.82,0:26:10.65,Main-207+,Garp,0,0,0,,All bark and no bite.
+Dialogue: 100,0:26:10.65,0:26:12.72,Main-207+,Garp,0,0,0,,But seas are gonna be\Ntense the world over
+Dialogue: 100,0:26:12.72,0:26:15.49,Main-207+,Garp,0,0,0,,without Whitebeard\Nto scare off all the thugs.
+Dialogue: 100,0:26:15.49,0:26:18.39,Main-207+,Garp,0,0,0,,Even if that's not\Nthe Navy's "official" stance.
+Dialogue: 100,0:26:18.39,0:26:22.86,Main-207+,Garp,0,0,0,,Anyway, since you're so far from our\Nbase, I prepared a little something.
+Dialogue: 100,0:26:22.86,0:26:23.50,Main-207+,Garp,0,0,0,,See?
+Dialogue: 100,0:26:23.50,0:26:24.30,Main-207+,Marines,0,0,0,,{\q2}[MARINES]\N– Sir!\N– Sir!
+Dialogue: 100,0:26:26.07,0:26:28.74,Main-207+,Man J,0,0,0,,[MAN J] "Security by Navy Vice Admiral Garp"?
+Dialogue: 100,0:26:28.74,0:26:30.57,Main-207+,Ace,0,0,0,,That'll scare 'em off for sure!
+Dialogue: 100,0:26:30.57,0:26:33.74,Main-207+,Woman A,0,0,0,,[WOMAN A] One look at that\Nand they'll straighten right up!
+Dialogue: 100,0:26:33.74,0:26:36.74,Main-207+,Villager,0,0,0,,While you're here,\Nthere's one more problem.
+Dialogue: 100,0:26:36.74,0:26:39.15,Main-207+,Villager,0,0,0,,A bunch of mountain bandits\Ncame down to the village.
+Dialogue: 100,0:26:39.15,0:26:41.92,Main-207+,Villager,0,0,0,,They took over Makino's bar\Nand they aren't leaving.
+Dialogue: 100,0:26:41.92,0:26:43.15,Main-207+,Garp,0,0,0,,[GARP] That so?
+Dialogue: 100,0:26:43.15,0:26:45.65,Main-207+,Makino,0,0,0,,[MAKINO] Please! Calm down!
+Dialogue: 100,0:26:49.92,0:26:51.09,Main-207+,Dadan,0,0,0,,[DADAN] Hello, Garp!
+Dialogue: 100,0:26:51.09,0:26:52.59,Main-207+,Dadan,0,0,0,,Hey, that's one right there!
+Dialogue: 100,0:26:54.46,0:26:58.83,Main-207+,Dadan,0,0,0,,[DADAN] How dare you show your face\Nhere after what you've done!
+Dialogue: 100,0:26:59.53,0:27:00.77,Main-207+,Man K,0,0,0,,[MAN K] Garp!
+Dialogue: 100,0:27:00.77,0:27:02.40,Main-207+,Marines,0,0,0,,That's not good!
+Dialogue: 100,0:27:02.40,0:27:03.61,Main-207+,Marines,0,0,0,,{\q2}[MARINES]\N– Vice Admiral!\N– Vice Admiral!
+Dialogue: 100,0:27:03.61,0:27:05.91,Main-207-,Marines,0,0,0,,[panting]
+Dialogue: 100,0:27:10.65,0:27:13.42,Main-207+,Marines,0,0,0,,Back off, men. She's a friend.
+Dialogue: 100,0:27:13.42,0:27:14.12,Main-207+,Marines,0,0,0,,{\q2}[MARINES]\N– Huh?\N– Huh?
+Dialogue: 100,0:27:16.42,0:27:17.69,Main-207+,Dadan,0,0,0,,[DADAN] The hell I am!
+Dialogue: 100,0:27:18.85,0:27:20.99,Main-207+,Dadan,0,0,0,,You were right with them\Non that battlefield!
+Dialogue: 100,0:27:22.26,0:27:26.03,Main-207+,Dadan,0,0,0,,Those poor boys and you didn't\Ndo a damn thing to help them!
+Dialogue: 100,0:27:26.03,0:27:28.30,Main-207+,Dadan,0,0,0,,Why did you have me raise Ace? Huh?
+Dialogue: 100,0:27:28.30,0:27:33.10,Main-207+,Dadan,0,0,0,,Why did you have me take care of them\Nif it was going to end this way?
+Dialogue: 100,0:27:38.44,0:27:41.11,Main-207-,Dadan,0,0,0,,[grunts]
+Dialogue: 100,0:27:41.11,0:27:44.51,Main-207+,Dadan,0,0,0,,You stood there\Nand watched that boy die!
+Dialogue: 100,0:27:44.81,0:27:48.48,Main-207+,Dadan,0,0,0,,You care more about your\Ndamn job than your family!
+Dialogue: 100,0:27:48.48,0:27:50.25,Main-207+,Dadan,0,0,0,,"The great hero of the Navy"!
+Dialogue: 100,0:27:50.25,0:27:53.56,Main-207+,Dadan,0,0,0,,I hope you're proud of yourself,\Nyou heartless piece of crap!
+Dialogue: 100,0:27:53.56,0:27:57.09,Main-207+,Magra,0,0,0,,[MAGRA] Now, now, Boss. Take it easy!
+Dialogue: 100,0:27:57.09,0:27:59.13,Main-207+,Dadan,0,0,0,,[DADAN] Say something, you bastard!
+Dialogue: 100,0:27:59.13,0:28:00.43,Main-207+,Dadan,0,0,0,,Why didn't you help him?
+Dialogue: 100,0:28:00.43,0:28:02.36,Main-207+,Dadan,0,0,0,,Why didn't you do something?
+Dialogue: 100,0:28:03.50,0:28:05.03,Main-207+,Dadan,0,0,0,,Look me right in the face!
+Dialogue: 100,0:28:05.03,0:28:06.87,Main-207+,Dadan,0,0,0,,You spineless wretch!
+Dialogue: 100,0:28:06.87,0:28:08.24,Main-207+,Dadan,0,0,0,,You answer me, dammit!
+Dialogue: 100,0:28:09.40,0:28:11.11,Main-207+,Makino,0,0,0,,Dadan! Enough!
+Dialogue: 100,0:28:14.61,0:28:15.91,Main-207+,Makino,0,0,0,,[MAKINO] Mm-mm.
+Dialogue: 100,0:28:17.38,0:28:18.55,Main-207+,Garp,0,0,0,,Makino...
+Dialogue: 100,0:28:22.55,0:28:24.25,Main-207-,Dadan,0,0,0,,[panting]
+Dialogue: 100,0:28:30.89,0:28:34.36,Main-207-,Dadan,0,0,0,,[DADAN panting]
+Dialogue: 100,0:28:36.86,0:28:38.60,Main-207+,Makino,0,0,0,,How do you think he feels?
+Dialogue: 100,0:28:38.60,0:28:41.34,Main-207+,Makino,0,0,0,,He's their grandfather.\NHe's suffering, too!
+Dialogue: 100,0:28:41.34,0:28:43.64,Main-207+,Makino,0,0,0,,He was right there and he\Ncouldn't do a thing!
+Dialogue: 100,0:28:54.18,0:28:55.72,Main-207+,Dadan,0,0,0,,You're wrong.
+Dialogue: 100,0:28:57.65,0:28:59.35,Main-207+,Dadan,0,0,0,,[DADAN] "Garp is suffering"?
+Dialogue: 100,0:29:00.69,0:29:01.59,Main-207+,Dadan,0,0,0,,No.
+Dialogue: 100,0:29:03.56,0:29:07.53,Main-207+,Dadan,0,0,0,,[DADAN] The only one who's really\Nsuffering here is Luffy, damn it.
+Dialogue: 100,0:29:17.87,0:29:20.51,Main-207+,Makino,0,0,0,,'Kay, so let's pretend Shanks\Nis here with you right now.
+Dialogue: 100,0:29:20.51,0:29:21.94,Main-207+,Makino,0,0,0,,What do you say?
+Dialogue: 100,0:29:21.94,0:29:25.18,Main-207+,Ace,0,0,0,,[ACE] Hi. I'm Ace. Who the hell are you?
+Dialogue: 100,0:29:25.18,0:29:26.15,Main-207+,Makino,0,0,0,,Boo!
+Dialogue: 100,0:29:26.15,0:29:29.02,Main-207+,Makino,0,0,0,,I know you're pirates, but I\Ndon't think he'd be impressed.
+Dialogue: 100,0:29:29.42,0:29:31.72,Main-207+,Luffy,0,0,0,,Yeah! Be way more cool!
+Dialogue: 100,0:29:33.02,0:29:34.59,Main-207+,Ace,0,0,0,,Fancy meeting you here.
+Dialogue: 100,0:29:34.59,0:29:35.99,Main-207+,Ace,0,0,0,,Boo!
+Dialogue: 100,0:29:36.29,0:29:38.19,Main-207+,Ace,0,0,0,,Mister? What's your deal?
+Dialogue: 100,0:29:38.19,0:29:39.56,Main-207+,Makino,0,0,0,,[MAKINO] Boo!
+Dialogue: 100,0:29:40.20,0:29:42.10,Main-207+,Luffy,0,0,0,,'Cause he didn't say "punk"?
+Dialogue: 100,0:29:42.10,0:29:43.03,Main-207+,Makino,0,0,0,,[MAKINO] Nope! Nope!
+Dialogue: 100,0:29:44.30,0:29:47.34,Main-207+,Makino,0,0,0,,[laughs] Luffy, stop!\NYou're distracting poor Ace!
+Dialogue: 100,0:29:47.34,0:29:50.41,Main-207+,Ace,0,0,0,,Go be stupid somewhere else.\NWe're learning here!
+Dialogue: 100,0:29:50.41,0:29:51.61,Main-207+,Ace,0,0,0,,You little pest!
+Dialogue: 100,0:29:51.61,0:29:53.11,Main-207+,Luffy,0,0,0,,I'm not distracting!
+Dialogue: 100,0:29:53.11,0:29:54.24,Main-207+,Luffy,0,0,0,,Oh, yeah!
+Dialogue: 100,0:29:54.24,0:29:58.25,Main-207+,Luffy,0,0,0,,I found an anaconda nest filled with a\Nbunch of eggs and they're super huge!
+Dialogue: 100,0:29:58.25,0:30:00.08,Main-207+,Luffy,0,0,0,,Let's grab 'em and cook 'em up!
+Dialogue: 100,0:30:00.08,0:30:02.42,Main-207+,Ace,0,0,0,,What? Man, that sounds awesome!
+Dialogue: 100,0:30:02.42,0:30:03.95,Main-207+,Ace,0,0,0,,No, not right now.
+Dialogue: 100,0:30:03.95,0:30:04.52,Main-207+,Ace,0,0,0,,Aww...
+Dialogue: 100,0:30:04.89,0:30:07.42,Main-207+,Ace,0,0,0,,[ACE] I'm gonna learn some\Nmanners even if it kills me!
+Dialogue: 100,0:30:07.42,0:30:08.79,Flashbacks-207+,Luffy,0,0,0,,[LUFFY] I can't go on my own!
+Dialogue: 100,0:30:08.79,0:30:11.36,Flashbacks-207+,Luffy,0,0,0,,What if the anaconda mom finds me?
+Dialogue: 100,0:30:11.36,0:30:13.76,Flashbacks-207+,Luffy,0,0,0,,But if you're there with me,\Nwe can beat it for sure!
+Dialogue: 100,0:30:13.76,0:30:14.66,Flashbacks-207+,Luffy,0,0,0,,C'mon, let's go!
+Dialogue: 100,0:30:14.66,0:30:16.10,Flashbacks-207+,Ace,0,0,0,,[ACE] I said no!
+Dialogue: 100,0:30:18.63,0:30:22.24,Main-207+,Dadan,0,0,0,,Luffy loved Ace more than\Nanything in the world.
+Dialogue: 100,0:30:27.38,0:30:29.48,Main-207-,Makino,0,0,0,,[MAKINO crying]
+Dialogue: 100,0:30:31.85,0:30:32.51,Main-207+,Dadan,0,0,0,,Makino!
+Dialogue: 100,0:30:36.12,0:30:37.09,Main-207+,Mayor,0,0,0,,[MAYOR] Hey, Garp.
+Dialogue: 100,0:30:37.99,0:30:39.15,Main-207+,Mayor,0,0,0,,What happened to Luffy?
+Dialogue: 100,0:30:39.15,0:30:42.56,Main-207+,Garp,0,0,0,,The newspaper said he\Nwent missing after the war.
+Dialogue: 100,0:30:42.56,0:30:43.59,Main-207+,Garp,0,0,0,,That he did.
+Dialogue: 100,0:30:50.16,0:30:52.47,Main-207+,Garp,0,0,0,,A submarine carried him away.
+Dialogue: 100,0:30:53.64,0:30:56.94,Main-207+,Garp,0,0,0,,The Admirals attacked and tried\Nto stop him from escaping,
+Dialogue: 100,0:30:56.94,0:31:01.88,Main-207+,Garp,0,0,0,,{\q2}and afterwards, they held a search, but\Nthey couldn't find a single trace of him.
+Dialogue: 100,0:31:02.71,0:31:06.18,Main-207+,Garp,0,0,0,,There was no shipwreck,\Nso he's probably alive.
+Dialogue: 100,0:31:06.18,0:31:07.45,Main-207-,Crowd,0,0,0,,[CROWD sighs]
+Dialogue: 100,0:31:07.45,0:31:08.52,Main-207+,Villager,0,0,0,,That's a relief!
+Dialogue: 100,0:31:08.52,0:31:10.72,Main-207+,Villager,0,0,0,,Wait, so what's up with this bandit?
+Dialogue: 100,0:31:10.72,0:31:14.99,Main-207+,Villager,0,0,0,,{\q2}She obviously seems to know Garp, but why\Ndid he let her punch him like that?
+Dialogue: 100,0:31:14.99,0:31:15.72,Main-207+,Villager,0,0,0,,Yeah.
+Dialogue: 100,0:31:21.33,0:31:24.83,Main-207+,Dadan,0,0,0,,[DADAN] Luffy's been a little\Nmoron since the day I met him,
+Dialogue: 100,0:31:24.83,0:31:28.27,Main-207+,Dadan,0,0,0,,but no matter what he does,\NI'm always on his side.
+Dialogue: 100,0:31:31.04,0:31:36.44,Main-207+,Dadan,0,0,0,,[DADAN] As much as I'm hurting, I know he's\Ngot it worse, and it breaks my heart.
+Dialogue: 100,0:31:44.35,0:31:47.29,Main-207+,Dadan,0,0,0,,[DADAN] Luffy!
+Dialogue: 100,0:31:47.29,0:31:53.06,Main-207+,Dadan,0,0,0,,I know things are hard right now,\Nbut don't you dare give up!
+Dialogue: 100,0:31:57.88,0:32:04.42,Narrator-207+,Narrator,0,0,0,,{\q2}[NARRATOR] Meanwhile, far away and far along the Grand\NLine in a place known as the New World.
+Dialogue: 100,0:32:33.20,0:32:35.77,Main-207+,Shanks,0,0,0,,I don't know how I can\Never thank you enough.
+Dialogue: 100,0:32:37.34,0:32:39.77,Main-207+,Shanks,0,0,0,,No need to make a big deal out of it.
+Dialogue: 100,0:32:39.77,0:32:43.68,Main-207+,Shanks,0,0,0,,Whitebeard was a rival, but I still\Nheld a lot of respect for the man.
+Dialogue: 100,0:32:45.21,0:32:47.28,Main-207+,Shanks,0,0,0,,[SHANKS] Even Sengoku felt that way.
+Dialogue: 100,0:32:49.22,0:32:52.72,Main-207+,Shanks,0,0,0,,Well, I suppose it's time for us to go.
+Dialogue: 100,0:32:52.72,0:32:54.36,Main-207+,Shanks,0,0,0,,Yeah, thank you again.
+Dialogue: 100,0:32:55.69,0:32:59.03,Thoughts-207+,Shanks,0,0,0,,[SHANKS] I can only imagine\Nhow tough this is on Luffy.
+Dialogue: 100,0:32:59.86,0:33:03.76,Thoughts-207+,Shanks,0,0,0,,Even so, his brother\Ndied like a true man.
+Dialogue: 100,0:33:05.00,0:33:07.57,Flashbacks-207+,Ace,0,0,0,,Take it back or else.
+Dialogue: 100,0:33:07.57,0:33:11.31,Flashbacks-207+,Ace,0,0,0,,You don't know anything about\Nthe man who saved my life!
+Dialogue: 100,0:33:11.31,0:33:14.71,Flashbacks-207+,Ace,0,0,0,,This is his era. Don't you forget it!
+Dialogue: 100,0:33:20.01,0:33:22.55,Thoughts-207+,Shanks,0,0,0,,[SHANKS] Maybe Ace\Nwouldn't want to hear this,
+Dialogue: 100,0:33:22.55,0:33:25.52,Thoughts-207+,Shanks,0,0,0,,but that's exactly what\NCaptain Roger would've done.
+Dialogue: 100,0:33:27.42,0:33:31.79,Thoughts-207+,Shanks,0,0,0,,[SHANKS] There were times when I wished\Nhe wasn't too bold to run away...
+Dialogue: 100,0:33:33.66,0:33:35.70,Thoughts-207+,Shanks,0,0,0,,[SHANKS] Too bold to shed tears.
+Dialogue: 100,0:33:40.84,0:33:42.14,Thoughts-207+,Shanks,0,0,0,,[SHANKS] Listen, Luffy.
+Dialogue: 100,0:33:42.77,0:33:48.04,Thoughts-207+,Shanks,0,0,0,,It's not only victory\Nthat makes a man, but defeat.
+Dialogue: 100,0:33:48.04,0:33:50.01,Thoughts-207+,Shanks,0,0,0,,Joy and sorrow alike.
+Dialogue: 100,0:33:50.68,0:33:53.05,Thoughts-207+,Shanks,0,0,0,,There's no shame in backing down.
+Dialogue: 100,0:34:03.26,0:34:05.23,Thoughts-207+,Shanks,0,0,0,,[SHANKS] There's no shame in crying...
+Dialogue: 100,0:34:07.96,0:34:10.13,Thoughts-207+,Shanks,0,0,0,,[SHANKS] ...so long as you overcome it.
+Dialogue: 100,0:34:32.42,0:34:33.99,Main-207+,Luffy,0,0,0,,[LUFFY] Go away!
+Dialogue: 100,0:34:35.19,0:34:36.86,Main-207+,Luffy,0,0,0,,[LUFFY] Leave me alone!
+Dialogue: 100,0:34:37.43,0:34:38.49,Main-207+,Jinbe,0,0,0,,[JIMBEI] I cannot.
+Dialogue: 100,0:34:38.49,0:34:42.90,Main-207+,Jinbe,0,0,0,,Although I understand your pain, I will\Nnot allow you to hurt yourself any more.
+Dialogue: 100,0:34:44.37,0:34:45.93,Main-207+,Luffy,0,0,0,,It's not your business!
+Dialogue: 100,0:34:45.93,0:34:47.67,Main-207+,Luffy,0,0,0,,This is my body!
+Dialogue: 100,0:34:47.67,0:34:49.00,Main-207+,Jinbe,0,0,0,,[JIMBEI] What of Ace, then?
+Dialogue: 100,0:34:49.00,0:34:51.84,Main-207+,Jinbe,0,0,0,,Who sacrificed his body to protect you?
+Dialogue: 100,0:34:51.84,0:34:53.88,Main-207+,Jinbe,0,0,0,,Was that none of your business?
+Dialogue: 100,0:34:53.88,0:34:55.94,Main-207+,Luffy,0,0,0,,You bastard. Shut up!
+Dialogue: 100,0:34:55.94,0:34:58.68,Main-207+,Luffy,0,0,0,,Say one more word\Nand I'm gonna crush you!
+Dialogue: 100,0:34:59.08,0:35:02.25,Main-207+,Jinbe,0,0,0,,If that would make you happy,\Nthen why don't you try?
+Dialogue: 100,0:35:02.25,0:35:06.22,Main-207+,Jinbe,0,0,0,,But let me warn you, injured though\NI am, you will not defeat me.
+Dialogue: 100,0:35:06.22,0:35:07.86,Main-207+,Jinbe,0,0,0,,Not in that condition!
+Dialogue: 100,0:35:07.86,0:35:10.73,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Gum-Gum... Pistol!
+Dialogue: 100,0:35:19.93,0:35:23.00,Main-207-,Ace,0,0,0,,[panting]
+Dialogue: 100,0:35:23.57,0:35:26.41,Main-207-,Ace,0,0,0,,[panting]
+Dialogue: 100,0:35:36.45,0:35:38.15,Flashbacks-207+,Ace,0,0,0,,[ACE] Let me tell you something.
+Dialogue: 100,0:35:39.25,0:35:45.43,Flashbacks-207+,Ace,0,0,0,,A while back, when I was hunting down\NTeach, I went to Alabasta Kingdom
+Dialogue: 100,0:35:45.43,0:35:49.33,Flashbacks-207+,Ace,0,0,0,,and I saw my brother\Nfor the first time in three years.
+Dialogue: 100,0:35:49.86,0:35:54.04,Flashbacks-207+,Ace,0,0,0,,As soon as I saw his face,\Na weight lifted from my heart.
+Dialogue: 100,0:35:55.40,0:35:56.94,Flashbacks-207+,Ace,0,0,0,,And do you know why?
+Dialogue: 100,0:36:01.58,0:36:02.34,Main-207-,Jinbe,0,0,0,,[yells]
+Dialogue: 100,0:36:02.74,0:36:04.58,Main-207+,Jinbe,0,0,0,,Ow! Are you insane?
+Dialogue: 100,0:36:04.58,0:36:05.98,Main-207+,Jinbe,0,0,0,,Stop! Luffy!
+Dialogue: 100,0:36:07.72,0:36:10.12,Main-207+,Jinbe,0,0,0,,I've had enough of your nonsense!
+Dialogue: 100,0:36:10.12,0:36:10.79,Main-207-,Luffy,0,0,0,,[LUFFY yells]
+Dialogue: 100,0:36:12.15,0:36:13.02,Main-207-,Jinbe,0,0,0,,[JIMBEI grunts]
+Dialogue: 100,0:36:15.86,0:36:19.53,Main-207+,Jinbe,0,0,0,,Boy, you can't see\Na thing. You're blind.
+Dialogue: 100,0:36:19.53,0:36:24.30,Main-207+,Jinbe,0,0,0,,{\q2}You never doubted your strength, but now\Nthe confidence that once allowed you
+Dialogue: 100,0:36:24.30,0:36:26.63,Main-207+,Jinbe,0,0,0,,to soar above the clouds\Nhas been shattered.
+Dialogue: 100,0:36:27.07,0:36:29.04,Main-207+,Jinbe,0,0,0,,Your brother, who\Nwas your guiding light,
+Dialogue: 100,0:36:29.04,0:36:32.81,Main-207+,Jinbe,0,0,0,,has faded away,\Nand your enemies stand so tall
+Dialogue: 100,0:36:32.81,0:36:37.61,Main-207+,Jinbe,0,0,0,,and cast so great a shadow, that you\Ncan do naught but cower in the darkness.
+Dialogue: 100,0:36:37.61,0:36:42.78,Main-207+,Jinbe,0,0,0,,And now, you strike out like an animal at\Nthe cage your doubt has placed around you.
+Dialogue: 100,0:36:44.99,0:36:48.16,Main-207+,Jinbe,0,0,0,,[JIMBEI] So long as you are\Nconsumed by regret and guilt,
+Dialogue: 100,0:36:48.16,0:36:50.79,Main-207+,Jinbe,0,0,0,,you will never find your way forward!
+Dialogue: 100,0:36:51.56,0:36:56.26,Main-207+,Jinbe,0,0,0,,Luffy, your pain may be great,\Nbut it mustn't devour you!
+Dialogue: 100,0:36:57.03,0:36:59.57,Main-207+,Jinbe,0,0,0,,There is yet joy beyond your sorrows!
+Dialogue: 100,0:37:00.17,0:37:02.27,Main-207+,Jinbe,0,0,0,,What's gone may be gone,
+Dialogue: 100,0:37:02.27,0:37:04.94,Main-207+,Jinbe,0,0,0,,but you still have something\Nleft in this world to treasure.
+Dialogue: 100,0:37:04.94,0:37:06.14,Main-207+,Jinbe,0,0,0,,Don't you?!
+Dialogue: 100,0:37:49.98,0:37:53.39,Main-207-,Zoro,0,0,0,,[ZORO grunting]
+Dialogue: 100,0:37:54.12,0:37:55.92,Main-207+,Zoro,0,0,0,,Hey, you wanna screw around?
+Dialogue: 100,0:37:55.92,0:37:57.53,Main-207+,Zoro,0,0,0,,Go do it somewhere else.
+Dialogue: 100,0:37:57.53,0:37:59.76,Main-207+,Zoro,0,0,0,,I'm tryin' to build muscle here!
+Dialogue: 100,0:38:04.53,0:38:07.64,Main-207+,Nami,0,0,0,,Luffy! We've got a big\Nstorm on the horizon!
+Dialogue: 100,0:38:07.64,0:38:09.50,Main-207+,Nami,0,0,0,,Make preparations, quick!
+Dialogue: 100,0:38:11.27,0:38:13.44,Main-207+,Usopp,0,0,0,,[USOPP] I had a big one! You just missed it!
+Dialogue: 100,0:38:13.44,0:38:16.78,Main-207+,Usopp,0,0,0,,But the next one\Nis gonna be even bigger!
+Dialogue: 100,0:38:19.55,0:38:20.45,Main-207+,Sanji,0,0,0,,Scram!
+Dialogue: 100,0:38:20.45,0:38:23.12,Main-207+,Sanji,0,0,0,,I'm almost done!\NJust keep your pants on!
+Dialogue: 100,0:38:24.29,0:38:28.26,Main-207+,Chopper,0,0,0,,It's okay. No matter how bad\Nyou're hurt, you're in good hands!
+Dialogue: 100,0:38:28.26,0:38:30.93,Main-207+,Chopper,0,0,0,,By the way, this one\Nmight sting a little bit.
+Dialogue: 100,0:38:35.26,0:38:36.46,Main-207+,Robin,0,0,0,,Oh, Luffy!
+Dialogue: 100,0:38:37.06,0:38:39.90,Main-207+,Robin,0,0,0,,If you like treasure,\Nthis research is fascinating!
+Dialogue: 100,0:38:39.90,0:38:40.77,Main-207+,Robin,0,0,0,,Come see!
+Dialogue: 100,0:38:43.97,0:38:45.24,Main-207+,Franky,0,0,0,,What's up, buddy?
+Dialogue: 100,0:38:45.24,0:38:48.41,Main-207+,Franky,0,0,0,,If you're checkin' on the cola\Nengine, it's in super shape.
+Dialogue: 100,0:38:48.41,0:38:49.64,Main-207+,Franky,0,0,0,,Wow!
+Dialogue: 100,0:38:49.64,0:38:52.55,Main-207+,Franky,0,0,0,,And if you're checkin' on me,\Nwell, I'm super, too!
+Dialogue: 100,0:38:52.55,0:38:54.02,Main-207+,Brook,0,0,0,,[BROOK] Good morning, Captain!
+Dialogue: 100,0:38:54.02,0:38:55.55,Main-207+,Brook,0,0,0,,Rise and shine!
+Dialogue: 100,0:38:55.55,0:38:57.65,Main-207+,Brook,0,0,0,,How about I play you a little song?
+Dialogue: 100,0:38:57.65,0:38:59.82,Main-207+,Brook,0,0,0,,Really get those bones moving!
+Dialogue: 100,0:38:59.82,0:39:00.59,Main-207-,Brook,0,0,0,,[BROOK laughs]
+Dialogue: 100,0:39:08.23,0:39:09.66,Main-207+,Brook,0,0,0,,Luffy.
+Dialogue: 100,0:39:10.00,0:39:11.37,Main-207+,Luffy,0,0,0,,Luffy!
+Dialogue: 100,0:39:11.73,0:39:13.07,Main-207+,Luffy,0,0,0,,Luffy!
+Dialogue: 100,0:39:13.57,0:39:14.77,Main-207+,Sanji,0,0,0,,Luffy.
+Dialogue: 100,0:39:13.07,0:39:13.57,Main-207+,Sanji,0,0,0,,Luffy!
+Dialogue: 100,0:39:16.84,0:39:18.17,Main-207+,Luffy,0,0,0,,Luffy.
+Dialogue: 100,0:39:18.81,0:39:19.87,Main-207+,All,0,0,0,,Luffy!
+Dialogue: 100,0:39:20.17,0:39:21.81,Main-207+,All,0,0,0,,Captain Luffy!
+Dialogue: 100,0:39:21.81,0:39:23.78,Main-207+,All,0,0,0,,{\q2}[ALL]\N– Luffy!\N– Luffy!
+Dialogue: 100,0:39:25.61,0:39:29.02,Main-207-,Luffy,0,0,0,,[LUFFY crying]
+Dialogue: 100,0:39:29.75,0:39:31.25,Main-207+,Jinbe,0,0,0,,[JIMBEI] Hmm?
+Dialogue: 100,0:39:35.96,0:39:37.22,Main-207+,Luffy,0,0,0,,My crew...
+Dialogue: 100,0:39:38.13,0:39:40.36,Main-207+,Luffy,0,0,0,,I still have my crew!
+Dialogue: 100,0:39:40.36,0:39:45.27,Main-207+,Luffy,0,0,0,,Zoro, Nami, Usopp,\NSanji, Chopper, Robin,
+Dialogue: 100,0:39:45.27,0:39:47.64,Main-207+,Luffy,0,0,0,,Franky, and Brook!
+Dialogue: 100,0:39:47.64,0:39:50.34,Main-207+,Luffy,0,0,0,,They're still out there,\Nwaiting for me!
+Dialogue: 100,0:39:52.31,0:39:53.87,Main-207+,Luffy,0,0,0,,[sighs] Now do you see?
+Dialogue: 100,0:39:54.74,0:39:58.15,Main-207+,Luffy,0,0,0,,[LUFFY] I have to get back to the ship\Nno matter how long it takes me.
+Dialogue: 100,0:39:58.55,0:40:02.22,Flashbacks-207+,Luffy,0,0,0,,Guys! Meet back\Non the Sunny in three days!
+Dialogue: 100,0:40:02.22,0:40:03.38,Flashbacks-207+,All,0,0,0,,{\q2}[ALL]\N– Roger!\N– Roger!
+Dialogue: 100,0:40:04.95,0:40:11.09,Main-207+,Luffy,0,0,0,,[LUFFY] Everything's a mess and I'm already\Nlate, but I have to make it back to Sabaody.
+Dialogue: 100,0:40:11.09,0:40:12.49,Main-207+,Luffy,0,0,0,,I know they'll be there.
+Dialogue: 100,0:40:13.76,0:40:18.47,Flashbacks-207+,Ace,0,0,0,,[ACE] It wasn't just knowing he was safe,\Nor seeing him smile again...
+Dialogue: 100,0:40:20.94,0:40:23.44,Flashbacks-207+,Ace,0,0,0,,When you've got a bungling\Nkid brother like me...
+Dialogue: 100,0:40:24.91,0:40:26.94,Flashbacks-207+,Ace,0,0,0,,ya can't help but worry a bit.
+Dialogue: 100,0:40:27.81,0:40:33.18,Flashbacks-207+,Ace,0,0,0,,{\q2}He might be a bit much for all of you to\Nhandle, but take good care of him for me.
+Dialogue: 100,0:40:34.68,0:40:37.08,Flashbacks-207+,Ace,0,0,0,,[ACE] I mean, sure,\Nhe wasn't the snot-nosed kid
+Dialogue: 100,0:40:37.08,0:40:40.59,Flashbacks-207+,Ace,0,0,0,,following me around anymore,\Nbut more than that...
+Dialogue: 100,0:40:41.16,0:40:42.69,Flashbacks-207+,Ace,0,0,0,,He had friends...
+Dialogue: 100,0:40:45.66,0:40:48.16,Flashbacks-207+,Ace,0,0,0,,A crew that he could depend on.
+Dialogue: 100,0:40:50.20,0:40:56.54,Flashbacks-207+,Ace,0,0,0,,No matter what, he'll be just fine,\Nso I don't have to worry anymore.
+Dialogue: 100,0:41:00.41,0:41:02.71,Main-207+,Luffy,0,0,0,,[LUFFY] I wish they were here right now.
+Dialogue: 100,0:41:02.71,0:41:04.45,Main-207+,Luffy,0,0,0,,I miss them.
+Dialogue: 100,0:41:04.45,0:41:06.98,Main-207+,Luffy,0,0,0,,I miss my crew!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:07:04.95,0:07:11.69,Title,,0,0,360,,{\fad(1000,1250)}Will of the Winds
+Dialogue: 0,0:11:18.86,0:11:19.72,Country Sign (JP-EN),,0,0,0,,{\move(1164,486,1155,489)\fscx111\fscy111\frz0.31\fry4\frx14\c&H3F3D3D&\blur1.2\t(\fscx105.86\fscy105.86\blur1.14\frz0.32)}Ace's Country
+Dialogue: 0,0:11:19.72,0:11:20.56,Country Sign (JP-EN),,0,0,0,,{\move(1222.5,427.5,1210.5,432)\frz4.72\fry359\frx8\blur1.2\t(\fscx95.63\fscy95.63\blur1.155\frz4.7)\fnAxe Hand}Luffy's Country
+Dialogue: 0,0:16:35.26,0:16:39.93,Captions-PTS,,0,0,250,,{\blur0.3\fad(1000,675)\fscx126\fscy126\bord2.5\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(3995,4040,\1a&HFF&)}Seven years later
+Dialogue: 1,0:16:35.26,0:16:39.93,Captions-PTS,,0,0,250,,{\blur0.3\fad(1000,675)\fscx126\fscy126\bord0\c&HFDFDFD&\4a&HFF&}Seven years later
+Dialogue: 1,0:16:41.28,0:16:45.70,Captions-PTS,,0,0,250,,{\blur0.3\fad(750,750)\fsp4\fnIwata Mincho Old Pro H-Fate\bord2.55\fscx137\fscy182\c&H000000&\1a&HFF&\t(705,750,\1a&H00&)\t(3670,3715,\1a&HFF&)}Ace, seventeen years old
+Dialogue: 2,0:16:41.28,0:16:45.70,Captions-PTS,,0,0,250,,{\blur0.3\fad(750,750)\fsp4\fnIwata Mincho Old Pro H-Fate\bord0\fscx137\fscy182\4a&HFF&}Ace, seventeen years old
+Dialogue: 0,0:16:47.02,0:16:51.69,Captions-PTS,,0,0,250,,{\blur0.5\fad(750,1400)\fsp4\fnIwata Mincho Old Pro H-Fate\bord2.55\fscx122\fscy165\c&H000000&\1a&HFF&\t(705,750,\1a&H00&)\t(3270,3315,\1a&HFF&)}Luffy, fourteen years old
+Dialogue: 1,0:16:47.02,0:16:51.69,Captions-PTS,,0,0,250,,{\blur0.5\fad(750,1400)\fsp4\fnIwata Mincho Old Pro H-Fate\bord0\fscx122\fscy165\4a&HFF&}Luffy, fourteen years old
+Dialogue: 1,0:20:09.29,0:20:11.52,Captions-PTS,,0,0,255,,{\fs90\bord0\c&H000000&\t(0,450,0.9,\c&HFDFDFD&)\pos(960,691)\fscx225\fscy225}Several months later...
+Dialogue: 1,0:20:40.74,0:20:44.72,Captions-PTS,,0,0,525,,{\bord0\c&H080808&\t(0,1030,\c&HFFFFFF&)\pos(957,470)\fscx505\fscy505}Three years later...
+Dialogue: 1,0:20:40.74,0:20:44.72,Captions-PTS,,0,0,75,,{\bord0\c&H080808&\t(0,1030,\c&HFFFFFF&)\pos(964,890)\fscx425\fscy425}Luffy, seventeen years old
+Dialogue: 0,0:25:31.31,0:25:35.85,Captions-PTS,,0,0,270,,{\blur0.3\fad(575,0)\fscx160\fscy160\bord2.7\c&H000000&\1a&HFF&\t(530,575,\1a&H00&)}East Blue - Goa Kingdom - Windmill Village
+Dialogue: 1,0:25:31.31,0:25:35.85,Captions-PTS,,0,0,270,,{\blur0.3\fad(575,0)\fscx160\fscy160\bord0\4a&HFF&}East Blue - Goa Kingdom - Windmill Village{\c&HFDFDFC&}
+Dialogue: 0,0:34:16.40,0:34:20.42,Captions-PTS,,0,0,280,,{\blur0.4\fad(1000,550)\fscx150\fscy150\bord2.75\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(3470,3515,\1a&HFF&)}"Calm Belt" - Island of Women
+Dialogue: 1,0:34:16.40,0:34:20.42,Captions-PTS,,0,0,280,,{\blur0.4\fad(1000,550)\fscx150\fscy150\bord0\4a&HFF&}"Calm Belt" - Island of Women
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:04:28.59,0:04:31.46,Credits,,0,0,0,,{\fad(800,400)\fs60\pos(108,978)}Editing\N{\fs75}Sewil
+Dialogue: 0,0:04:31.46,0:04:34.19,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}{\fs75}Timing: NateTheBird
+Dialogue: 0,0:04:34.19,0:04:36.73,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}Karaoke\N{\fs75}KaitouYahiko
+Dialogue: 0,0:04:36.73,0:04:39.63,Credits,,0,0,0,,{\an1\fad(600,400)\fs60\pos(108,978)}QC\N{\fs75}Galaxy 9000\NPepperjack
+Dialogue: 0,0:04:39.63,0:04:41.73,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}Translation\N{\fs75}Yibis
+Dialogue: 0,0:04:41.73,0:04:43.47,Credits,,0,0,0,,{\fad(600,600)\fs60\pos(108,978)}Raws\N{\fs75}df68
+Dialogue: 0,0:04:37.82,0:04:40.43,Credits,,0,0,0,,{\fad(800,400)\fs60\pos(1800,180)}{\fs75}{\an9}Closed Captioning: NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

@@ -1,0 +1,660 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: FlashbackThoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00878787,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,180,180,27,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Luffy Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Episode-Credits-207-,FOT-Greco Std DB Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:50.26,0:01:50.28,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:03.57,0:00:03.59,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:50.26,0:02:00.26,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:57.10,0:02:00.14,Main-207-,Luffy,0,0,0,,Hey! That's the wrong way, Zoro!
+Dialogue: 50,0:02:00.14,0:02:01.98,Main-207-,Luffy,0,0,0,,We're supposed to be going west!
+Dialogue: 50,0:02:01.98,0:02:03.98,Main-207-,Luffy,0,0,0,,You know, west? This way!
+Dialogue: 50,0:02:03.98,0:02:06.31,Main-207-,Chopper,0,0,0,,Jeez, I can't believe\Nyour sense of direction!
+Dialogue: 50,0:02:06.31,0:02:08.32,Main-207-,Chopper,0,0,0,,But he's going east!
+Dialogue: 50,0:02:08.32,0:02:10.36,Main-207-,Zoro,0,0,0,,Aw, come on, Luffy,\Nuse your head for something
+Dialogue: 50,0:02:10.36,0:02:12.32,Main-207-,Zoro,0,0,0,,besides a hat rack,\Nfor a change.
+Dialogue: 50,0:02:12.32,0:02:14.24,Main-207-,Zoro,0,0,0,,We're supposed to go\Nto the skull's right eye,
+Dialogue: 50,0:02:14.24,0:02:16.20,Main-207-,Zoro,0,0,0,,so we gotta go right,\Nyou rubber brain!
+Dialogue: 50,0:02:16.91,0:02:17.41,Main-207-,Zoro,0,0,0,,They've both lost their minds.
+Dialogue: 50,0:02:17.41,0:02:19.24,Main-207-,Robin,0,0,0,,Why don't you go tell\Nthose two heroes that
+Dialogue: 50,0:02:19.24,0:02:22.00,Main-207-,Robin,0,0,0,,we're supposed to be heading\Nsouth before they end up lost.
+Dialogue: 50,0:02:22.00,0:02:23.37,Main-207-,Chopper,0,0,0,,Sure thing, Robin.
+Dialogue: 50,0:02:25.42,0:02:26.42,Main-207-,Luffy,0,0,0,,Hmm...
+Dialogue: 50,0:02:27.29,0:02:30.25,Main-207-,Chopper,0,0,0,,Luffy! Zoro! Wait up, guys!
+Dialogue: 50,0:02:31.67,0:02:34.51,Main-207-,Luffy,0,0,0,,South, huh?\NYou should've said so sooner!
+Dialogue: 50,0:02:47.90,0:02:51.28,Main-207-,Chopper,0,0,0,,Luffy, that's a pretty\Nneat stick you got there!
+Dialogue: 50,0:02:51.98,0:02:53.82,Main-207-,Luffy,0,0,0,,Isn't it? It's mine, though.
+Dialogue: 50,0:02:53.82,0:02:55.20,Main-207-,Luffy,0,0,0,,You gotta get your own!
+Dialogue: 50,0:02:55.82,0:02:59.78,Main-207-,Chopper,0,0,0,,Aw... I want one.
+Dialogue: 50,0:02:59.78,0:03:01.33,Main-207-,Chopper,0,0,0,,Stick! Stick!
+Dialogue: 50,0:03:01.33,0:03:02.66,Main-207-,Chopper,0,0,0,,What's up with sticks?
+Dialogue: 50,0:03:03.83,0:03:06.79,Main-207-,Chopper,0,0,0,,You know, I thought\Nthis forest would be scarier,
+Dialogue: 50,0:03:06.79,0:03:10.21,Main-207-,Chopper,0,0,0,,but so far, it's been\Nnice and peaceful!
+Dialogue: 50,0:03:13.21,0:03:16.01,Main-207-,Chopper,0,0,0,,Hey, Chopper, you're\Nin a pretty good mood today!
+Dialogue: 50,0:03:16.01,0:03:18.01,Main-207-,Chopper,0,0,0,,Are you feeling\Ncourageous for a change?
+Dialogue: 50,0:03:18.01,0:03:19.51,Main-207-,Chopper,0,0,0,,Yep, you betcha!
+Dialogue: 50,0:03:21.01,0:03:23.06,Thoughts-207-,Chopper,0,0,0,,I feel so safe with these guys!
+Dialogue: 50,0:03:23.97,0:03:25.52,Main-207-,Chopper,0,0,0,,Yeah, you're right.
+Dialogue: 50,0:03:25.52,0:03:28.15,Main-207-,Chopper,0,0,0,,This forest really has been\Na big disappointment.
+Dialogue: 50,0:03:28.15,0:03:30.73,Main-207-,Chopper,0,0,0,,Nothing but birds and trees\Nfor two whole days!
+Dialogue: 50,0:03:30.73,0:03:33.07,Main-207-,Chopper,0,0,0,,Makes me wanna scream;\NI'm so bored.
+Dialogue: 50,0:03:33.07,0:03:35.53,Main-207-,Chopper,0,0,0,,We haven't even seen\None of Eneru's priests,
+Dialogue: 50,0:03:35.53,0:03:38.20,Main-207-,Chopper,0,0,0,,so I know exactly\Nhow you feel, Chopper.
+Dialogue: 50,0:03:38.20,0:03:39.32,Main-207-,Chopper,0,0,0,,Do you?
+Dialogue: 50,0:03:41.45,0:03:43.49,Main-207-,Chopper,0,0,0,,Just listen to the two of you!
+Dialogue: 50,0:03:43.49,0:03:46.16,Main-207-,Chopper,0,0,0,,Are you that eager for something\Ndangerous to happen?
+Dialogue: 50,0:03:54.71,0:03:55.55,Thoughts-207-,Chopper,0,0,0,,Huh?
+Dialogue: 50,0:03:56.72,0:03:59.64,Main-207-,Chopper,0,0,0,,I thought I was just\Nimagining things!
+Dialogue: 50,0:04:00.47,0:04:01.51,Main-207-,Chopper,0,0,0,,Huh?
+Dialogue: 50,0:04:06.21,0:04:08.09,Main-207-,,0,0,0,,{\an1\q2\pos(456,1053)}– Ah! What's that?\N– What in the hell?
+Dialogue: 50,0:04:21.45,0:04:24.45,Main-207-,Usopp,0,0,0,,Wind, good! Helm, good!
+Dialogue: 50,0:04:24.45,0:04:27.87,Main-207-,Usopp,0,0,0,,Hmm. This is so nice. It's\Njust like a pleasure cruise!
+Dialogue: 50,0:04:28.29,0:04:29.96,Main-207-,Usopp,0,0,0,,But we're making bad time!
+Dialogue: 50,0:04:29.96,0:04:31.54,Main-207-,Usopp,0,0,0,,Navigator! Pick up the pace!
+Dialogue: 50,0:04:31.54,0:04:33.67,Main-207-,Nami,0,0,0,,I'm afraid we can't,\NCaptain Usopp!
+Dialogue: 50,0:04:33.67,0:04:36.38,Main-207-,Nami,0,0,0,,The Milky Road gets\Npretty steep in places,
+Dialogue: 50,0:04:36.38,0:04:39.09,Main-207-,Usopp,0,0,0,,so we have to rely\Non dial power to get by!
+Dialogue: 50,0:04:39.09,0:04:40.93,Main-207-,Usopp,0,0,0,,Pour it on, little Crow!
+Dialogue: 50,0:04:40.93,0:04:43.64,Main-207-,Usopp,0,0,0,,Sanji! You are my\Nofficial bodyguard!
+Dialogue: 50,0:04:43.64,0:04:45.93,Main-207-,Sanji,0,0,0,,The captain is afraid\Nof this creepy forest.
+Dialogue: 50,0:04:45.93,0:04:47.89,Main-207-,Sanji,0,0,0,,Come on, for crying out loud,
+Dialogue: 50,0:04:47.89,0:04:50.90,Main-207-,Sanji,0,0,0,,The only person I'm planning\Non protecting is my little Nami!
+Dialogue: 50,0:04:50.90,0:04:52.94,Main-207-,Sanji,0,0,0,,Hey! It's about time\Nfor that weird knight's
+Dialogue: 50,0:04:52.94,0:04:53.86,Main-207-,Sanji,0,0,0,,medicine, isn't it?
+Dialogue: 50,0:04:53.86,0:04:56.53,Main-207-,Gan Fall,0,0,0,,Do you remember where Chopper\Nsaid he was going to put it?
+Dialogue: 50,0:04:56.53,0:04:58.86,Main-207-,Gan Fall,0,0,0,,Excuse me dear,\Nmy name is Gan Fall.
+Dialogue: 50,0:04:58.86,0:05:00.36,Main-207-,Gan Fall,0,0,0,,That's Gan Fall.
+Dialogue: 50,0:05:00.36,0:05:02.66,Main-207-,Sanji,0,0,0,,Oh, yeah, that's right,\NI think he left it sitting
+Dialogue: 50,0:05:02.66,0:05:06.04,Main-207-,Sanji,0,0,0,,on a barrel down in the galley.\NCan you grab it, Nami-sweet?
+Dialogue: 50,0:05:07.16,0:05:08.20,Main-207-,Gan Fall,0,0,0,,Old man?
+Dialogue: 50,0:05:09.08,0:05:12.04,Main-207-,Gan Fall,0,0,0,,Shall I tell you\Na little of this land's history?
+Dialogue: 50,0:05:12.71,0:05:13.38,Main-207-,Usopp,0,0,0,,Hm?
+Dialogue: 50,0:05:17.88,0:05:19.92,Flashbacks-207-,Wyper,0,0,0,,You back again, old man?
+Dialogue: 50,0:05:22.59,0:05:24.47,Flashbacks-207-,Gan Fall,0,0,0,,Get out. Now!
+Dialogue: 50,0:05:25.89,0:05:29.85,Flashbacks-207-,Gan Fall,0,0,0,,Enough, Wyper!\NGan Fall is here to negotiate!
+Dialogue: 50,0:05:29.85,0:05:31.35,Flashbacks-207-,Wyper,0,0,0,,Negotiate what?
+Dialogue: 50,0:05:31.35,0:05:33.23,Flashbacks-207-,Usopp,0,0,0,,No, Chief, we're through!
+Dialogue: 50,0:05:33.23,0:05:36.36,Flashbacks-207-,Usopp,0,0,0,,We're not going to stand by while\Ntwo old men negotiate away
+Dialogue: 50,0:05:36.36,0:05:39.65,Flashbacks-207-,Usopp,0,0,0,,everything we've fought\Nfor our whole lives!
+Dialogue: 50,0:05:39.65,0:05:42.90,Main-207-,Gan Fall,0,0,0,,Listen, Gan Fall,\Nyou can forget about
+Dialogue: 50,0:05:42.90,0:05:44.32,Flashbacks-207-,Gan Fall,0,0,0,,any kind of treaty.
+Dialogue: 50,0:05:44.32,0:05:48.41,Flashbacks-207-,Gan Fall,0,0,0,,If you want compromise\Nso badly then give it all back!
+Dialogue: 50,0:05:48.41,0:05:50.83,Flashbacks-207-,Gan Fall,0,0,0,,For generations,\Nwe've watched you sky people
+Dialogue: 50,0:05:50.83,0:05:52.37,Flashbacks-207-,Gan Fall,0,0,0,,slaughter us like little pigs.
+Dialogue: 50,0:05:52.37,0:05:53.92,Flashbacks-207-,Gan Fall,0,0,0,,Enough!
+Dialogue: 50,0:05:53.92,0:05:56.13,Flashbacks-207-,Gan Fall,0,0,0,,And now you're saying that\Nyou want to make peace?!
+Dialogue: 50,0:05:56.13,0:05:56.54,Main-207-,Gan Fall,0,0,0,,Ha!
+Dialogue: 50,0:05:57.21,0:05:59.88,Flashbacks-207-,Gan Fall,0,0,0,,I cannot give\Nit all back to you.
+Dialogue: 50,0:05:59.88,0:06:02.05,Flashbacks-207-,Gan Fall,0,0,0,,The power of the Upper\NYard's Vearth is of
+Dialogue: 50,0:06:02.05,0:06:04.64,Flashbacks-207-,Gan Fall,0,0,0,,the utmost importance\Nto every man and woman
+Dialogue: 50,0:06:04.64,0:06:06.47,Flashbacks-207-,Gan Fall,0,0,0,,now living in Skypiea.
+Dialogue: 50,0:06:07.14,0:06:10.56,Flashbacks-207-,Gan Fall,0,0,0,,All are grateful\Nfor its many blessings.
+Dialogue: 50,0:06:10.56,0:06:13.02,Flashbacks-207-,Gan Fall,0,0,0,,I have no right\Nto take that away.
+Dialogue: 50,0:06:13.02,0:06:16.10,Flashbacks-207-,Gan Fall,0,0,0,,These people are,\Nafter all, innocent.
+Dialogue: 50,0:06:16.81,0:06:19.78,Flashbacks-207-,Gan Fall,0,0,0,,Oh, so the sky people\Nare innocent, are they?
+Dialogue: 50,0:06:19.78,0:06:22.11,Flashbacks-207-,Usopp,0,0,0,,I guess you can call them that,\Nsince they let you do
+Dialogue: 50,0:06:22.11,0:06:25.11,Flashbacks-207-,Usopp,0,0,0,,their fighting for them and\Nnever bloody their own hands!
+Dialogue: 50,0:06:25.11,0:06:28.24,Flashbacks-207-,Wyper,0,0,0,,Maybe it's time we involved\Na few "innocent" people!
+Dialogue: 50,0:06:28.24,0:06:29.58,Flashbacks-207-,Gan Fall,0,0,0,,I won't allow that!
+Dialogue: 50,0:06:29.58,0:06:32.75,Flashbacks-207-,Wyper,0,0,0,,You want peace\Nso badly, make a sacrifice!
+Dialogue: 50,0:06:32.75,0:06:35.04,Flashbacks-207-,Wyper,0,0,0,,Execute a hundred\Nof your own innocent people
+Dialogue: 50,0:06:35.04,0:06:37.58,Flashbacks-207-,Wyper,0,0,0,,on the ancient altar\Nand bring us their heads!
+Dialogue: 50,0:06:37.58,0:06:39.92,Flashbacks-207-,Wyper,0,0,0,,You're mad. I won't!
+Dialogue: 50,0:06:42.63,0:06:46.05,Flashbacks-207-,Wyper,0,0,0,,Then we're done\Ntalking! Get lost!
+Dialogue: 50,0:06:46.05,0:06:48.72,Flashbacks-207-,Gan Fall,0,0,0,,Or I'll take your head\Nas a down payment!
+Dialogue: 50,0:06:50.18,0:06:51.39,Flashbacks-207-,Gan Fall,0,0,0,,Wait!
+Dialogue: 50,0:06:51.39,0:06:51.85,Main-207-,Gan Fall,0,0,0,,Wyper.
+Dialogue: 50,0:06:54.31,0:06:57.31,Flashbacks-207-,Gan Fall,0,0,0,,Be careful when\Nyou use my name, old man.
+Dialogue: 50,0:06:59.06,0:07:03.28,Main-207-,Gan Fall,0,0,0,,I am quite fond\Nof the juice made
+Dialogue: 50,0:07:03.28,0:07:04.95,Flashbacks-207-,Gan Fall,0,0,0,,from your pumpkins.
+Dialogue: 50,0:07:07.36,0:07:08.70,Flashbacks-207-,Gan Fall,0,0,0,,I'll kill you!
+Dialogue: 50,0:07:08.70,0:07:09.82,Flashbacks-207-,Gan Fall,0,0,0,,Wyper, stop!
+Dialogue: 50,0:07:10.41,0:07:13.04,Flashbacks-207-,Gan Fall,0,0,0,,Warriors! Restrain him!
+Dialogue: 50,0:07:13.04,0:07:14.00,Flashbacks-207-,Gan Fall,0,0,0,,What is this?
+Dialogue: 50,0:07:14.00,0:07:16.58,Main-207-,Aisa,0,0,0,,Kamakiri! Braham! Not you, too!
+Dialogue: 50,0:07:26.55,0:07:28.93,Flashbacks-207-,Laki,0,0,0,,Aisa cries a lot,\Ndoesn't she, nurse?
+Dialogue: 50,0:07:30.47,0:07:34.52,Flashbacks-207-,Gan Fall,0,0,0,,Yes, she always cries\Nwhen there's a disturbance
+Dialogue: 50,0:07:34.52,0:07:35.85,Main-207-,Gan Fall,0,0,0,,in the village.
+Dialogue: 50,0:07:37.60,0:07:39.27,Flashbacks-207-,Gan Fall,0,0,0,,It's Wyper, right?
+Dialogue: 50,0:07:46.65,0:07:49.74,Flashbacks-207-,Gan Fall,0,0,0,,There, there.\NThere, there, baby. Shh.
+Dialogue: 50,0:07:49.74,0:07:52.16,Flashbacks-207-,Gan Fall,0,0,0,,I really don't know\Nbut you have to admit,
+Dialogue: 50,0:07:52.16,0:07:53.66,Flashbacks-207-,Gan Fall,0,0,0,,when there are problems\Nin the village,
+Dialogue: 50,0:07:53.66,0:07:55.50,Main-207-,Gan Fall,0,0,0,,he's right\Nin the middle of them.
+Dialogue: 50,0:07:55.50,0:07:57.83,Flashbacks-207-,Usopp,0,0,0,,Why? What do you\Nthink of him, Laki?
+Dialogue: 50,0:08:00.04,0:08:02.92,Flashbacks-207-,Laki,0,0,0,,I think that he\Nfrightens me as well.
+Dialogue: 50,0:08:03.92,0:08:06.01,FlashbackThoughts-207-,Laki,0,0,0,,He's like a demon!
+Dialogue: 50,0:08:19.19,0:08:20.35,Main-207-,Laki,0,0,0,,The Vearth!
+Dialogue: 50,0:08:23.32,0:08:24.32,Main-207-,Gan Fall,0,0,0,,Wyper.
+Dialogue: 50,0:08:24.86,0:08:27.03,Main-207-,Gan Fall,0,0,0,,I told you before,\Nthat's Aisa's treasure,
+Dialogue: 50,0:08:27.01,0:08:29.39,Main-207-,,0,0,0,,{\an1\q2\pos(369.5,1053)}– you have no right to...!\N– Enough!
+Dialogue: 50,0:08:29.40,0:08:30.41,Main-207-,Gan Fall,0,0,0,,But, Braham...
+Dialogue: 50,0:08:31.82,0:08:34.74,Main-207-,Wyper,0,0,0,,We can't assume we'll\Nget another chance like this!
+Dialogue: 50,0:08:34.74,0:08:37.41,Main-207-,Gan Fall,0,0,0,,I won't let this\Nopportunity pass!
+Dialogue: 50,0:08:37.41,0:08:40.42,Main-207-,Gan Fall,0,0,0,,If you don't think you're\Nup to it, stay behind!
+Dialogue: 50,0:08:40.42,0:08:42.29,Main-207-,Gan Fall,0,0,0,,I won't hold it against you.
+Dialogue: 50,0:08:42.29,0:08:45.71,Main-207-,Braham,0,0,0,,Don't say that.\NYou know we're up to it.
+Dialogue: 50,0:08:45.71,0:08:46.63,Main-207-,Wyper,0,0,0,,Are you?
+Dialogue: 50,0:08:47.17,0:08:51.09,Main-207-,Wyper,0,0,0,,Are you up to abandoning anyone\Nwho falls during the battle?
+Dialogue: 50,0:08:57.31,0:09:01.60,Main-207-,Gan Fall,0,0,0,,If you can step over the\Nbodies of your dying comrades
+Dialogue: 50,0:09:01.60,0:09:04.36,Main-207-,Gan Fall,0,0,0,,and keep fighting,\Nthen follow me.
+Dialogue: 50,0:09:06.28,0:09:10.61,Main-207-,Gan Fall,0,0,0,,Now. I swear.\NEneru's head is mine!
+Dialogue: 50,0:09:14.37,0:09:18.12,Main-207-,Gan Fall,0,0,0,,Until six years ago, I was God.
+Dialogue: 50,0:09:18.12,0:09:20.75,Main-207-,Usopp,0,0,0,,Uh, did you hit\Nyour head, old man?
+Dialogue: 50,0:09:25.17,0:09:26.80,Main-207-,Gan Fall,0,0,0,,As you have no doubt learned,
+Dialogue: 50,0:09:26.80,0:09:29.26,Main-207-,Gan Fall,0,0,0,,it is believed that the Upper\NYard first appeared
+Dialogue: 50,0:09:29.26,0:09:34.39,Main-207-,Gan Fall,0,0,0,,in Skypiea abruptly,\Na good 400 years ago.
+Dialogue: 50,0:09:34.39,0:09:37.22,Main-207-,Gan Fall,0,0,0,,Until then, Skypiea\Nhad always been
+Dialogue: 50,0:09:37.22,0:09:39.18,Main-207-,Gan Fall,0,0,0,,a peaceful sky island.
+Dialogue: 50,0:09:41.31,0:09:44.31,Main-207-,Gan Fall,0,0,0,,Items from the Blue Sea\Nthat were occasionally
+Dialogue: 50,0:09:44.31,0:09:47.02,Main-207-,Gan Fall,0,0,0,,brought here by the Knock-Up\NStream were rare
+Dialogue: 50,0:09:47.02,0:09:49.94,Main-207-,Gan Fall,0,0,0,,and valuable treasures\Nto the sky people.
+Dialogue: 50,0:09:49.94,0:09:52.99,Main-207-,Gan Fall,0,0,0,,Likewise, all of the Vearth\Non the sky islands
+Dialogue: 50,0:09:52.99,0:09:55.07,Main-207-,Gan Fall,0,0,0,,was brought here\Nby the Knock-Up Stream.
+Dialogue: 50,0:09:57.12,0:10:00.12,Main-207-,Gan Fall,0,0,0,,But a quantity of Vearth\Nas vast as the Upper Yard
+Dialogue: 50,0:10:00.12,0:10:04.37,Main-207-,Gan Fall,0,0,0,,appearing in the sky seemed\Nlike an unimaginable miracle.
+Dialogue: 50,0:10:09.71,0:10:12.72,Main-207-,Gan Fall,0,0,0,,The sky people were\Nunderstandably overjoyed
+Dialogue: 50,0:10:12.72,0:10:14.84,Main-207-,Gan Fall,0,0,0,,and worshipped it\Nas holy ground.
+Dialogue: 50,0:10:14.84,0:10:17.43,Main-207-,Gan Fall,0,0,0,,A gift from Heaven itself.
+Dialogue: 50,0:10:17.43,0:10:18.30,Main-207-,Usopp,0,0,0,,Hmm...
+Dialogue: 50,0:10:19.97,0:10:22.35,Main-207-,Gan Fall,0,0,0,,But the original\Ninhabitants were still on
+Dialogue: 50,0:10:22.35,0:10:25.85,Main-207-,Gan Fall,0,0,0,,that Vearth and a war\Nerupted over its possession.
+Dialogue: 50,0:10:27.36,0:10:30.57,Main-207-,Gan Fall,0,0,0,,Those inhabitants\Nwere the Shandorians.
+Dialogue: 50,0:10:30.55,0:10:33.22,Main-207-,,0,0,0,,{\an1\q2\pos(327,1053)}– Then they're the guerillas?\N– Mm-hmm.
+Dialogue: 50,0:10:33.24,0:10:35.99,Main-207-,Gan Fall,0,0,0,,So you're saying the Shandorians\Nused to live on Jaya
+Dialogue: 50,0:10:35.99,0:10:37.74,Main-207-,Gan Fall,0,0,0,,when it was still\Nin the Blue Sea?
+Dialogue: 50,0:10:37.74,0:10:38.49,Main-207-,Gan Fall,0,0,0,,That's right.
+Dialogue: 50,0:10:38.49,0:10:41.54,Main-207-,Gan Fall,0,0,0,,The current blasted them\Ninto the sky against their will.
+Dialogue: 50,0:10:41.54,0:10:44.08,Main-207-,Gan Fall,0,0,0,,Hold on, does that mean\Nthat you just stole the land
+Dialogue: 50,0:10:44.08,0:10:45.92,Main-207-,Gan Fall,0,0,0,,that was rightfully theirs?
+Dialogue: 50,0:10:45.92,0:10:47.38,Main-207-,Gan Fall,0,0,0,,It does.
+Dialogue: 50,0:10:47.38,0:10:50.30,Main-207-,Gan Fall,0,0,0,,The sky people's greed\Ndrove them to steal
+Dialogue: 50,0:10:50.30,0:10:51.80,Main-207-,Gan Fall,0,0,0,,the Shandorians' homeland.
+Dialogue: 50,0:10:51.80,0:10:53.80,Main-207-,Gan Fall,0,0,0,,And for the last 400 years,
+Dialogue: 50,0:10:53.80,0:10:56.51,Main-207-,Gan Fall,0,0,0,,the war between the Shandorians\Nand the sky people
+Dialogue: 50,0:10:56.51,0:10:58.39,Main-207-,Gan Fall,0,0,0,,has gone on without a break.
+Dialogue: 50,0:10:58.39,0:11:00.72,Main-207-,Gan Fall,0,0,0,,The Shandorians\Nare simply trying to regain
+Dialogue: 50,0:11:00.72,0:11:02.22,Main-207-,Gan Fall,0,0,0,,their lost home.
+Dialogue: 50,0:11:02.22,0:11:04.60,Main-207-,Gan Fall,0,0,0,,How sad. All those lives lost.
+Dialogue: 50,0:11:04.60,0:11:07.86,Main-207-,Both,0,0,0,,Wait a second, doesn't\Nthat make you the bad guys?!
+Dialogue: 50,0:11:09.94,0:11:13.82,Main-207-,Gan Fall,0,0,0,,I'm sorry, but I'm\Nafraid that's correct.
+Dialogue: 50,0:11:16.95,0:11:18.32,Main-207-,Gan Fall,0,0,0,,Oh, my medicine.
+Dialogue: 50,0:11:18.32,0:11:20.74,Main-207-,Gan Fall,0,0,0,,Excuse me, I almost\Nforgot to take it.
+Dialogue: 50,0:11:22.49,0:11:24.29,Main-207-,Gan Fall,0,0,0,,What about... Eneru.
+Dialogue: 50,0:11:25.41,0:11:27.58,Main-207-,Gan Fall,0,0,0,,Who's he? What's his story?
+Dialogue: 50,0:11:32.96,0:11:34.76,Main-207-,Gan Fall,0,0,0,,While I was still God,
+Dialogue: 50,0:11:34.76,0:11:36.80,Main-207-,Gan Fall,0,0,0,,he appeared from\Nanother sky island,
+Dialogue: 50,0:11:36.80,0:11:38.89,Main-207-,Gan Fall,0,0,0,,leading a group of warriors.
+Dialogue: 50,0:11:38.89,0:11:41.43,Main-207-,Gan Fall,0,0,0,,They dealt a heavy blow\Nto my Divine Squad
+Dialogue: 50,0:11:41.43,0:11:43.14,Main-207-,Gan Fall,0,0,0,,and to the Shandorians.
+Dialogue: 50,0:11:43.14,0:11:45.93,Main-207-,Gan Fall,0,0,0,,Then they seized control\Nof the Upper Yard.
+Dialogue: 50,0:11:45.93,0:11:47.81,Main-207-,Gan Fall,0,0,0,,That was six years ago.
+Dialogue: 50,0:11:47.81,0:11:50.61,Main-207-,Gan Fall,0,0,0,,Since then, nearly all\Nthe Divine Squad have been
+Dialogue: 50,0:11:50.61,0:11:54.03,Main-207-,Gan Fall,0,0,0,,enslaved and forced to perform\Nsome mysterious labor.
+Dialogue: 50,0:11:54.03,0:11:55.82,Main-207-,Gan Fall,0,0,0,,I don't know what it is.
+Dialogue: 50,0:11:56.90,0:12:00.03,Main-207-,Gan Fall,0,0,0,,But the Shandorians\Ndon't care who God is.
+Dialogue: 50,0:12:00.03,0:12:01.95,Main-207-,Gan Fall,0,0,0,,They want what they've\Nalways wanted:
+Dialogue: 50,0:12:01.95,0:12:04.08,Main-207-,Gan Fall,0,0,0,,the return of their homeland.
+Dialogue: 50,0:12:06.12,0:12:08.96,Main-207-,Gan Fall,0,0,0,,Yeah, right, if all these\NShandorians are interested in
+Dialogue: 50,0:12:08.96,0:12:10.54,Main-207-,Gan Fall,0,0,0,,is getting their\Nhomeland back,
+Dialogue: 50,0:12:10.54,0:12:13.75,Main-207-,Gan Fall,0,0,0,,then why did they attack us\Nthe minute we showed up?
+Dialogue: 50,0:12:13.75,0:12:16.88,Main-207-,Gan Fall,0,0,0,,The Members of the Divine\NSquad sometimes steal
+Dialogue: 50,0:12:16.88,0:12:20.18,Main-207-,Gan Fall,0,0,0,,a ship in hopes that they\Nmight escape from Eneru.
+Dialogue: 50,0:12:20.18,0:12:22.55,Main-207-,Gan Fall,0,0,0,,However, the Shandorians\Nstill consider
+Dialogue: 50,0:12:22.55,0:12:24.14,Main-207-,Gan Fall,0,0,0,,the Divine Squad enemies.
+Dialogue: 50,0:12:24.14,0:12:26.43,Main-207-,Gan Fall,0,0,0,,And they will eliminate\Nthem on sight.
+Dialogue: 50,0:12:26.43,0:12:28.56,Main-207-,Gan Fall,0,0,0,,They must have\Nmistaken you for them.
+Dialogue: 50,0:12:29.35,0:12:32.69,Main-207-,Sanji,0,0,0,,Oh, of course.\NThat makes it all better.
+Dialogue: 50,0:12:33.15,0:12:36.11,Main-207-,Gan Fall,0,0,0,,One reason I became\Nthe Sky Knight was to help
+Dialogue: 50,0:12:36.11,0:12:40.07,Main-207-,Gan Fall,0,0,0,,these escapees make it safely\Naway to other sky islands.
+Dialogue: 50,0:12:40.66,0:12:43.49,Main-207-,Gan Fall,0,0,0,,There is no place on the Upper\NYard that such outlaws
+Dialogue: 50,0:12:43.49,0:12:45.62,Main-207-,Gan Fall,0,0,0,,would be able\Nto avoid Eneru's eye.
+Dialogue: 50,0:12:45.62,0:12:46.79,Main-207-,Gan Fall,0,0,0,,To hear the way you tell it,
+Dialogue: 50,0:12:46.79,0:12:50.37,Main-207-,Gan Fall,0,0,0,,this Eneru guy sounds like\Nhe must be the devil himself.
+Dialogue: 50,0:12:50.37,0:12:51.92,Main-207-,Gan Fall,0,0,0,,Shut up! Shut up!\NShut up! Shut up!
+Dialogue: 50,0:12:51.92,0:12:53.84,Main-207-,Gan Fall,0,0,0,,For all we know, he's out\Nthere right now listening
+Dialogue: 50,0:12:53.84,0:12:55.67,Main-207-,Gan Fall,0,0,0,,to every word we're say\Nand taking notes!
+Dialogue: 50,0:12:55.67,0:12:56.92,Main-207-,Gan Fall,0,0,0,,Notes! Notes! Notes!
+Dialogue: 50,0:12:56.92,0:12:58.17,Main-207-,Sanji,0,0,0,,Oh, you've got to be kidding,
+Dialogue: 50,0:12:58.17,0:13:00.59,Main-207-,Sanji,0,0,0,,don't tell me you've suddenly\Nbecome a convert.
+Dialogue: 50,0:13:00.59,0:13:02.76,Main-207-,Sanji,0,0,0,,Hey! You heard\Nwhat the old man said.
+Dialogue: 50,0:13:02.76,0:13:03.51,Main-207-,Gan Fall,0,0,0,,Scary!
+Dialogue: 50,0:13:03.51,0:13:07.81,Main-207-,Gan Fall,0,0,0,,The devil himself?\NNo, but he comes very close.
+Dialogue: 50,0:13:10.77,0:13:12.85,Main-207-,Gan Fall,0,0,0,,Eneru has decreed\Nthat all outsiders,
+Dialogue: 50,0:13:12.85,0:13:14.98,Main-207-,Gan Fall,0,0,0,,like yourselves, are criminals.
+Dialogue: 50,0:13:14.98,0:13:17.94,Main-207-,Gan Fall,0,0,0,,What's more, he has made\Nthe inhabitants of Skypiea
+Dialogue: 50,0:13:17.94,0:13:20.90,Main-207-,Gan Fall,0,0,0,,responsible for leading\Nthem to judgment.
+Dialogue: 50,0:13:23.32,0:13:27.58,Main-207-,Gan Fall,0,0,0,,This gives rise to the islanders'\Nsense of guilt.
+Dialogue: 50,0:13:30.87,0:13:33.12,Main-207-,Gan Fall,0,0,0,,When the people\Nbelieve they are committing
+Dialogue: 50,0:13:33.12,0:13:36.59,Main-207-,Gan Fall,0,0,0,,a criminal act, they\Nbecome overwhelmed by it.
+Dialogue: 50,0:13:36.59,0:13:38.50,Main-207-,Gan Fall,0,0,0,,It weakens their will.
+Dialogue: 50,0:13:39.13,0:13:41.34,Main-207-,Gan Fall,0,0,0,,Eneru knows this\Nand exploits it.
+Dialogue: 50,0:13:41.34,0:13:44.76,Main-207-,Gan Fall,0,0,0,,He has created a flock\Nof helpless lambs to rule over.
+Dialogue: 50,0:13:44.76,0:13:46.51,Main-207-,Gan Fall,0,0,0,,The lives of the people are like
+Dialogue: 50,0:13:46.51,0:13:50.39,Main-207-,Gan Fall,0,0,0,,playthings to him.\NA devil indeed.
+Dialogue: 50,0:13:52.27,0:13:53.06,Main-207-,Nami,0,0,0,,Hmm...
+Dialogue: 50,0:13:54.10,0:13:56.06,Main-207-,Nami,0,0,0,,When we landed\Non Angel Beach,
+Dialogue: 50,0:13:56.06,0:13:58.61,Main-207-,Nami,0,0,0,,we thought we'd found\Nsomething like a paradise.
+Dialogue: 50,0:13:58.61,0:14:00.36,Main-207-,Nami,0,0,0,,Boy, were we wrong.
+Dialogue: 50,0:14:01.32,0:14:03.74,Main-207-,Nami,0,0,0,,Of all the places\Nthat ancient City of Gold
+Dialogue: 50,0:14:03.74,0:14:06.32,Main-207-,Nami,0,0,0,,could've ended up being.\NThis is just our luck.
+Dialogue: 50,0:14:06.32,0:14:09.12,Main-207-,Gan Fall,0,0,0,,Oh, that's right. This city...
+Dialogue: 50,0:14:09.12,0:14:12.16,Main-207-,Gan Fall,0,0,0,,You sure were excited about it.
+Dialogue: 50,0:14:12.16,0:14:14.33,Main-207-,Gan Fall,0,0,0,,But please tell me something.
+Dialogue: 50,0:14:14.33,0:14:15.63,Main-207-,Gan Fall,0,0,0,,What is "gold"?
+Dialogue: 50,0:14:18.42,0:14:21.67,Main-207-,Luffy,0,0,0,,Run for it! It's a giant snake!
+Dialogue: 50,0:14:31.10,0:14:32.68,Main-207-,Chopper,0,0,0,,It's enormous!
+Dialogue: 50,0:14:33.06,0:14:36.31,Main-207-,Chopper,0,0,0,,I wonder if it's another result\Nof the environment here.
+Dialogue: 50,0:14:43.74,0:14:46.66,Main-207-,Python,0,0,0,,Okay, catfish face, it's time\Nfor you to get filleted!
+Dialogue: 50,0:14:55.42,0:14:57.25,Main-207-,Chopper,0,0,0,,How in the hell\Ncan something so big
+Dialogue: 50,0:14:57.25,0:14:58.88,Main-207-,Zoro,0,0,0,,move so freaking fast?
+Dialogue: 50,0:15:17.94,0:15:19.61,Main-207-,Chopper,0,0,0,,Ah! Acid!
+Dialogue: 50,0:15:20.11,0:15:22.98,Main-207-,Chopper,0,0,0,,Uh, change of plan...\Nwe're running away.
+Dialogue: 50,0:15:23.57,0:15:24.78,Main-207-,Chopper,0,0,0,,Sounds good.
+Dialogue: 50,0:15:28.74,0:15:30.41,Main-207-,Luffy,0,0,0,,Don't let that venom touch you!
+Dialogue: 50,0:15:30.41,0:15:31.16,Main-207-,Luffy,0,0,0,,It's death!
+Dialogue: 50,0:15:38.67,0:15:40.63,Main-207-,Luffy,0,0,0,,Hey, Mister Snake!
+Dialogue: 50,0:15:40.63,0:15:42.59,Main-207-,Luffy,0,0,0,,Over here! Follow me!
+Dialogue: 50,0:15:42.59,0:15:46.26,Main-207-,Luffy,0,0,0,,Better hurry up!\NYour dinner's getting away!
+Dialogue: 50,0:15:48.93,0:15:51.10,Main-207-,Chopper,0,0,0,,Robin! Look out!
+Dialogue: 50,0:15:52.47,0:15:54.22,Main-207-,Robin,0,0,0,,{\fad(150,150)}Cinco Fleurs!
+Dialogue: 50,0:15:55.06,0:15:56.23,Main-207-,Chopper,0,0,0,,Ha! Nice try!
+Dialogue: 50,0:15:56.60,0:15:58.81,Main-207-,Chopper,0,0,0,,That was awesome, Robin!
+Dialogue: 50,0:16:02.90,0:16:03.73,Main-207-,Chopper,0,0,0,,Good!
+Dialogue: 50,0:16:03.73,0:16:06.86,Main-207-,Chopper,0,0,0,,I finally managed to make\Nmy way around the back of it.
+Dialogue: 50,0:16:12.49,0:16:13.33,Main-207-,Zoro,0,0,0,,Crap.
+Dialogue: 50,0:16:19.04,0:16:22.38,Main-207-,Luffy,0,0,0,,This way, whiskers! Over here!
+Dialogue: 50,0:16:32.55,0:16:33.80,Main-207-,Robin,0,0,0,,This is bad.
+Dialogue: 50,0:16:34.31,0:16:36.48,Main-207-,Robin,0,0,0,,I know I'm on the right path,\Nbut where is everyone?
+Dialogue: 50,0:16:38.60,0:16:41.31,Main-207-,Chopper,0,0,0,,Are they lost?\NShould I wait for them?
+Dialogue: 50,0:16:48.07,0:16:50.24,Main-207-,Chopper,0,0,0,,I'm lost, guys! Wait for me!
+Dialogue: 50,0:16:50.66,0:16:53.28,Main-207-,Zoro,0,0,0,,Well, it figures,\NI turn my back for one second
+Dialogue: 50,0:16:53.28,0:16:55.45,Main-207-,Zoro,0,0,0,,and they go and get lost on me.
+Dialogue: 50,0:16:55.45,0:16:58.58,Main-207-,Zoro,0,0,0,,Well, whatever, they know how\Nto take care of themselves.
+Dialogue: 50,0:16:58.58,0:17:00.92,Main-207-,Zoro,0,0,0,,I got most of the map\Nmemorized anyway.
+Dialogue: 50,0:17:00.92,0:17:02.33,Main-207-,Luffy,0,0,0,,I go to the right.
+Dialogue: 50,0:17:04.79,0:17:06.13,Main-207-,Luffy,0,0,0,,Now what?
+Dialogue: 50,0:17:07.09,0:17:08.42,Main-207-,Luffy,0,0,0,,Where did everybody go?
+Dialogue: 50,0:17:08.42,0:17:11.22,Main-207-,Luffy,0,0,0,,Did they get lost?\NI better keep moving.
+Dialogue: 50,0:17:11.22,0:17:13.18,Main-207-,Luffy,0,0,0,,I'll catch up with them\Nlater at the ruins.
+Dialogue: 50,0:17:13.18,0:17:15.97,Main-207-,Luffy,0,0,0,,Robin said we had to go south,\Nand it always gets warmer
+Dialogue: 50,0:17:15.97,0:17:19.06,Main-207-,Luffy,0,0,0,,when you go south.\NSo I go this way!
+Dialogue: 50,0:17:21.06,0:17:24.27,Main-207-,Gan Fall,0,0,0,,When we first met,\NI acted as a soldier-for-hire
+Dialogue: 50,0:17:24.27,0:17:27.98,Main-207-,Gan Fall,0,0,0,,to protect you, because you\NBlue Sea Dwellers are unfamiliar
+Dialogue: 50,0:17:27.98,0:17:29.90,Main-207-,Gan Fall,0,0,0,,with the ways of sky warfare.
+Dialogue: 50,0:17:29.90,0:17:32.07,Main-207-,Usopp,0,0,0,,Sky warfare? What do you mean?
+Dialogue: 50,0:17:33.49,0:17:34.74,Main-207-,Gan Fall,0,0,0,,Now observe.
+Dialogue: 50,0:17:34.74,0:17:37.45,Main-207-,Gan Fall,0,0,0,,Would someone explain\Nto me why we're doing this?
+Dialogue: 50,0:17:37.45,0:17:38.95,Main-207-,Gan Fall,0,0,0,,All will be clear.
+Dialogue: 50,0:17:38.95,0:17:42.08,Main-207-,Gan Fall,0,0,0,,Now strike that shell with all\Nof your might, young man.
+Dialogue: 50,0:17:42.08,0:17:43.96,Main-207-,Gan Fall,0,0,0,,Just take it easy, Sanji!
+Dialogue: 50,0:17:43.96,0:17:46.29,Main-207-,Gan Fall,0,0,0,,If you put a hole in my deck,\NI'll put enough holes in you
+Dialogue: 50,0:17:46.29,0:17:48.13,Main-207-,Gan Fall,0,0,0,,to make a Swiss cheese jealous!
+Dialogue: 50,0:17:48.13,0:17:50.22,Main-207-,Gan Fall,0,0,0,,Hit it with all\Nthe strength you've got!
+Dialogue: 50,0:17:50.22,0:17:51.47,Main-207-,Gan Fall,0,0,0,,Hey, have a little respect for
+Dialogue: 50,0:17:51.47,0:17:54.18,Main-207-,Gan Fall,0,0,0,,other people's property\Nwhen you're a guest, old man!
+Dialogue: 50,0:17:55.18,0:17:57.64,Main-207-,Gan Fall,0,0,0,,Well, it's your show, old timer.
+Dialogue: 50,0:17:58.31,0:17:59.68,Main-207-,Usopp,0,0,0,,Wait! Wait! Wait! Wait!
+Dialogue: 50,0:17:59.68,0:18:01.68,Main-207-,Usopp,0,0,0,,Do you have to wind\Nup into it like that?
+Dialogue: 50,0:18:07.02,0:18:09.53,Main-207-,Usopp,0,0,0,,Whoa, that was just sad.
+Dialogue: 50,0:18:09.53,0:18:11.36,Main-207-,Usopp,0,0,0,,I know I said take it easy,\Nbut you didn't have
+Dialogue: 50,0:18:11.36,0:18:13.15,Main-207-,Usopp,0,0,0,,to be that pathetic.
+Dialogue: 50,0:18:13.15,0:18:15.49,Main-207-,Usopp,0,0,0,,You didn't even\Nput a ding in the barrel.
+Dialogue: 50,0:18:17.49,0:18:20.37,Main-207-,Usopp,0,0,0,,No. I gave that swing\Neverything I had,
+Dialogue: 50,0:18:20.37,0:18:23.04,Main-207-,Usopp,0,0,0,,like I was really trying\Nto put a hole in the deck.
+Dialogue: 50,0:18:23.04,0:18:24.04,Main-207-,Usopp,0,0,0,,Hey now!
+Dialogue: 50,0:18:25.04,0:18:28.30,Main-207-,Sanji,0,0,0,,It sounds crazy, but it's\Nlike this shell absorbed
+Dialogue: 50,0:18:28.30,0:18:30.30,Main-207-,Sanji,0,0,0,,all the force of the impact.
+Dialogue: 50,0:18:31.34,0:18:33.26,Main-207-,Gan Fall,0,0,0,,Now if you'd\Nbe so good as to turn
+Dialogue: 50,0:18:33.26,0:18:35.89,Main-207-,Gan Fall,0,0,0,,the shell's holes toward\Nthe barrel and lightly press
+Dialogue: 50,0:18:35.89,0:18:37.47,Main-207-,Gan Fall,0,0,0,,the tip on the back.
+Dialogue: 50,0:18:39.35,0:18:41.06,Main-207-,Gan Fall,0,0,0,,You're familiar\Nwith the operation
+Dialogue: 50,0:18:41.06,0:18:43.14,Main-207-,Gan Fall,0,0,0,,of dial power, yes?
+Dialogue: 50,0:18:43.98,0:18:44.81,Main-207-,Sanji,0,0,0,,Hmm.
+Dialogue: 50,0:18:45.90,0:18:47.02,Main-207-,Sanji,0,0,0,,Right here?
+Dialogue: 50,0:18:57.37,0:19:00.45,Main-207-,Gan Fall,0,0,0,,That, my friends,\Nis an Impact Dial.
+Dialogue: 50,0:19:00.45,0:19:03.79,Main-207-,Gan Fall,0,0,0,,It absorbs any impact it\Nreceives and then releases
+Dialogue: 50,0:19:03.79,0:19:05.92,Main-207-,Gan Fall,0,0,0,,the energy when it's pressed.
+Dialogue: 50,0:19:05.92,0:19:08.38,Main-207-,Gan Fall,0,0,0,,It is frequently affixed\Nto the palm of the hand
+Dialogue: 50,0:19:08.38,0:19:10.71,Main-207-,Gan Fall,0,0,0,,with a glove or a bandage.
+Dialogue: 50,0:19:10.71,0:19:13.26,Main-207-,Gan Fall,0,0,0,,A direct hit from one\Nof these has more than
+Dialogue: 50,0:19:13.26,0:19:16.64,Main-207-,Gan Fall,0,0,0,,enough power to kill\Nan average person easily.
+Dialogue: 50,0:19:19.05,0:19:21.35,Main-207-,Gan Fall,0,0,0,,I know. Usopp?
+Dialogue: 50,0:19:24.52,0:19:25.81,Main-207-,Usopp,0,0,0,,Yeah, you're right,
+Dialogue: 50,0:19:25.81,0:19:28.15,Main-207-,Usopp,0,0,0,,that's what that butterball\Npriest was using!
+Dialogue: 50,0:19:33.53,0:19:35.86,Flashbacks-207-,Satori,0,0,0,,I warned you didn't I?
+Dialogue: 50,0:19:35.86,0:19:37.03,Flashbacks-207-,Sanji,0,0,0,,{\fad(150,150)}Impact!
+Dialogue: 50,0:19:37.03,0:19:37.95,Main-207-,Sanji,0,0,0,,Why didn't you warn us?
+Dialogue: 50,0:19:37.95,0:19:40.62,Main-207-,Sanji,0,0,0,,That scared the hell\Nout of me, old man!
+Dialogue: 50,0:19:40.62,0:19:42.70,Main-207-,Gan Fall,0,0,0,,I have heard\Nthat in ancient times
+Dialogue: 50,0:19:42.70,0:19:45.08,Main-207-,Gan Fall,0,0,0,,on other sky islands\Nthere existed dials
+Dialogue: 50,0:19:45.08,0:19:47.04,Main-207-,Gan Fall,0,0,0,,even more powerful\Nthan this one.
+Dialogue: 50,0:19:47.04,0:19:50.50,Main-207-,Gan Fall,0,0,0,,The so-called Reject Dial was said\Nto be capable of magnifying
+Dialogue: 50,0:19:50.50,0:19:53.46,Main-207-,Gan Fall,0,0,0,,the energy it stored and\Nreleased ten times the power
+Dialogue: 50,0:19:53.46,0:19:54.96,Main-207-,Gan Fall,0,0,0,,of a mere Impact Dial.
+Dialogue: 50,0:19:55.67,0:19:59.76,Main-207-,Gan Fall,0,0,0,,But that incredible power\Nwas a double-edged sword.
+Dialogue: 50,0:19:59.76,0:20:02.26,Main-207-,Gan Fall,0,0,0,,For it threatened\Nthe life of the attacker
+Dialogue: 50,0:20:02.26,0:20:04.18,Main-207-,Gan Fall,0,0,0,,as well as his opponent.
+Dialogue: 50,0:20:04.68,0:20:08.27,Main-207-,Gan Fall,0,0,0,,As a result,\Nit was very rarely used.
+Dialogue: 50,0:20:13.94,0:20:16.40,Main-207-,Gan Fall,0,0,0,,These little shells\Nare that dangerous?!
+Dialogue: 50,0:20:16.40,0:20:18.53,Main-207-,Gan Fall,0,0,0,,They're worse than\Nany weapon I know!
+Dialogue: 50,0:20:18.53,0:20:20.95,Main-207-,Gan Fall,0,0,0,,Yeah, I thought dials\Nwere supposed to be common,
+Dialogue: 50,0:20:20.95,0:20:22.41,Main-207-,Gan Fall,0,0,0,,everyday objects.
+Dialogue: 50,0:20:22.41,0:20:23.99,Main-207-,Gan Fall,0,0,0,,So they are.
+Dialogue: 50,0:20:23.99,0:20:27.29,Main-207-,Gan Fall,0,0,0,,But it seems that man has\Na talent for finding deadly uses
+Dialogue: 50,0:20:27.29,0:20:29.75,Main-207-,Gan Fall,0,0,0,,for beneficial discoveries,\Nno matter how mundane
+Dialogue: 50,0:20:29.75,0:20:33.88,Main-207-,Gan Fall,0,0,0,,they may seem to be.\NIt all depends upon the user.
+Dialogue: 50,0:20:35.92,0:20:38.80,Main-207-,Gan Fall,0,0,0,,Dials are very\Nuseful, but when applied
+Dialogue: 50,0:20:38.80,0:20:42.64,Main-207-,Gan Fall,0,0,0,,in battle, their power for\Ndestruction can be awesome.
+Dialogue: 50,0:20:43.14,0:20:46.22,Main-207-,Gan Fall,0,0,0,,For example, the Heat\NDial used for cooking
+Dialogue: 50,0:20:46.22,0:20:50.40,Main-207-,Gan Fall,0,0,0,,can be placed inside a lance\Nand used to generate thermal energy,
+Dialogue: 50,0:20:50.40,0:20:54.23,Main-207-,Gan Fall,0,0,0,,creating the deadly weapon\Nknown as the Heat Javelin.
+Dialogue: 50,0:20:55.15,0:20:58.19,Main-207-,Gan Fall,0,0,0,,Or the Flame Dial,\Nwhich stores fire,
+Dialogue: 50,0:20:58.19,0:21:01.24,Main-207-,Gan Fall,0,0,0,,can be placed in the mouth\Nof a bird, creating a creature
+Dialogue: 50,0:21:01.24,0:21:03.41,Main-207-,Gan Fall,0,0,0,,that seems to breathe fire.
+Dialogue: 50,0:21:04.28,0:21:06.62,Main-207-,Usopp,0,0,0,,Yeah, Chopper mentioned\Nsomething like that.
+Dialogue: 50,0:21:06.62,0:21:08.41,Main-207-,Nami,0,0,0,,And that's sky warfare?
+Dialogue: 50,0:21:08.41,0:21:09.79,Main-207-,Gan Fall,0,0,0,,It is.
+Dialogue: 50,0:21:09.79,0:21:12.92,Main-207-,Gan Fall,0,0,0,,Blue Sea dwellers who\Nknow nothing of Dials have
+Dialogue: 50,0:21:12.92,0:21:15.21,Main-207-,Gan Fall,0,0,0,,no way of seeing\Nthrough these tricks.
+Dialogue: 50,0:21:15.21,0:21:18.84,Main-207-,Gan Fall,0,0,0,,The same holds true for our\Nmany types of artificial clouds.
+Dialogue: 50,0:21:18.84,0:21:22.38,Main-207-,Gan Fall,0,0,0,,The Priests have forged these\Ninto forms they can control.
+Dialogue: 50,0:21:22.38,0:21:25.47,Main-207-,Gan Fall,0,0,0,,If you don't understand them,\Nyou'll be helpless against them.
+Dialogue: 50,0:21:26.39,0:21:28.56,Main-207-,Gan Fall,0,0,0,,Wait a sec, then\Nis there any truth to
+Dialogue: 50,0:21:28.56,0:21:30.89,Main-207-,Gan Fall,0,0,0,,that mantra thing that Tubby\Nwas talking about
+Dialogue: 50,0:21:30.89,0:21:32.52,Main-207-,Gan Fall,0,0,0,,that let him predict our moves?
+Dialogue: 50,0:21:33.35,0:21:35.27,Main-207-,Gan Fall,0,0,0,,Yes, Mantra.
+Dialogue: 50,0:21:35.27,0:21:39.24,Main-207-,Gan Fall,0,0,0,,Unfortunately, I'm afraid that I\Nmyself am unable to use it,
+Dialogue: 50,0:21:39.24,0:21:41.74,Main-207-,Gan Fall,0,0,0,,so it's rather difficult\Nfor me to explain.
+Dialogue: 50,0:21:43.41,0:21:46.16,Main-207-,Gan Fall,0,0,0,,Mantra is described\Nas "an ability to hear"
+Dialogue: 50,0:21:46.16,0:21:48.50,Main-207-,Gan Fall,0,0,0,,the idea is that as long\Nas a person lives,
+Dialogue: 50,0:21:48.50,0:21:51.25,Main-207-,Gan Fall,0,0,0,,his or her body emits\Nits own voice.
+Dialogue: 50,0:21:51.25,0:21:52.58,Main-207-,Sanji,0,0,0,,A voice?
+Dialogue: 50,0:21:52.58,0:21:55.04,Main-207-,Gan Fall,0,0,0,,Yes. By listening to the voice,
+Dialogue: 50,0:21:55.04,0:21:58.21,Main-207-,Gan Fall,0,0,0,,you're supposed to be able to know\Nyour opponent's next move.
+Dialogue: 50,0:21:58.71,0:22:00.05,Main-207-,Gan Fall,0,0,0,,With practice and training,
+Dialogue: 50,0:22:00.05,0:22:03.51,Main-207-,Gan Fall,0,0,0,,you can hear these voices\Nover a very large area.
+Dialogue: 50,0:22:04.09,0:22:07.35,Main-207-,Gan Fall,0,0,0,,The Priests can hear\Nover all of the Upper Yard.
+Dialogue: 50,0:22:08.14,0:22:12.27,Main-207-,Gan Fall,0,0,0,,Eneru's powers extend\Nacross this entire land.
+Dialogue: 50,0:22:12.27,0:22:16.31,Main-207-,Gan Fall,0,0,0,,The exact nature of those\Npowers remains a mystery.
+Dialogue: 50,0:22:16.31,0:22:20.36,Main-207-,Gan Fall,0,0,0,,But because of them, the people\Nof this land can never know
+Dialogue: 50,0:22:20.36,0:22:22.11,Main-207-,Gan Fall,0,0,0,,a moment's ease.
+Dialogue: 50,0:22:23.11,0:22:25.62,Main-207-,Eneru,0,0,0,,I wonder if they've\Nmade it down yet.
+Dialogue: 50,0:22:25.62,0:22:28.58,Main-207-,Aide A,0,0,0,,Yes, lord. They are lying\Nin wait as we speak.
+Dialogue: 50,0:22:29.12,0:22:32.04,Main-207-,Aide A,0,0,0,,The three Priests have\Nplaced their Ordeals.
+Dialogue: 50,0:22:32.04,0:22:36.25,Main-207-,Aide A,0,0,0,,And Commander Yama has taken\N50 Divine Warriors with him.
+Dialogue: 50,0:22:36.25,0:22:40.50,Main-207-,Aide A,0,0,0,,My Lord, it looks as though\Nthis is becoming an all-out war.
+Dialogue: 50,0:22:40.50,0:22:44.01,Main-207-,Aide A,0,0,0,,Is it really necessary\Nto go to such extremes?
+Dialogue: 50,0:22:44.01,0:22:46.39,Main-207-,Eneru,0,0,0,,The Shandorians\Nand a few Blue Sea dwellers
+Dialogue: 50,0:22:46.39,0:22:47.93,Main-207-,Eneru,0,0,0,,hardly seem worth it.
+Dialogue: 50,0:22:50.43,0:22:52.64,Main-207-,Eneru,0,0,0,,Come now, the more\Nplayers there are,
+Dialogue: 50,0:22:52.64,0:22:53.94,Main-207-,Eneru,0,0,0,,the more fun the game.
+Dialogue: 50,0:22:54.69,0:22:58.44,Main-207-,Eneru,0,0,0,,You, my hairy friend,\Nunderestimate the power
+Dialogue: 50,0:22:58.44,0:23:00.78,Main-207-,Eneru,0,0,0,,of sky warfare.
+Dialogue: 50,0:23:00.78,0:23:02.82,Main-207-,Aide A,0,0,0,,Sky warfare, my Lord?
+Dialogue: 50,0:23:02.82,0:23:04.40,Main-207-,Eneru,0,0,0,,That's right.
+Dialogue: 50,0:23:04.40,0:23:06.45,Main-207-,Eneru,0,0,0,,You'll see soon enough.
+Dialogue: 50,0:23:09.20,0:23:10.54,Main-207-,Eneru,0,0,0,,Peel that for me, would you?
+Dialogue: 50,0:23:10.54,0:23:12.20,Main-207-,Eneru,0,0,0,,Now, let's see.
+Dialogue: 50,0:23:12.20,0:23:14.58,Main-207-,Eneru,0,0,0,,We have the 50 Divine\NWarriors at our disposal
+Dialogue: 50,0:23:14.58,0:23:19.50,Main-207-,Eneru,0,0,0,,plus our three surly Priests\Nincluding me that's 54.
+Dialogue: 50,0:23:20.75,0:23:23.46,Main-207-,Eneru,0,0,0,,There are 20 Shandorians\Nheading toward the island,
+Dialogue: 50,0:23:23.46,0:23:25.76,Main-207-,Eneru,0,0,0,,the four Blue Sea\NDwellers in the forest,
+Dialogue: 50,0:23:25.76,0:23:28.26,Main-207-,Eneru,0,0,0,,and the four escaping\Ndown the Milky Road.
+Dialogue: 50,0:23:29.22,0:23:31.31,Main-207-,Eneru,0,0,0,,No, wait, that's only three.
+Dialogue: 50,0:23:31.31,0:23:33.89,Main-207-,Eneru,0,0,0,,The old man can't fight anymore.
+Dialogue: 50,0:23:33.89,0:23:36.23,Main-207-,Eneru,0,0,0,,Altogether, that makes 81.
+Dialogue: 50,0:23:36.23,0:23:39.15,Main-207-,Eneru,0,0,0,,This battle will determine\Nwho will be left standing.
+Dialogue: 50,0:23:41.36,0:23:44.99,Main-207-,Eneru,0,0,0,,Shall we guess how many will\Nremain after three hours time?
+Dialogue: 50,0:23:44.99,0:23:48.78,Main-207-,Aide A,0,0,0,,Pardon, Lord, you wish\Nus to make a game out of death?
+Dialogue: 50,0:23:48.78,0:23:50.62,Main-207-,Eneru,0,0,0,,Oh, why don't you lighten up?
+Dialogue: 50,0:23:50.62,0:23:51.74,Main-207-,Eneru,0,0,0,,You, take a guess.
+Dialogue: 50,0:23:51.74,0:23:54.83,Main-207-,Eneru,0,0,0,,What? Are you\Ntalking to me, my lord?
+Dialogue: 50,0:23:54.83,0:23:55.75,Main-207-,Eneru,0,0,0,,But I...
+Dialogue: 50,0:23:55.75,0:23:59.29,Main-207-,Eneru,0,0,0,,I don't know anything about it,\NI'm just a humble serving girl.
+Dialogue: 50,0:24:00.21,0:24:02.25,Main-207-,Eneru,0,0,0,,Oh, come on!\NWhat's wrong with you people?
+Dialogue: 50,0:24:02.25,0:24:05.84,Main-207-,Eneru,0,0,0,,You're no fun! Just take\Na guess, any guess at all!
+Dialogue: 50,0:24:06.80,0:24:09.59,Main-207-,Eneru,0,0,0,,All right, then, you try it.\NGo ahead. Guess.
+Dialogue: 50,0:24:10.47,0:24:14.60,Main-207-,Aide B,0,0,0,,Well, uh, the three\NPriests are all very strong,
+Dialogue: 50,0:24:14.60,0:24:17.48,Main-207-,Aide B,0,0,0,,of course, and those\NDivine Warriors are all
+Dialogue: 50,0:24:17.48,0:24:19.48,Main-207-,Aide B,0,0,0,,extremely powerful as well.
+Dialogue: 50,0:24:20.19,0:24:22.52,Main-207-,Aide B,0,0,0,,I doubt many of them\Nwill be defeated,
+Dialogue: 50,0:24:22.52,0:24:25.94,Main-207-,Aide B,0,0,0,,but the enemy has shown\Ntheir power rivals the Priests,
+Dialogue: 50,0:24:25.94,0:24:29.78,Main-207-,Aide B,0,0,0,,so, in three hours time, I think\N30 will fall, leaving,
+Dialogue: 50,0:24:29.78,0:24:34.95,Main-207-,Aide B,0,0,0,,let's see... 81 minus 30... leaving\N51 alive, how's that?
+Dialogue: 50,0:24:36.62,0:24:39.42,Main-207-,Eneru,0,0,0,,Fifty-one, eh?\NThat's your best guess?
+Dialogue: 50,0:24:39.42,0:24:41.54,Main-207-,Eneru,0,0,0,,Don't you think you're\Nbeing just a little optimistic,
+Dialogue: 50,0:24:41.54,0:24:43.46,Main-207-,Eneru,0,0,0,,or are you just squeamish?
+Dialogue: 50,0:24:43.46,0:24:46.55,Main-207-,Eneru,0,0,0,,I think you're underestimating\Nthe results of this battle.
+Dialogue: 50,0:24:47.42,0:24:51.30,Main-207-,Aide B,0,0,0,,Uh, then what do you\Nthink, my lord, if I may ask?
+Dialogue: 50,0:24:52.18,0:24:54.81,Main-207-,Eneru,0,0,0,,Well, it's obvious\Nif only you'd give it
+Dialogue: 50,0:24:54.81,0:24:56.22,Main-207-,Eneru,0,0,0,,a little thought.
+Dialogue: 50,0:24:56.22,0:24:58.85,Main-207-,Eneru,0,0,0,,In three hours,\Nof the 81 fighters
+Dialogue: 50,0:24:58.85,0:25:02.02,Main-207-,Eneru,0,0,0,,now on this island,\Nall that will be left are...
+Dialogue: 50,0:25:02.02,0:25:03.44,Main-207-,Eneru,0,0,0,,...five.
+Dialogue: 50,0:25:26.46,0:25:27.42,Main-207-,Braham,0,0,0,,What the...?
+Dialogue: 50,0:25:28.42,0:25:29.76,Main-207-,Kamakiri,0,0,0,,I can't move!
+Dialogue: 50,0:25:32.18,0:25:35.39,Main-207-,Kamakiri,0,0,0,,What's happening?\NWhy'd I stop moving?
+Dialogue: 50,0:25:35.39,0:25:38.56,Main-207-,Shura,0,0,0,,Greetings, my\NShandorian friends!
+Dialogue: 50,0:25:39.06,0:25:40.81,Main-207-,Shura,0,0,0,,You're looking well.
+Dialogue: 50,0:25:42.48,0:25:44.48,Main-207-,Shura,0,0,0,,I'm glad you\Ncould come to my party.
+Dialogue: 50,0:25:47.36,0:25:48.61,Main-207-,Shandorians,0,0,0,,{\q2}– Shura!\N– Shura!
+Dialogue: 50,0:25:48.61,0:25:49.74,Main-207-,Shura,0,0,0,,Now, now.
+Dialogue: 50,0:25:49.74,0:25:52.28,Main-207-,Shura,0,0,0,,I appreciate your enthusiasm,\Nbut honestly,
+Dialogue: 50,0:25:52.28,0:25:53.95,Main-207-,Shura,0,0,0,,I know my own name!
+Dialogue: 50,0:25:57.08,0:26:00.12,Main-207-,Shura,0,0,0,,I'm afraid I've\Ngot some very bad news.
+Dialogue: 50,0:26:01.91,0:26:04.04,Main-207-,Shura,0,0,0,,There have been a few\Nchanges made here
+Dialogue: 50,0:26:04.04,0:26:06.79,Main-207-,Shura,0,0,0,,on Upper Yard since last night.
+Dialogue: 50,0:26:08.42,0:26:11.88,Main-207-,Shura,0,0,0,,Can't move, can you? Too bad.
+Dialogue: 50,0:26:11.88,0:26:15.01,Main-207-,Shura,0,0,0,,You only have a 3%\Nchance of surviving.
+Dialogue: 50,0:26:16.64,0:26:18.51,Main-207-,Shura,0,0,0,,The Ordeal of String.
+Dialogue: 50,0:26:23.14,0:26:24.98,Main-207-,Shura,0,0,0,,No! Not the Ordeal of String!
+Dialogue: 50,0:26:26.11,0:26:27.94,Main-207-,Fuza,0,0,0,,I would've warned you,\Nbut then I thought,
+Dialogue: 50,0:26:27.94,0:26:30.44,Main-207-,Fuza,0,0,0,,why ruin the surprise for them?
+Dialogue: 50,0:26:39.58,0:26:40.87,Main-207-,Shura,0,0,0,,It's String Cloud!
+Dialogue: 50,0:26:41.50,0:26:44.83,Main-207-,Shura,0,0,0,,Oh, very good. I'm impressed.
+Dialogue: 50,0:26:46.08,0:26:48.50,Main-207-,Shura,0,0,0,,It's spread throughout my area.
+Dialogue: 50,0:26:48.50,0:26:51.71,Main-207-,Shura,0,0,0,,Too thin to be seen,\Nbut so tough, that even
+Dialogue: 50,0:26:51.71,0:26:55.26,Main-207-,Shura,0,0,0,,the strongest man can't\Nbreak free once entangled.
+Dialogue: 50,0:26:56.64,0:26:59.60,Main-207-,Shura,0,0,0,,My mighty String Cloud.
+Dialogue: 50,0:26:59.60,0:27:01.85,Main-207-,Shura,0,0,0,,You fools have been\Nwrapping yourselves up in it
+Dialogue: 50,0:27:01.85,0:27:04.60,Main-207-,Shura,0,0,0,,from the moment you\Nset foot in this forest.
+Dialogue: 50,0:27:07.36,0:27:09.06,Main-207-,Shura,0,0,0,,Take a look around.
+Dialogue: 50,0:27:09.06,0:27:10.98,Main-207-,Shura,0,0,0,,Your bodies\Nare covered in string.
+Dialogue: 50,0:27:10.98,0:27:15.53,Main-207-,Shura,0,0,0,,You've all become my puppets...\Nmere playthings at my disposal!
+Dialogue: 50,0:27:18.07,0:27:21.04,Main-207-,Shura,0,0,0,,Yes, all of you, except for one!
+Dialogue: 50,0:27:23.20,0:27:24.62,Main-207-,Shura,0,0,0,,Fly, Fuza!
+Dialogue: 50,0:27:27.25,0:27:28.29,Main-207-,Shura,0,0,0,,Wyper!
+Dialogue: 50,0:27:30.96,0:27:33.05,Main-207-,Shura,0,0,0,,You can't beat me\Nin the air, you fool!
+Dialogue: 50,0:27:35.05,0:27:37.43,Main-207-,Kamakiri,0,0,0,,Look out!\NThat's a Heat Javelin!
+Dialogue: 50,0:27:45.14,0:27:47.85,Main-207-,Shura,0,0,0,,Why did you throw\Naway your shield and weapon?
+Dialogue: 50,0:27:47.85,0:27:49.02,Main-207-,Wyper,0,0,0,,Are you insane?
+Dialogue: 50,0:27:49.61,0:27:51.48,Main-207-,Wyper,0,0,0,,No, he wouldn't dare.
+Dialogue: 50,0:27:54.53,0:27:58.91,Main-207-,Shura,0,0,0,,Take it. If all you want's\Na shoulder, it's yours.
+Dialogue: 50,0:28:03.66,0:28:06.91,Main-207-,Wyper,0,0,0,,An Impact Dial?\NBut that can't kill me!
+Dialogue: 50,0:28:07.75,0:28:10.92,Main-207-,Wyper,0,0,0,,No. Ten times that power!
+Dialogue: 50,0:28:12.04,0:28:13.92,Main-207-,Wyper,0,0,0,,{\fad(150,150)}Reject Dial!
+Dialogue: 50,0:28:42.03,0:28:43.95,Main-207-,Eneru,0,0,0,,And the Upper\NYard survival game
+Dialogue: 50,0:28:43.95,0:28:48.29,Main-207-,Eneru,0,0,0,,has its first casualty.\NNow only 80 remain.
+Dialogue: 50,0:28:48.96,0:28:52.08,Main-207-,Eneru,0,0,0,,So the first battle has\Nended in a stunning upset.
+Dialogue: 50,0:28:52.08,0:28:53.71,Main-207-,Eneru,0,0,0,,Shura is finished.
+Dialogue: 50,0:28:55.17,0:28:57.17,Main-207-,Aide A,0,0,0,,Wh-What? But how?
+Dialogue: 50,0:28:57.17,0:28:59.55,Main-207-,Eneru,0,0,0,,Like you, Shura\Nunderestimated the power
+Dialogue: 50,0:28:59.55,0:29:02.60,Main-207-,Eneru,0,0,0,,of sky warfare. The fool!
+Dialogue: 50,0:29:04.10,0:29:06.56,Main-207-,Aide B,0,0,0,,But surely this is a disaster!
+Dialogue: 50,0:29:06.56,0:29:08.77,Main-207-,Eneru,0,0,0,,No Priest has been\Ndefeated in six years,
+Dialogue: 50,0:29:08.77,0:29:12.06,Main-207-,Eneru,0,0,0,,and now suddenly two have\Nfallen in as many days!
+Dialogue: 50,0:29:12.06,0:29:14.56,Main-207-,Eneru,0,0,0,,Nonsense. So they were defeated.
+Dialogue: 50,0:29:14.56,0:29:15.48,Main-207-,Eneru,0,0,0,,So what?
+Dialogue: 50,0:29:16.61,0:29:20.15,Main-207-,Eneru,0,0,0,,Perhaps they lacked\Ndivine protection.
+Dialogue: 50,0:29:25.62,0:29:27.12,Main-207-,Yama,0,0,0,,Listen up, men!
+Dialogue: 50,0:29:27.12,0:29:31.96,Main-207-,Yama,0,0,0,,We're up against 20 Shandorians\Nand seven Blue Sea Dwellers.
+Dialogue: 50,0:29:31.96,0:29:33.42,Main-207-,Yama,0,0,0,,They pose no threat.
+Dialogue: 50,0:29:33.42,0:29:35.80,Main-207-,Yama,0,0,0,,We don't need to trouble\Nthe Priests with them.
+Dialogue: 50,0:29:36.13,0:29:39.01,Main-207-,Yama,0,0,0,,Destroy them without mercy. Go!
+Dialogue: 50,0:29:45.05,0:29:48.52,Flashbacks-207-,Wyper,0,0,0,,If you can step over the\Nbodies of your dying comrades
+Dialogue: 50,0:29:48.52,0:29:51.02,Main-207-,Wyper,0,0,0,,and keep fighting,\Nthen follow me.
+Dialogue: 50,0:29:51.60,0:29:55.48,Flashbacks-207-,Kamakiri,0,0,0,,Now. I swear.\NEneru's head will be mine!
+Dialogue: 50,0:29:59.19,0:30:02.07,Flashbacks-207-,Kamakiri,0,0,0,,Once we kill Eneru,\Nthere will be no need for you
+Dialogue: 50,0:30:02.07,0:30:04.74,Flashbacks-207-,Kamakiri,0,0,0,,to sneak around obsessing\Nover a single bag of Vearth.
+Dialogue: 50,0:30:12.71,0:30:14.46,Flashbacks-207-,Kamakiri,0,0,0,,...a single bag of Vearth.
+Dialogue: 50,0:30:26.47,0:30:27.85,Main-207-,Fuza,0,0,0,,Wyper! What were you thinking?
+Dialogue: 50,0:30:28.76,0:30:31.43,Main-207-,Wyper,0,0,0,,Just try using\Nthat Reject Dial again!
+Dialogue: 50,0:30:31.43,0:30:33.39,Main-207-,Wyper,0,0,0,,You'll blow your body to pieces!
+Dialogue: 50,0:30:39.98,0:30:41.69,Main-207-,Wyper,0,0,0,,It's my body, isn't it?
+Dialogue: 50,0:30:41.69,0:30:44.24,Main-207-,Wyper,0,0,0,,I warned you we'd have to take\Nrisks if we wanted victory!
+Dialogue: 50,0:30:44.91,0:30:46.62,Main-207-,Wyper,0,0,0,,We'll never beat\Nthem if we aren't willing
+Dialogue: 50,0:30:46.62,0:30:48.99,Main-207-,Wyper,0,0,0,,to make sacrifices! Understand?
+Dialogue: 50,0:31:05.80,0:31:07.80,Main-207-,Braham,0,0,0,,Damn fool!
+Dialogue: 50,0:31:07.80,0:31:10.10,Main-207-,Braham,0,0,0,,What are you\Nall standing around for?
+Dialogue: 50,0:31:10.10,0:31:11.43,Main-207-,Braham,0,0,0,,What's that?
+Dialogue: 50,0:31:11.43,0:31:13.89,Main-207-,Braham,0,0,0,,We're in the middle\Nof enemy territory,
+Dialogue: 50,0:31:13.89,0:31:15.56,Main-207-,Braham,0,0,0,,so let's split up.
+Dialogue: 50,0:31:15.56,0:31:17.77,Main-207-,Braham,0,0,0,,There are still two Priests\Nout there left to deal with.
+Dialogue: 50,0:31:19.19,0:31:21.02,Main-207-,Braham,0,0,0,,It looks like they've\Nchanged the locations
+Dialogue: 50,0:31:21.02,0:31:22.44,Main-207-,Braham,0,0,0,,of their ordeals.
+Dialogue: 50,0:31:22.44,0:31:25.86,Main-207-,Braham,0,0,0,,We can't have everyone getting\Ncaught in the same ordeal again.
+Dialogue: 50,0:31:25.86,0:31:28.20,Main-207-,Braham,0,0,0,,We have to be smarter than that.
+Dialogue: 50,0:31:28.20,0:31:29.70,Main-207-,Braham,0,0,0,,I'm going ahead!
+Dialogue: 50,0:31:32.70,0:31:35.25,Main-207-,Kamakiri,0,0,0,,Hah! Fine, then.\NDo whatever you want!
+Dialogue: 50,0:31:35.71,0:31:38.00,Main-207-,Kamakiri,0,0,0,,Just don't forget\Nto pray for our safety.
+Dialogue: 50,0:31:40.25,0:31:43.00,Main-207-,Kamakiri,0,0,0,,Okay, men! Let's be careful!
+Dialogue: 50,0:31:43.00,0:31:44.88,Main-207-,Kamakiri,0,0,0,,We'll meet at God's Shrine!
+Dialogue: 50,0:31:58.73,0:32:01.65,Main-207-,Shandorian D,0,0,0,,Hey, you! Are you mad?
+Dialogue: 50,0:32:01.65,0:32:02.73,Main-207-,Divine Soldier A,0,0,0,,Heso!
+Dialogue: 50,0:32:02.73,0:32:03.86,Main-207-,Divine Soldier A,0,0,0,,A Divine Soldier!
+Dialogue: 50,0:32:03.86,0:32:04.65,Main-207-,Divine Soldier A,0,0,0,,Correct!
+Dialogue: 50,0:32:04.65,0:32:08.07,Main-207-,Divine Soldier A,0,0,0,,By order of almighty Eneru,\Nwe've been commanded to purge
+Dialogue: 50,0:32:08.07,0:32:10.99,Main-207-,Divine Soldier A,0,0,0,,his enemies from the width\Nand breadth of Upper Yard!
+Dialogue: 50,0:32:10.99,0:32:13.41,Main-207-,Divine Soldier A,0,0,0,,We are lord Eneru's Elite!
+Dialogue: 50,0:32:13.41,0:32:16.08,Main-207-,Divine Soldier A,0,0,0,,There is no place\Nfor you to hide!
+Dialogue: 50,0:32:17.25,0:32:19.50,Main-207-,Divine Soldier A,0,0,0,,We possess the power\Nof the Axe Dial,
+Dialogue: 50,0:32:19.50,0:32:21.71,Main-207-,Divine Soldier A,0,0,0,,which is not found in Skypiea!
+Dialogue: 50,0:32:23.38,0:32:24.88,Main-207-,Divine Soldier A,0,0,0,,Out of my way!
+Dialogue: 50,0:32:26.97,0:32:28.38,Main-207-,Divine Soldier A,0,0,0,,Your efforts are futile!
+Dialogue: 50,0:32:28.38,0:32:30.22,Main-207-,Divine Soldier A,0,0,0,,Your shots useless!
+Dialogue: 50,0:32:30.89,0:32:32.72,Main-207-,Divine Soldier A,0,0,0,,{\fad(150,150)}Axe Dial!
+Dialogue: 50,0:32:33.51,0:32:35.27,Main-207-,Divine Soldier A,0,0,0,,Your shield won't help you!
+Dialogue: 50,0:33:10.38,0:33:12.76,Main-207-,Luffy,0,0,0,,A goat?
+Dialogue: 50,0:33:12.76,0:33:14.10,Main-207-,Luffy,0,0,0,,Was that a goat?
+Dialogue: 50,0:33:14.24,0:33:16.16,Main-207-,Luffy,0,0,0,,{\an1\q2\pos(551.5,1053)}Where is it?
+Dialogue: 50,0:33:18.39,0:33:19.35,Main-207-,Luffy,0,0,0,,Here goat!
+Dialogue: 50,0:33:28.49,0:33:29.11,Main-207-,Luffy,0,0,0,,Hmph.
+Dialogue: 50,0:33:30.03,0:33:31.36,Main-207-,Luffy,0,0,0,,Who's this jerk?
+Dialogue: 50,0:33:31.36,0:33:33.41,Main-207-,Luffy,0,0,0,,Man, he got me all excited!
+Dialogue: 50,0:33:33.41,0:33:36.08,Main-207-,Luffy,0,0,0,,I thought I was gonna\Nget to see a goat!
+Dialogue: 50,0:33:38.75,0:33:40.00,Main-207-,Luffy,0,0,0,,Next verse!
+Dialogue: 50,0:33:52.72,0:33:53.22,Main-207-,Luffy,0,0,0,,Hmm?
+Dialogue: 50,0:33:54.93,0:33:57.01,Main-207-,Luffy,0,0,0,,Oh? It's you.
+Dialogue: 50,0:33:58.02,0:34:01.73,Main-207-,Luffy,0,0,0,,That's right. And just\Nwhat are you doing here?
+Dialogue: 50,0:34:03.14,0:34:05.73,Main-207-,Luffy,0,0,0,,I warned you\Nto leave this island.
+Dialogue: 50,0:34:05.73,0:34:08.44,Main-207-,Luffy,0,0,0,,Shut up! I can\Ndo whatever I want!
+Dialogue: 50,0:34:08.44,0:34:09.82,Main-207-,Wyper,0,0,0,,No, you can't.
+Dialogue: 50,0:34:09.82,0:34:12.61,Main-207-,Luffy,0,0,0,,This island belongs\Nto us Shandorians.
+Dialogue: 50,0:34:12.61,0:34:15.57,Main-207-,Luffy,0,0,0,,Oh. Really? It does?
+Dialogue: 50,0:34:15.57,0:34:17.20,Main-207-,Luffy,0,0,0,,I thought it was God's.
+Dialogue: 50,0:34:17.20,0:34:19.83,Main-207-,Luffy,0,0,0,,Well, then, I beg your pardon.
+Dialogue: 50,0:34:22.41,0:34:23.67,Main-207-,Luffy,0,0,0,,Next verse!
+Dialogue: 50,0:34:24.50,0:34:25.54,Main-207-,Wyper,0,0,0,,{\fad(150,0)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}Hold it!
+Dialogue: 50,0:34:25.54,0:34:26.75,Main-207-,Wyper,0,0,0,,Now what?
+Dialogue: 50,0:34:28.21,0:34:31.72,Main-207-,Wyper,0,0,0,,No. I'm through\Nwasting words on you.
+Dialogue: 50,0:34:32.80,0:34:34.59,Main-207-,Wyper,0,0,0,,And I'm sick and tired\Nof listening to
+Dialogue: 50,0:34:34.59,0:34:36.30,Main-207-,Wyper,0,0,0,,your idiotic babbling.
+Dialogue: 50,0:34:38.18,0:34:40.02,Main-207-,Wyper,0,0,0,,So I'm gonna destroy you.
+Dialogue: 50,0:34:40.81,0:34:41.85,Main-207-,Wyper,0,0,0,,I see.
+Dialogue: 50,0:34:47.52,0:34:49.90,Main-207-,Wyper,0,0,0,,If you wanna fight,\Nyou just have to say so.
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}================================ INSERT SONG =================================
+Dialogue: 50,0:32:55.91,0:33:00.62,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ Oh, the islands\Nin the south are warm, ♪
+Dialogue: 50,0:33:00.62,0:33:02.96,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ and their heads get really hot. ♪
+Dialogue: 50,0:33:02.96,0:33:06.17,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ They grow-a pineapples,\Nthey grow-a coconuts, ♪
+Dialogue: 50,0:33:06.17,0:33:08.76,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ and they're morons! ♪
+Dialogue: 50,0:33:40.00,0:33:42.50,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ Islands in the north are snowy! ♪
+Dialogue: 50,0:33:42.50,0:33:45.21,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ And their heads get really cold. ♪
+Dialogue: 50,0:33:45.21,0:33:48.92,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ They're very chilly-chilly,\Nthey're very willy-nilly, ♪
+Dialogue: 50,0:33:48.92,0:33:51.51,Main-207-,Luffy,0,0,0,,{\fad(150,150)\b1\bord3.375\shad2.7\fnFOT-Greco Std B Strp\fs74.25}♪ and they're idiots! ♪
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}================================ INSERT SONG =================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:50.30,0:01:57.10,Episode-Title-207-,,0,0,0,,{\blur0.8\fad(352,0)\bord2\c&HF9F9F9&\1a&HFF&\t(311,352,\1a&H00&)}Dial Battle
+Dialogue: 1,0:01:50.30,0:01:57.10,Episode-Title-207-,,0,0,0,,{\blur0.8\fad(352,0)\c&HF9F9F9&\bord0\4a&HFF&}Dial Battle
+Dialogue: 1,0:22:22.65,0:22:28.58,Captions-207-,,0,0,0,,{\fad(558,0)\fnFOT-Greco Std DB Strp\bord0\fsp0\fscx90\fscy90\c&HFFFFFF&\blur0.8\an5\pos(726,740)}God's Shrine
+Dialogue: 1,0:22:22.65,0:22:28.58,Captions-207-,,0,0,0,,{\fad(558,0)\fnFOT-Greco Std DB Strp\bord0\fsp0\fscx90\fscy90\c&HFFFFFF&\blur0.8\an5\pos(726,740)}God's Shrine
+Dialogue: 0,0:22:22.65,0:22:28.58,Captions-207-,,0,0,0,,{\fad(558,0)\fnFOT-Greco Std DB Strp\bord2.5\fsp0\fscx90\fscy90\c&H000000&\1a&HFF&\t(517,558,\1a&H00&)\blur0.8\an5\pos(726,740)}God's Shrine
+Dialogue: 1,0:29:39.09,0:29:42.64,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HF6F4F7&\blur1.3\an5\pos(720,590)}50 Warrior Monks\NSkypiea
+Dialogue: 1,0:29:39.09,0:29:42.64,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HF6F4F7&\blur1.3\an5\pos(720,590)}50 Warrior Monks\NSkypiea
+Dialogue: 0,0:29:39.09,0:29:42.64,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord4.5\fsp2\fscx90\fscy90\c&HE6E4E6&\1a&HFF&\blur1.3\an5\pos(720,590)\3c&H212125&}50 Warrior Monks\NSkypiea
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================CREDITS==============================
+Dialogue: 0,0:00:46.73,0:00:50.90,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord4.6}Video Editing
+Dialogue: 0,0:00:46.73,0:00:50.90,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(583.02,619.65)}Feeso
+Dialogue: 0,0:00:52.28,0:00:56.20,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord4.6}Graphics
+Dialogue: 0,0:00:52.28,0:00:56.20,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(583.02,619.65)}Datenshi
+Dialogue: 0,0:00:57.29,0:01:01.54,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord4.6}Quality Control
+Dialogue: 0,0:00:57.29,0:01:01.54,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(583.02,619.65)}Galaxy 9000\NPepperjack\NPhosCity\NScolines\NZenef\NNateTheBird
+Dialogue: 0,0:01:01.54,0:01:08.30,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord4.6}Karaoke
+Dialogue: 0,0:01:01.54,0:01:08.30,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(129.69,159.65)}KaitouYahiko
+Dialogue: 0,0:01:08.30,0:01:12.30,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord4.6}Soundtracking
+Dialogue: 0,0:01:08.30,0:01:12.30,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(129.69,159.65)}Halee
+Dialogue: 0,0:01:24.31,0:01:27.94,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord4.6}Timing
+Dialogue: 0,0:01:24.31,0:01:27.94,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(129.69,159.65)}NateTheBird
+Dialogue: 0,0:01:27.94,0:01:31.99,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord4.6\pos(24,113)}Dubtitles
+Dialogue: 0,0:01:27.94,0:01:31.99,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(67.02,153.65)}NateTheBird
+Dialogue: 0,0:01:34.07,0:01:37.53,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord4.6\pos(964,111.4)}Translation
+Dialogue: 0,0:01:34.07,0:01:37.53,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(1007.02,152.05)}arch1t3cht\NChloelyy\NFunimation\NPamkinPenguin
+Dialogue: 0,0:01:24.31,0:01:27.94,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,269)\bord4.6}Typesetting
+Dialogue: 0,0:01:24.31,0:01:27.94,Episode-Credits-207-,,0,0,0,,{\fscx150\fscy150\pos(129.69,309.65)}Gab
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:16.79,0:00:18.33,Luffy Monologue,Luffy,0,0,0,karaoke,Did you know there's an awesome
+Dialogue: 0,0:00:18.33,0:00:20.21,Luffy Monologue,Luffy,0,0,0,karaoke,treasure hidden at\Nthe end of this sea?
+Dialogue: 0,0:00:20.21,0:00:22.88,Luffy Monologue,Luffy,0,0,0,karaoke,And anyone who finds it\Nwill be King of the Pirates!
+Dialogue: 0,0:00:22.88,0:00:24.55,Luffy Monologue,Luffy,0,0,0,karaoke,Is that exciting or what?
+Dialogue: 0,0:00:24.55,0:00:28.01,Luffy Monologue,Luffy,0,0,0,karaoke,{\fad(0,400)}There are incredible adventures\Nout there just waiting for us!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e1;1;9
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e0;1;12
+Data: 12,_aegi_folddata,e1;1;12
+Data: 13,_aegi_folddata,e1;1;11
+Data: 14,_aegi_folddata,e0;1;13
+Data: 15,_aegi_folddata,e1;1;13

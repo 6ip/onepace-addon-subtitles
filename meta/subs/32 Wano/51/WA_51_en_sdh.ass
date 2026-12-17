@@ -1,0 +1,912 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+LayoutResX: 1920
+LayoutResY: 1080
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:31.86,0:01:41.85,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.02,Main-207+,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.90,Main-207+,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:19.00,0:00:19.04,Main-207+,OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:35.42,0:01:38.50,Main-207+,,0,0,0,,[BIG MOM]\NHave I made\Nmyself clear, Perospero?
+Dialogue: 50,0:01:38.50,0:01:40.96,Main-207+,,0,0,0,,I decided on this\Nalliance myself.
+Dialogue: 50,0:01:40.96,0:01:43.34,Main-207+,,0,0,0,,It is not your place\Nto disapprove.
+Dialogue: 50,0:01:43.34,0:01:45.42,Main-207+,,0,0,0,,I'm concerned, Mama!
+Dialogue: 50,0:01:45.42,0:01:47.89,Main-207+,,0,0,0,,Just wary of anything\Nthat might jeopardize
+Dialogue: 50,0:01:47.89,0:01:50.35,Main-207+,,0,0,0,,your chances of becoming\NKing of the Pirates!
+Dialogue: 50,0:01:50.35,0:01:52.10,Main-207+,,0,0,0,,Lick.
+Dialogue: 50,0:01:52.10,0:01:55.81,Main-207+,,0,0,0,,[BIG MOM]\NYou think I'm stupid\Nenough to walk into a trap?
+Dialogue: 50,0:01:55.81,0:01:57.02,Main-207+,,0,0,0,,Have some faith!
+Dialogue: 50,0:01:57.02,0:02:00.31,Main-207+,,0,0,0,,Unless I've lost the trust\Nof my own family!
+Dialogue: 50,0:02:00.88,0:02:02.42,Main-207+,,0,0,0,,Of course not.
+Dialogue: 50,0:02:02.42,0:02:04.30,Main-207+,,0,0,0,,My concerns were unfounded.
+Dialogue: 50,0:02:06.07,0:02:08.38,Main-207+,,0,0,0,,[MARCO sighs]\NWell, that's that. A shame.
+Dialogue: 50,0:02:08.38,0:02:10.93,Main-207+,,0,0,0,,Perospero, it looks like\Nour short-lived partnership
+Dialogue: 50,0:02:10.93,0:02:13.14,Main-207+,,0,0,0,,has come to an end already.
+Dialogue: 50,0:02:13.14,0:02:14.89,Main-207+,,0,0,0,,Lickety-split.
+Dialogue: 50,0:02:14.89,0:02:17.73,Main-207+,,0,0,0,,I suppose we're back\Nto being enemies.
+Dialogue: 50,0:02:17.73,0:02:17.83,Main-207+,,0,0,0,,Marco. I thought you\Nwere better than this!
+Dialogue: 50,0:02:17.83,0:02:21.27,Main-207+,,0,0,0,,Marco, I thought you\Nwere better than this!
+Dialogue: 50,0:02:21.27,0:02:21.34,Main-207+,,0,0,0,,Why are you siding with\Nthose young punks?
+Dialogue: 50,0:02:21.34,0:02:23.80,Main-207+,,0,0,0,,Why are you siding with\Nthose young punks?
+Dialogue: 50,0:02:23.80,0:02:23.82,Main-207+,,0,0,0,,So much for Whitebeard's legacy,
+Dialogue: 50,0:02:23.82,0:02:26.22,Main-207+,,0,0,0,,So much for Whitebeard's legacy,
+Dialogue: 50,0:02:26.22,0:02:26.28,Main-207+,,0,0,0,,if the remnants have\Nall lost their way!
+Dialogue: 50,0:02:26.28,0:02:29.53,Main-207+,,0,0,0,,if the remnants have\Nall lost their way!
+Dialogue: 50,0:02:29.53,0:02:29.64,Main-207+,,0,0,0,,I don't see myself as a remnant,
+Dialogue: 50,0:02:29.64,0:02:31.20,Main-207+,,0,0,0,,I don't see myself as a remnant,
+Dialogue: 50,0:02:31.20,0:02:31.26,Main-207+,,0,0,0,,and I doubt the others\Ndo as well. You're clueless.
+Dialogue: 50,0:02:31.26,0:02:33.22,Main-207+,,0,0,0,,and I doubt\Nthe others do, as well.
+Dialogue: 50,0:02:33.22,0:02:35.02,Main-207+,,0,0,0,,You're clueless.
+Dialogue: 50,0:02:35.83,0:02:35.85,Main-207+,,0,0,0,,Pops will never be forgotten.
+Dialogue: 50,0:02:35.85,0:02:38.77,Main-207+,,0,0,0,,Pops will never be forgotten.
+Dialogue: 50,0:02:44.27,0:02:44.30,Main-207+,,0,0,0,,But his voice and his dreams\Ndon't bind us one bit.
+Dialogue: 50,0:02:44.30,0:02:48.09,Main-207+,,0,0,0,,[MARCO]\NBut his voice and his\Ndreams don't bind us one bit.
+Dialogue: 50,0:02:49.38,0:02:49.45,Main-207+,,0,0,0,,[MARCO]\NThose who were\Nleft behind are free.
+Dialogue: 50,0:02:49.45,0:02:52.03,Main-207+,,0,0,0,,[MARCO]\NThose who were\Nleft behind are free.
+Dialogue: 50,0:02:52.03,0:02:52.14,Main-207+,,0,0,0,,I think that's just\Nwhat he'd want.
+Dialogue: 50,0:02:52.14,0:02:54.78,Main-207+,,0,0,0,,I think that's just\Nwhat he'd want.
+Dialogue: 50,0:02:54.78,0:02:54.85,Main-207+,,0,0,0,,I see!
+Dialogue: 50,0:02:54.85,0:02:56.24,Main-207+,,0,0,0,,I see!
+Dialogue: 50,0:02:56.24,0:02:56.47,Main-207+,,0,0,0,,Dead men give no orders.
+Dialogue: 50,0:02:56.47,0:02:58.50,Main-207+,,0,0,0,,Dead men give no orders.
+Dialogue: 50,0:02:58.50,0:02:58.68,Main-207+,,0,0,0,,Do as you will, then.
+Dialogue: 50,0:02:58.68,0:03:01.17,Main-207+,,0,0,0,,Do as you will, then.
+Dialogue: 50,0:03:01.17,0:03:01.19,Main-207+,,0,0,0,,I don't expect you to get it.
+Dialogue: 50,0:03:01.19,0:03:03.94,Main-207+,,0,0,0,,I don't expect you to get it.
+Dialogue: 50,0:03:04.88,0:03:04.90,Main-207+,,0,0,0,,That's fine.
+Dialogue: 50,0:03:04.90,0:03:06.00,Main-207+,,0,0,0,,That's fine. I'll show you\Nwhat freedom looks like!
+Dialogue: 50,0:03:06.00,0:03:09.22,Main-207+,,0,0,0,,I'll show you what\Nfreedom looks like!
+Dialogue: 50,0:03:11.61,0:03:12.70,Main-207+,,0,0,0,,[grunts]
+Dialogue: 50,0:03:11.80,0:03:13.30,Main-207+,,0,0,0,,[grunts]
+Dialogue: 50,0:03:20.34,0:03:25.52,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:03:25.52,0:03:27.48,Main-207+,,0,0,0,,[WANDA]\NCarrot! Where are you going?
+Dialogue: 50,0:03:27.48,0:03:30.19,Main-207+,,0,0,0,,[CARROT]\NI have to get revenge for Pedro!
+Dialogue: 50,0:03:30.19,0:03:31.21,Main-207+,,0,0,0,,[BEAST PIRATE J groans]
+Dialogue: 50,0:03:31.21,0:03:33.80,Main-207+,,0,0,0,,We've got this! You keep moving!
+Dialogue: 50,0:03:33.80,0:03:35.42,Main-207+,,0,0,0,,Thanks, guys!
+Dialogue: 50,0:03:38.39,0:03:39.68,Main-207+,,0,0,0,,[BOTH gasp]
+Dialogue: 50,0:03:40.22,0:03:42.47,Main-207+,,0,0,0,,[WOMAN A]\NQuite the ruckus out there.
+Dialogue: 50,0:03:43.47,0:03:45.51,Main-207+,,0,0,0,,[WOMAN B]\NAt least no one is bothering us.
+Dialogue: 50,0:03:45.51,0:03:48.10,Main-207+,,0,0,0,,[WOMAN C]\NBut it's\Nso lonely without guests!
+Dialogue: 50,0:03:48.10,0:03:51.56,Main-207+,,0,0,0,,[WOMAN D]\NBig Sis Maria,\Nwould you sing us a song?
+Dialogue: 50,0:03:51.56,0:03:55.86,Main-207+,,0,0,0,,But of course.\NI think you'll like this one.
+Dialogue: 50,0:04:00.34,0:04:00.61,Main-207+,,0,0,0,,♪ A snowy night,\Nbathed in white. ♪
+Dialogue: 50,0:04:00.61,0:04:03.78,Main-207+,,0,0,0,,{\fad(150,150)}A snowy night,\Nbathed in white.
+Dialogue: 50,0:04:04.41,0:04:06.10,Main-207+,,0,0,0,,Come back!
+Dialogue: 50,0:04:06.10,0:04:08.41,Main-207+,,0,0,0,,[BLACK MARIA]\NLong they've waited.
+Dialogue: 50,0:04:08.41,0:04:10.12,Main-207+,,0,0,0,,{\fad(150,0)}[BLACK MARIA]\N♪ Long they've waited, ♪
+Dialogue: 50,0:04:10.12,0:04:10.31,Main-207+,,0,0,0,,{\fad(0,150)}♪ their love ill-fated. ♪
+Dialogue: 50,0:04:10.31,0:04:12.91,Main-207+,,0,0,0,,{\fad(0,150)}[BLACK MARIA]\NTheir love, ill-fated.
+Dialogue: 50,0:04:12.91,0:04:13.35,Main-207+,,0,0,0,,{\fad(150,0)}♪ Yearning for a tender gaze. ♪
+Dialogue: 50,0:04:13.35,0:04:16.18,Main-207+,,0,0,0,,{\fad(150,150)}[BLACK MARIA]\N♪ Yearning\Nfor a tender gaze. ♪
+Dialogue: 50,0:04:16.18,0:04:16.96,Main-207+,,0,0,0,,A tender gaze, searching all\Nthrough the winter haze!
+Dialogue: 50,0:04:16.96,0:04:17.20,Main-207+,,0,0,0,,♪ Searching through\Nthe winter haze. ♪
+Dialogue: 50,0:04:17.20,0:04:20.95,Main-207+,,0,0,0,,{\t(1983,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}{\fad(150,150)}[BLACK MARIA]\N♪ Searching\Nthrough the winter haze. ♪
+Dialogue: 50,0:04:20.95,0:04:21.18,Main-207+,,0,0,0,,Then at last,\Nrobed in moonlight.
+Dialogue: 50,0:04:21.18,0:04:21.21,Main-207+,,0,0,0,,Then at last robed in moonlight.
+Dialogue: 50,0:04:21.21,0:04:24.77,Main-207+,,0,0,0,,{\fad(150,150)}Then at last,\Nrobed in moonlight.
+Dialogue: 50,0:04:24.77,0:04:25.26,Main-207+,,0,0,0,,Together again,\Ntheir hearts take flight!
+Dialogue: 50,0:04:25.26,0:04:28.76,Main-207+,,0,0,0,,{\fad(150,150)}Together again,\Ntheir hearts take flight.
+Dialogue: 50,0:04:28.76,0:04:32.58,Main-207+,,0,0,0,,Oh, it's so romantic!
+Dialogue: 50,0:04:32.58,0:04:34.42,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:05:30.12,0:05:31.62,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:05:32.79,0:05:34.46,Main-207+,,0,0,0,,Be careful!
+Dialogue: 50,0:05:39.50,0:05:42.21,Main-207+,,0,0,0,,[screams]
+Dialogue: 50,0:05:43.59,0:05:46.63,Main-207+,,0,0,0,,I'll avenge you, my lord!
+Dialogue: 50,0:05:46.63,0:05:51.72,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:05:52.97,0:05:55.64,Main-207+,,0,0,0,,Now die!
+Dialogue: 50,0:05:55.64,0:05:58.06,Main-207+,,0,0,0,,[KAIDO]\NI'm not the one\Nwho's dying today.
+Dialogue: 50,0:05:58.06,0:06:00.86,Main-207+,,0,0,0,,Here we come!
+Dialogue: 50,0:06:02.27,0:06:05.28,Main-207+,,0,0,0,,[RAIZO, DENJIRO yell]
+Dialogue: 50,0:06:38.95,0:06:40.33,Main-207+,,0,0,0,,[KAIDO]\NI can't believe I saw
+Dialogue: 50,0:06:40.33,0:06:43.20,Main-207+,,0,0,0,,even a shadow of\NOden in you fools.
+Dialogue: 50,0:06:43.62,0:06:47.54,Main-207+,,0,0,0,,The way you toss his name around\Nis an embarrassment.
+Dialogue: 50,0:06:47.54,0:06:49.75,Main-207+,,0,0,0,,All you did was\Nhide beneath his wing,
+Dialogue: 50,0:06:49.75,0:06:54.09,Main-207+,,0,0,0,,pretending to be samurai,\Nbut the game is over now.
+Dialogue: 50,0:06:54.09,0:06:57.05,Main-207+,,0,0,0,,You want to find out\Nif we were pretending?
+Dialogue: 50,0:06:57.05,0:07:00.22,Main-207+,,0,0,0,,You'll find your answer\Nat the tip of this blade!
+Dialogue: 50,0:07:00.75,0:07:03.59,Main-207+,,0,0,0,,[KAIDO]\NWell spoken. Let's begin!
+Dialogue: 50,0:07:03.59,0:07:06.01,Main-207+,,0,0,0,,[KIN'EMON]\NNow!
+Dialogue: 50,0:07:06.01,0:07:09.38,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:07:19.48,0:07:22.02,Main-207+,,0,0,0,,[roars]
+Dialogue: 50,0:07:23.11,0:07:25.19,Main-207+,,0,0,0,,{\fad(150,150)}[CAT VIPER]\NCrimson Cat Dance!
+Dialogue: 50,0:07:25.19,0:07:27.65,Main-207+,,0,0,0,,{\fad(150,150)}Kappa Style!
+Dialogue: 50,0:07:31.82,0:07:34.91,Main-207+,,0,0,0,,{\fad(150,104)}[KAWAMATSU]\NRiver of Sea!
+Dialogue: 50,0:07:34.91,0:07:39.08,Thoughts-207+,,0,0,0,,[KAIDO]\NWhat?
+Dialogue: 50,0:07:40.21,0:07:45.42,Main-207+,,0,0,0,,{\fad(150,150)}[yells]\NCanine Scourge!
+Dialogue: 50,0:07:46.59,0:07:47.88,Main-207+,,0,0,0,,{\fad(150,0)}[groans]
+Dialogue: 50,0:07:47.88,0:07:50.42,Main-207+,,0,0,0,,{\fad(150,150)}[OKIKU]\NFallen Snow Scythes!
+Dialogue: 50,0:07:52.39,0:07:54.60,Main-207+,,0,0,0,,[OKIKU gasps]
+Dialogue: 50,0:07:54.60,0:07:56.93,Main-207+,,0,0,0,,{\fad(150,150)}Slicing Rounds!
+Dialogue: 50,0:08:00.52,0:08:02.56,Main-207+,,0,0,0,,[KAIDO groans]
+Dialogue: 50,0:08:02.56,0:08:03.98,Main-207+,,0,0,0,,[SHUTENMARU grunts]
+Dialogue: 50,0:08:03.98,0:08:07.28,Main-207+,,0,0,0,,[DENJIRO grunts]
+Dialogue: 50,0:08:09.36,0:08:11.86,Thoughts-207+,,0,0,0,,[KAIDO]\NTheir attacks\Nare nothing like Oden's.
+Dialogue: 50,0:08:11.86,0:08:14.70,Thoughts-207+,,0,0,0,,They don't possess even\Na fraction of his strength!
+Dialogue: 50,0:08:14.70,0:08:17.58,Thoughts-207+,,0,0,0,,How are they able to harm me?
+Dialogue: 50,0:08:17.58,0:08:21.71,Main-207+,,0,0,0,,[KIN'EMON]\NKaido!
+Dialogue: 50,0:08:21.71,0:08:24.88,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:08:24.88,0:08:27.05,Main-207+,,0,0,0,,This is it!
+Dialogue: 50,0:08:27.05,0:08:30.76,Main-207+,,0,0,0,,Face me! Perish!
+Dialogue: 50,0:08:33.38,0:08:36.60,Main-207+,,0,0,0,,{\fad(150,150)}Ninpo: Scrolling Jutsu!
+Dialogue: 50,0:08:46.11,0:08:48.07,Main-207+,,0,0,0,,My scroll devours all!
+Dialogue: 50,0:08:48.07,0:08:50.48,Main-207+,,0,0,0,,Give me your worst!
+Dialogue: 50,0:09:04.17,0:09:05.96,Main-207+,,0,0,0,,Now, I return it!
+Dialogue: 50,0:09:05.96,0:09:07.09,Main-207+,,0,0,0,,{\fad(150,0)}Your own might.
+Dialogue: 50,0:09:07.09,0:09:09.88,Main-207+,,0,0,0,,{\fad(150,150)}Blast Breath: Restoration!
+Dialogue: 50,0:09:09.88,0:09:14.64,Main-207+,,0,0,0,,[screams]
+Dialogue: 50,0:09:42.37,0:09:46.04,Main-207+,,0,0,0,,[KAIDO cackles]
+Dialogue: 50,0:09:46.04,0:09:50.00,Main-207+,,0,0,0,,[KAIDO]\NYou think you have\Nthe power to kill me?
+Dialogue: 50,0:09:50.00,0:09:54.59,Main-207+,,0,0,0,,Living in Oden's shadow does not\Nimpart you with his strength!
+Dialogue: 50,0:09:54.59,0:09:59.01,Main-207+,,0,0,0,,He lifted you up,\Nbut now you fall!
+Dialogue: 50,0:09:59.01,0:10:02.26,Thoughts-207+,,0,0,0,,[KIN'EMON]\NIt's true.\NWe lacked conviction of our own.
+Dialogue: 50,0:10:02.26,0:10:02.33,Flashbacks-207+,,0,0,0,,[ODEN]\NYour two-sword\Nstyle lesson begins today!
+Dialogue: 50,0:10:02.33,0:10:05.24,Flashbacks-207+,,0,0,0,,Your two-sword style\Nlesson begins today!
+Dialogue: 50,0:10:05.24,0:10:05.47,Flashbacks-207+,,0,0,0,,We'll pass, thanks.
+Dialogue: 50,0:10:05.47,0:10:07.27,Flashbacks-207+,,0,0,0,,[KIN'EMON]\NWe'll pass, thanks.
+Dialogue: 50,0:10:07.27,0:10:07.33,Flashbacks-207+,,0,0,0,,We each have\Nour own sword styles,
+Dialogue: 50,0:10:07.33,0:10:09.04,Flashbacks-207+,,0,0,0,,We each have our\Nown sword styles
+Dialogue: 50,0:10:09.04,0:10:09.06,Flashbacks-207+,,0,0,0,,and we're keeping it that way.
+Dialogue: 50,0:10:09.06,0:10:10.52,Flashbacks-207+,,0,0,0,,and we're keeping it that way.
+Dialogue: 50,0:10:10.52,0:10:12.69,Flashbacks-207+,,0,0,0,,[ODEN]\NBut it's my secret technique!
+Dialogue: 50,0:10:12.69,0:10:14.40,Flashbacks-207+,,0,0,0,,It's powerful, too!
+Dialogue: 50,0:10:14.40,0:10:16.94,Flashbacks-207+,,0,0,0,,You really don't\Nwant to learn it?
+Dialogue: 50,0:10:16.94,0:10:18.86,Thoughts-207+,,0,0,0,,[KIN'EMON]\NOf course, we wanted to learn,
+Dialogue: 50,0:10:18.86,0:10:22.53,Thoughts-207+,,0,0,0,,but each one of us also yearned\Nto be his foremost disciple.
+Dialogue: 50,0:10:22.53,0:10:24.45,Thoughts-207+,,0,0,0,,If we had competed\Nfor that position,
+Dialogue: 50,0:10:24.45,0:10:26.24,Thoughts-207+,,0,0,0,,it would have been\Na terrible battle,
+Dialogue: 50,0:10:26.24,0:10:28.21,Thoughts-207+,,0,0,0,,fraught with bloodshed.
+Dialogue: 50,0:10:28.21,0:10:31.50,Thoughts-207+,,0,0,0,,This is how great\Nour love for him was.
+Dialogue: 50,0:11:10.47,0:11:13.14,Main-207+,,0,0,0,,{\q2}{\fad(150,150)}[ALL]\N– ...Two-Sword Style!\N– ...Two-Sword Style!
+Dialogue: 50,0:11:13.14,0:11:15.64,Main-207+,,0,0,0,,[KAIDO]\NWhat the hell are you doing?
+Dialogue: 50,0:11:17.18,0:11:21.40,Main-207+,,0,0,0,,[KAIDO]\NThis isn't a game, you worms!
+Dialogue: 50,0:11:21.40,0:11:23.23,Flashbacks-207+,,0,0,0,,[ODEN]\NI'll teach you\Nabout Ryuo, too!
+Dialogue: 50,0:11:23.23,0:11:25.61,Flashbacks-207+,,0,0,0,,What do you say?
+Dialogue: 50,0:11:28.44,0:11:30.86,Flashbacks-207+,,0,0,0,,Get back here!
+Dialogue: 50,0:11:32.16,0:11:34.91,Main-207+,,0,0,0,,[KIN'EMON]\NWe have honed our\Nswords and our spirits alike
+Dialogue: 50,0:11:34.91,0:11:38.62,Main-207+,,0,0,0,,to rescue the Land of Wano\Nfrom your wicked clutches!
+Dialogue: 50,0:11:40.92,0:11:45.21,Main-207+,,0,0,0,,[KAIDO cackles]
+Dialogue: 50,0:11:59.19,0:12:05.82,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:12:02.40,0:12:04.32,Main-207+,,0,0,0,,[screams]
+Dialogue: 50,0:12:05.86,0:12:09.66,Main-207+,,0,0,0,,[KAIDO GASPS]
+Dialogue: 50,0:12:05.99,0:12:08.32,Main-207+,,0,0,0,,[KAIDO gasps]
+Dialogue: 50,0:12:09.70,0:12:09.86,Flashbacks-207+,,0,0,0,,[ODEN]\NKaido, make light of\Nmy samurai at your own peril
+Dialogue: 50,0:12:09.86,0:12:14.41,Flashbacks-207+,,0,0,0,,[ODEN]\NKaido, make light of\Nmy samurai at your own peril.
+Dialogue: 50,0:12:15.37,0:12:15.50,Flashbacks-207+,,0,0,0,,[KAIDO]\NPeople will\Nspeak of your heroic death
+Dialogue: 50,0:12:15.50,0:12:18.29,Flashbacks-207+,,0,0,0,,[KAIDO]\NPeople will speak\Nof your heroic death
+Dialogue: 50,0:12:18.29,0:12:18.46,Flashbacks-207+,,0,0,0,,for generations to come
+Dialogue: 50,0:12:18.46,0:12:21.21,Flashbacks-207+,,0,0,0,,for generations to come.
+Dialogue: 50,0:12:21.21,0:12:21.42,Flashbacks-207+,,0,0,0,,[ODEN]\NThey can call me\Na hero or a fool
+Dialogue: 50,0:12:21.42,0:12:24.13,Flashbacks-207+,,0,0,0,,[ODEN]\NThey can call me\Na hero or a fool.
+Dialogue: 50,0:12:24.13,0:12:24.30,Flashbacks-207+,,0,0,0,,They can even forget me
+Dialogue: 50,0:12:24.30,0:12:26.30,Flashbacks-207+,,0,0,0,,They can even forget me.
+Dialogue: 50,0:12:26.30,0:12:26.47,Flashbacks-207+,,0,0,0,,But my spirit will live on
+Dialogue: 50,0:12:26.47,0:12:29.43,Flashbacks-207+,,0,0,0,,But my spirit will live on!
+Dialogue: 50,0:12:29.43,0:12:29.64,Main-207+,,0,0,0,,{\q2}{\fad(150,0)}[ALL]\N– Oden Two-Sword Style\N– Oden Two-Sword Style
+Dialogue: 50,0:12:29.64,0:12:32.31,Main-207+,,0,0,0,,{\q2}{\fad(150,150)}[ALL]\N– Oden Two-Sword Style!\N– Oden Two-Sword Style!
+Dialogue: 50,0:12:32.31,0:12:32.89,Main-207+,,0,0,0,,{\fad(150,0)}Paradise Totsuka
+Dialogue: 50,0:12:32.89,0:12:36.52,Main-207+,,0,0,0,,{\fad(150,150)}Paradise Totsuka!
+Dialogue: 50,0:13:15.41,0:13:17.87,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:13:28.50,0:13:30.88,Main-207+,,0,0,0,,[TOWNSPERSON A]\NKeep eating! Keep drinking
+Dialogue: 50,0:13:30.88,0:13:35.14,Main-207+,,0,0,0,,Once tomorrow comes,\Nit'll all be gone
+Dialogue: 50,0:13:45.45,0:13:47.49,Narrator-207+,,0,0,0,,[NARRATOR]\NThe Flower Capital\Nis the only place
+Dialogue: 50,0:13:47.49,0:13:50.91,Narrator-207+,,0,0,0,,in the Land of Wano\Nwhere people can prosper
+Dialogue: 50,0:13:50.91,0:13:52.87,Narrator-207+,,0,0,0,,And yet, like the\Nrest of the nation
+Dialogue: 50,0:13:52.87,0:13:55.67,Narrator-207+,,0,0,0,,the hearts of the citizens\Nhere are filled with fear
+Dialogue: 50,0:13:55.67,0:13:59.34,Narrator-207+,,0,0,0,,and a great unease hides\Nbehind their smiles
+Dialogue: 50,0:14:00.34,0:14:03.34,Narrator-207+,,0,0,0,,[NARRATOR]\N"Someday, the Kozuki\Nsamurai will return, "
+Dialogue: 50,0:14:03.34,0:14:04.64,Narrator-207+,,0,0,0,,they tell themselves
+Dialogue: 50,0:14:04.64,0:14:07.56,Narrator-207+,,0,0,0,,"They will save this country"
+Dialogue: 50,0:14:07.56,0:14:10.14,Narrator-207+,,0,0,0,,This is a legend\Nthat unites the nation
+Dialogue: 50,0:14:10.14,0:14:13.31,Narrator-207+,,0,0,0,,All people, rich or poor,\Nhold it in their heart
+Dialogue: 50,0:14:13.31,0:14:15.65,Narrator-207+,,0,0,0,,so that they may carry on
+Dialogue: 50,0:14:20.78,0:14:22.65,Main-207+,,0,0,0,,[SIGHS]\NThat's good
+Dialogue: 50,0:14:22.65,0:14:25.10,Main-207+,,0,0,0,,But it hits this old man hard,\NI gotta tell ya
+Dialogue: 50,0:14:25.10,0:14:30.77,Main-207+,,0,0,0,,[SIGHS]\NAll that stress\Njust melts away
+Dialogue: 50,0:14:30.77,0:14:34.91,Main-207+,,0,0,0,,Yes. It really feels\Njust like the old days
+Dialogue: 50,0:14:34.91,0:14:36.87,Main-207+,,0,0,0,,I wish we could go back
+Dialogue: 50,0:14:36.87,0:14:39.29,Main-207+,,0,0,0,,That sure would be fun
+Dialogue: 50,0:14:39.29,0:14:44.42,Main-207+,,0,0,0,,Or I wish today would never end
+Dialogue: 50,0:14:47.42,0:14:50.34,Main-207+,,0,0,0,,[SIGHS]\NSure is refreshing, huh
+Dialogue: 50,0:14:50.34,0:14:53.26,Main-207+,,0,0,0,,I've never had water that\Ndidn't burn my throat before
+Dialogue: 50,0:14:53.26,0:14:55.06,Main-207+,,0,0,0,,Goodness, what a wonderful day
+Dialogue: 50,0:14:55.06,0:15:00.73,Main-207+,,0,0,0,,[AZUKI]\NEven the air is fresh\Nand clean, breathe it all in
+Dialogue: 50,0:15:00.73,0:15:02.44,Main-207+,,0,0,0,,Festival won't last forever
+Dialogue: 50,0:15:02.44,0:15:06.44,Main-207+,,0,0,0,,This is the last drink\NI'll get for a while
+Dialogue: 50,0:15:06.44,0:15:10.24,Main-207+,,0,0,0,,[SIGHS]\NThen, it's a\Nwhole year of dry times
+Dialogue: 50,0:15:10.24,0:15:12.40,Main-207+,,0,0,0,,[TOWNSPERSON C]\NThat bastard
+Dialogue: 50,0:15:12.40,0:15:15.45,Main-207+,,0,0,0,,As long as Kaido's here,\Nthere's no winning this
+Dialogue: 50,0:15:15.45,0:15:17.95,Main-207+,,0,0,0,,At least no one's\Ngetting killed today
+Dialogue: 50,0:15:17.95,0:15:20.83,Main-207+,,0,0,0,,I'll drink to that any old time
+Dialogue: 50,0:15:20.83,0:15:22.58,Main-207+,,0,0,0,,Once Orochi's back,\Nmight even be
+Dialogue: 50,0:15:22.58,0:15:28.42,Main-207+,,0,0,0,,my head on the chopping block
+Dialogue: 50,0:15:29.87,0:15:31.18,Main-207+,,0,0,0,,[SIGHS]\NDid you hear the news
+Dialogue: 50,0:15:31.18,0:15:33.72,Main-207+,,0,0,0,,The Kozuki Clan's back and\Nthey're prob'ly out there
+Dialogue: 50,0:15:33.72,0:15:35.39,Main-207+,,0,0,0,,fighting for their lives\Nright about now
+Dialogue: 50,0:15:35.39,0:15:38.72,Main-207+,,0,0,0,,Ah. Don't know if I buy it,\Nbut that sounds fun
+Dialogue: 50,0:15:38.72,0:15:40.27,Main-207+,,0,0,0,,Mind telling me\Nthe rest of the story
+Dialogue: 50,0:15:40.27,0:15:42.06,Main-207+,,0,0,0,,Hell yeah! Get this
+Dialogue: 50,0:15:42.06,0:15:44.27,Main-207+,,0,0,0,,The samurai brought back\Npowerful warriors
+Dialogue: 50,0:15:44.27,0:15:45.56,Main-207+,,0,0,0,,from all over the world
+Dialogue: 50,0:15:45.56,0:15:46.98,Main-207+,,0,0,0,,Then they took 'em to Onigashima
+Dialogue: 50,0:15:46.98,0:15:49.15,Main-207+,,0,0,0,,to give Kaido and\NOrochi a beating
+Dialogue: 50,0:15:49.15,0:15:52.61,Main-207+,,0,0,0,,And soon,\Nwe'll be free! [LAUGHS]
+Dialogue: 50,0:15:52.61,0:15:54.82,Main-207+,,0,0,0,,That's one hell of\Na tall tale, my friend
+Dialogue: 50,0:15:54.82,0:15:57.32,Main-207+,,0,0,0,,but you're allowed\Nto dream for today
+Dialogue: 50,0:15:57.32,0:16:01.50,Main-207+,,0,0,0,,[TOWNSPEOPLE LAUGH]
+Dialogue: 50,0:16:18.68,0:16:22.31,Main-207+,,0,0,0,,[GROANING]
+Dialogue: 50,0:16:22.31,0:16:25.18,Main-207+,,0,0,0,,Damn it. Don't go\Nanywhere near them
+Dialogue: 50,0:16:25.18,0:16:27.35,Main-207+,,0,0,0,,Pull back for now
+Dialogue: 50,0:16:27.35,0:16:29.94,Main-207+,,0,0,0,,It's not safe... Stay away
+Dialogue: 50,0:16:36.03,0:16:37.70,Main-207+,,0,0,0,,They're all samurai,\Naren't they
+Dialogue: 50,0:16:37.70,0:16:40.82,Main-207+,,0,0,0,,Why are they splitting up
+Dialogue: 50,0:16:40.06,0:16:43.36,Main-207+,,0,0,0,,{\an8}[GRUNTS]
+Dialogue: 50,0:16:40.87,0:16:43.18,Main-207+,,0,0,0,,I'm guessing this\Nis the "plague"
+Dialogue: 50,0:16:43.18,0:16:43.40,Main-207+,,0,0,0,,This disease is\Nincredibly infectious
+Dialogue: 50,0:16:43.40,0:16:45.39,Main-207+,,0,0,0,,This disease is\Nincredibly infectious
+Dialogue: 50,0:16:45.39,0:16:45.65,Main-207+,,0,0,0,,I can't believe it\Nspreads so easily
+Dialogue: 50,0:16:45.65,0:16:47.32,Main-207+,,0,0,0,,I can't believe it\Nspreads so easily
+Dialogue: 50,0:16:47.32,0:16:47.44,Main-207+,,0,0,0,,This is not what medical\Nscience should be used for
+Dialogue: 50,0:16:47.44,0:16:50.82,Main-207+,,0,0,0,,This is not what medical\Nscience should be used for
+Dialogue: 50,0:16:50.82,0:16:50.94,Main-207+,,0,0,0,,You're the real oni, Queen
+Dialogue: 50,0:16:50.94,0:16:54.11,Main-207+,,0,0,0,,You're the real oni, Queen
+Dialogue: 50,0:16:51.54,0:16:57.63,Main-207+,,0,0,0,,{\an8}[CHUCKLES]
+Dialogue: 50,0:16:54.11,0:16:55.36,Main-207+,,0,0,0,,[BEAST PIRATES GROAN]
+Dialogue: 50,0:16:55.36,0:16:57.87,Main-207+,,0,0,0,,Seal off the exits to\Nthe other floors, now
+Dialogue: 50,0:16:57.87,0:17:00.83,Main-207+,,0,0,0,,Nothing but dead men\Nwalking in here
+Dialogue: 50,0:17:02.04,0:17:03.05,Main-207+,,0,0,0,,[TRANSPONDER SNAIL A]\NCu-lick
+Dialogue: 50,0:17:03.05,0:17:08.22,Main-207+,,0,0,0,,[ICE ONI ROARING]
+Dialogue: 50,0:17:08.22,0:17:13.38,Main-207+,,0,0,0,,[QUEEN CHUCKLES]\NSeems like\Nmy masterpiece is a big hit
+Dialogue: 50,0:17:13.38,0:17:17.05,Main-207+,,0,0,0,,Plague Rounds, boys.\NIce Oni style
+Dialogue: 50,0:17:17.05,0:17:21.06,Main-207+,,0,0,0,,[CACKLES]
+Dialogue: 50,0:17:21.06,0:17:22.10,Main-207+,,0,0,0,,[BEAST PIRATES GROAN]
+Dialogue: 50,0:17:22.10,0:17:23.04,Main-207+,,0,0,0,,I don't have time for you
+Dialogue: 50,0:17:23.04,0:17:25.04,Main-207+,,0,0,0,,Y'think I'm just\Ngonna roll over
+Dialogue: 50,0:17:25.04,0:17:26.38,Main-207+,,0,0,0,,[LUFFY GASPS]
+Dialogue: 50,0:17:26.38,0:17:29.84,Main-207+,,0,0,0,,[BEAST PIRATES YELL]
+Dialogue: 50,0:17:29.84,0:17:32.59,Main-207+,,0,0,0,,I said "back off, " bastards
+Dialogue: 50,0:17:32.59,0:17:32.77,Main-207+,,0,0,0,,Just cool it a sec
+Dialogue: 50,0:17:32.77,0:17:34.51,Main-207+,,0,0,0,,Just cool it a sec
+Dialogue: 50,0:17:34.51,0:17:34.69,Main-207+,,0,0,0,,We don't have time
+Dialogue: 50,0:17:34.69,0:17:36.18,Main-207+,,0,0,0,,We don't have time
+Dialogue: 50,0:17:36.18,0:17:36.28,Main-207+,,0,0,0,,All this is pointless\Nif you can't beat Kaido
+Dialogue: 50,0:17:36.28,0:17:39.23,Main-207+,,0,0,0,,All this is pointless\Nif you can't beat Kaido
+Dialogue: 50,0:17:39.23,0:17:39.24,Main-207+,,0,0,0,,So save your strength, okay
+Dialogue: 50,0:17:39.24,0:17:41.52,Main-207+,,0,0,0,,So save your strength, okay
+Dialogue: 50,0:17:41.52,0:17:44.27,Main-207+,,0,0,0,,I bet we'll get promoted\Nif we take Straw Hat's head
+Dialogue: 50,0:17:42.66,0:17:47.16,Main-207+,,0,0,0,,{\an8}[GASPS]
+Dialogue: 50,0:17:44.31,0:17:47.07,Main-207+,,0,0,0,,Hell yeah! Take out\NFancy Brows first
+Dialogue: 50,0:17:47.07,0:17:49.94,Main-207+,,0,0,0,,[BEAST PIRATE D CHUCKLES]\NLet's do it
+Dialogue: 50,0:17:49.94,0:17:51.70,Main-207+,,0,0,0,,I'll finish you all in one shot
+Dialogue: 50,0:17:51.70,0:17:51.71,Main-207+,,0,0,0,,You idiots have no idea\Nwhat you're in for
+Dialogue: 50,0:17:51.71,0:17:54.71,Main-207+,,0,0,0,,[LUFFY]\NJimbei, you made it
+Dialogue: 50,0:17:57.33,0:17:59.91,Main-207+,,0,0,0,,[BEAST PIRATES GROAN]
+Dialogue: 50,0:17:59.91,0:18:03.25,Main-207+,,0,0,0,,{\fad(150,150)}[SANJI]\NParty Table Kick Course
+Dialogue: 50,0:18:03.25,0:18:07.63,Main-207+,,0,0,0,,[BEAST PIRATES GROAN]
+Dialogue: 50,0:18:15.30,0:18:20.02,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:18:17.14,0:18:20.02,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:18:20.02,0:18:22.10,Main-207+,,0,0,0,,How dare you
+Dialogue: 50,0:18:22.10,0:18:24.07,Main-207+,,0,0,0,,You're gonna pay for\Ntreating my men like that
+Dialogue: 50,0:18:24.07,0:18:24.97,Main-207+,,0,0,0,,You punks aren't\Ntakin' another step
+Dialogue: 50,0:18:24.97,0:18:27.95,Main-207+,,0,0,0,,You punks aren't\Ntakin' another step
+Dialogue: 50,0:18:27.95,0:18:28.81,Main-207+,,0,0,0,,Prepare yourselves,\N'cause I'm gonna wreck ya
+Dialogue: 50,0:18:28.81,0:18:34.94,Main-207+,,0,0,0,,Prepare yourselves,\N'cause I'm gonna wreck ya
+Dialogue: 50,0:18:36.94,0:18:40.69,Main-207+,,0,0,0,,Is that an arm gorilla?\NThat's messed up
+Dialogue: 50,0:18:40.69,0:18:43.03,Main-207+,,0,0,0,,What, you got something to say
+Dialogue: 50,0:18:43.03,0:18:46.32,Main-207+,,0,0,0,,All right. Don't like\Nmy gorilla arm, wise guy
+Dialogue: 50,0:18:46.32,0:18:48.74,Main-207+,,0,0,0,,[GRUNTING]
+Dialogue: 50,0:18:48.74,0:18:51.12,Main-207+,,0,0,0,,[BRISCOLA]\NThen where\Nshould the gorilla be
+Dialogue: 50,0:18:51.12,0:18:52.75,Main-207+,,0,0,0,,[GORILLA A GRUNTS]
+Dialogue: 50,0:18:52.75,0:18:56.67,Main-207+,,0,0,0,,I don't know
+Dialogue: 50,0:18:56.67,0:19:01.25,Main-207+,,0,0,0,,{\fad(150,150)}[BRISCOLA]\NGorilla Punch
+Dialogue: 50,0:19:01.25,0:19:04.05,Main-207+,,0,0,0,,Not bad! This guy's\Npretty damn tough
+Dialogue: 50,0:19:04.05,0:19:06.88,Main-207+,,0,0,0,,He punches and the\Ngorilla punches, too
+Dialogue: 50,0:19:09.33,0:19:12.33,Main-207+,,0,0,0,,{\fad(150,0)}[CHUCKLES]
+Dialogue: 50,0:19:12.33,0:19:15.34,Main-207+,,0,0,0,,{\fad(150,150)}Water Shot! [GRUNTS]
+Dialogue: 50,0:19:15.34,0:19:17.67,Main-207+,,0,0,0,,[BRISCOLA LAUGHING]
+Dialogue: 50,0:19:17.67,0:19:21.55,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:19:21.55,0:19:23.88,Main-207+,,0,0,0,,[BOTH GASP]
+Dialogue: 50,0:19:23.88,0:19:27.10,Main-207+,,0,0,0,,[LUFFY]\NJimbei! You made it
+Dialogue: 50,0:19:36.19,0:19:39.19,Main-207+,,0,0,0,,[JINBE]\NI had a feeling\Nthis is where I would find you
+Dialogue: 50,0:19:39.19,0:19:41.28,Main-207+,,0,0,0,,Our enemies are persistent
+Dialogue: 50,0:19:41.28,0:19:46.82,Main-207+,,0,0,0,,Uh, Briscola, sir?\NAre you still alive
+Dialogue: 50,0:19:48.99,0:19:50.58,Main-207+,,0,0,0,,Ow
+Dialogue: 50,0:19:50.58,0:19:51.58,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:19:51.58,0:19:57.96,Main-207+,,0,0,0,,Oh no! Wake up, man!\NHang in there
+Dialogue: 50,0:19:57.96,0:19:59.92,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:20:01.38,0:20:03.42,Main-207+,,0,0,0,,Hey! Blue guy
+Dialogue: 50,0:20:03.42,0:20:06.72,Main-207+,,0,0,0,,That was cheap, attacking a man\Nstraight in the back
+Dialogue: 50,0:20:06.72,0:20:09.60,Main-207+,,0,0,0,,Okay! You gotta let me\Nfight him this time
+Dialogue: 50,0:20:09.60,0:20:12.10,Main-207+,,0,0,0,,What did I tell you?\NI'll take care of this
+Dialogue: 50,0:20:12.10,0:20:14.60,Main-207+,,0,0,0,,just chill out and\Nsave your energy for Kaido
+Dialogue: 50,0:20:14.60,0:20:15.94,Main-207+,,0,0,0,,There're tons of 'em
+Dialogue: 50,0:20:15.94,0:20:17.86,Main-207+,,0,0,0,,It'll take you forever\Nto beat them all
+Dialogue: 50,0:20:17.86,0:20:20.98,Main-207+,,0,0,0,,Shut up! I'll do it in\Nten seconds, watch me
+Dialogue: 50,0:20:20.98,0:20:22.53,Main-207+,,0,0,0,,Just stay here
+Dialogue: 50,0:20:22.53,0:20:25.50,Main-207+,,0,0,0,,Too slow! I bet we could\Ndo it in three
+Dialogue: 50,0:20:25.50,0:20:29.62,Main-207+,,0,0,0,,Hey! You two are s'posed to be\Nfighting me! Pay attention
+Dialogue: 50,0:20:29.62,0:20:30.67,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:20:32.23,0:20:33.82,Main-207+,,0,0,0,,{\fad(150,0)}I'm ready for round two
+Dialogue: 50,0:20:33.82,0:20:37.53,Main-207+,,0,0,0,,{\fad(0,150)}Taste my Gorilla Punch
+Dialogue: 50,0:20:37.53,0:20:37.67,Main-207+,,0,0,0,,{\fad(150,0)}That's enough of that
+Dialogue: 50,0:20:37.67,0:20:40.60,Main-207+,,0,0,0,,{\fad(150,150)}Fish-Man Karate:
+Dialogue: 50,0:20:40.60,0:20:41.55,Main-207+,,0,0,0,,{\fad(0,150)}Fist
+Dialogue: 50,0:20:43.43,0:20:47.60,Main-207+,,0,0,0,,[BOTH GASP]
+Dialogue: 50,0:20:47.60,0:20:54.11,Main-207+,,0,0,0,,[BOTH GROAN]
+Dialogue: 50,0:20:54.11,0:20:59.99,Main-207+,,0,0,0,,[BEAST PIRATES GASP]
+Dialogue: 50,0:20:59.99,0:21:06.45,Main-207+,,0,0,0,,[BEAST PIRATE E]\NGeneral Briscola
+Dialogue: 50,0:21:06.45,0:21:08.46,Main-207+,,0,0,0,,Great! It's settled
+Dialogue: 50,0:21:08.46,0:21:09.70,Main-207+,,0,0,0,,All right, Jinbe
+Dialogue: 50,0:21:09.70,0:21:10.54,Main-207+,,0,0,0,,[PAGE ONE]\NYou fighting or not,\Nyou little bastards
+Dialogue: 50,0:21:10.54,0:21:12.95,Main-207+,,0,0,0,,Luffy! I'll escort you\Nto the rooftop, myself
+Dialogue: 50,0:21:12.95,0:21:14.38,Main-207+,,0,0,0,,[ULTI]\NHow dare you\Ndo that to Pay
+Dialogue: 50,0:21:14.38,0:21:16.13,Main-207+,,0,0,0,,No more fighting\Nuntil we get there
+Dialogue: 50,0:21:16.13,0:21:17.88,Main-207+,,0,0,0,,you need to save your energy
+Dialogue: 50,0:21:17.88,0:21:20.05,Main-207+,,0,0,0,,Hey, that's exactly\Nwhat I just said
+Dialogue: 50,0:21:20.05,0:21:23.09,Main-207+,,0,0,0,,I've got this under control,\Nwe made it this far, didn't we
+Dialogue: 50,0:21:23.09,0:21:26.31,Main-207+,,0,0,0,,Oh. Pardon me! My mistake
+Dialogue: 50,0:21:26.31,0:21:28.89,Main-207+,,0,0,0,,Luffy! Our samurai\Nallies must be
+Dialogue: 50,0:21:28.89,0:21:30.56,Main-207+,,0,0,0,,fighting for their\Nlives right now
+Dialogue: 50,0:21:30.56,0:21:32.40,Main-207+,,0,0,0,,We should aid them quickly
+Dialogue: 50,0:21:32.40,0:21:34.15,Main-207+,,0,0,0,,Yeah! Let's do this
+Dialogue: 50,0:21:34.15,0:21:36.61,Main-207+,,0,0,0,,How did you talk him\Ninto it so easily
+Dialogue: 50,0:21:36.61,0:21:39.32,Main-207+,,0,0,0,,You're gonna pay for what you\Ndid to General Briscola
+Dialogue: 50,0:21:39.32,0:21:40.90,Main-207+,,0,0,0,,Kill 'em all, men
+Dialogue: 50,0:21:40.90,0:21:42.07,Main-207+,,0,0,0,,[BEAST PIRATES YELL]
+Dialogue: 50,0:21:42.07,0:21:45.07,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:21:45.07,0:21:46.58,Main-207+,,0,0,0,,[BEAST PIRATES SCREAM]
+Dialogue: 50,0:21:46.58,0:21:49.33,Main-207+,,0,0,0,,As you can see, Luffy fights\Nwhenever he gets the chance
+Dialogue: 50,0:21:49.33,0:21:51.08,Main-207+,,0,0,0,,Let's keep an eye out
+Dialogue: 50,0:21:51.08,0:21:53.54,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:21:52.60,0:21:55.06,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:22:05.88,0:22:08.76,Main-207+,,0,0,0,,Listen up,\Nyou big leather prick
+Dialogue: 50,0:22:08.76,0:22:10.97,Main-207+,,0,0,0,,[MARY A MEOWS]
+Dialogue: 50,0:22:10.97,0:22:13.48,Main-207+,,0,0,0,,[KING]\NWhat did you see, Bao Huang
+Dialogue: 50,0:22:13.48,0:22:15.94,Main-207+,,0,0,0,,[BAO HUANG]\NWell, Yamato and Momonosuke are
+Dialogue: 50,0:22:15.94,0:22:17.81,Main-207+,,0,0,0,,running through\Nthe Right-Brain Tower
+Dialogue: 50,0:22:17.81,0:22:18.78,Main-207+,,0,0,0,,They should be outside soon
+Dialogue: 50,0:22:18.78,0:22:20.19,Main-207+,,0,0,0,,[KING]\NGood enough for me
+Dialogue: 50,0:22:22.15,0:22:25.03,Main-207+,,0,0,0,,[KING]\NThis is King.\NWe now know the identies
+Dialogue: 50,0:22:25.03,0:22:28.08,Main-207+,,0,0,0,,of those imbeciles who\Ncrashed the banquet
+Dialogue: 50,0:22:28.08,0:22:31.41,Main-207+,,0,0,0,,They have roughly\Nfive, 400 soldiers
+Dialogue: 50,0:22:31.41,0:22:32.03,Main-207+,,0,0,0,,Most of them seem to be samurai
+Dialogue: 50,0:22:32.03,0:22:33.37,Main-207+,,0,0,0,,[SASAKI]\NThis should be easy
+Dialogue: 50,0:22:33.37,0:22:37.29,Main-207+,,0,0,0,,Their forces are led\Nby Oden's retainers
+Dialogue: 50,0:22:37.29,0:22:41.76,Main-207+,,0,0,0,,Their objective is clear
+Dialogue: 50,0:22:41.76,0:22:45.55,Main-207+,,0,0,0,,[KING]\NThis is a plot to restore\Nthe Kozuki Clan to power
+Dialogue: 50,0:22:45.55,0:22:47.22,Main-207+,,0,0,0,,To transform the nation
+Dialogue: 50,0:22:47.22,0:22:49.81,Main-207+,,0,0,0,,[SHINOBU GASPS]
+Dialogue: 50,0:22:49.81,0:22:51.68,Main-207+,,0,0,0,,[KING]\NIn other words,\Nthey want to make
+Dialogue: 50,0:22:51.68,0:22:56.89,Main-207+,,0,0,0,,Oden's son, Kozuki Momonosuke,\Nthe Shogun of the Land of Wano
+Dialogue: 50,0:22:56.89,0:22:58.73,Main-207+,,0,0,0,,[KING]\NAll Gifters and Tobi Roppo
+Dialogue: 50,0:22:58.73,0:23:00.90,Main-207+,,0,0,0,,{\an8}[USOPP, NAMI SCREAMING]
+Dialogue: 50,0:22:58.77,0:23:01.14,Main-207+,,0,0,0,,who are not locked in combat
+Dialogue: 50,0:23:01.14,0:23:02.60,Main-207+,,0,0,0,,you have a new mission
+Dialogue: 50,0:23:04.11,0:23:05.98,Main-207+,,0,0,0,,[KING]\NKozuki Momonosuke is currently
+Dialogue: 50,0:23:05.98,0:23:07.78,Main-207+,,0,0,0,,in the Right-Brain Tower
+Dialogue: 50,0:23:07.78,0:23:10.91,Main-207+,,0,0,0,,Find him and bring\Nhis head to me
+Dialogue: 50,0:23:10.91,0:23:17.04,Main-207+,,0,0,0,,That'll take all the fight\Nout of the samurai
+Dialogue: 50,0:23:17.04,0:23:20.04,Main-207+,,0,0,0,,[KING]\NAs for the pirates,\Nthat's another matter
+Dialogue: 50,0:23:20.04,0:23:24.09,Main-207+,,0,0,0,,Don't worry, we'll deal with\Nthem when the time comes
+Dialogue: 50,0:23:33.41,0:23:36.74,Main-207+,,0,0,0,,[SASAKI]\NHe told us to kill him\Ninstead of catching him alive
+Dialogue: 50,0:23:40.10,0:23:41.06,Main-207+,,0,0,0,,Shinobu
+Dialogue: 50,0:24:04.71,0:24:06.59,Main-207+,,0,0,0,,[SASAKI]\NGo. Collect the corpse
+Dialogue: 50,0:24:06.59,0:24:08.09,Main-207+,,0,0,0,,[BEAST PIRATES]\NYes, sir
+Dialogue: 50,0:24:08.92,0:24:13.55,Main-207+,,0,0,0,,[BEAST PIRATE A]\NShould be here.\NWait, what's that
+Dialogue: 50,0:24:13.55,0:24:15.89,Main-207+,,0,0,0,,[BEAST PIRATE B]\NUh, a barrel
+Dialogue: 50,0:24:17.83,0:24:20.83,Main-207+,,0,0,0,,Huh
+Dialogue: 50,0:24:20.83,0:24:23.96,Main-207+,,0,0,0,,[GRUNTS]
+Dialogue: 50,0:24:22.14,0:24:24.56,Main-207+,,0,0,0,,[ARMORED DIVISION MEMBER A\Ngrunts]
+Dialogue: 50,0:24:24.56,0:24:25.94,Main-207+,,0,0,0,,[SHINOBU GASPS]
+Dialogue: 50,0:24:26.65,0:24:28.11,Main-207+,,0,0,0,,[ARMORED DIVISION MEMBER A]\NJust a knife
+Dialogue: 50,0:24:28.11,0:24:29.99,Main-207+,,0,0,0,,Against the Armored Division
+Dialogue: 50,0:24:29.99,0:24:32.40,Main-207+,,0,0,0,,Don't make me laugh
+Dialogue: 50,0:24:32.40,0:24:34.40,Main-207+,,0,0,0,,[MOMONOSUKE]\NBut Shinobu...
+Dialogue: 50,0:24:34.40,0:24:40.12,Main-207+,,0,0,0,,[SHINOBU GROANS]
+Dialogue: 50,0:24:40.12,0:24:43.00,Main-207+,,0,0,0,,I'll be fine!\NStay hidden, my lord
+Dialogue: 50,0:24:44.94,0:24:47.13,Main-207+,,0,0,0,,[SASAKI CHUCKLES]\NYou're brave at least
+Dialogue: 50,0:24:47.13,0:24:48.80,Main-207+,,0,0,0,,But as their name implies
+Dialogue: 50,0:24:48.80,0:24:52.26,Main-207+,,0,0,0,,everyone on my team\Nhas armored bodies
+Dialogue: 50,0:24:52.26,0:24:54.97,Main-207+,,0,0,0,,You're out of options
+Dialogue: 50,0:24:54.97,0:25:00.47,Main-207+,,0,0,0,,Aim for the brat
+Dialogue: 50,0:25:00.47,0:25:03.44,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:25:00.56,0:25:03.06,Main-207+,,0,0,0,,[SHINOBU GROANS]
+Dialogue: 50,0:25:03.48,0:25:09.40,Main-207+,,0,0,0,,I'll protect you
+Dialogue: 50,0:25:09.40,0:25:12.44,Main-207+,,0,0,0,,[MOMONOSUKE GASPS]
+Dialogue: 50,0:25:12.44,0:25:15.78,Main-207+,,0,0,0,,[SHINOBU GROANS]
+Dialogue: 50,0:25:15.78,0:25:19.99,Main-207+,,0,0,0,,Please, run away
+Dialogue: 50,0:25:19.99,0:25:21.16,Main-207+,,0,0,0,,Shinobu
+Dialogue: 50,0:25:21.16,0:25:23.50,Main-207+,,0,0,0,,[SASAKI]\NI'll kill you both
+Dialogue: 50,0:25:23.50,0:25:26.04,Main-207+,,0,0,0,,Right here, right now
+Dialogue: 50,0:25:26.04,0:25:28.50,Main-207+,,0,0,0,,That tiny weapon\Nwon't be enough
+Dialogue: 50,0:25:28.50,0:25:31.00,Main-207+,,0,0,0,,[SHINOBU GROANS]
+Dialogue: 50,0:25:28.54,0:25:31.09,Main-207+,,0,0,0,,[SHINOBU GROANS]
+Dialogue: 50,0:25:31.09,0:25:32.92,Main-207+,,0,0,0,,Shinobu
+Dialogue: 50,0:25:39.76,0:25:41.07,Main-207+,,0,0,0,,Please run away.\NLord Momonosuke
+Dialogue: 50,0:25:41.07,0:25:44.35,Main-207+,,0,0,0,,[MOMONOSUKE]\NIs that right
+Dialogue: 50,0:25:44.35,0:25:51.06,Thoughts-207+,,0,0,0,,[MOMONOSUKE]\NIs that what\Na shogun is supposed to do
+Dialogue: 50,0:25:51.06,0:25:53.71,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:25:53.71,0:25:56.04,Main-207+,,0,0,0,,Run, Shinobu! Don't die
+Dialogue: 50,0:25:56.04,0:25:58.92,Main-207+,,0,0,0,,[GRUNTS]\NLittle rat
+Dialogue: 50,0:26:02.24,0:26:05.91,Main-207+,,0,0,0,,[SHINOBU]\NStop it
+Dialogue: 50,0:26:07.08,0:26:09.71,Main-207+,,0,0,0,,[SHINOBU]\NNo
+Dialogue: 50,0:26:19.93,0:26:25.56,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:26:25.56,0:26:31.81,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:26:31.81,0:26:34.52,Main-207+,,0,0,0,,[BEAST PIRATES SCREAM]
+Dialogue: 50,0:26:41.22,0:26:41.36,Main-207+,,0,0,0,,Well, this is interesting.
+Dialogue: 50,0:26:41.36,0:26:41.82,Main-207+,,0,0,0,,Well, this is interesting
+Dialogue: 50,0:26:41.82,0:26:43.41,Main-207+,,0,0,0,,You sure you wanna butt in?\NYoung Master Yamato.
+Dialogue: 50,0:26:43.41,0:26:45.53,Main-207+,,0,0,0,,You sure you wanna butt in
+Dialogue: 50,0:26:45.53,0:26:48.69,Main-207+,,0,0,0,,Young Master Yamato
+Dialogue: 50,0:26:48.69,0:26:48.79,Main-207+,,0,0,0,,Who's butting in?
+Dialogue: 50,0:26:48.79,0:26:50.86,Main-207+,,0,0,0,,Who's butting in
+Dialogue: 50,0:26:50.86,0:26:51.00,Main-207+,,0,0,0,,It's only natural that I would\Nfight for the Kozuki Clan.
+Dialogue: 50,0:26:51.00,0:26:54.96,Main-207+,,0,0,0,,It's only natural that I would\Nfight for the Kozuki Clan
+Dialogue: 50,0:27:03.70,0:27:03.93,Main-207+,,0,0,0,,[YAMATO]\NI am Oden after all!
+Dialogue: 50,0:27:03.93,0:27:06.93,Main-207+,,0,0,0,,[YAMATO]\NI am Oden after all
+Dialogue: 50,0:27:12.31,0:27:14.02,Main-207+,,0,0,0,,Aim those swords at this throat
+Dialogue: 50,0:27:14.02,0:27:17.06,Main-207+,,0,0,0,,No celebrating until we know\Nthat bastard is dead
+Dialogue: 50,0:27:17.06,0:27:17.30,Main-207+,,0,0,0,,[KIN'EMON]\NRight you are
+Dialogue: 50,0:27:17.30,0:27:18.32,Main-207+,,0,0,0,,[yells]\NKaido!
+Dialogue: 50,0:27:18.32,0:27:21.36,Main-207+,,0,0,0,,Timed Text execute Kaido!\NForward
+Dialogue: 50,0:27:21.36,0:27:24.41,Main-207+,,0,0,0,,[ALL YELL]
+Dialogue: 50,0:27:24.41,0:27:26.49,Main-207+,,0,0,0,,[ALL GROAN]
+Dialogue: 50,0:27:35.25,0:27:35.56,Main-207+,,0,0,0,,[KAIDO]\NIt was only a shadow
+Dialogue: 50,0:27:35.56,0:27:35.94,Main-207+,,0,0,0,,[KAIDO]\NIt was only a shadow
+Dialogue: 50,0:27:35.94,0:27:37.25,Main-207+,,0,0,0,,but I sensed the strength of\NKozuki Oden in your attack
+Dialogue: 50,0:27:37.25,0:27:41.67,Main-207+,,0,0,0,,but I sensed the strength of\NKozuki Oden in your attack
+Dialogue: 50,0:27:42.46,0:27:45.84,Main-207+,,0,0,0,,[KAIDO]\NIt would have been\Na fine time to die
+Dialogue: 50,0:27:43.04,0:27:49.80,Main-207+,,0,0,0,,{\an8}[YELLS]
+Dialogue: 50,0:27:45.84,0:27:47.97,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:27:45.88,0:27:47.97,Main-207+,,0,0,0,,[PANTING]
+Dialogue: 50,0:27:47.97,0:27:50.31,Main-207+,,0,0,0,,[KAIDO]\NMy scar aches again
+Dialogue: 50,0:27:50.31,0:27:54.73,Main-207+,,0,0,0,,{\t(3944,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}And just like always,\NI remember that fateful day
+Dialogue: 50,0:27:54.73,0:27:56.01,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:27:56.01,0:27:56.05,Main-207+,,0,0,0,,Father!
+Dialogue: 50,0:27:56.05,0:27:58.93,Flashbacks-207+,,0,0,0,,Father
+Dialogue: 50,0:27:58.93,0:28:00.35,Main-207+,,0,0,0,,[GASPS]
+Dialogue: 50,0:28:00.35,0:28:00.48,Main-207+,,0,0,0,,Help me! Turn around!\NHe's hurting me
+Dialogue: 50,0:28:00.48,0:28:04.31,Flashbacks-207+,,0,0,0,,Help me! Turn around!\NHe's hurting me!
+Dialogue: 50,0:28:05.23,0:28:06.98,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:28:05.23,0:28:11.99,Main-207+,,0,0,0,,[YELLS]
+Dialogue: 50,0:28:09.15,0:28:10.53,Main-207+,,0,0,0,,[cackles]
+Dialogue: 50,0:28:13.20,0:28:17.78,Flashbacks-207+,,0,0,0,,[CACKLES]\NIt's me
+Dialogue: 50,0:28:23.87,0:28:26.83,Main-207+,,0,0,0,,[KAIDO]\NIf she hadn't meddled\Nin that single moment
+Dialogue: 50,0:28:26.83,0:28:29.00,Main-207+,,0,0,0,,that might have been the end
+Dialogue: 50,0:28:29.54,0:28:29.67,Main-207+,,0,0,0,,[KAIDO]\NBut even with\Nyour strength combined
+Dialogue: 50,0:28:29.67,0:28:32.13,Main-207+,,0,0,0,,[KAIDO]\NBut even with\Nyour strength combined
+Dialogue: 50,0:28:32.13,0:28:32.13,Main-207+,,0,0,0,,you're still no Oden
+Dialogue: 50,0:28:32.13,0:28:34.76,Main-207+,,0,0,0,,you're still no Oden
+Dialogue: 50,0:28:34.76,0:28:41.72,Main-207+,,0,0,0,,[KAIDO CACKLES]
+Dialogue: 50,0:28:41.72,0:28:44.10,Main-207+,,0,0,0,,[KAIDO]\NThat was a samurai
+Dialogue: 50,0:28:44.10,0:28:48.13,Main-207+,,0,0,0,,A monster the likes of which\NI'll never see again
+Dialogue: 50,0:28:48.13,0:28:48.23,Main-207+,,0,0,0,,You're not strong enough
+Dialogue: 50,0:28:48.23,0:28:50.43,Main-207+,,0,0,0,,You're not strong enough
+Dialogue: 50,0:28:50.43,0:28:50.78,Main-207+,,0,0,0,,Strike it as many\Ntimes as you like
+Dialogue: 50,0:28:50.78,0:28:53.14,Main-207+,,0,0,0,,Strike it as many times\Nas you like
+Dialogue: 50,0:28:53.14,0:28:53.32,Main-207+,,0,0,0,,but you won't reopen my scar\Nwith such shallow attacks
+Dialogue: 50,0:28:53.32,0:28:59.33,Main-207+,,0,0,0,,but you won't reopen my scar\Nwith such shallow attacks
+Dialogue: 50,0:28:59.33,0:29:05.58,Main-207+,,0,0,0,,[KAIDO]\NThere's no hope for you
+Dialogue: 50,0:29:05.58,0:29:07.21,Main-207+,,0,0,0,,[OKIKU GASPS]
+Dialogue: 50,0:29:05.58,0:29:09.63,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:29:05.62,0:29:06.92,Main-207+,,0,0,0,,[DENJIRO GASPS]
+Dialogue: 50,0:29:13.13,0:29:18.76,Main-207+,,0,0,0,,[ROARS]
+Dialogue: 50,0:29:18.76,0:29:22.39,Main-207+,,0,0,0,,A storm of slashes
+Dialogue: 50,0:29:22.39,0:29:24.06,Main-207+,,0,0,0,,[OKIKU GASPS]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 2,0:01:31.90,0:01:38.29,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.6\fad(734,734)}Remnants
+Dialogue: 1,0:01:31.90,0:01:38.29,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\fad(734,734)\t(693,734,\1a&H00&)\t(5656,5698,\1a&HFF&}Remnants
+Dialogue: 10,0:03:36.78,0:03:39.70,Captions-207+,,0,0,0,,{\an5\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\pos(1673,326)}Banquet\N\NHall\N\N\N\NInside\N\Nthe Castle
+Dialogue: 1,0:12:47.20,0:12:47.29,Captions-207+,,0,0,0,,{\pos(292,550)\an5\fnBrush Strokes\fs120\bord0\1c&H0807C5&\3c&HFFFFFF&\blur0.8}Hal{\alpha&HFF&}cyon
+Dialogue: 2,0:12:47.20,0:12:47.29,Captions-207+,,0,0,0,,{\pos(272,540)\an5\fnBrush Strokes\fs120\bord2.5\shad6\1c&HF3EFF5&\3c&HF3EFF5&\blur1\4c&H096CF2&}Hal{\alpha&HFF&}cyon
+Dialogue: 3,0:12:47.20,0:12:47.29,Captions-207+,,0,0,0,,{\pos(272,540)\an5\fnBrush Strokes\fs120\bord0\1c&H000000&\3c&HFFFFFF&\blur0.8}Hal{\alpha&HFF&}cyon
+Dialogue: 1,0:12:47.29,0:12:47.50,Captions-207+,,0,0,0,,{\pos(292,550)\an5\fnBrush Strokes\fs120\bord0\1c&H0807C5&\3c&HFFFFFF&\blur0.8}Halcyon
+Dialogue: 2,0:12:47.29,0:12:47.50,Captions-207+,,0,0,0,,{\pos(272,540)\an5\fnBrush Strokes\fs120\bord2.5\shad6\1c&HF3EFF5&\3c&HF3EFF5&\blur1\4c&H096CF2&}Halcyon
+Dialogue: 3,0:12:47.29,0:12:47.50,Captions-207+,,0,0,0,,{\pos(272,540)\an5\fnBrush Strokes\fs120\bord0\1c&H000000&\3c&HFFFFFF&\blur0.8}Halcyon
+Dialogue: 1,0:12:47.37,0:12:47.45,Captions-207+,,0,0,0,,{\pos(1724,550)\an5\fnBrush Strokes\fs120\bord0\1c&H0807C5&\3c&HFFFFFF&\blur0.8}Totsu{\alpha&HFF&}ka
+Dialogue: 2,0:12:47.37,0:12:47.45,Captions-207+,,0,0,0,,{\pos(1704,540)\an5\fnBrush Strokes\fs120\bord2.5\shad6\1c&HF3EFF5&\3c&HF3EFF5&\blur1\4c&H096CF2&}Totsu{\alpha&HFF&}ka
+Dialogue: 3,0:12:47.37,0:12:47.45,Captions-207+,,0,0,0,,{\pos(1704,540)\an5\fnBrush Strokes\fs120\bord0\1c&H000000&\3c&HFFFFFF&\blur0.8}Totsu{\alpha&HFF&}ka
+Dialogue: 1,0:12:47.45,0:12:47.50,Captions-207+,,0,0,0,,{\pos(1724,550)\an5\fnBrush Strokes\fs120\bord0\1c&H0807C5&\3c&HFFFFFF&\blur0.8}Totsuka
+Dialogue: 2,0:12:47.45,0:12:47.50,Captions-207+,,0,0,0,,{\pos(1704,540)\an5\fnBrush Strokes\fs120\bord2.5\shad6\1c&HF3EFF5&\3c&HF3EFF5&\blur1\4c&H096CF2&}Totsuka
+Dialogue: 3,0:12:47.45,0:12:47.50,Captions-207+,,0,0,0,,{\pos(1704,540)\an5\fnBrush Strokes\fs120\bord0\1c&H000000&\3c&HFFFFFF&\blur0.8}Totsuka
+Dialogue: 0,0:13:23.37,0:13:28.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx75\fscy75\fad(475,983)\pos(1609,525)\3c&HF4F3F4&\1a&HFF&\t(433,475,\1a&H00&)\t(3937,3978,\1a&HFF&)}Flower Capital
+Dialogue: 1,0:13:23.37,0:13:28.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx75\fscy75\fad(475,983)\pos(1609,525)}Flower Capital
+Dialogue: 0,0:17:21.73,0:17:23.98,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx65\fscy65\fad(520,0)\pos(1663,525)\3c&HF4F3F4&\1a&HFF&\t(478,520,\1a&H00&)}1st Basement Level\N\NInside the Castle
+Dialogue: 1,0:17:21.73,0:17:23.98,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx65\fscy65\fad(520,0)\pos(1663,525)}1st Basement Level\N\NInside the Castle
+Dialogue: 0,0:18:30.76,0:18:34.59,Captions-207+,,0,0,0,,{\pos(990,325)\bord4\blur3\c&HEBEAEB&\3c&HEBEAEB&\fscx150\fscy150\fnIwata Mincho Old Pro H Strp}Headliner Briscola\N{\bord4\fscx125\fscy125\fnRoboto\b1}Gorilla Smile Fruit\N{\bord3.5\fscx125\fscy125\fnVAG Rounded Std Light\b0}Beast Pirates
+Dialogue: 1,0:18:30.76,0:18:34.59,Captions-207+,,0,0,0,,{\pos(990,325)\bord0\blur0.8\c&H060608&\fscx150\fscy150\fnIwata Mincho Old Pro H Strp}Headliner Briscola\N{\fscx125\fscy125\fnRoboto\b1}Gorilla Smile Fruit\N{\fscx125\fscy125\fnVAG Rounded Std Light\b0}Beast Pirates
+Dialogue: 1,0:18:30.76,0:18:34.59,Captions-207+,,0,0,0,,{\pos(990,325)\bord0\blur0.8\c&H060608&\fscx150\fscy150\fnIwata Mincho Old Pro H Strp}Headliner Briscola\N{\fscx125\fscy125\fnRoboto\b1}Gorilla Smile Fruit\N{\fscx125\fscy125\fnVAG Rounded Std Light\b0}Beast Pirates
+Dialogue: 0,0:21:52.83,0:21:52.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1280,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:52.87,0:21:52.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1281.87,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:52.91,0:21:52.95,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1283.74,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:52.95,0:21:52.99,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1285.62,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:52.99,0:21:53.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1287.49,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.04,0:21:53.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1289.4,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.08,0:21:53.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1291.25,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.12,0:21:53.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1293.1,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.16,0:21:53.20,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1294.97,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.20,0:21:53.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1296.87,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.25,0:21:53.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1298.72,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.29,0:21:53.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1300.61,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.33,0:21:53.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1302.49,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.37,0:21:53.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1304.34,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.41,0:21:53.45,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1306.24,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.45,0:21:53.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1308.11,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.50,0:21:53.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1309.98,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.54,0:21:53.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1311.87,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.58,0:21:53.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1313.71,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.62,0:21:53.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1315.6,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.66,0:21:53.70,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1317.51,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.70,0:21:53.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1319.38,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.75,0:21:53.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1321.26,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.79,0:21:53.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1323.13,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.83,0:21:53.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1325.01,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.87,0:21:53.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1326.88,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.91,0:21:53.95,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1328.75,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:53.95,0:21:54.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1330.62,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.00,0:21:54.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1332.49,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.04,0:21:54.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1334.35,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.08,0:21:54.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1336.22,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.12,0:21:54.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1338.11,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.16,0:21:54.20,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1340,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.20,0:21:54.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1341.85,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.25,0:21:54.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1343.74,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.29,0:21:54.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1345.61,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.33,0:21:54.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1347.46,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.37,0:21:54.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1349.35,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.41,0:21:54.45,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1351.23,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.45,0:21:54.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1353.09,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.50,0:21:54.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1354.99,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.54,0:21:54.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1356.85,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.58,0:21:54.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1358.69,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.62,0:21:54.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1360.61,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.66,0:21:54.70,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1362.47,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.70,0:21:54.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1364.34,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.75,0:21:54.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1366.21,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.79,0:21:54.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1368.09,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.83,0:21:54.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1369.96,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.87,0:21:54.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1371.83,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.91,0:21:54.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1373.71,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:54.96,0:21:55.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1375.59,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.00,0:21:55.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1377.47,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.04,0:21:55.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1379.36,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.08,0:21:55.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1381.23,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.12,0:21:55.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1383.1,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.16,0:21:55.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1384.99,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.21,0:21:55.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1386.85,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.25,0:21:55.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1388.72,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.29,0:21:55.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1390.59,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.33,0:21:55.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1392.46,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.37,0:21:55.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1394.33,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.41,0:21:55.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1396.2,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.46,0:21:55.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1398.08,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.50,0:21:55.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1399.95,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.54,0:21:55.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1401.82,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.58,0:21:55.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1403.69,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.62,0:21:55.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1405.56,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.66,0:21:55.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1407.45,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.71,0:21:55.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1409.32,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.75,0:21:55.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1411.21,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.79,0:21:55.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1413.06,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.83,0:21:55.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1414.97,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.87,0:21:55.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1416.84,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.91,0:21:55.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1418.69,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:55.96,0:21:56.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1420.6,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.00,0:21:56.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1422.46,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.04,0:21:56.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1424.33,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.08,0:21:56.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1426.21,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.12,0:21:56.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1428.08,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.16,0:21:56.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1429.95,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.21,0:21:56.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1431.84,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.25,0:21:56.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1433.7,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.29,0:21:56.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1435.57,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.33,0:21:56.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1437.45,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.37,0:21:56.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1439.33,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.41,0:21:56.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1441.2,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.46,0:21:56.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1443.07,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.50,0:21:56.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1444.94,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.54,0:21:56.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1446.82,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.58,0:21:56.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1448.68,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.62,0:21:56.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1450.59,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.67,0:21:56.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1452.45,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.71,0:21:56.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1454.3,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 0,0:21:56.75,0:21:56.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(1610.03,735)\3c&HBEBDBE&}Onigashima
+Dialogue: 1,0:21:52.83,0:21:52.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1280,735)}Onigashima
+Dialogue: 1,0:21:52.87,0:21:52.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1281.87,735)}Onigashima
+Dialogue: 1,0:21:52.91,0:21:52.95,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1283.74,735)}Onigashima
+Dialogue: 1,0:21:52.95,0:21:52.99,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1285.62,735)}Onigashima
+Dialogue: 1,0:21:52.99,0:21:53.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1287.49,735)}Onigashima
+Dialogue: 1,0:21:53.04,0:21:53.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1289.4,735)}Onigashima
+Dialogue: 1,0:21:53.08,0:21:53.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1291.25,735)}Onigashima
+Dialogue: 1,0:21:53.12,0:21:53.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1293.1,735)}Onigashima
+Dialogue: 1,0:21:53.16,0:21:53.20,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1294.97,735)}Onigashima
+Dialogue: 1,0:21:53.20,0:21:53.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1296.87,735)}Onigashima
+Dialogue: 1,0:21:53.25,0:21:53.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1298.72,735)}Onigashima
+Dialogue: 1,0:21:53.29,0:21:53.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1300.61,735)}Onigashima
+Dialogue: 1,0:21:53.33,0:21:53.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1302.49,735)}Onigashima
+Dialogue: 1,0:21:53.37,0:21:53.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1304.34,735)}Onigashima
+Dialogue: 1,0:21:53.41,0:21:53.45,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1306.24,735)}Onigashima
+Dialogue: 1,0:21:53.45,0:21:53.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1308.11,735)}Onigashima
+Dialogue: 1,0:21:53.50,0:21:53.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1309.98,735)}Onigashima
+Dialogue: 1,0:21:53.54,0:21:53.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1311.87,735)}Onigashima
+Dialogue: 1,0:21:53.58,0:21:53.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1313.71,735)}Onigashima
+Dialogue: 1,0:21:53.62,0:21:53.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1315.6,735)}Onigashima
+Dialogue: 1,0:21:53.66,0:21:53.70,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1317.51,735)}Onigashima
+Dialogue: 1,0:21:53.70,0:21:53.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1319.38,735)}Onigashima
+Dialogue: 1,0:21:53.75,0:21:53.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1321.26,735)}Onigashima
+Dialogue: 1,0:21:53.79,0:21:53.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1323.13,735)}Onigashima
+Dialogue: 1,0:21:53.83,0:21:53.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1325.01,735)}Onigashima
+Dialogue: 1,0:21:53.87,0:21:53.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1326.88,735)}Onigashima
+Dialogue: 1,0:21:53.91,0:21:53.95,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1328.75,735)}Onigashima
+Dialogue: 1,0:21:53.95,0:21:54.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1330.62,735)}Onigashima
+Dialogue: 1,0:21:54.00,0:21:54.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1332.49,735)}Onigashima
+Dialogue: 1,0:21:54.04,0:21:54.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1334.35,735)}Onigashima
+Dialogue: 1,0:21:54.08,0:21:54.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1336.22,735)}Onigashima
+Dialogue: 1,0:21:54.12,0:21:54.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1338.11,735)}Onigashima
+Dialogue: 1,0:21:54.16,0:21:54.20,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1340,735)}Onigashima
+Dialogue: 1,0:21:54.20,0:21:54.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1341.85,735)}Onigashima
+Dialogue: 1,0:21:54.25,0:21:54.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1343.74,735)}Onigashima
+Dialogue: 1,0:21:54.29,0:21:54.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1345.61,735)}Onigashima
+Dialogue: 1,0:21:54.33,0:21:54.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1347.46,735)}Onigashima
+Dialogue: 1,0:21:54.37,0:21:54.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1349.35,735)}Onigashima
+Dialogue: 1,0:21:54.41,0:21:54.45,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1351.23,735)}Onigashima
+Dialogue: 1,0:21:54.45,0:21:54.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1353.09,735)}Onigashima
+Dialogue: 1,0:21:54.50,0:21:54.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1354.99,735)}Onigashima
+Dialogue: 1,0:21:54.54,0:21:54.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1356.85,735)}Onigashima
+Dialogue: 1,0:21:54.58,0:21:54.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1358.69,735)}Onigashima
+Dialogue: 1,0:21:54.62,0:21:54.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1360.61,735)}Onigashima
+Dialogue: 1,0:21:54.66,0:21:54.70,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1362.47,735)}Onigashima
+Dialogue: 1,0:21:54.70,0:21:54.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1364.34,735)}Onigashima
+Dialogue: 1,0:21:54.75,0:21:54.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1366.21,735)}Onigashima
+Dialogue: 1,0:21:54.79,0:21:54.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1368.09,735)}Onigashima
+Dialogue: 1,0:21:54.83,0:21:54.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1369.96,735)}Onigashima
+Dialogue: 1,0:21:54.87,0:21:54.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1371.83,735)}Onigashima
+Dialogue: 1,0:21:54.91,0:21:54.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1373.71,735)}Onigashima
+Dialogue: 1,0:21:54.96,0:21:55.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1375.59,735)}Onigashima
+Dialogue: 1,0:21:55.00,0:21:55.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1377.47,735)}Onigashima
+Dialogue: 1,0:21:55.04,0:21:55.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1379.36,735)}Onigashima
+Dialogue: 1,0:21:55.08,0:21:55.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1381.23,735)}Onigashima
+Dialogue: 1,0:21:55.12,0:21:55.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1383.1,735)}Onigashima
+Dialogue: 1,0:21:55.16,0:21:55.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1384.99,735)}Onigashima
+Dialogue: 1,0:21:55.21,0:21:55.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1386.85,735)}Onigashima
+Dialogue: 1,0:21:55.25,0:21:55.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1388.72,735)}Onigashima
+Dialogue: 1,0:21:55.29,0:21:55.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1390.59,735)}Onigashima
+Dialogue: 1,0:21:55.33,0:21:55.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1392.46,735)}Onigashima
+Dialogue: 1,0:21:55.37,0:21:55.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1394.33,735)}Onigashima
+Dialogue: 1,0:21:55.41,0:21:55.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1396.2,735)}Onigashima
+Dialogue: 1,0:21:55.46,0:21:55.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1398.08,735)}Onigashima
+Dialogue: 1,0:21:55.50,0:21:55.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1399.95,735)}Onigashima
+Dialogue: 1,0:21:55.54,0:21:55.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1401.82,735)}Onigashima
+Dialogue: 1,0:21:55.58,0:21:55.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1403.69,735)}Onigashima
+Dialogue: 1,0:21:55.62,0:21:55.66,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1405.56,735)}Onigashima
+Dialogue: 1,0:21:55.66,0:21:55.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1407.45,735)}Onigashima
+Dialogue: 1,0:21:55.71,0:21:55.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1409.32,735)}Onigashima
+Dialogue: 1,0:21:55.75,0:21:55.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1411.21,735)}Onigashima
+Dialogue: 1,0:21:55.79,0:21:55.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1413.06,735)}Onigashima
+Dialogue: 1,0:21:55.83,0:21:55.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1414.97,735)}Onigashima
+Dialogue: 1,0:21:55.87,0:21:55.91,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1416.84,735)}Onigashima
+Dialogue: 1,0:21:55.91,0:21:55.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1418.69,735)}Onigashima
+Dialogue: 1,0:21:55.96,0:21:56.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1420.6,735)}Onigashima
+Dialogue: 1,0:21:56.00,0:21:56.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1422.46,735)}Onigashima
+Dialogue: 1,0:21:56.04,0:21:56.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1424.33,735)}Onigashima
+Dialogue: 1,0:21:56.08,0:21:56.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1426.21,735)}Onigashima
+Dialogue: 1,0:21:56.12,0:21:56.16,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1428.08,735)}Onigashima
+Dialogue: 1,0:21:56.16,0:21:56.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1429.95,735)}Onigashima
+Dialogue: 1,0:21:56.21,0:21:56.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1431.84,735)}Onigashima
+Dialogue: 1,0:21:56.25,0:21:56.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1433.7,735)}Onigashima
+Dialogue: 1,0:21:56.29,0:21:56.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1435.57,735)}Onigashima
+Dialogue: 1,0:21:56.33,0:21:56.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1437.45,735)}Onigashima
+Dialogue: 1,0:21:56.37,0:21:56.41,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1439.33,735)}Onigashima
+Dialogue: 1,0:21:56.41,0:21:56.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1441.2,735)}Onigashima
+Dialogue: 1,0:21:56.46,0:21:56.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1443.07,735)}Onigashima
+Dialogue: 1,0:21:56.50,0:21:56.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1444.94,735)}Onigashima
+Dialogue: 1,0:21:56.54,0:21:56.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1446.82,735)}Onigashima
+Dialogue: 1,0:21:56.58,0:21:56.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1448.68,735)}Onigashima
+Dialogue: 1,0:21:56.62,0:21:56.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1450.59,735)}Onigashima
+Dialogue: 1,0:21:56.67,0:21:56.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1452.45,735)}Onigashima
+Dialogue: 1,0:21:56.71,0:21:56.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1454.3,735)}Onigashima
+Dialogue: 1,0:21:56.75,0:21:56.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(1610.03,735)}Onigashima
+Dialogue: 0,0:21:56.87,0:21:56.92,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(66.02,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:56.92,0:21:56.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(248.91,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:56.96,0:21:57.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(332.23,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.00,0:21:57.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(344.53,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.04,0:21:57.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(349.86,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.08,0:21:57.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(353.74,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.12,0:21:57.17,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(356.92,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.17,0:21:57.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(359.56,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.21,0:21:57.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(361.84,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.25,0:21:57.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(363.89,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.29,0:21:57.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(365.73,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.33,0:21:57.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(367.4,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.37,0:21:57.42,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(368.92,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.42,0:21:57.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(370.34,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.46,0:21:57.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(371.63,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.50,0:21:57.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(372.81,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.54,0:21:57.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(373.91,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.58,0:21:57.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(374.96,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.62,0:21:57.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(375.92,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.67,0:21:57.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(376.86,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.71,0:21:57.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(377.69,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.75,0:21:57.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(378.45,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.79,0:21:57.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(379.22,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.83,0:21:57.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(379.91,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.87,0:21:57.92,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(380.58,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.92,0:21:57.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(381.18,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:57.96,0:21:58.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(381.76,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.00,0:21:58.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(382.3,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.04,0:21:58.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(382.81,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.08,0:21:58.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(383.31,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.12,0:21:58.17,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(383.72,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.17,0:21:58.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(384.12,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.21,0:21:58.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(384.52,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.25,0:21:58.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(384.88,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.29,0:21:58.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(385.19,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.33,0:21:58.38,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(385.5,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.38,0:21:58.42,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(385.77,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.42,0:21:58.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.03,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.46,0:21:58.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.24,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.50,0:21:58.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.45,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.54,0:21:58.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.6,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.58,0:21:58.63,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.74,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.63,0:21:58.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(386.87,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 0,0:21:58.67,0:21:58.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord3.5\c&HBEBDBE&\blur0.8\pos(387,735)\3c&HBEBDBE&}Right-Brain Tower
+Dialogue: 1,0:21:56.87,0:21:56.92,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(66.02,735)}Right-Brain Tower
+Dialogue: 1,0:21:56.92,0:21:56.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(248.91,735)}Right-Brain Tower
+Dialogue: 1,0:21:56.96,0:21:57.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(332.23,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.00,0:21:57.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(344.53,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.04,0:21:57.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(349.86,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.08,0:21:57.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(353.74,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.12,0:21:57.17,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(356.92,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.17,0:21:57.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(359.56,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.21,0:21:57.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(361.84,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.25,0:21:57.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(363.89,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.29,0:21:57.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(365.73,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.33,0:21:57.37,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(367.4,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.37,0:21:57.42,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(368.92,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.42,0:21:57.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(370.34,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.46,0:21:57.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(371.63,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.50,0:21:57.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(372.81,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.54,0:21:57.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(373.91,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.58,0:21:57.62,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(374.96,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.62,0:21:57.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(375.92,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.67,0:21:57.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(376.86,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.71,0:21:57.75,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(377.69,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.75,0:21:57.79,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(378.45,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.79,0:21:57.83,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(379.22,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.83,0:21:57.87,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(379.91,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.87,0:21:57.92,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(380.58,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.92,0:21:57.96,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(381.18,735)}Right-Brain Tower
+Dialogue: 1,0:21:57.96,0:21:58.00,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(381.76,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.00,0:21:58.04,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(382.3,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.04,0:21:58.08,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(382.81,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.08,0:21:58.12,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(383.31,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.12,0:21:58.17,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(383.72,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.17,0:21:58.21,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(384.12,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.21,0:21:58.25,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(384.52,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.25,0:21:58.29,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(384.88,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.29,0:21:58.33,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(385.19,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.33,0:21:58.38,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(385.5,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.38,0:21:58.42,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(385.77,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.42,0:21:58.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.03,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.46,0:21:58.50,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.24,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.50,0:21:58.54,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.45,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.54,0:21:58.58,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.6,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.58,0:21:58.63,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.74,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.63,0:21:58.67,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(386.87,735)}Right-Brain Tower
+Dialogue: 1,0:21:58.67,0:21:58.71,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\fscx75\fscy75\bord0\c&H000000&\blur0.8\pos(387,735)}Right-Brain Tower
+Dialogue: 0,0:23:59.58,0:24:04.51,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HBEBDBE&\blur0.8\fscx75\fscy75\fad(233,0)\pos(320,400)\3c&HBEBDBE&\1a&HFF&\t(192,233,\1a&H00&)}Armored Division\N{\fnT3\fscx100\fscy100}Beast Pirates
+Dialogue: 1,0:23:59.58,0:24:04.51,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx75\fscy75\fad(233,0)\pos(320,400)}Armored Division\N{\fnT3\fscx100\fscy100}Beast Pirates
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\b600\c&H000000&}fedew
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 2,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(1293,615)}Karaoke
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(1293,615)}Karaoke
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.8\fscx95\fscy95\c&H000000&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 2,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(358,705)}Gab
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 2,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Graphics
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\b600\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\b600\pos(800,620)}Translation
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\b600\pos(800,620)}Translation
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\b600\pos(820,671)}Crunchyroll\NNikki
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NNikki
+Dialogue: 2,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NNikki
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(806,660)}Closed Captioning
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(806,660)}Closed Captioning
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(830,708)}NateTheBird
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 2,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,389)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,389)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Gab\NGalaxy 9000
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000
+Dialogue: 2,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,375)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,375)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Pepperjack\NWestfal\NZenef
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef
+Dialogue: 2,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(810,680)}Timing
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(810,680)}Timing
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(834,727)}NateTheBird
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Dialogue: 2,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Dialogue: 0,0:00:00.31,0:00:03.18,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:00:03.18,0:00:06.38,OnePaceLyrics,,0,0,0,,Head for that unknown edge of the ocean
+Dialogue: 0,0:00:06.38,0:00:10.77,OnePaceLyrics,,0,0,0,,LET’S SAIL ON right now, hoist your sails up high
+Dialogue: 0,0:00:10.77,0:00:13.76,OnePaceLyrics,,0,0,0,,Riding on the wind
+Dialogue: 0,0:00:18.89,0:00:23.10,OnePaceLyrics,,0,0,0,,DON’T GIVE UP, it’s time to finish what we started
+Dialogue: 0,0:00:23.29,0:00:26.07,OnePaceLyrics,,0,0,0,,So don't you grow disheartened
+Dialogue: 0,0:00:26.38,0:00:29.83,OnePaceLyrics,,0,0,0,,Laugh the tears away through the storm
+Dialogue: 0,0:00:30.03,0:00:34.26,OnePaceLyrics,,0,0,0,,SHOUT IT OUT, when you feel down always remember
+Dialogue: 0,0:00:34.60,0:00:36.86,OnePaceLyrics,,0,0,0,,That’s what your friends are there for
+Dialogue: 0,0:00:36.89,0:00:39.02,OnePaceLyrics,,0,0,0,,Y’know there’s no point in fronting,
+Dialogue: 0,0:00:39.02,0:00:42.94,OnePaceLyrics,,0,0,0,,your crew will always have your back
+Dialogue: 0,0:00:43.31,0:00:47.04,OnePaceLyrics,,0,0,0,,Even in the face of utter darkness
+Dialogue: 0,0:00:47.27,0:00:50.03,OnePaceLyrics,,0,0,0,,C’mon, BRAVE IT OUT We’ll be alright
+Dialogue: 0,0:00:50.33,0:00:53.82,OnePaceLyrics,,0,0,0,,Together you know that we’ll never lose a fight
+Dialogue: 0,0:00:54.04,0:00:56.81,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:00:56.83,0:00:59.67,OnePaceLyrics,,0,0,0,,Head for that unknown edge of the ocean
+Dialogue: 0,0:00:59.97,0:01:04.25,OnePaceLyrics,,0,0,0,,All great journeys starts with a single step
+Dialogue: 0,0:01:04.32,0:01:05.26,OnePaceLyrics,,0,0,0,,DREAMIN’ ON
+Dialogue: 0,0:01:05.26,0:01:08.04,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:01:08.04,0:01:10.78,OnePaceLyrics,,0,0,0,,Raise the flag we swore to defend
+Dialogue: 0,0:01:10.93,0:01:13.67,OnePaceLyrics,,0,0,0,,We’ll never stop until we’ve reached the top
+Dialogue: 0,0:01:13.74,0:01:18.14,OnePaceLyrics,,0,0,0,,Just be true to yourself until the end
+Dialogue: 0,0:01:18.27,0:01:22.98,OnePaceLyrics,,0,0,0,,Set sail and grab it, DREAMIN ON
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;2
+Data: 3,_aegi_folddata,e1;1;2
+Data: 4,_aegi_folddata,e0;1;3
+Data: 5,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e0;1;4
+Data: 7,_aegi_folddata,e1;1;4

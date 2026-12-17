@@ -1,0 +1,472 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode Title-207-,M+ 1c Pace,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Opening-Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.96,0:01:49.98,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:18:07.32,0:18:07.34,Default,chptr,0,0,0,,{Ending}
+Comment: 0,0:00:47.90,0:00:47.92,Default,Merged OP,0,0,0,,
+Comment: 0,0:18:07.70,0:18:07.72,Default,Merged ED,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:01.15,0:00:01.31,Opening-Roger-Monologue,Narrator,0,0,0,,{\clip(m 918.03 993.05 l 787.54 899.23 1059.97 894.66 1050.81 1070.85)\i1}Wealth, {\alpha&HFF&}fame, power...{\i0}
+Dialogue: 0,0:00:01.31,0:00:01.40,Opening-Roger-Monologue,Narrator,0,0,0,,{\clip(m 503.66 1057.12 l 327.37 887.8 1089.73 892.37 1075.99 1052.54)}{\i1}Wealth, {\alpha&HFF&}fame, power...
+Dialogue: 0,0:00:01.40,0:00:01.71,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, {\alpha&HFF&}fame, power...{\i0}
+Dialogue: 0,0:00:01.71,0:00:02.37,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, fame, {\alpha&HFF&}power...{\i0}
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================CREDITS==============================
+Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord3\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Video Editing
+Dialogue: 1,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Feeso\NGalaxy 9000
+Dialogue: 1,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Feeso\NGalaxy 9000
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:02.37,0:00:02.94,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, fame, power...{\i0}
+Dialogue: 0,0:00:02.94,0:00:04.44,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Gold Roger, the King of the Pirates,{\i0}
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}===============================CREDITS==============================
+Dialogue: 0,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(90,225)\fad(600,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Soundtracking
+Dialogue: 1,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(90,225)\fad(600,607)\blur0.6\bord0\4a&HFF&}Soundtracking
+Dialogue: 0,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Halee
+Dialogue: 1,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,607)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Halee
+Dialogue: 0,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(90,350)\fad(600,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Graphics
+Dialogue: 1,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(90,350)\fad(600,607)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 0,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(130,395)\fad(600,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Datenshi
+Dialogue: 1,0:00:04.28,0:00:06.78,Credits-207-,,0,0,0,,{\pos(130,395)\fad(600,607)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Datenshi
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=16}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=17}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:04.44,0:00:07.36,Opening-Roger-Monologue,Narrator,0,0,0,,{\q2}{\i1}attained this and everything else\Nthe world had to offer.
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=18}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=19}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=20}===============================CREDITS==============================
+Dialogue: 0,0:00:06.78,0:00:10.78,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,603)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)\t(3397,3439,\1a&HFF&)}Quality Control
+Dialogue: 1,0:00:06.78,0:00:10.78,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,603)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 0,0:00:06.78,0:00:10.78,Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,603)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)\t(3397,3439,\1a&HFF&)}Gab\NGalaxy 9000\NGrug\NMr. Luffy\NPepperjack\NStanMan\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:06.78,0:00:10.78,Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,603)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Gab\NGalaxy 9000\NGrug\NMr. Luffy\NPepperjack\NStanMan\NWestfal\NZenef\NNateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=21}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=22}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=23}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:07.36,0:00:10.82,Opening-Roger-Monologue,Narrator,0,0,0,,{\q2}{\i1}And his dying words drove\Ncountless souls to the seas.
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=24}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=25}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=26}===============================CREDITS==============================
+Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(606,601)\blur0.6\bord3\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}Karaoke
+Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(606,601)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(606,601)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}KaitouYahiko
+Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(606,601)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601)\blur0.6\bord3\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}Timing
+Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601)\blur0.6\bord0\4a&HFF&}Timing
+Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=27}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=28}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=29}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:10.82,0:00:12.37,Opening-Roger-Monologue,Gold Roger,0,0,0,,You want my treasure?
+Dialogue: 0,0:00:12.37,0:00:13.70,Opening-Roger-Monologue,Gold Roger,0,0,0,,You can have it!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=30}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=31}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=32}===============================CREDITS==============================
+Dialogue: 0,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}Dubtitles
+Dialogue: 1,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord0\4a&HFF&}Dubtitles
+Dialogue: 0,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(130,270)\fad(609,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,600)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=33}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=34}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=35}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:13.70,0:00:17.04,Opening-Roger-Monologue,Gold Roger,0,0,0,,{\q2}I left everything I gathered\Ntogether in one place.
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=36}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=37}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=38}===============================CREDITS==============================
+Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Raws
+Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord0\4a&HFF&}Raws
+Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Neo-Raws
+Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Neo-Raws
+Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Translation
+Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord0\4a&HFF&}Translation
+Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Funimation\NNikki
+Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Funimation\NNikki
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=39}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=40}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=41}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:17.04,0:00:19.25,Opening-Roger-Monologue,Gold Roger,0,0,0,,Now you just have to find it!
+Dialogue: 0,0:00:20.92,0:00:23.75,Opening-Roger-Monologue,Narrator,0,0,0,,{\q2}{\i1}These words lured\Nmen to the Grand Line
+Dialogue: 0,0:00:23.75,0:00:26.92,Opening-Roger-Monologue,Narrator,0,0,0,,{\q2}{\i1}in pursuit of dreams greater than\Nthey'd ever dared to imagine!
+Dialogue: 0,0:00:26.92,0:00:29.85,Opening-Roger-Monologue,Narrator,0,0,0,,{\fad(0,400)\q2}{\i1}This is the time known as\Nthe Great Pirate Era!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=42}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=43}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=48}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:01:49.96,0:01:59.95,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=49}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=50}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:02:00.35,0:02:04.31,Episode Title-207-,,0,0,0,,{\blur0.5\fad(729,0)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(688,729,\1a&H00&)}To the Sea
+Dialogue: 1,0:02:00.35,0:02:04.31,Episode Title-207-,,0,0,0,,{\blur0.5\fad(729,0)\c&HE7E6E6&\bord0\4a&HFF&}To the Sea
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=51}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=52}===============================DIALOGUE============================
+Dialogue: 50,0:02:14.61,0:02:17.62,Main-207-,Pirate I,0,0,0,,That crazy rubber guy\Nbeat Captain Kuro!
+Dialogue: 50,0:02:17.62,0:02:19.87,Main-207-,Pirate I,0,0,0,,Not even the Marines\Nwere a match for Kuro,
+Dialogue: 50,0:02:19.87,0:02:23.29,Main-207-,Pirate I,0,0,0,,Man of a Thousand Plans!\NAnd this guy still beat him!
+Dialogue: 50,0:02:23.29,0:02:25.46,Main-207-,Pirate A,0,0,0,,Just...\Njust who are you?!
+Dialogue: 50,0:02:25.46,0:02:27.08,Main-207-,Luffy,0,0,0,,I'm Monkey D. Luffy.
+Dialogue: 50,0:02:27.08,0:02:31.00,Main-207-,Luffy,0,0,0,,The only time a pirate should abandon\Nhis name is when he dies!
+Dialogue: 50,0:02:31.51,0:02:34.55,Main-207-,Luffy,0,0,0,,I would never lose to a coward\Nwho ditches his name,
+Dialogue: 50,0:02:34.55,0:02:37.09,Main-207-,Luffy,0,0,0,,betrays his friends,\Nand runs from life on the sea.
+Dialogue: 50,0:02:37.09,0:02:40.93,Main-207-,Luffy,0,0,0,,Uh... Luffy... I never heard\Nthat name before.
+Dialogue: 50,0:02:40.93,0:02:44.39,Main-207-,Luffy,0,0,0,,You should remember my name\Nfor the rest of your lives.
+Dialogue: 50,0:02:44.39,0:02:47.73,Main-207-,Luffy,0,0,0,,'Cause one of these days I'm\Ngonna be King of the Pirates!
+Dialogue: 50,0:02:49.56,0:02:50.69,Main-207-,Pirates,0,0,0,,You are?
+Dialogue: 50,0:02:52.65,0:02:55.45,Main-207-,Luffy,0,0,0,,Now get outta here!
+Dialogue: 50,0:02:57.07,0:02:59.58,Main-207-,Pirates,0,0,0,,And never come back!
+Dialogue: 50,0:03:10.34,0:03:11.92,Main-207-,Nami,0,0,0,,Ya did good, Luffy.
+Dialogue: 50,0:03:15.72,0:03:20.55,Main-207-,Nami,0,0,0,,{\q2}I'd expect even you to collapse\Nafter what you just went through. Say...
+Dialogue: 50,0:03:21.97,0:03:23.89,Main-207-,Nami,0,0,0,,Tell me, why were you\Nso mad earlier?
+Dialogue: 50,0:03:24.22,0:03:26.48,Main-207-,Luffy,0,0,0,,'Cause I truly hate\Npeople like them.
+Dialogue: 50,0:03:26.89,0:03:28.35,Main-207-,Luffy,0,0,0,,They're so wrong.
+Dialogue: 50,0:03:29.27,0:03:31.86,Main-207-,Luffy,0,0,0,,That is not how\Nfriends should act.
+Dialogue: 50,0:03:31.86,0:03:33.11,Main-207-,Nami,0,0,0,,What are you talking about?
+Dialogue: 50,0:03:34.40,0:03:37.57,Main-207-,Nami,0,0,0,,Of course it isn't.\NMost pirates aren't the brave,
+Dialogue: 50,0:03:37.57,0:03:40.03,Main-207-,Nami,0,0,0,,honorable people you always\Nmake them out to be.
+Dialogue: 50,0:03:40.41,0:03:41.78,Main-207-,Nami,0,0,0,,I want some meat.
+Dialogue: 50,0:03:42.54,0:03:44.50,Main-207-,Nami,0,0,0,,You're unbelievable!
+Dialogue: 50,0:03:51.71,0:03:55.51,Main-207-,Usopp,0,0,0,,{\q2}Hey, guys, think you can keep\Neverything that just happened here secret?
+Dialogue: 50,0:03:55.51,0:03:56.92,Main-207-,Carrot,0,0,0,,What? A secret!
+Dialogue: 50,0:03:56.92,0:03:59.26,Main-207-,Carrot,0,0,0,,Why would we want\Nto keep all this a secret?!
+Dialogue: 50,0:03:59.26,0:04:00.34,Main-207-,Pepper,0,0,0,,Yeah! Why, huh?
+Dialogue: 50,0:04:00.34,0:04:03.10,Main-207-,Pepper,0,0,0,,We put our lives on the line\Nto save the village!
+Dialogue: 50,0:04:03.10,0:04:05.18,Main-207-,Onion,0,0,0,,Now everyone'll change\Ntheir opinion of you, so
+Dialogue: 50,0:04:05.18,0:04:08.56,Main-207-,Onion,0,0,0,,instead of being Usopp the liar,\Nyou'll be Usopp the hero!
+Dialogue: 50,0:04:08.56,0:04:09.60,Main-207-,All,0,0,0,,– Yeah!\N– Yeah!
+Dialogue: 50,0:04:10.27,0:04:11.52,Main-207-,Kaya,0,0,0,,Really, Usopp...
+Dialogue: 50,0:04:11.52,0:04:13.57,Main-207-,Kaya,0,0,0,,You need to clear up\Nthis misunderstanding.
+Dialogue: 50,0:04:14.73,0:04:17.36,Main-207-,Usopp,0,0,0,,Misunderstanding...?\NI was known as the village liar
+Dialogue: 50,0:04:17.36,0:04:19.49,Main-207-,Usopp,0,0,0,,because I lied\Nall the time, Miss Kaya.
+Dialogue: 50,0:04:20.36,0:04:22.49,Main-207-,Usopp,0,0,0,,They were right\Nto not believe me.
+Dialogue: 50,0:04:22.49,0:04:26.45,Main-207-,Usopp,0,0,0,,{\q2}Besides, there's no point in scaring\Npeople with something that's already over.
+Dialogue: 50,0:04:26.45,0:04:29.00,Main-207-,Usopp,0,0,0,,And I seriously doubt\Nthat any more pirates like Kuro
+Dialogue: 50,0:04:29.00,0:04:31.92,Main-207-,Usopp,0,0,0,,and his gang will show up.\NThere's no reason for pirates
+Dialogue: 50,0:04:31.92,0:04:34.42,Main-207-,Usopp,0,0,0,,to attack our out-of-the-way\Nlittle village.
+Dialogue: 50,0:04:35.46,0:04:38.63,Main-207-,Usopp,0,0,0,,So listen up! Pretend\Nthis never happened! 'Kay?
+Dialogue: 50,0:04:39.05,0:04:42.68,Main-207-,Usopp,0,0,0,,This was all just another one\Nof my great big lies.
+Dialogue: 50,0:04:46.47,0:04:47.89,Main-207-,Usopp,0,0,0,,Now I won't force\Nyou to, but...
+Dialogue: 50,0:04:47.89,0:04:52.15,Main-207-,Usopp,0,0,0,,{\q2}No, I can do it! I'll do whatever it takes\Nfor the good of the village, Captain!
+Dialogue: 50,0:04:52.15,0:04:53.19,Main-207-,Pepper,0,0,0,,Yeah, me too!
+Dialogue: 50,0:04:53.19,0:04:56.36,Main-207-,Pepper,0,0,0,,Me too. My lips\Nare totally sealed, I promise!
+Dialogue: 50,0:04:57.03,0:05:00.78,Main-207-,Usopp,0,0,0,,Kaya... Will you...\NWill you tell?
+Dialogue: 50,0:05:03.74,0:05:04.58,Main-207-,Kaya,0,0,0,,No.
+Dialogue: 50,0:05:09.25,0:05:11.37,Main-207-,Kaya,0,0,0,,Something just isn't\Nright this morning.
+Dialogue: 50,0:05:11.37,0:05:12.96,Main-207-,Kaya,0,0,0,,Where is Usopp?
+Dialogue: 50,0:05:13.33,0:05:16.04,Main-207-,Usopp,0,0,0,,It kinda throws everything off\Nif he's not around.
+Dialogue: 50,0:05:16.04,0:05:17.46,Main-207-,Usopp,0,0,0,,I feel so bored.
+Dialogue: 50,0:05:18.71,0:05:20.05,Main-207-,Little Girl,0,0,0,,Mama!
+Dialogue: 50,0:05:20.05,0:05:23.26,Main-207-,Little Girl,0,0,0,,Is that screaming liar guy\Nnot coming to town today?
+Dialogue: 50,0:05:23.64,0:05:25.39,Main-207-,Man,0,0,0,,That lying little twerp!
+Dialogue: 50,0:05:26.10,0:05:27.68,Main-207-,Merry Man,0,0,0,,Where the heck is he?
+Dialogue: 50,0:05:28.60,0:05:31.85,Main-207-,Merry Man,0,0,0,,You don't think I hurt\Nhis feelings yesterday, do you?
+Dialogue: 50,0:05:31.85,0:05:33.19,Main-207-,Merry Man,0,0,0,,Oh, don't worry.
+Dialogue: 50,0:05:33.19,0:05:35.11,Main-207-,Merry Man,0,0,0,,{\q2}He'll be up to his old tricks in no time.
+Dialogue: 50,0:05:35.82,0:05:37.02,Main-207-,Man,0,0,0,,I hope so.
+Dialogue: 50,0:05:42.11,0:05:43.32,Main-207-,Usopp,0,0,0,,Thanks, guys!
+Dialogue: 50,0:05:43.32,0:05:46.03,Main-207-,Usopp,0,0,0,,I wouldn't have been able\Nto protect the village without you.
+Dialogue: 50,0:05:46.41,0:05:48.33,Main-207-,Zoro,0,0,0,,Give credit where credit's due.
+Dialogue: 50,0:05:48.33,0:05:51.87,Main-207-,Zoro,0,0,0,,{\q2}If you'd just stood by and done nothing,\NI wouldn't have done anything, either.
+Dialogue: 50,0:05:52.33,0:05:53.75,Main-207-,Luffy,0,0,0,,Yeah! Same here!
+Dialogue: 50,0:05:53.75,0:05:55.54,Main-207-,Nami,0,0,0,,Who cares about any of that?
+Dialogue: 50,0:05:55.54,0:05:58.17,Main-207-,Nami,0,0,0,,I've got my hands\Non this sweet, sweet treasure now.
+Dialogue: 50,0:05:58.17,0:06:00.01,Main-207-,Nami,0,0,0,,And I couldn't be happier.
+Dialogue: 50,0:06:03.63,0:06:05.72,Main-207-,Usopp,0,0,0,,Everything that happened\Nhere today helped me.
+Dialogue: 50,0:06:05.72,0:06:08.31,Main-207-,Usopp,0,0,0,,I've just come to a very\Ndifficult decision...
+Dialogue: 50,0:06:08.68,0:06:09.35,Main-207-,Luffy,0,0,0,,Uh?!
+Dialogue: 50,0:06:15.56,0:06:18.73,Main-207-,Carrot,0,0,0,,Captain Usopp! What\Ndid you want to talk to us about?
+Dialogue: 50,0:06:18.73,0:06:22.70,Main-207-,Usopp,0,0,0,,{\q2}The three of you fought well\Nagainst those terrible Black Cat Pirates.
+Dialogue: 50,0:06:24.11,0:06:27.70,Main-207-,Usopp,0,0,0,,As Captain, I'm proud of you\Nfor being so brave and courageous.
+Dialogue: 50,0:06:28.66,0:06:31.50,Main-207-,Usopp,0,0,0,,Thanks to you, we overcame\Nour biggest and most important
+Dialogue: 50,0:06:31.50,0:06:34.16,Main-207-,Usopp,0,0,0,,battle since we formed\Nthe Usopp Pirates five years ago.
+Dialogue: 50,0:06:34.16,0:06:37.46,Main-207-,Usopp,0,0,0,,{\q2}That was when you three brave soldiers\Nwere only four years old. Remember?
+Dialogue: 50,0:06:37.46,0:06:38.46,Main-207-,Children,0,0,0,,– Yep!\N– Yep!
+Dialogue: 50,0:06:38.46,0:06:39.75,Main-207-,Usopp,0,0,0,,Now I know this\Nis sudden, but...
+Dialogue: 50,0:06:40.67,0:06:43.67,Main-207-,Usopp,0,0,0,,I've decided that I'm gonna\Nset out to sea by myself.
+Dialogue: 50,0:06:46.43,0:06:49.60,Main-207-,Usopp,0,0,0,,I'm finally gonna leave this place\Nand become a real pirate!
+Dialogue: 50,0:06:54.64,0:06:56.69,Main-207-,Usopp,0,0,0,,At first, I wasn't sure\Nwhat I would do.
+Dialogue: 50,0:06:56.69,0:06:59.90,Main-207-,Usopp,0,0,0,,I couldn't decide if I wanted\Nto stay here forever or not.
+Dialogue: 50,0:06:59.90,0:07:03.86,Main-207-,Usopp,0,0,0,,But once I saw them, I knew deep\Nin my heart what I must do.
+Dialogue: 50,0:07:03.86,0:07:08.74,Main-207-,Usopp,0,0,0,,I feel that, as a man,\NI must set out to the vast ocean. So...
+Dialogue: 50,0:07:08.74,0:07:11.95,Main-207-,Usopp,0,0,0,,– I'm leaving this place behind!\N– Uh?
+Dialogue: 50,0:07:12.83,0:07:16.67,Main-207-,Usopp,0,0,0,,I leave for one reason!\NWhen the great pirate flag beckons,
+Dialogue: 50,0:07:16.67,0:07:20.25,Main-207-,Usopp,0,0,0,,you must heed its call!
+Dialogue: 50,0:07:21.59,0:07:24.17,Main-207-,Carrot,0,0,0,,Captain!\NSay it isn't so!
+Dialogue: 50,0:07:26.18,0:07:27.93,Main-207-,Carrot,0,0,0,,You're lying again, right?!
+Dialogue: 50,0:07:27.93,0:07:30.93,Main-207-,Pepper,0,0,0,,Isn't that a bit hasty?!\NThere's no reason to leave!
+Dialogue: 50,0:07:30.93,0:07:32.93,Main-207-,Pepper,0,0,0,,I thought you loved\Nthis village!
+Dialogue: 50,0:07:32.93,0:07:36.48,Main-207-,Onion,0,0,0,,And what's gonna happen\Nto the Usopp Pirates without you?
+Dialogue: 50,0:07:37.85,0:07:40.48,Main-207-,Usopp,0,0,0,,You've been so good to me, guys.
+Dialogue: 50,0:07:40.48,0:07:43.32,Main-207-,Usopp,0,0,0,,I plan to leave\Nwithout telling the villagers.
+Dialogue: 50,0:07:43.32,0:07:44.99,Main-207-,Usopp,0,0,0,,Give them my regards.
+Dialogue: 50,0:07:46.03,0:07:47.36,Main-207-,Usopp,0,0,0,,Captain...
+Dialogue: 50,0:07:47.36,0:07:48.78,Main-207-,Usopp,0,0,0,,No, I don't want to!
+Dialogue: 50,0:07:48.78,0:07:51.74,Main-207-,Usopp,0,0,0,,Don't go, Captain!\NJust stay here! Please.
+Dialogue: 50,0:07:53.04,0:07:55.96,Main-207-,Usopp,0,0,0,,Usopp Pirates.\NDo you remember this place?
+Dialogue: 50,0:07:56.50,0:08:00.54,Main-207-,Usopp,0,0,0,,This is where we first met\Nand formed the Usopp Pirates.
+Dialogue: 50,0:08:08.22,0:08:09.38,Flashbacks-207-,Usopp,0,0,0,,Finished!
+Dialogue: 50,0:08:09.38,0:08:11.26,Flashbacks-207-,Carrot,0,0,0,,Hey, it's that liar guy!
+Dialogue: 50,0:08:11.26,0:08:12.93,Flashbacks-207-,Usopp,0,0,0,,Huh?\NWho are you guys?
+Dialogue: 50,0:08:12.93,0:08:14.68,Flashbacks-207-,Usopp,0,0,0,,And why are you\Nso buddy-buddy with me?
+Dialogue: 50,0:08:14.68,0:08:16.64,Flashbacks-207-,Usopp,0,0,0,,Well, duh! You're famous!
+Dialogue: 50,0:08:16.64,0:08:18.31,Flashbacks-207-,Usopp,0,0,0,,Yeah. You're\Na really famous guy!
+Dialogue: 50,0:08:19.10,0:08:21.48,Flashbacks-207-,Usopp,0,0,0,,Right! I know,\Nyou've come face to face
+Dialogue: 50,0:08:21.48,0:08:24.52,Flashbacks-207-,Usopp,0,0,0,,with the man that is known\Nthe world over as Captain Usopp!
+Dialogue: 50,0:08:25.15,0:08:28.11,Flashbacks-207-,Usopp,0,0,0,,Actually, everyone in the village\Ncalls you Liar Usopp.
+Dialogue: 50,0:08:28.49,0:08:29.90,Flashbacks-207-,Usopp,0,0,0,,Ah!
+Dialogue: 50,0:08:29.90,0:08:34.08,Flashbacks-207-,Usopp,0,0,0,,{\q2}'Kay! From this day forth, you're\Nofficially members of the Usopp Pirates!
+Dialogue: 50,0:08:34.08,0:08:34.95,Flashbacks-207-,All,0,0,0,,– Huh?\N– Huh?
+Dialogue: 50,0:08:34.95,0:08:37.00,Flashbacks-207-,Usopp,0,0,0,,C'mon! Man up!
+Dialogue: 50,0:08:39.00,0:08:41.08,Main-207-,Usopp,0,0,0,,A lot's happened\Nsince then, huh?
+Dialogue: 50,0:08:41.96,0:08:45.25,Flashbacks-207-,Usopp,0,0,0,,A Cerberus!\NScare it away!
+Dialogue: 50,0:08:45.80,0:08:49.30,Flashbacks-207-,Usopp,0,0,0,,A dragon! Capture it!
+Dialogue: 50,0:08:49.88,0:08:51.47,Flashbacks-207-,Usopp,0,0,0,,{\fad(150,150)}Flour Star!
+Dialogue: 50,0:08:52.01,0:08:53.93,Flashbacks-207-,Pepper,0,0,0,,You're amazing, Captain!
+Dialogue: 50,0:08:55.39,0:08:58.68,Flashbacks-207-,Usopp,0,0,0,,But of course! I'm\Na brave warrior of the sea!
+Dialogue: 50,0:08:59.56,0:09:02.65,Main-207-,Usopp,0,0,0,,Please don't talk about\Nthe old days! I can't stand it!
+Dialogue: 50,0:09:02.65,0:09:04.98,Main-207-,Usopp,0,0,0,,Pepper's right!\NIt's much too painful.
+Dialogue: 50,0:09:04.98,0:09:07.86,Main-207-,Onion,0,0,0,,This kind of lie isn't like you,\NCaptain! It's not fun.
+Dialogue: 50,0:09:07.86,0:09:10.07,Main-207-,Onion,0,0,0,,Why would you say\Nthat you're going to leave us?
+Dialogue: 50,0:09:10.74,0:09:13.03,Main-207-,Carrot,0,0,0,,You're not serious, are you?
+Dialogue: 50,0:09:13.53,0:09:16.41,Main-207-,Onion,0,0,0,,You're being stupid,\NCaptain! Stupid!
+Dialogue: 50,0:09:25.34,0:09:27.34,Main-207-,Usopp,0,0,0,,Alright, men! Tell me\Nwhat all your ambitions are!
+Dialogue: 50,0:09:27.34,0:09:30.38,Main-207-,Usopp,0,0,0,,When I grow up, my dream\Nis... to run a pub!
+Dialogue: 50,0:09:30.38,0:09:33.30,Main-207-,Usopp,0,0,0,,My whole life I've wanted\Nto be a master carpenter!
+Dialogue: 50,0:09:33.30,0:09:35.39,Main-207-,Usopp,0,0,0,,My goal is to become a writer!
+Dialogue: 50,0:09:35.76,0:09:37.81,Main-207-,Usopp,0,0,0,,Then, swear to me now\Nthat each of you
+Dialogue: 50,0:09:37.81,0:09:41.39,Main-207-,Usopp,0,0,0,,will continue on your paths!\NPromise me that you will never
+Dialogue: 50,0:09:41.39,0:09:44.06,Main-207-,Usopp,0,0,0,,let the fires\Nof your ambitions die out!
+Dialogue: 50,0:09:46.69,0:09:48.98,Main-207-,Usopp,0,0,0,,As of today...
+Dialogue: 50,0:09:48.98,0:09:49.74,Main-207-,Usopp,0,0,0,,our group...
+Dialogue: 50,0:09:49.74,0:09:58.24,Main-207-,Usopp,0,0,0,,the Usopp Pirates...
+Dialogue: 50,0:09:58.24,0:10:02.16,Main-207-,Usopp,0,0,0,,{\fad(0,3230)}are disbanded!
+Dialogue: 50,0:10:07.59,0:10:10.38,Main-207-,Zoro,0,0,0,,Now that we've eaten,\Nwe should probably get going.
+Dialogue: 50,0:10:10.38,0:10:11.22,Main-207-,Kaya,0,0,0,,Yeah, you're right.
+Dialogue: 50,0:10:12.88,0:10:14.22,Main-207-,Kaya,0,0,0,,Here you are!
+Dialogue: 50,0:10:14.80,0:10:15.89,Main-207-,Kaya,0,0,0,,Hello there, Miss!
+Dialogue: 50,0:10:15.89,0:10:17.80,Main-207-,Kaya,0,0,0,,Are you all right\Nbeing out of bed?
+Dialogue: 50,0:10:17.80,0:10:18.22,Main-207-,Kaya,0,0,0,,Yes.
+Dialogue: 50,0:10:19.68,0:10:22.23,Main-207-,Kaya,0,0,0,,I think now I can\Ntruly start recovering.
+Dialogue: 50,0:10:22.23,0:10:24.19,Main-207-,Kaya,0,0,0,,You see, my sickness\Nthis last year was caused
+Dialogue: 50,0:10:24.19,0:10:26.60,Main-207-,Kaya,0,0,0,,by the mental shock of losing\Nboth my parents.
+Dialogue: 50,0:10:26.90,0:10:30.15,Main-207-,Kaya,0,0,0,,And Usopp's friendship\Nhelped me start getting better.
+Dialogue: 50,0:10:30.78,0:10:32.78,Main-207-,Kaya,0,0,0,,I can't stay in bed\Nforever, you know.
+Dialogue: 50,0:10:34.95,0:10:37.57,Main-207-,Kaya,0,0,0,,I've prepared a present for you\Nfrom the bottom of my heart
+Dialogue: 50,0:10:37.57,0:10:40.20,Main-207-,Kaya,0,0,0,,to show you how grateful I am\Nfor everything you've done here.
+Dialogue: 50,0:10:40.74,0:10:43.29,Main-207-,Kaya,0,0,0,,I'd be honored\Nif you'd accept it.
+Dialogue: 50,0:10:48.88,0:10:49.67,Main-207-,Usopp,0,0,0,,All packed!
+Dialogue: 50,0:10:50.25,0:10:52.63,Main-207-,Usopp,0,0,0,,Guess it's farewell\Nto this house, too.
+Dialogue: 50,0:10:59.18,0:10:59.68,Main-207-,Usopp,0,0,0,,Hey!
+Dialogue: 50,0:11:06.48,0:11:08.48,Main-207-,Usopp,0,0,0,,I can't get out!
+Dialogue: 50,0:11:11.11,0:11:12.53,Main-207-,Usopp,0,0,0,,This stupid backpack!
+Dialogue: 50,0:11:31.46,0:11:33.00,Main-207-,Luffy,0,0,0,,A real caravel!
+Dialogue: 50,0:11:34.21,0:11:36.76,Main-207-,Luffy,0,0,0,,Are you actually\Ngiving this to us?!
+Dialogue: 50,0:11:36.76,0:11:39.22,Main-207-,Kaya,0,0,0,,Mm-hm. As a token\Nof my appreciation.
+Dialogue: 50,0:11:41.10,0:11:42.47,Main-207-,Merry,0,0,0,,It's a slightly older model,
+Dialogue: 50,0:11:42.47,0:11:45.60,Main-207-,Merry,0,0,0,,but I personally designed\Nit and she sails like a dream.
+Dialogue: 50,0:11:46.44,0:11:51.23,Main-207-,Merry,0,0,0,,{\q2}She has a carvel-make caravel with lateen\Nsails and a central stern rudder.
+Dialogue: 50,0:11:51.23,0:11:55.15,Main-207-,Merry,0,0,0,,She's a fine ship,\Nand her name is the {\i1}Going Merry{\i0}.
+Dialogue: 50,0:11:57.11,0:11:58.91,Main-207-,Merry,0,0,0,,Allow me to explain the rigging.
+Dialogue: 50,0:11:58.91,0:12:02.78,Main-207-,Merry,0,0,0,,First, about the clew-garnet yard\Nadjustment, it may seem a little...
+Dialogue: 50,0:12:02.78,0:12:05.41,Main-207-,Merry,0,0,0,,Hold on! You'd be better off just\Nexplaining the technical stuff to me!
+Dialogue: 50,0:12:06.20,0:12:09.42,Main-207-,Luffy,0,0,0,,What a cool ship!\NHave you guys seen the front?
+Dialogue: 50,0:12:09.42,0:12:11.71,Main-207-,Luffy,0,0,0,,It's totally awesome!
+Dialogue: 50,0:12:12.00,0:12:15.96,Main-207-,Kaya,0,0,0,,We've loaded it with all the provisions\Nyou might need on a long voyage.
+Dialogue: 50,0:12:15.96,0:12:18.59,Main-207-,Luffy,0,0,0,,Thanks! It leaves\Nnothing to beat tired!
+Dialogue: 50,0:12:18.59,0:12:20.72,Main-207-,Usopp,0,0,0,,That's "leaves nothing\Nto be desired," idiot.
+Dialogue: 50,0:12:23.10,0:12:23.60,Main-207-,All,0,0,0,,– Uh?!\N– Uh?!
+Dialogue: 50,0:12:23.60,0:12:25.10,Main-207-,Usopp,0,0,0,,Somebody stop this thing!
+Dialogue: 50,0:12:25.10,0:12:26.89,Main-207-,Luffy,0,0,0,,Oh, no, Usopp!
+Dialogue: 50,0:12:28.35,0:12:30.85,Main-207-,Luffy,0,0,0,,Hey, what's\Nhe doing? Looks fun.
+Dialogue: 50,0:12:30.85,0:12:32.40,Main-207-,Zoro,0,0,0,,Well, we'd better stop him.
+Dialogue: 50,0:12:32.40,0:12:34.78,Main-207-,Zoro,0,0,0,,That weirdo is on a collision\Ncourse with our boat.
+Dialogue: 50,0:12:39.24,0:12:40.99,Main-207-,Usopp,0,0,0,,Uh. Hey, thanks, guys.
+Dialogue: 50,0:12:40.99,0:12:41.82,Main-207-,Usopp,0,0,0,,Anytime.
+Dialogue: 50,0:12:42.49,0:12:44.12,Main-207-,Kaya,0,0,0,,You're really doing it.
+Dialogue: 50,0:12:44.12,0:12:45.95,Main-207-,Kaya,0,0,0,,You're gonna take\Nto the ocean.
+Dialogue: 50,0:12:45.95,0:12:46.79,Main-207-,Usopp,0,0,0,,Yeah.
+Dialogue: 50,0:12:47.66,0:12:50.46,Main-207-,Usopp,0,0,0,,{\q2}I've decided to get going\Nbefore I have time to change my mind.
+Dialogue: 50,0:12:52.54,0:12:53.84,Main-207-,Usopp,0,0,0,,Please, don't stop me.
+Dialogue: 50,0:12:53.84,0:12:56.46,Main-207-,Kaya,0,0,0,,I won't. I know\Nit's time for you to go.
+Dialogue: 50,0:12:56.84,0:12:58.97,Main-207-,Usopp,0,0,0,,Kaya, don't be sad about it.
+Dialogue: 50,0:12:59.55,0:13:01.80,Main-207-,Usopp,0,0,0,,Just think, the next time\NI come back here,
+Dialogue: 50,0:13:01.80,0:13:05.35,Main-207-,Usopp,0,0,0,,I'll tell you about adventures that'll\Nsound more like lies than my old lies.
+Dialogue: 50,0:13:06.89,0:13:09.14,Main-207-,Kaya,0,0,0,,Good. I'll look forward to it.
+Dialogue: 50,0:13:09.85,0:13:12.44,Main-207-,Usopp,0,0,0,,You guys take care!\NI hope we meet again sometime!
+Dialogue: 50,0:13:13.90,0:13:14.52,Main-207-,Usopp,0,0,0,,How come?!
+Dialogue: 50,0:13:14.90,0:13:16.86,Main-207-,Usopp,0,0,0,,Uh. Well... Because I...
+Dialogue: 50,0:13:16.86,0:13:19.03,Main-207-,Usopp,0,0,0,,Are you antisocial\Nor something...?
+Dialogue: 50,0:13:19.03,0:13:20.95,Main-207-,Usopp,0,0,0,,I'm taking off for life\Non the high seas,
+Dialogue: 50,0:13:20.95,0:13:23.45,Main-207-,Usopp,0,0,0,,and I hope that we'll eventually\Nmeet again; that's all.
+Dialogue: 50,0:13:23.82,0:13:25.53,Main-207-,Zoro,0,0,0,,What are you talkin' about?
+Dialogue: 50,0:13:25.53,0:13:26.45,Main-207-,Zoro,0,0,0,,Get on already!
+Dialogue: 50,0:13:26.45,0:13:27.33,Main-207-,Usopp,0,0,0,,Huh?!
+Dialogue: 50,0:13:27.66,0:13:29.79,Main-207-,Usopp,0,0,0,,We're friends.\NRight? So get on.
+Dialogue: 50,0:13:33.21,0:13:34.38,Main-207-,Usopp,0,0,0,,This is it...
+Dialogue: 50,0:13:35.54,0:13:38.67,Main-207-,Usopp,0,0,0,,I'm really a pirate captain now!
+Dialogue: 50,0:13:38.67,0:13:41.51,Main-207-,Luffy,0,0,0,,Don't be stupid,\NUsopp! I'm the captain!
+Dialogue: 50,0:14:02.78,0:14:04.57,Main-207-,Carrot,0,0,0,,There goes the captain...
+Dialogue: 50,0:14:04.57,0:14:07.91,Main-207-,Pepper,0,0,0,,{\q2}He fell in with some pretty awesome\Npeople, so I'm not too worried.
+Dialogue: 50,0:14:07.91,0:14:09.74,Main-207-,Onion,0,0,0,,Yeah, he'll be safe with them.
+Dialogue: 50,0:14:09.74,0:14:12.41,Main-207-,Onion,0,0,0,,I've never seen\Nanybody as strong as they are.
+Dialogue: 50,0:14:12.96,0:14:14.92,Main-207-,Onion,0,0,0,,He's always talked\Nabout becoming a pirate,
+Dialogue: 50,0:14:14.92,0:14:16.75,Main-207-,Onion,0,0,0,,and now he's headed off\Nto live his dreams!
+Dialogue: 50,0:14:16.75,0:14:20.00,Main-207-,Onion,0,0,0,,{\q2}You know, the villagers are gonna be sad\Nwhen we break the news to 'em.
+Dialogue: 50,0:14:20.00,0:14:23.72,Main-207-,Onion,0,0,0,,{\q2}Our captain was the only person\Nwho could liven things up around here.
+Dialogue: 50,0:14:24.05,0:14:25.89,Main-207-,Onion,0,0,0,,And now he's gone.
+Dialogue: 50,0:14:28.14,0:14:30.43,Main-207-,Onion,0,0,0,,Hey! I just had a great idea!
+Dialogue: 50,0:14:30.43,0:14:31.93,Main-207-,Onion & Carrot,0,0,0,,– What is it?\N– What is it?
+Dialogue: 50,0:14:33.14,0:14:34.06,Main-207-,Kaya,0,0,0,,Merry...
+Dialogue: 50,0:14:34.06,0:14:35.35,Main-207-,Merry,0,0,0,,Yes?
+Dialogue: 50,0:14:35.35,0:14:37.90,Main-207-,Kaya,0,0,0,,Lying hurts... A lot.
+Dialogue: 50,0:14:37.90,0:14:39.94,Main-207-,Merry,0,0,0,,Are you referring\Nto Klahadore?
+Dialogue: 50,0:14:41.69,0:14:42.49,Main-207-,Kaya,0,0,0,,No.
+Dialogue: 50,0:14:43.61,0:14:45.95,Main-207-,Merry,0,0,0,,You must be talking\Nabout Usopp.
+Dialogue: 50,0:14:45.95,0:14:48.95,Main-207-,Merry,0,0,0,,You really wanted\Nhim to stay, didn't you?
+Dialogue: 50,0:14:51.70,0:14:56.08,Main-207-,Merry,0,0,0,,Miss Kaya. Years ago, one\Nof the villagers told me a story
+Dialogue: 50,0:14:56.08,0:14:58.71,Main-207-,Merry,0,0,0,,about your good friend\NUsopp's childhood.
+Dialogue: 50,0:15:00.30,0:15:04.01,Main-207-,Merry,0,0,0,,Only a short time after his father\Nleft the village to become a pirate.
+Dialogue: 50,0:15:04.01,0:15:07.26,Main-207-,Merry,0,0,0,,His mother, whom he was very\Nclose to, passed away.
+Dialogue: 50,0:15:07.59,0:15:08.34,Main-207-,Kaya,0,0,0,,Uh?
+Dialogue: 50,0:15:10.01,0:15:14.18,Flashbacks-207-,Usopp,0,0,0,,{\t(3691,0,1,\c&H000000&\3c&H000000&)}Pirates!\NPirates are here!
+Dialogue: 50,0:15:14.94,0:15:15.89,Flashbacks-207-,Usopp,0,0,0,,Pirates are here!
+Dialogue: 50,0:15:16.48,0:15:17.98,Flashbacks-207-,Usopp,0,0,0,,Dad's pirates are here,\NMom! They're here!
+Dialogue: 50,0:15:17.98,0:15:21.11,Flashbacks-207-,Usopp,0,0,0,,{\an8}Hold on, Usopp, you\Nmustn't shout! Calm down!
+Dialogue: 50,0:15:22.32,0:15:24.82,Flashbacks-207-,Usopp,0,0,0,,Mom, we're saved! Dad\Nfinally came back for us!
+Dialogue: 50,0:15:25.65,0:15:29.74,Flashbacks-207-,Usopp,0,0,0,,Uh. There you go with your\Nwild imagination again.
+Dialogue: 50,0:15:29.74,0:15:30.95,Flashbacks-207-,Usopp,0,0,0,,You silly boy.
+Dialogue: 50,0:15:30.95,0:15:33.70,Flashbacks-207-,Usopp,0,0,0,,It's true. He always said\Nhe'd come back for us
+Dialogue: 50,0:15:33.70,0:15:36.42,Flashbacks-207-,Usopp,0,0,0,,and take us with him\Nwhen you got better, didn't he, Mom?
+Dialogue: 50,0:15:37.29,0:15:38.62,Flashbacks-207-,Banchina,0,0,0,,Usopp, my dear.
+Dialogue: 50,0:15:38.62,0:15:41.13,Flashbacks-207-,Banchina,0,0,0,,Your father\Nwon't be coming back.
+Dialogue: 50,0:15:42.59,0:15:48.01,Flashbacks-207-,Banchina,0,0,0,,{\q2}But... I'm proud to have married such\Na brave man who dared to chase his dreams.
+Dialogue: 50,0:15:48.80,0:15:50.68,Flashbacks-207-,Usopp,0,0,0,,I heard about a special medicine...
+Dialogue: 50,0:15:50.68,0:15:53.01,Flashbacks-207-,Usopp,0,0,0,,This stuff can cure\Nany sickness!
+Dialogue: 50,0:15:53.01,0:15:57.02,Flashbacks-207-,Usopp,0,0,0,,So silly. You dream too much.
+Dialogue: 50,0:15:57.02,0:16:02.02,Flashbacks-207-,Usopp,0,0,0,,I am a dreamer! And I'm silly!\NIt's true. I'm proud of it!
+Dialogue: 50,0:16:02.02,0:16:04.57,Flashbacks-207-,Usopp,0,0,0,,After all, I'm\Nthe son of a pirate!
+Dialogue: 50,0:16:05.40,0:16:07.40,Flashbacks-207-,Banchina,0,0,0,,Promise me one thing.
+Dialogue: 50,0:16:07.40,0:16:10.70,Flashbacks-207-,Banchina,0,0,0,,Promise me you'll grow up\Nto be brave, like him.
+Dialogue: 50,0:16:17.33,0:16:20.58,Flashbacks-207-,Usopp,0,0,0,,Pirates are coming!
+Dialogue: 50,0:16:22.17,0:16:24.17,Main-207-,Merry,0,0,0,,Perhaps out of loneliness.
+Dialogue: 50,0:16:24.17,0:16:27.13,Main-207-,Merry,0,0,0,,He continued to shout it\Nafter his mother passed away.
+Dialogue: 50,0:16:27.67,0:16:30.09,Main-207-,Merry,0,0,0,,In the hopes that one day\Nhis father's pirate ship
+Dialogue: 50,0:16:30.09,0:16:34.22,Main-207-,Merry,0,0,0,,would be at the shore, ready\Nto spirit him away to the sea,
+Dialogue: 50,0:16:34.22,0:16:36.77,Main-207-,Merry,0,0,0,,and give him a family\Nthat he never had.
+Dialogue: 50,0:16:40.23,0:16:45.69,Main-207-,Merry,0,0,0,,{\q2}The villagers say that his outlandish lies\Ncontain his most heartfelt wish.
+Dialogue: 50,0:16:46.23,0:16:49.28,Flashbacks-207-,Usopp,0,0,0,,Pirates!\NPirates are coming!
+Dialogue: 50,0:16:49.82,0:16:54.45,Main-207-,Merry,0,0,0,,{\q2}As someone else who lost both parents,\Nhe saw you as a kindred spirit,
+Dialogue: 50,0:16:54.45,0:16:57.04,Main-207-,Merry,0,0,0,,and he couldn't sit\Nby and ignore your suffering.
+Dialogue: 50,0:16:58.54,0:17:03.17,Main-207-,Merry,0,0,0,,Now it's time for you, too,\Nto rise from the ashes of tragedy.
+Dialogue: 50,0:17:03.17,0:17:06.80,Main-207-,Merry,0,0,0,,And live up to the example\Nthat Usopp worked so hard to set.
+Dialogue: 50,0:17:09.13,0:17:10.05,Main-207-,Merry,0,0,0,,Yes!
+Dialogue: 50,0:17:13.93,0:17:17.39,Main-207-,Luffy,0,0,0,,Cheers to a new ship\Nand a new crewmate!
+Dialogue: 50,0:17:21.81,0:17:24.56,Main-207-,Kaya,0,0,0,,They said that they\Nwere fighting to live.
+Dialogue: 50,0:17:24.56,0:17:25.98,Main-207-,Kaya,0,0,0,,Not to die.
+Dialogue: 50,0:17:26.27,0:17:32.03,Main-207-,Kaya,0,0,0,,{\q2}Usopp's wild stories and outlandish lies\Nalways spoke of the joy of being alive.
+Dialogue: 50,0:17:32.03,0:17:36.03,Main-207-,Kaya,0,0,0,,{\q2}They helped me through my grief\Nby cheering me up and telling me to live!
+Dialogue: 50,0:17:36.03,0:17:37.29,Main-207-,Merry,0,0,0,,Indeed!
+Dialogue: 50,0:17:38.33,0:17:39.62,Main-207-,Merry,0,0,0,,Okay!
+Dialogue: 50,0:17:39.62,0:17:41.00,Main-207-,Merry,0,0,0,,We're really doing this?
+Dialogue: 50,0:17:41.00,0:17:41.71,Main-207-,Onion,0,0,0,,Mm-hm.
+Dialogue: 50,0:17:41.71,0:17:42.54,Main-207-,Pepper,0,0,0,,You bet!
+Dialogue: 50,0:17:42.54,0:17:44.83,Main-207-,Pepper,0,0,0,,We're gonna follow\Nin our great captain's footsteps!
+Dialogue: 50,0:17:47.80,0:17:51.26,Main-207-,All,0,0,0,,– Pirates! Pirates are coming!\N– Pirates! Pirates are coming!
+Dialogue: 50,0:17:51.26,0:17:52.47,Main-207-,All,0,0,0,,Look out, everybody!
+Dialogue: 50,0:17:52.47,0:17:55.55,Main-207-,Kaya,0,0,0,,Pirates! Run for your lives!
+Dialogue: 50,0:17:54.55,0:17:59.18,Main-207-,Kaya,0,0,0,,{\an8}My life starts now,\NMerry. I'm going to be a doctor.
+Dialogue: 50,0:17:56.51,0:17:59.43,Main-207-,Kaya,0,0,0,,– Pirates!\N– Pirates!
+Dialogue: 50,0:17:59.43,0:18:03.19,Main-207-,Merry,0,0,0,,{\an8}That's wonderful,\NMiss Kaya. Just wonderful.
+Dialogue: 50,0:18:00.89,0:18:02.89,Main-207-,Merry / All,0,0,0,,– Pirates!\N– Pirates!
+Dialogue: 50,0:18:02.89,0:18:04.31,Main-207-,All / Merry,0,0,0,,– Run!\N– Run!
+Dialogue: 50,0:18:04.31,0:18:06.02,Main-207-,Merry,0,0,0,,{\fad(0,800)}– Run, everybody!\N– Run, everybody!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=53}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=54}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=55}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=56}============================== ENDING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=57}============================== ENDING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e0;1;6
+Data: 6,_aegi_folddata,e1;1;6
+Data: 7,_aegi_folddata,e1;1;5
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e1;1;9
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e0;1;12
+Data: 12,_aegi_folddata,e1;1;12
+Data: 13,_aegi_folddata,e1;1;11
+Data: 14,_aegi_folddata,e0;1;15
+Data: 15,_aegi_folddata,e1;1;15
+Data: 16,_aegi_folddata,e0;1;17
+Data: 17,_aegi_folddata,e0;1;18
+Data: 18,_aegi_folddata,e1;1;18
+Data: 19,_aegi_folddata,e1;1;17
+Data: 20,_aegi_folddata,e0;1;21
+Data: 21,_aegi_folddata,e1;1;21
+Data: 22,_aegi_folddata,e0;1;23
+Data: 23,_aegi_folddata,e0;1;24
+Data: 24,_aegi_folddata,e1;1;24
+Data: 25,_aegi_folddata,e1;1;23
+Data: 26,_aegi_folddata,e0;1;27
+Data: 27,_aegi_folddata,e1;1;27
+Data: 28,_aegi_folddata,e0;1;29
+Data: 29,_aegi_folddata,e0;1;30
+Data: 30,_aegi_folddata,e1;1;30
+Data: 31,_aegi_folddata,e1;1;29
+Data: 32,_aegi_folddata,e0;1;33
+Data: 33,_aegi_folddata,e1;1;33
+Data: 34,_aegi_folddata,e0;1;35
+Data: 35,_aegi_folddata,e0;1;36
+Data: 36,_aegi_folddata,e1;1;36
+Data: 37,_aegi_folddata,e1;1;35
+Data: 38,_aegi_folddata,e0;1;39
+Data: 39,_aegi_folddata,e1;1;39
+Data: 40,_aegi_folddata,e0;1;41
+Data: 41,_aegi_folddata,e0;1;42
+Data: 42,_aegi_folddata,e1;1;42
+Data: 43,_aegi_folddata,e1;1;41
+Data: 48,_aegi_folddata,e0;1;49
+Data: 49,_aegi_folddata,e1;1;49
+Data: 50,_aegi_folddata,e0;1;51
+Data: 51,_aegi_folddata,e1;1;51
+Data: 52,_aegi_folddata,e0;1;53
+Data: 53,_aegi_folddata,e1;1;53
+Data: 54,_aegi_folddata,e0;1;54
+Data: 55,_aegi_folddata,e1;1;54
+Data: 56,_aegi_folddata,e0;1;55
+Data: 57,_aegi_folddata,e1;1;55

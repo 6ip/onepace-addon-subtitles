@@ -1,0 +1,678 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 1920
+LayoutResY: 1080
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: Episode-Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:31.86,0:01:41.86,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.02,Main-207+,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.90,Main-207+,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:18.96,0:00:19.00,Main-207+,OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:01:41.36,0:01:44.61,Main-207+,,0,0,0,,[chuckles]\NIt's my dream\Nto explore the world!
+Dialogue: 50,0:01:44.61,0:01:46.57,Main-207+,,0,0,0,,Sailing far and wide!
+Dialogue: 50,0:01:45.00,0:01:46.58,Main-207+,,0,0,0,,{\an8}[gasps]
+Dialogue: 50,0:01:46.58,0:01:48.54,Main-207+,,0,0,0,,Take me with you!
+Dialogue: 50,0:01:48.54,0:01:51.00,Main-207+,,0,0,0,,We should leave\Npromptly! [laughs]
+Dialogue: 50,0:01:51.00,0:01:53.13,Main-207+,,0,0,0,,{\q2}[all]\N– You really think we'd go for that?\N– You really think we'd go for that?
+Dialogue: 50,0:01:53.13,0:01:54.92,Main-207+,,0,0,0,,[Oden]\NUgh, that's enough out of you!
+Dialogue: 50,0:01:54.92,0:01:56.05,Main-207+,,0,0,0,,[all groan]
+Dialogue: 50,0:01:56.05,0:01:58.80,Main-207+,,0,0,0,,I've been held back\Nfor far too long!
+Dialogue: 50,0:01:58.80,0:02:03.14,Main-207+,,0,0,0,,I want to escape this\Nsuffocating island!
+Dialogue: 50,0:02:03.14,0:02:05.56,Main-207+,,0,0,0,,[Oden]\NPlease!\NFree me from these chains!
+Dialogue: 50,0:02:05.56,0:02:08.39,Main-207+,,0,0,0,,Lord Oden, no! Stop that!\NRaise your head!
+Dialogue: 50,0:02:08.39,0:02:09.64,Main-207+,,0,0,0,,I'm sorry.
+Dialogue: 50,0:02:09.64,0:02:11.65,Main-207+,,0,0,0,,Weren't you just trying\Nto kill our captain?
+Dialogue: 50,0:02:11.65,0:02:13.11,Main-207+,,0,0,0,,I beg you!
+Dialogue: 50,0:02:13.11,0:02:16.40,Main-207+,,0,0,0,,[Kin'emon]\NEnough! This man\Nis a pirate, not an ally!
+Dialogue: 50,0:02:16.40,0:02:17.57,Main-207+,,0,0,0,,You're a scourge!
+Dialogue: 50,0:02:17.57,0:02:20.45,Main-207+,,0,0,0,,Leave this country\Nbefore it's too late!
+Dialogue: 50,0:02:20.82,0:02:23.83,Main-207+,,0,0,0,,Well. I would leave if I could.
+Dialogue: 50,0:02:23.83,0:02:27.33,Main-207+,,0,0,0,,But as you can see, our ship\Nwas damaged on the way here,
+Dialogue: 50,0:02:27.33,0:02:29.66,Main-207+,,0,0,0,,so that presents\Na slight problem.
+Dialogue: 50,0:02:29.66,0:02:31.21,Main-207+,,0,0,0,,That won't do at all!
+Dialogue: 50,0:02:31.21,0:02:33.63,Main-207+,,0,0,0,,I'll help you repair it!
+Dialogue: 50,0:02:34.38,0:02:35.67,Main-207+,,0,0,0,,Listen well!
+Dialogue: 50,0:02:35.67,0:02:38.59,Main-207+,,0,0,0,,I cannot have you tempting\NLord Oden like this!
+Dialogue: 50,0:02:38.59,0:02:41.13,Main-207+,,0,0,0,,Repair the ship quickly and go!
+Dialogue: 50,0:02:42.09,0:02:45.72,Main-207+,,0,0,0,,[Whitebeard]\NThat's exactly my intention.
+Dialogue: 50,0:02:45.72,0:02:48.43,Main-207+,,0,0,0,,[chuckles]
+Dialogue: 50,0:02:48.43,0:02:49.93,Main-207+,,0,0,0,,[Whitebeard pirates chattering]
+Dialogue: 50,0:02:49.93,0:02:51.19,Main-207+,,0,0,0,,[Whitebeard pirate A]\NStop dragging your feet!
+Dialogue: 50,0:02:51.19,0:02:52.77,Main-207+,,0,0,0,,Bring it here!
+Dialogue: 50,0:02:53.69,0:02:56.32,Main-207+,,0,0,0,,[Cat Viper]\NHey! You ready\Nfor a snack break?
+Dialogue: 50,0:02:57.44,0:02:59.61,Main-207+,,0,0,0,,We've got some grub for ya!
+Dialogue: 50,0:03:00.40,0:03:03.24,Main-207+,,0,0,0,,Dig in! No need to be shy!
+Dialogue: 50,0:03:03.24,0:03:06.74,Main-207+,,0,0,0,,[gasps]\NThat looks good!
+Dialogue: 50,0:03:06.74,0:03:08.79,Main-207+,,0,0,0,,[both sigh]
+Dialogue: 50,0:03:06.96,0:03:08.79,Main-207+,,0,0,0,,[both laugh]
+Dialogue: 50,0:03:08.79,0:03:10.63,Main-207+,,0,0,0,,[sighs]\NThe flavor of\Na far off land!
+Dialogue: 50,0:03:10.63,0:03:12.50,Main-207+,,0,0,0,,And what, pray tell, is this?
+Dialogue: 50,0:03:12.50,0:03:14.67,Main-207+,,0,0,0,,[Whitebeard]\NIt's alcohol made from grapes.
+Dialogue: 50,0:03:14.67,0:03:17.55,Main-207+,,0,0,0,,So many things out there\NI need to see.
+Dialogue: 50,0:03:17.55,0:03:18.72,Main-207+,,0,0,0,,Show me more!
+Dialogue: 50,0:03:18.72,0:03:19.72,Main-207+,,0,0,0,,[groans]
+Dialogue: 50,0:03:19.72,0:03:21.30,Main-207+,,0,0,0,,Take me with you!
+Dialogue: 50,0:03:21.30,0:03:25.39,Main-207+,,0,0,0,,I wanna solve every\Nmystery in the world!
+Dialogue: 50,0:03:25.39,0:03:27.81,Main-207+,,0,0,0,,[Whitebeard]\NYou're not the type\Nto serve under someone.
+Dialogue: 50,0:03:27.81,0:03:29.86,Main-207+,,0,0,0,,I can see it already.
+Dialogue: 50,0:03:29.86,0:03:32.52,Main-207+,,0,0,0,,I can't let just\Nanyone on my ship.
+Dialogue: 50,0:03:32.52,0:03:34.15,Main-207+,,0,0,0,,Do you know what\Nhappens when there are
+Dialogue: 50,0:03:34.15,0:03:36.15,Main-207+,,0,0,0,,too many selfish people around?
+Dialogue: 50,0:03:36.15,0:03:37.49,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:03:37.49,0:03:40.87,Main-207+,,0,0,0,,People like you, I mean?
+Dialogue: 50,0:03:40.87,0:03:44.66,Main-207+,,0,0,0,,[screams]\NIt's too hot!
+Dialogue: 50,0:03:46.75,0:03:48.25,Main-207+,,0,0,0,,[Whitebeard]\NIt's not pretty.
+Dialogue: 50,0:03:48.25,0:03:52.04,Main-207+,,0,0,0,,I learned that the hard way\Nwith the last ship I was on.
+Dialogue: 50,0:03:54.30,0:03:58.43,Main-207+,,0,0,0,,[sighs]\NWhy not\Nset sail on your own?
+Dialogue: 50,0:03:58.43,0:04:00.97,Main-207+,,0,0,0,,I've tried over and over again!
+Dialogue: 50,0:04:00.97,0:04:03.68,Main-207+,,0,0,0,,But every damn time,\Nit ends in failure!
+Dialogue: 50,0:04:03.68,0:04:05.48,Main-207+,,0,0,0,,I may be strong,\Nbut that doesn't mean
+Dialogue: 50,0:04:05.48,0:04:07.18,Main-207+,,0,0,0,,I can navigate a ship!
+Dialogue: 50,0:04:07.44,0:04:10.73,Main-207+,,0,0,0,,Then give up on sailing\Nand do whatever your job is!
+Dialogue: 50,0:04:10.73,0:04:13.40,Main-207+,,0,0,0,,This country is\Nsuffocating me, all right?
+Dialogue: 50,0:04:13.40,0:04:15.57,Main-207+,,0,0,0,,I need to be free!
+Dialogue: 50,0:04:15.57,0:04:17.24,Main-207+,,0,0,0,,Listen, Whitebeard!
+Dialogue: 50,0:04:17.24,0:04:18.53,Main-207+,,0,0,0,,The Land of Wano has a law that
+Dialogue: 50,0:04:18.53,0:04:21.20,Main-207+,,0,0,0,,strictly bars people\Nfrom leaving here.
+Dialogue: 50,0:04:21.62,0:04:23.87,Main-207+,,0,0,0,,Lord Oden is now\Nthe Daimyo of Kuri,
+Dialogue: 50,0:04:23.87,0:04:27.12,Main-207+,,0,0,0,,so it would be inexcusable\Nfor him to break that law!
+Dialogue: 50,0:04:27.12,0:04:28.92,Main-207+,,0,0,0,,Don't tell him about that!
+Dialogue: 50,0:04:30.33,0:04:32.08,Main-207+,,0,0,0,,Well, good to know!
+Dialogue: 50,0:04:32.08,0:04:34.25,Main-207+,,0,0,0,,Seems you and I are\Non the same page.
+Dialogue: 50,0:04:34.25,0:04:37.16,Main-207+,,0,0,0,,I don't want your "Daimyo"\Non my ship, either!
+Dialogue: 50,0:04:37.16,0:04:40.58,Main-207+,,0,0,0,,Do you think I care about\Nsome stuffy old laws?
+Dialogue: 50,0:04:41.13,0:04:42.76,Main-207+,,0,0,0,,How insightful of you!
+Dialogue: 50,0:04:42.76,0:04:46.22,Main-207+,,0,0,0,,Yes! Lord Oden is\Nindispensable to our land!
+Dialogue: 50,0:04:47.93,0:04:50.72,Main-207+,,0,0,0,,[Oden]\NThat's enough! You'll be fine!
+Dialogue: 50,0:04:50.72,0:04:54.31,Main-207+,,0,0,0,,Take me to sea,\NWhitebeard! Please!
+Dialogue: 50,0:04:54.31,0:04:58.90,Main-207+,,0,0,0,,Help me! I don't wanna\Nbe the daimyo! No!
+Dialogue: 50,0:04:59.61,0:05:01.44,Main-207+,,0,0,0,,Please, don't make me go home!
+Dialogue: 50,0:05:01.44,0:05:04.44,Main-207+,,0,0,0,,This place is suffocating,\NI tell you!
+Dialogue: 50,0:05:04.44,0:05:07.78,Main-207+,,0,0,0,,Untie me, you beasts! How cruel!
+Dialogue: 50,0:05:10.16,0:05:11.66,Main-207+,,0,0,0,,[knocking]
+Dialogue: 50,0:05:11.66,0:05:13.54,Main-207+,,0,0,0,,[Oden]\NI won't give up!
+Dialogue: 50,0:05:14.75,0:05:17.12,Main-207+,,0,0,0,,You cannot stop me!
+Dialogue: 50,0:05:18.62,0:05:20.13,Main-207+,,0,0,0,,[Whitebeard pirates\Nchattering]
+Dialogue: 50,0:05:20.13,0:05:25.30,Main-207+,,0,0,0,,[Oden]\NWhitebeard! Wait for me!
+Dialogue: 50,0:05:26.82,0:05:29.32,Main-207+,,0,0,0,,[Marco]\NYou think there's only\Nfive islands in the world?
+Dialogue: 50,0:05:29.32,0:05:33.54,Main-207+,,0,0,0,,[laughs]\NNot even close!
+Dialogue: 50,0:05:33.54,0:05:35.04,Main-207+,,0,0,0,,{\q2}[both]\N– What?!\N– What?!
+Dialogue: 50,0:05:35.04,0:05:39.00,Main-207+,,0,0,0,,[Marco]\NTry 10 million!\NMaybe even 20 million. Or more!
+Dialogue: 50,0:05:40.09,0:05:41.21,Main-207+,,0,0,0,,[groans]
+Dialogue: 50,0:05:41.21,0:05:43.96,Main-207+,,0,0,0,,Jeez! You guys\Ndon't know anything!
+Dialogue: 50,0:05:43.96,0:05:46.01,Main-207+,,0,0,0,,Sailing the world is a blast!
+Dialogue: 50,0:05:46.01,0:05:47.55,Main-207+,,0,0,0,,You should try it!
+Dialogue: 50,0:05:47.86,0:05:50.66,Main-207+,,0,0,0,,The world out there\Nis a big place!
+Dialogue: 50,0:05:50.66,0:05:51.87,Main-207+,,0,0,0,,There's so many islands,
+Dialogue: 50,0:05:51.87,0:05:54.20,Main-207+,,0,0,0,,you could never\Nhope to see them all!
+Dialogue: 50,0:05:54.20,0:05:56.16,Main-207+,,0,0,0,,[Whitebeard pirates cheer]
+Dialogue: 50,0:06:05.36,0:06:07.12,Main-207+,,0,0,0,,Sneaking off?
+Dialogue: 50,0:06:08.49,0:06:10.53,Main-207+,,0,0,0,,Where might you be going?\NIt's quite late.
+Dialogue: 50,0:06:10.53,0:06:12.33,Main-207+,,0,0,0,,You frightened me half to death!
+Dialogue: 50,0:06:12.33,0:06:14.70,Main-207+,,0,0,0,,Where are you going?
+Dialogue: 50,0:06:15.58,0:06:18.29,Main-207+,,0,0,0,,Does the daimyo need your\Npermission to take a piss?
+Dialogue: 50,0:06:18.29,0:06:20.63,Main-207+,,0,0,0,,Give me a break! It's nothing!
+Dialogue: 50,0:06:20.63,0:06:24.13,Main-207+,,0,0,0,,Do take care, Lord Oden.\NThe night can be cold.
+Dialogue: 50,0:06:26.27,0:06:29.10,Main-207+,,0,0,0,,[Oden sighs]\NRidiculous!
+Dialogue: 50,0:06:30.39,0:06:31.39,Main-207+,,0,0,0,,[chuckles]
+Dialogue: 50,0:06:31.39,0:06:32.60,Main-207+,,0,0,0,,[Whitebeard]\NOden won't be happy
+Dialogue: 50,0:06:32.60,0:06:37.14,Main-207+,,0,0,0,,we snuck away\Nat night like this.
+Dialogue: 50,0:06:37.14,0:06:39.56,Main-207+,,0,0,0,,A pity, since he was so strong.
+Dialogue: 50,0:06:39.56,0:06:42.15,Main-207+,,0,0,0,,He might've been\Nan asset to the crew.
+Dialogue: 50,0:06:42.15,0:06:45.19,Main-207+,,0,0,0,,It really seemed like\NPops liked him, too.
+Dialogue: 50,0:06:45.19,0:06:46.99,Main-207+,,0,0,0,,I thought he'd say yes.
+Dialogue: 50,0:06:46.99,0:06:49.16,Main-207+,,0,0,0,,Huh? What're you talking about?
+Dialogue: 50,0:06:49.16,0:06:50.99,Main-207+,,0,0,0,,Don't play dumb with us!
+Dialogue: 50,0:06:50.99,0:06:53.04,Main-207+,,0,0,0,,[Whitebeard gasps]
+Dialogue: 50,0:06:57.34,0:07:00.17,Main-207+,,0,0,0,,Hypothetically, even if I did\Ntake a liking to him,
+Dialogue: 50,0:07:00.17,0:07:02.46,Main-207+,,0,0,0,,we still couldn't bring him\Nalong with us.
+Dialogue: 50,0:07:02.46,0:07:05.42,Main-207+,,0,0,0,,That would be like\Nkidnapping royalty.
+Dialogue: 50,0:07:06.38,0:07:09.55,Main-207+,,0,0,0,,Did you leave him that\Ntreasure chest like I told you?
+Dialogue: 50,0:07:09.55,0:07:13.10,Main-207+,,0,0,0,,We owe them for all the food\Nand supplies they gave us.
+Dialogue: 50,0:07:14.02,0:07:18.11,Main-207+,,0,0,0,,[Oden chuckles]
+Dialogue: 50,0:07:18.11,0:07:18.48,Main-207+,,0,0,0,,[WHITEBEARD]\NHm? What the hell is that?
+Dialogue: 50,0:07:18.48,0:07:19.95,Main-207+,,0,0,0,,[Whitebeard]\NHm? What the hell is that?
+Dialogue: 50,0:07:19.95,0:07:20.31,Main-207+,,0,0,0,,[ODEN]\NYou pirates thought you could
+Dialogue: 50,0:07:20.31,0:07:21.28,Main-207+,,0,0,0,,[Oden]\NYou pirates thought you\Ncould pull one over on me, huh?
+Dialogue: 50,0:07:21.28,0:07:23.45,Main-207+,,0,0,0,,pull one over on me, huh?
+Dialogue: 50,0:07:23.45,0:07:25.28,Main-207+,,0,0,0,,Well, too bad!
+Dialogue: 50,0:07:25.28,0:07:26.95,Main-207+,,0,0,0,,Ah! Oden.
+Dialogue: 50,0:07:26.95,0:07:27.20,Main-207+,,0,0,0,,[gasps]\NOden!
+Dialogue: 50,0:07:27.20,0:07:27.61,Main-207+,,0,0,0,,[ODEN]\NNow let me on that ship!
+Dialogue: 50,0:07:27.61,0:07:29.24,Main-207+,,0,0,0,,{\fad(0,188)}[Oden]\NNow let me on that ship!
+Dialogue: 50,0:07:29.78,0:07:29.92,Main-207+,,0,0,0,,Not so fast!
+Dialogue: 50,0:07:29.92,0:07:31.12,Main-207+,,0,0,0,,Not so fast!
+Dialogue: 50,0:07:31.12,0:07:31.21,Main-207+,,0,0,0,,I know you think\Nyou're clever, my lord,
+Dialogue: 50,0:07:31.21,0:07:32.78,Main-207+,,0,0,0,,I know you think you're\Nclever, my lord,
+Dialogue: 50,0:07:32.78,0:07:32.83,Main-207+,,0,0,0,,but you're not\Ngetting away that easily!
+Dialogue: 50,0:07:32.83,0:07:34.54,Main-207+,,0,0,0,,but you're not getting\Naway that easily!
+Dialogue: 50,0:07:34.54,0:07:34.71,Main-207+,,0,0,0,,Now come with me!
+Dialogue: 50,0:07:34.71,0:07:36.12,Main-207+,,0,0,0,,Now come with me!
+Dialogue: 50,0:07:36.12,0:07:38.87,Main-207+,,0,0,0,,[ALL gasp]
+Dialogue: 50,0:07:36.16,0:07:38.87,Main-207+,,0,0,0,,[all gasp]
+Dialogue: 50,0:07:38.87,0:07:38.97,Main-207+,,0,0,0,,That idiot!
+Dialogue: 50,0:07:38.97,0:07:40.58,Main-207+,,0,0,0,,That idiot!
+Dialogue: 50,0:07:40.58,0:07:40.88,Main-207+,,0,0,0,,[Oden]\NShow me the world!
+Dialogue: 50,0:07:40.88,0:07:42.25,Main-207+,,0,0,0,,[ODEN]\NShow me the world!
+Dialogue: 50,0:07:42.25,0:07:44.50,Main-207+,,0,0,0,,Take me with you! Whitebeard!
+Dialogue: 50,0:07:44.50,0:07:44.51,Main-207+,,0,0,0,,[IZO]\NWe need you here!
+Dialogue: 50,0:07:44.51,0:07:46.09,Main-207+,,0,0,0,,[IZO]\NWe need you here!
+Dialogue: 50,0:07:46.09,0:07:48.59,Main-207+,,0,0,0,,You're to be the next shogun!
+Dialogue: 50,0:07:48.48,0:07:51.60,Main-207+,,0,0,0,,{\an8}[wailing]
+Dialogue: 50,0:07:48.63,0:07:50.42,Main-207+,,0,0,0,,Sorry, pal, no means no.
+Dialogue: 50,0:07:50.42,0:07:52.47,Main-207+,,0,0,0,,But good luck\Nruling or whatever!
+Dialogue: 50,0:07:52.47,0:07:53.93,Main-207+,,0,0,0,,I'm letting you loose now!
+Dialogue: 50,0:07:53.93,0:07:55.14,Main-207+,,0,0,0,,Wait just a moment.
+Dialogue: 50,0:07:56.64,0:07:59.06,Main-207+,,0,0,0,,I'm concerned about the man\Nwho's chasing after Oden.
+Dialogue: 50,0:07:59.06,0:08:00.73,Main-207+,,0,0,0,,Bring him up here.
+Dialogue: 50,0:08:01.64,0:08:02.73,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:08:02.73,0:08:04.82,Main-207+,,0,0,0,,[Marco]\NWhat a pain.
+Dialogue: 50,0:08:04.82,0:08:07.44,Main-207+,,0,0,0,,Now, everyone hold on!
+Dialogue: 50,0:08:07.44,0:08:10.40,Main-207+,,0,0,0,,Don't worry about\Nthose morons from Wano!
+Dialogue: 50,0:08:10.40,0:08:14.20,Main-207+,,0,0,0,,We're about to fly\Nover those falls!
+Dialogue: 50,0:08:17.49,0:08:21.37,Main-207+,,0,0,0,,Oh no, oh no, no, no,\Nno, no, no, no, no!
+Dialogue: 50,0:08:21.37,0:08:24.71,Main-207+,,0,0,0,,[Oden screams]
+Dialogue: 50,0:08:35.35,0:08:35.39,Main-207+,,0,0,0,,Izo's gone, too!\NEven the doggie and kitty!
+Dialogue: 50,0:08:35.39,0:08:38.73,Main-207+,,0,0,0,,Izo's gone, too!\NEven the doggie and kitty!
+Dialogue: 50,0:08:38.73,0:08:40.52,Main-207+,,0,0,0,,[DENJIRO]\NDon't cry, Okiku!
+Dialogue: 50,0:08:40.52,0:08:40.65,Main-207+,,0,0,0,,Instead of fearing the worst,\Nwe should search for them!
+Dialogue: 50,0:08:40.65,0:08:43.02,Main-207+,,0,0,0,,Instead of fearing the worst,\Nwe should search for them!
+Dialogue: 50,0:08:43.02,0:08:43.07,Main-207+,,0,0,0,,As a team! You with me?
+Dialogue: 50,0:08:43.07,0:08:44.32,Main-207+,,0,0,0,,As a team!
+Dialogue: 50,0:08:44.32,0:08:45.70,Main-207+,,0,0,0,,You with me?
+Dialogue: 50,0:08:46.53,0:08:46.70,Main-207+,,0,0,0,,Start the search!\NCover the whole country!
+Dialogue: 50,0:08:46.70,0:08:50.78,Main-207+,,0,0,0,,Start the search!\NCover the whole country!
+Dialogue: 50,0:08:58.83,0:09:00.38,Main-207+,,0,0,0,,Hey! He's had enough!
+Dialogue: 50,0:09:00.38,0:09:02.34,Main-207+,,0,0,0,,You can't let Lord Oden die!
+Dialogue: 50,0:09:02.34,0:09:04.09,Main-207+,,0,0,0,,Pull up the chain!
+Dialogue: 50,0:09:04.09,0:09:04.43,Main-207+,,0,0,0,,We need him!
+Dialogue: 50,0:09:04.43,0:09:07.60,Main-207+,,0,0,0,,The future of our country\Nrests on his shoulders!
+Dialogue: 50,0:09:07.60,0:09:08.76,Main-207+,,0,0,0,,[Whitebeard]\NListen, kid,
+Dialogue: 50,0:09:08.76,0:09:11.81,Main-207+,,0,0,0,,you saw me tell him no\Nagain and again.
+Dialogue: 50,0:09:11.81,0:09:15.23,Main-207+,,0,0,0,,He's the one who turned his back\Non that country of yours.
+Dialogue: 50,0:09:15.23,0:09:19.90,Main-207+,,0,0,0,,We're on my ship, and that means\Nwe're gonna play by my rules.
+Dialogue: 50,0:09:22.70,0:09:26.95,Main-207+,,0,0,0,,Don't do this! I'm begging you!
+Dialogue: 50,0:09:26.95,0:09:28.16,Main-207+,,0,0,0,,That man is dangerous.
+Dialogue: 50,0:09:28.16,0:09:30.62,Main-207+,,0,0,0,,I can't let him\Nforce his way on board.
+Dialogue: 50,0:09:30.62,0:09:33.37,Main-207+,,0,0,0,,I have to protect\Nmy family first.
+Dialogue: 50,0:09:34.00,0:09:37.25,Main-207+,,0,0,0,,If you want to stop him,\Ntalk him down yourself.
+Dialogue: 50,0:09:39.00,0:09:43.42,Main-207+,,0,0,0,,[Whitebeard]\NListen up, Oden! Three days!
+Dialogue: 50,0:09:43.42,0:09:46.43,Main-207+,,0,0,0,,You hang on to that chain\Nfor three days,
+Dialogue: 50,0:09:46.43,0:09:48.64,Main-207+,,0,0,0,,then I'll let you come aboard.
+Dialogue: 50,0:09:49.18,0:09:52.06,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:09:52.06,0:09:54.94,Main-207+,,0,0,0,,Do you swear it? On your life?
+Dialogue: 50,0:09:55.19,0:09:58.40,Main-207+,,0,0,0,,Yeah! You have my word!
+Dialogue: 50,0:10:35.19,0:10:37.82,Main-207+,,0,0,0,,[Rakuyo]\NI can't tell,\Nis Oden still there?
+Dialogue: 50,0:10:37.82,0:10:41.03,Main-207+,,0,0,0,,Uh... Yeah, he is.
+Dialogue: 50,0:10:41.03,0:10:43.74,Main-207+,,0,0,0,,But he's looking,\Nuh... not great.
+Dialogue: 50,0:10:43.74,0:10:45.03,Main-207+,,0,0,0,,Between the waves\Nand everything else
+Dialogue: 50,0:10:45.03,0:10:49.08,Main-207+,,0,0,0,,crashing into his face,\Nhe's pretty busted up.
+Dialogue: 50,0:10:50.24,0:10:52.54,Main-207+,,0,0,0,,Only one hour left, Oden!
+Dialogue: 50,0:10:52.54,0:10:55.46,Main-207+,,0,0,0,,You got this! Let's go!
+Dialogue: 50,0:10:55.46,0:10:58.00,Main-207+,,0,0,0,,Hey! You shouldn't be\Ncheering for the guy!
+Dialogue: 50,0:10:58.00,0:11:00.26,Main-207+,,0,0,0,,But Pops said he could\Njoin us if he pulls this off,
+Dialogue: 50,0:11:00.26,0:11:02.09,Main-207+,,0,0,0,,don't you get it?
+Dialogue: 50,0:11:02.09,0:11:04.76,Main-207+,,0,0,0,,He's gonna become\Na member of our crew!
+Dialogue: 50,0:11:04.76,0:11:06.26,Main-207+,,0,0,0,,[both gasp]
+Dialogue: 50,0:11:07.76,0:11:11.72,Main-207+,,0,0,0,,[Andre]\NOden...\Nwill be our new crewmate?
+Dialogue: 50,0:11:14.90,0:11:16.94,Main-207+,,0,0,0,,[both gasp]
+Dialogue: 50,0:11:16.94,0:11:19.90,Main-207+,,0,0,0,,You can do it! Just hang on!
+Dialogue: 50,0:11:19.90,0:11:23.03,Main-207+,,0,0,0,,Oden! Yeah, attaboy!
+Dialogue: 50,0:11:23.53,0:11:28.12,Main-207+,,0,0,0,,[Whitebeard pirates cheering]
+Dialogue: 50,0:11:28.12,0:11:30.74,Main-207+,,0,0,0,,You can't give up now! C'mon!
+Dialogue: 50,0:11:31.12,0:11:33.79,Main-207+,,0,0,0,,[Whitebeard pirates cheering]
+Dialogue: 50,0:11:36.36,0:11:37.36,Main-207+,,0,0,0,,fools.
+Dialogue: 50,0:11:38.00,0:11:39.63,Main-207+,,0,0,0,,I don't care if it's your ship,
+Dialogue: 50,0:11:39.63,0:11:42.42,Main-207+,,0,0,0,,no one treats my lord like this\Nand gets away with it!
+Dialogue: 50,0:11:42.42,0:11:44.34,Main-207+,,0,0,0,,I'll make you pay!
+Dialogue: 50,0:11:47.97,0:11:51.14,Main-207+,,0,0,0,,[Marco]\NKeep it up, Oden! C'mon!
+Dialogue: 50,0:11:54.18,0:11:55.56,Main-207+,,0,0,0,,[Marco]\NHang on!
+Dialogue: 50,0:11:56.23,0:11:58.36,Main-207+,,0,0,0,,Lord Oden, no!
+Dialogue: 50,0:12:00.52,0:12:03.40,Main-207+,,0,0,0,,[Toki]\NNo! Take your hands off of me!
+Dialogue: 50,0:12:05.03,0:12:10.32,Main-207+,,0,0,0,,[panting]
+Dialogue: 50,0:12:12.33,0:12:17.88,Main-207+,,0,0,0,,[pirate A gasps]\NWhat a babe!\NAnd she's so classy!
+Dialogue: 50,0:12:19.20,0:12:20.42,Main-207+,,0,0,0,,{\an8}[cackles]\NWhy are you running?
+Dialogue: 50,0:12:20.42,0:12:22.59,Main-207+,,0,0,0,,{\an8}We'll take you to Wano\Njust like you asked!
+Dialogue: 50,0:12:22.59,0:12:25.42,Main-207+,,0,0,0,,{\an8}We've got a nice, big ship\Nwaiting for you!
+Dialogue: 50,0:12:25.42,0:12:27.38,Main-207+,,0,0,0,,You don't have to be scared!
+Dialogue: 50,0:12:27.38,0:12:29.30,Main-207+,,0,0,0,,We won't hurt you!
+Dialogue: 50,0:12:29.30,0:12:30.72,Main-207+,,0,0,0,,[Toki]\NI know you won't.
+Dialogue: 50,0:12:31.01,0:12:33.43,Main-207+,,0,0,0,,Your vessel is\Na slave ship after all.
+Dialogue: 50,0:12:33.43,0:12:36.64,Main-207+,,0,0,0,,If you hurt me,\NI'll be worth less.
+Dialogue: 50,0:12:36.64,0:12:40.36,Main-207+,,0,0,0,,I should've fled the moment\NI saw your wicked-looking faces.
+Dialogue: 50,0:12:40.36,0:12:42.19,Main-207+,,0,0,0,,How foolish of me.
+Dialogue: 50,0:12:44.86,0:12:46.61,Main-207+,,0,0,0,,You're gonna drown, girl!
+Dialogue: 50,0:12:46.61,0:12:48.57,Main-207+,,0,0,0,,There's nowhere left to run!
+Dialogue: 50,0:12:48.57,0:12:50.03,Main-207+,,0,0,0,,Just give up!
+Dialogue: 50,0:12:50.03,0:12:52.78,Main-207+,,0,0,0,,You're wrong.\NI can still escape.
+Dialogue: 50,0:12:52.78,0:12:54.74,Main-207+,,0,0,0,,Put that big sword away.
+Dialogue: 50,0:12:54.74,0:12:57.37,Main-207+,,0,0,0,,I promise we'll treat you nice!
+Dialogue: 50,0:12:57.37,0:13:01.21,Main-207+,,0,0,0,,You'll be our little\Ntreasure, okay? [laughs]
+Dialogue: 50,0:13:01.21,0:13:05.42,Thoughts-207+,,0,0,0,,[Toki]\NIt's time. I must escape\Ninto the future once again.
+Dialogue: 50,0:13:06.76,0:13:08.13,Main-207+,,0,0,0,,[pirate A gasps]
+Dialogue: 50,0:13:13.80,0:13:15.06,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:14:11.27,0:14:12.73,Main-207+,,0,0,0,,hurt you?
+Dialogue: 50,0:14:12.73,0:14:15.69,Main-207+,,0,0,0,,[Toki]\NWhat? No, I'm just\Na little shaken up.
+Dialogue: 50,0:14:15.69,0:14:19.66,Main-207+,,0,0,0,,But wait, does that mean\Nyou came here to save me?
+Dialogue: 50,0:14:20.78,0:14:23.28,Main-207+,,0,0,0,,[chuckles]\NI did.
+Dialogue: 50,0:14:24.03,0:14:25.45,Main-207+,,0,0,0,,[Toki gasps]
+Dialogue: 50,0:14:25.45,0:14:28.71,Main-207+,,0,0,0,,I'm so glad you're all right.
+Dialogue: 50,0:14:34.42,0:14:37.01,Main-207+,,0,0,0,,You're in much worse\Nshape than me!
+Dialogue: 50,0:14:37.01,0:14:40.72,Main-207+,,0,0,0,,Come on! Stay with me, please!
+Dialogue: 50,0:14:45.49,0:14:47.12,Main-207+,,0,0,0,,[Marco]\NOden disappeared!
+Dialogue: 50,0:14:47.12,0:14:48.79,Main-207+,,0,0,0,,What happened, where did he go?
+Dialogue: 50,0:14:48.79,0:14:52.46,Main-207+,,0,0,0,,Damn it! There were only\Na few minutes left to go!
+Dialogue: 50,0:14:52.46,0:14:55.63,Main-207+,,0,0,0,,He was so close to making it,\Nbut he couldn't hold on.
+Dialogue: 50,0:14:55.63,0:14:57.00,Main-207+,,0,0,0,,He's dead!
+Dialogue: 50,0:14:57.00,0:14:59.34,Main-207+,,0,0,0,,I don't think it's fair\Nwhat you did to him, Pops!
+Dialogue: 50,0:14:59.34,0:15:01.47,Main-207+,,0,0,0,,Yeah, he gave it\Nhis best back there!
+Dialogue: 50,0:15:01.47,0:15:03.43,Main-207+,,0,0,0,,You should've let him join us!
+Dialogue: 50,0:15:03.43,0:15:07.10,Main-207+,,0,0,0,,Lord Oden! Lord Oden!
+Dialogue: 50,0:15:07.81,0:15:08.51,Main-207+,,0,0,0,,Hey, stop it!
+Dialogue: 50,0:15:19.63,0:15:24.72,Main-207+,,0,0,0,,[snoring]
+Dialogue: 50,0:15:24.72,0:15:29.48,Main-207+,,0,0,0,,[gasps]\NHe's recovering so fast!
+Dialogue: 50,0:15:29.48,0:15:32.23,Main-207+,,0,0,0,,I didn't realize he was a human.
+Dialogue: 50,0:15:46.43,0:15:50.73,Main-207+,,0,0,0,,[laughs]
+Dialogue: 50,0:15:50.73,0:15:52.81,Main-207+,,0,0,0,,Wow. A fierce struggle,
+Dialogue: 50,0:15:52.81,0:15:54.98,Main-207+,,0,0,0,,but I still couldn't\Nget on Whitebeard's ship!
+Dialogue: 50,0:15:54.98,0:15:57.11,Main-207+,,0,0,0,,All those dreams of\Ntouring around the world
+Dialogue: 50,0:15:57.11,0:16:00.86,Main-207+,,0,0,0,,just sailed right away!\NBut no matter!
+Dialogue: 50,0:16:06.28,0:16:07.87,Main-207+,,0,0,0,,I still did it!
+Dialogue: 50,0:16:07.87,0:16:13.17,Main-207+,,0,0,0,,I set foot on foreign soil for\Nthe first time ever! Finally!
+Dialogue: 50,0:16:14.95,0:16:16.88,Main-207+,,0,0,0,,[chuckles]\NSo cheery!
+Dialogue: 50,0:16:16.88,0:16:19.05,Main-207+,,0,0,0,,[Oden]\NMy adventure has begun at last!
+Dialogue: 50,0:16:19.05,0:16:21.30,Main-207+,,0,0,0,,The Land of Wano\Nis far behind me now!
+Dialogue: 50,0:16:21.30,0:16:24.93,Main-207+,,0,0,0,,The world is\Nmy oyster! I'm free!
+Dialogue: 50,0:16:24.93,0:16:26.97,Main-207+,,0,0,0,,Don't jump around so much!
+Dialogue: 50,0:16:26.97,0:16:30.27,Main-207+,,0,0,0,,You're healing fast, but you're\Nnot fully recovered yet!
+Dialogue: 50,0:16:31.38,0:16:31.98,Main-207+,,0,0,0,,Huh?
+Dialogue: 50,0:16:31.98,0:16:35.40,Main-207+,,0,0,0,,I see! So you're the woman\Nwho nursed me back to health?
+Dialogue: 50,0:16:35.40,0:16:37.40,Main-207+,,0,0,0,,Yes? Sort of.
+Dialogue: 50,0:16:37.40,0:16:39.02,Main-207+,,0,0,0,,Thank you very much!
+Dialogue: 50,0:16:40.14,0:16:40.82,Main-207+,,0,0,0,,[gasps]\NOh, no!
+Dialogue: 50,0:16:40.82,0:16:43.78,Main-207+,,0,0,0,,It's the least I could do\Nafter you saved me!
+Dialogue: 50,0:16:43.78,0:16:45.99,Main-207+,,0,0,0,,Truly, I am in your debt, sir.
+Dialogue: 50,0:16:45.99,0:16:49.62,Main-207+,,0,0,0,,Well, Miss, we're both safe now\Nand that's all that matters.
+Dialogue: 50,0:16:49.62,0:16:51.50,Main-207+,,0,0,0,,By the way, did I\Nhear you say that you're
+Dialogue: 50,0:16:51.50,0:16:53.25,Main-207+,,0,0,0,,from the Land of Wano?
+Dialogue: 50,0:16:54.36,0:16:56.67,Main-207+,,0,0,0,,[gasps]\NThat I am, yes.
+Dialogue: 50,0:16:56.67,0:16:58.34,Main-207+,,0,0,0,,And speaking of which.
+Dialogue: 50,0:16:58.34,0:17:00.13,Main-207+,,0,0,0,,I've come all the way\Nto a foreign land,
+Dialogue: 50,0:17:00.13,0:17:02.76,Main-207+,,0,0,0,,but you're dressed like you're\Nfrom the Flower Capital!
+Dialogue: 50,0:17:02.76,0:17:05.22,Main-207+,,0,0,0,,I would have thought you'd\Nwear something more exotic.
+Dialogue: 50,0:17:06.34,0:17:09.35,Main-207+,,0,0,0,,[gasps]\NWell, the truth is,\Nsince I was a child,
+Dialogue: 50,0:17:09.35,0:17:11.97,Main-207+,,0,0,0,,it's been my dream to\Nvisit the Land of Wano!
+Dialogue: 50,0:17:11.97,0:17:12.98,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:17:12.98,0:17:14.44,Main-207+,,0,0,0,,When you return home,
+Dialogue: 50,0:17:14.44,0:17:18.77,Main-207+,,0,0,0,,would you be so kind as to\Ntake me along with you?
+Dialogue: 50,0:17:18.77,0:17:20.11,Main-207+,,0,0,0,,[Oden]\NUm...
+Dialogue: 50,0:17:20.11,0:17:21.07,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:17:21.07,0:17:22.32,Main-207+,,0,0,0,,Uh...
+Dialogue: 50,0:17:22.32,0:17:23.90,Main-207+,,0,0,0,,[Toki]\NHe's annoyed...
+Dialogue: 50,0:17:29.08,0:17:31.87,Main-207+,,0,0,0,,That's her! Right over there!
+Dialogue: 50,0:17:34.54,0:17:37.33,Main-207+,,0,0,0,,[Cephaloctopus pirate A]\NWe're\Ncounting on you, Captain Karma!
+Dialogue: 50,0:17:43.17,0:17:46.09,Main-207+,,0,0,0,,Six arms? Wow! Fascinating!
+Dialogue: 50,0:17:46.09,0:17:48.80,Main-207+,,0,0,0,,Back at home, we don't have\Nanybody built like that!
+Dialogue: 50,0:17:49.92,0:17:51.93,Main-207+,,0,0,0,,Huh? Hey. I thought\Nyou guys said there was
+Dialogue: 50,0:17:51.93,0:17:53.81,Main-207+,,0,0,0,,a monster protecting her.
+Dialogue: 50,0:17:53.81,0:17:58.44,Main-207+,,0,0,0,,Huh? That's funny.\NWhere'd it go?
+Dialogue: 50,0:17:58.44,0:18:03.32,Main-207+,,0,0,0,,I mean, it's way\Ntoo big to hide.
+Dialogue: 50,0:18:03.32,0:18:06.66,Main-207+,,0,0,0,,Well! You're back!\NCan't get enough?
+Dialogue: 50,0:18:06.66,0:18:08.03,Main-207+,,0,0,0,,And who are you?
+Dialogue: 50,0:18:08.03,0:18:10.74,Main-207+,,0,0,0,,Don't act like\Nyou know us, bastard!
+Dialogue: 50,0:18:10.74,0:18:14.87,Main-207+,,0,0,0,,Huh? Did all of you hit\Nyour heads or something?
+Dialogue: 50,0:18:14.87,0:18:16.46,Main-207+,,0,0,0,,Shoulda known a high-class lady
+Dialogue: 50,0:18:16.46,0:18:18.50,Main-207+,,0,0,0,,would've had\Na bodyguard with her.
+Dialogue: 50,0:18:18.50,0:18:21.54,Main-207+,,0,0,0,,But it'll be worth\Nthe price she fetches!
+Dialogue: 50,0:18:21.54,0:18:24.13,Main-207+,,0,0,0,,I'll kick your ass\Nand then sell you both!
+Dialogue: 50,0:18:24.13,0:18:25.92,Main-207+,,0,0,0,,[growls]
+Dialogue: 50,0:18:25.92,0:18:29.68,Main-207+,,0,0,0,,Let's run away.\NThere are too many of them!
+Dialogue: 50,0:18:30.55,0:18:33.76,Main-207+,,0,0,0,,My first fight overseas,\NI can't wait!
+Dialogue: 50,0:18:42.10,0:18:45.69,Main-207+,,0,0,0,,[Cephaloctopus pirates scream]
+Dialogue: 50,0:18:48.39,0:18:49.27,Main-207+,,0,0,0,,Pirates!
+Dialogue: 50,0:18:50.66,0:18:53.37,Narrator-207+,,0,0,0,,[narrator]\NThis man,\NKarma, eventually became
+Dialogue: 50,0:18:53.37,0:18:55.45,Narrator-207+,,0,0,0,,an associate of\Nthe Whitebeard Pirates,
+Dialogue: 50,0:18:55.45,0:18:59.67,Narrator-207+,,0,0,0,,{\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&\t(20,561,1,\c&HFFFFFF&\3c&H000000&\4c&H000000&)}{\t(3231,0,1,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}and even fought beside them\Nduring the war in Marineford.
+Dialogue: 50,0:19:00.04,0:19:02.13,Main-207+,,0,0,0,,Come aboard. Let's go.
+Dialogue: 50,0:19:02.13,0:19:04.88,Main-207+,,0,0,0,,Huh? But I let go of\Nthe chain back there.
+Dialogue: 50,0:19:04.88,0:19:06.88,Main-207+,,0,0,0,,What made you change your mind?
+Dialogue: 50,0:19:06.88,0:19:08.05,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:19:08.05,0:19:11.34,Main-207+,,0,0,0,,[Whitebeard]\NOne woman screams\Nand you throw your dream away?
+Dialogue: 50,0:19:11.34,0:19:13.84,Main-207+,,0,0,0,,Heh. Quite the softie,\Naren't you?
+Dialogue: 50,0:19:13.84,0:19:14.92,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:19:14.92,0:19:17.68,Main-207+,,0,0,0,,Hurry. Before I change my mind.
+Dialogue: 50,0:19:17.68,0:19:18.80,Main-207+,,0,0,0,,[Oden gasps]
+Dialogue: 50,0:19:21.06,0:19:21.22,Main-207+,,0,0,0,,[WHITEBEARD]\NWe're setting out\Non an amazing adventure.
+Dialogue: 50,0:19:21.22,0:19:23.81,Main-207+,,0,0,0,,We're setting out\Non an amazing adventure,
+Dialogue: 50,0:19:23.81,0:19:23.81,Main-207+,,0,0,0,,one beyond your wildest dreams!
+Dialogue: 50,0:19:23.81,0:19:26.02,Main-207+,,0,0,0,,One beyond your wildest dreams!
+Dialogue: 50,0:19:26.02,0:19:26.11,Main-207+,,0,0,0,,Ready, little brother?
+Dialogue: 50,0:19:26.11,0:19:28.40,Main-207+,,0,0,0,,Ready, little brother?
+Dialogue: 50,0:19:28.40,0:19:31.52,Main-207+,,0,0,0,,Are you sure, White-kichi?
+Dialogue: 50,0:19:31.52,0:19:34.07,Main-207+,,0,0,0,,[Whitebeard]\NHm? Are you talking to me?
+Dialogue: 50,0:19:34.07,0:19:38.82,Main-207+,,0,0,0,,[Oden yells]
+Dialogue: 50,0:19:34.07,0:19:39.24,Main-207+,,0,0,0,,[panting]
+Dialogue: 50,0:19:37.57,0:19:39.24,Main-207+,,0,0,0,,[Toki giggles]
+Dialogue: 50,0:19:37.70,0:19:39.24,Main-207+,,0,0,0,,[Whitebeard chuckles]
+Dialogue: 50,0:19:39.24,0:19:42.20,Main-207+,,0,0,0,,Let's set sail!
+Dialogue: 50,0:19:50.54,0:19:51.96,Main-207+,,0,0,0,,Oden!
+Dialogue: 50,0:19:51.96,0:19:53.59,Main-207+,,0,0,0,,We're so glad you're alive!
+Dialogue: 50,0:19:53.59,0:19:56.34,Main-207+,,0,0,0,,I was starting to think\Nwe lost you to the sea!
+Dialogue: 50,0:19:56.34,0:19:59.26,Main-207+,,0,0,0,,Yeah, what a relief!
+Dialogue: 50,0:20:00.64,0:20:04.56,Main-207+,,0,0,0,,[laughs]\NGlad to be here!\NThank you!
+Dialogue: 50,0:20:04.56,0:20:06.89,Main-207+,,0,0,0,,[Rakuyo laughs]\NPops gave you\Na rough time back there, huh?
+Dialogue: 50,0:20:06.89,0:20:08.60,Main-207+,,0,0,0,,Real nasty stuff!
+Dialogue: 50,0:20:08.60,0:20:10.19,Main-207+,,0,0,0,,What a jerk, huh?
+Dialogue: 50,0:20:10.19,0:20:12.98,Main-207+,,0,0,0,,[all laugh]
+Dialogue: 50,0:20:12.98,0:20:15.40,Main-207+,,0,0,0,,Hey! I heard that!
+Dialogue: 50,0:20:15.40,0:20:17.40,Main-207+,,0,0,0,,Y-You're alive!
+Dialogue: 50,0:20:17.40,0:20:19.99,Main-207+,,0,0,0,,It's such a relief\Nto see you safe! Sir!
+Dialogue: 50,0:20:19.99,0:20:23.45,Main-207+,,0,0,0,,Yes! And better\Nthan ever, my friend!
+Dialogue: 50,0:20:23.91,0:20:25.62,Main-207+,,0,0,0,,[Cat Viper, Dogstorm]\NWe're here, too!
+Dialogue: 50,0:20:25.62,0:20:27.12,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:20:27.12,0:20:28.41,Main-207+,,0,0,0,,[both chuckle]
+Dialogue: 50,0:20:28.41,0:20:31.84,Main-207+,,0,0,0,,D-Dogstorm? Cat Viper?
+Dialogue: 50,0:20:31.84,0:20:33.67,Main-207+,,0,0,0,,Where the hell\Ndid you come from?
+Dialogue: 50,0:20:33.67,0:20:36.96,Main-207+,,0,0,0,,We figured you-gara would get\Non the ship one way or another,
+Dialogue: 50,0:20:36.96,0:20:39.63,Main-207+,,0,0,0,,so we snuck on and\Nhid before it left Wano.
+Dialogue: 50,0:20:39.63,0:20:41.89,Main-207+,,0,0,0,,Wherever you-gara go,\Nwe'll follow!
+Dialogue: 50,0:20:43.21,0:20:47.59,Main-207+,,0,0,0,,A while back, you said you were\Ngonna make me pay, didn't you?
+Dialogue: 50,0:20:48.01,0:20:49.51,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:20:49.51,0:20:52.26,Main-207+,,0,0,0,,If you want to throw me\Ninto the sea, then do it!
+Dialogue: 50,0:20:53.08,0:20:56.71,Main-207+,,0,0,0,,What?
+Dialogue: 50,0:20:59.14,0:21:03.73,Main-207+,,0,0,0,,[laughs]\NMaybe I will someday!
+Dialogue: 50,0:21:04.40,0:21:06.19,Main-207+,,0,0,0,,Miss! What's your name?
+Dialogue: 50,0:21:06.19,0:21:09.36,Main-207+,,0,0,0,,Oh! Pleasure to\Nmeet you, I'm Toki.
+Dialogue: 50,0:21:09.36,0:21:11.57,Main-207+,,0,0,0,,Thank you so much\Nfor helping me.
+Dialogue: 50,0:21:11.57,0:21:13.74,Main-207+,,0,0,0,,So, um... If it's not a bother,
+Dialogue: 50,0:21:13.74,0:21:15.83,Main-207+,,0,0,0,,could you take me to\Nthe Land of Wano?
+Dialogue: 50,0:21:15.83,0:21:16.90,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:21:16.90,0:21:19.48,Main-207+,,0,0,0,,[gasps]\NHe's annoyed!
+Dialogue: 50,0:21:20.48,0:21:22.61,Main-207+,,0,0,0,,I'll help out however I can,
+Dialogue: 50,0:21:22.61,0:21:25.28,Main-207+,,0,0,0,,so please let me\Nstay on board this ship!
+Dialogue: 50,0:21:25.28,0:21:26.66,Main-207+,,0,0,0,,[Whitebeard]\NDo as you like!
+Dialogue: 50,0:21:26.66,0:21:32.04,Main-207+,,0,0,0,,[all laugh]
+Dialogue: 50,0:21:33.04,0:21:36.71,Thoughts-207+,,0,0,0,,[Oden]\NEvery sight, every sound,\Nand every experience that I have
+Dialogue: 50,0:21:36.71,0:21:40.13,Thoughts-207+,,0,0,0,,will be faithfully\Nchronicled in my journal.
+Dialogue: 50,0:21:44.09,0:21:48.14,Main-207+,,0,0,0,,Enemy ship! Prepare\Nfor battle, everyone!
+Dialogue: 50,0:21:48.14,0:21:50.26,Main-207+,,0,0,0,,[Whitebeard pirates cheer]
+Dialogue: 50,0:21:50.56,0:21:52.18,Main-207+,,0,0,0,,Here we go!
+Dialogue: 50,0:21:52.18,0:21:54.35,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:21:54.35,0:21:55.48,Main-207+,,0,0,0,,Hey! No!
+Dialogue: 50,0:21:56.60,0:21:58.06,Main-207+,,0,0,0,,[Andre, Marco]\NWait!
+Dialogue: 50,0:21:58.06,0:22:00.36,Main-207+,,0,0,0,,[yells]
+Dialogue: 50,0:22:03.26,0:22:04.88,Main-207+,,0,0,0,,[Whitebeard pirates gasp]
+Dialogue: 50,0:22:08.60,0:22:11.22,Main-207+,,0,0,0,,There! You see!
+Dialogue: 50,0:22:12.91,0:22:14.04,Main-207+,,0,0,0,,I sank it!
+Dialogue: 50,0:22:14.04,0:22:16.21,Main-207+,,0,0,0,,Idiot! That wasn't the plan!
+Dialogue: 50,0:22:16.21,0:22:18.75,Main-207+,,0,0,0,,You don't get how pirates\Nwork at all, do you?
+Dialogue: 50,0:22:18.75,0:22:19.32,Main-207+,,0,0,0,,[all chuckle]
+Dialogue: 50,0:22:18.75,0:22:19.32,Main-207+,,0,0,0,,[giggles]
+Dialogue: 50,0:22:19.32,0:22:22.65,Main-207+,,0,0,0,,Plunder! You gotta\Nplunder the ship first!
+Dialogue: 50,0:22:22.65,0:22:26.06,Thoughts-207+,,0,0,0,,[Oden]\NSo many things\NI've never experienced before.
+Dialogue: 50,0:22:28.48,0:22:30.74,Main-207+,,0,0,0,,What is this place?
+Dialogue: 50,0:22:31.32,0:22:33.66,Thoughts-207+,,0,0,0,,Tall buildings of curious make.
+Dialogue: 50,0:22:33.66,0:22:36.54,Thoughts-207+,,0,0,0,,Bubble-encased trees,\Nundulating like jelly.
+Dialogue: 50,0:22:36.54,0:22:37.91,Main-207+,,0,0,0,,[Oden gasps]
+Dialogue: 50,0:22:37.91,0:22:39.04,Main-207+,,0,0,0,,[all gasp]
+Dialogue: 50,0:22:39.04,0:22:40.62,Main-207+,,0,0,0,,Oden! Wait!
+Dialogue: 50,0:22:40.62,0:22:42.00,Main-207+,,0,0,0,,We dunno if it's safe!
+Dialogue: 50,0:22:42.00,0:22:44.42,Main-207+,,0,0,0,,[Oden grunts, gasps]
+Dialogue: 50,0:22:44.42,0:22:45.58,Main-207+,,0,0,0,,[all gasp]
+Dialogue: 50,0:22:45.58,0:22:48.00,Thoughts-207+,,0,0,0,,[Oden]\NA world of wonders.
+Dialogue: 50,0:22:48.00,0:22:52.88,Main-207+,,0,0,0,,[laughs]
+Dialogue: 50,0:22:52.88,0:22:54.84,Main-207+,,0,0,0,,[Vista gasps]\NNo way.
+Dialogue: 50,0:22:54.84,0:22:55.97,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:22:57.01,0:22:58.76,Main-207+,,0,0,0,,{\q2}[all]\N– Oden!\N– Oden!
+Dialogue: 50,0:23:00.52,0:23:02.89,Thoughts-207+,,0,0,0,,[Oden]\NA chill like none other.
+Dialogue: 50,0:23:10.65,0:23:13.86,Main-207+,,0,0,0,,[Oden yells]
+Dialogue: 50,0:23:13.86,0:23:15.11,Main-207+,,0,0,0,,[screams]
+Dialogue: 50,0:23:15.11,0:23:17.95,Thoughts-207+,,0,0,0,,[Oden]\NA heat like none other.
+Dialogue: 50,0:23:17.95,0:23:19.33,Main-207+,,0,0,0,,{\q2}[all]\N– Oden!\N– Oden!
+Dialogue: 50,0:23:19.33,0:23:21.54,Main-207+,,0,0,0,,Hang on, I gotcha!
+Dialogue: 50,0:23:33.88,0:23:35.10,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:23:35.10,0:23:38.56,Main-207+,,0,0,0,,[Oden yells]\NAdventure, here I come!
+Dialogue: 50,0:23:38.56,0:23:40.14,Thoughts-207+,,0,0,0,,[Oden]\NPeculiar plants.
+Dialogue: 50,0:23:42.31,0:23:44.69,Main-207+,,0,0,0,,[Oden yells]
+Dialogue: 50,0:23:44.69,0:23:46.44,Main-207+,,0,0,0,,[Oden]\NOh! Hey! Come here!
+Dialogue: 50,0:23:46.44,0:23:48.73,Thoughts-207+,,0,0,0,,Astonishing animals.
+Dialogue: 50,0:23:51.15,0:23:53.36,Thoughts-207+,,0,0,0,,[Oden]\NHumongous humans.
+Dialogue: 50,0:23:53.36,0:23:56.07,Main-207+,,0,0,0,,Whoa!
+Dialogue: 50,0:23:56.07,0:23:57.87,Main-207+,,0,0,0,,[grunts]
+Dialogue: 50,0:23:57.87,0:23:59.12,Main-207+,,0,0,0,,Step back, kid.
+Dialogue: 50,0:23:59.12,0:24:02.08,Main-207+,,0,0,0,,[grunts]
+Dialogue: 50,0:24:05.97,0:24:07.35,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:24:06.33,0:24:07.75,Main-207+,,0,0,0,,[giant A groans]
+Dialogue: 50,0:24:07.75,0:24:09.17,Main-207+,,0,0,0,,[Oden]\NAll right!
+Dialogue: 50,0:24:16.88,0:24:20.64,Thoughts-207+,,0,0,0,,[Oden]\NStrength like I've\Nnever seen, and courage!
+Dialogue: 50,0:24:23.10,0:24:25.64,Thoughts-207+,,0,0,0,,[Oden]\NBut more than that, ideas.
+Dialogue: 50,0:24:25.64,0:24:28.69,Thoughts-207+,,0,0,0,,Every day, my eyes are\Nopened in new ways,
+Dialogue: 50,0:24:28.69,0:24:30.86,Thoughts-207+,,0,0,0,,and I realize how narrow\Nmy vision was
+Dialogue: 50,0:24:30.86,0:24:33.02,Thoughts-207+,,0,0,0,,{\fad(0,1021)}before I embarked\Non this journey.
+Dialogue: 50,0:24:33.02,0:24:37.95,Thoughts-207+,,0,0,0,,I see now that I am only a tiny\Npiece of a great, wide world.
+Dialogue: 50,0:24:40.78,0:24:43.26,Main-207+,,0,0,0,,How old am I? I'm 26.
+Dialogue: 50,0:24:43.26,0:24:44.59,Main-207+,,0,0,0,,[Toki]\NBut I was born long ago,
+Dialogue: 50,0:24:44.59,0:24:47.51,Main-207+,,0,0,0,,so technically,\NI'm 800 years old.
+Dialogue: 50,0:24:47.51,0:24:50.22,Main-207+,,0,0,0,,[Andre]\NSo what you're\Nsaying is, you're young,
+Dialogue: 50,0:24:50.22,0:24:51.60,Main-207+,,0,0,0,,but you're old as dirt!
+Dialogue: 50,0:24:51.60,0:24:56.56,Thoughts-207+,,0,0,0,,{\c&H000000&\3c&H000000&\4c&H000000&\t(18,558,1,\c&HFFFFFF&\3c&H525252&\4c&H000000&)}[all laugh]
+Dialogue: 50,0:24:56.56,0:24:58.69,Thoughts-207+,,0,0,0,,[Oden]\NIt seems that even\Nleaping through time
+Dialogue: 50,0:24:58.69,0:25:00.36,Thoughts-207+,,0,0,0,,is possible.
+Dialogue: 50,0:25:00.36,0:25:02.15,Thoughts-207+,,0,0,0,,The world is a big place.
+Dialogue: 50,0:25:03.36,0:25:05.36,Thoughts-207+,,0,0,0,,[Oden]\NI have learned\Nthat this world consists of
+Dialogue: 50,0:25:05.36,0:25:09.45,Thoughts-207+,,0,0,0,,four large seas\Nand one long, narrow waterway.
+Dialogue: 50,0:25:09.45,0:25:13.54,Thoughts-207+,,0,0,0,,{\fad(0,1018)}And apparently, the planet\Nitself is round like a dumpling!
+Dialogue: 50,0:25:14.08,0:25:16.21,Thoughts-207+,,0,0,0,,{\fad(0,1026)}What a mysterious thing!
+Dialogue: 50,0:25:17.84,0:25:20.96,Main-207+,,0,0,0,,What do you think?\NEnjoying the voyage?
+Dialogue: 50,0:25:20.96,0:25:22.17,Main-207+,,0,0,0,,Certainly!
+Dialogue: 50,0:25:22.17,0:25:24.97,Main-207+,,0,0,0,,The world is amazing.\NI want to see more!
+Dialogue: 50,0:25:24.97,0:25:27.55,Main-207+,,0,0,0,,I'm glad to hear\Nyou're having fun!
+Dialogue: 50,0:25:27.80,0:25:28.81,Main-207+,,0,0,0,,What is that?
+Dialogue: 50,0:25:28.81,0:25:31.52,Main-207+,,0,0,0,,[Oden]\NA map. In these vast seas,
+Dialogue: 50,0:25:31.52,0:25:34.31,Main-207+,,0,0,0,,the Land of Wano\Nis hardly a speck.
+Dialogue: 50,0:25:34.31,0:25:37.44,Main-207+,,0,0,0,,So which region is\Nyour family from, Toki?
+Dialogue: 50,0:25:38.82,0:25:40.36,Main-207+,,0,0,0,,I'm not sure.
+Dialogue: 50,0:25:41.07,0:25:42.94,Main-207+,,0,0,0,,All I know is that\Nboth of my parents
+Dialogue: 50,0:25:42.94,0:25:44.86,Main-207+,,0,0,0,,were from the Land of Wano.
+Dialogue: 50,0:25:44.86,0:25:46.41,Main-207+,,0,0,0,,[gasps]
+Dialogue: 50,0:25:46.41,0:25:48.16,Main-207+,,0,0,0,,Even if that doesn't\Nseem like much,
+Dialogue: 50,0:25:48.16,0:25:51.04,Main-207+,,0,0,0,,Wano is the only place\NI have left to go.
+Dialogue: 50,0:25:51.50,0:25:53.54,Main-207+,,0,0,0,,[Oden]\NBut I'm afraid\Nthis ship won't make it there
+Dialogue: 50,0:25:53.54,0:25:55.29,Main-207+,,0,0,0,,for quite some time.
+Dialogue: 50,0:25:55.87,0:25:57.12,Main-207+,,0,0,0,,Huh?
+Dialogue: 50,0:25:58.42,0:26:00.17,Main-207+,,0,0,0,,I am sorry.
+Dialogue: 50,0:26:01.42,0:26:02.59,Main-207+,,0,0,0,,It's fine!
+Dialogue: 50,0:26:02.59,0:26:05.13,Main-207+,,0,0,0,,I'm rather enjoying\Nmy travels with you.
+Dialogue: 50,0:26:06.26,0:26:07.84,Main-207+,,0,0,0,,Because when you\Nand I are together,
+Dialogue: 50,0:26:07.84,0:26:10.26,Main-207+,,0,0,0,,I feel like I'm exactly\Nwhere I need to be.
+Dialogue: 50,0:26:10.26,0:26:12.89,Main-207+,,0,0,0,,Huh? Why is that?
+Dialogue: 50,0:26:12.89,0:26:15.06,Main-207+,,0,0,0,,[Toki]\NHmm, I wonder.
+Dialogue: 50,0:26:15.06,0:26:16.39,Main-207+,,0,0,0,,[Oden]\NHow peculiar.
+Dialogue: 50,0:26:16.39,0:26:17.65,Main-207+,,0,0,0,,[Toki]\NA mystery!
+Dialogue: 50,0:26:17.65,0:26:22.73,Main-207+,,0,0,0,,[Oden, Toki laugh]
+Dialogue: 50,0:26:22.73,0:26:24.15,Main-207+,,0,0,0,,{\an1\q2\pos(783.5,1053)}– Hey, guys!\N– [all gasp]
+Dialogue: 50,0:26:24.15,0:26:26.28,Main-207+,,0,0,0,,Where'd Lord Oden run off to?
+Dialogue: 50,0:26:26.28,0:26:27.32,Main-207+,,0,0,0,,Oh! There!
+Dialogue: 50,0:26:27.32,0:26:30.07,Main-207+,,0,0,0,,[Jozu]\NShh! Don't bother them!
+Dialogue: 50,0:26:43.71,0:26:46.59,Thoughts-207+,,0,0,0,,[Oden]\NI soon learned that\NWhitebeard has an enemy.
+Dialogue: 50,0:26:46.59,0:26:49.30,Main-207+,,0,0,0,,The Navy's here! Let's retreat!
+Dialogue: 50,0:26:50.67,0:26:52.08,Main-207+,,0,0,0,,Why did we flee?
+Dialogue: 50,0:26:52.08,0:26:54.00,Main-207+,,0,0,0,,They looked like\Na worthy challenge!
+Dialogue: 50,0:26:54.00,0:26:55.80,Main-207+,,0,0,0,,We should have fought them!
+Dialogue: 50,0:26:55.80,0:26:57.63,Main-207+,,0,0,0,,You don't know the Navy, huh?
+Dialogue: 50,0:26:57.63,0:26:58.36,Main-207+,,0,0,0,,[Oden gasps]
+Dialogue: 50,0:26:58.36,0:27:00.19,Main-207+,,0,0,0,,It's a big organization.
+Dialogue: 50,0:27:00.19,0:27:01.86,Main-207+,,0,0,0,,Even if we take them down today,
+Dialogue: 50,0:27:01.86,0:27:05.40,Main-207+,,0,0,0,,more and more ships\Nwill come after us.
+Dialogue: 50,0:27:05.40,0:27:09.12,Main-207+,,0,0,0,,Wow! So there's a group that\Ncontrols the entire world, huh?
+Dialogue: 50,0:27:09.49,0:27:12.41,Main-207+,,0,0,0,,A mighty adversary, indeed!
+Dialogue: 50,0:27:12.41,0:27:14.50,Main-207+,,0,0,0,,Yeah, wait till you've\Ntraveled some more.
+Dialogue: 50,0:27:14.50,0:27:17.42,Main-207+,,0,0,0,,Then you can decide\Nhow mighty they are.
+Dialogue: 50,0:27:18.00,0:27:21.34,Main-207+,,0,0,0,,Your country's\Nstill free, after all.
+Dialogue: 50,0:27:27.74,0:27:29.12,Main-207+,,0,0,0,,[sighs]
+Dialogue: 50,0:27:29.12,0:27:31.45,Main-207+,,0,0,0,,Nothing in the paper\Ntoday, either.
+Dialogue: 50,0:27:31.45,0:27:34.21,Main-207+,,0,0,0,,Wha? Another story\Non Whitebeard?
+Dialogue: 50,0:27:34.21,0:27:36.21,Main-207+,,0,0,0,,But we're causing trouble, too!
+Dialogue: 50,0:27:36.21,0:27:38.25,Main-207+,,0,0,0,,Hey, I'm still reading, dummy!
+Dialogue: 50,0:27:38.25,0:27:41.34,Main-207+,,0,0,0,,Anyway, Whitebeard has that\NWano samurai on his crew.
+Dialogue: 50,0:27:41.34,0:27:44.67,Main-207+,,0,0,0,,Seems like that guy's doing\Ncrazy stuff all the time!
+Dialogue: 50,0:27:44.67,0:27:46.30,Main-207+,,0,0,0,,[both gasp]
+Dialogue: 50,0:27:46.30,0:27:48.30,Main-207+,,0,0,0,,{\q2}[both]\N– Uh, hey, Captain!\N– Uh, hey, Captain!
+Dialogue: 50,0:27:51.09,0:27:51.26,Main-207+,,0,0,0,,[Gold Roger]\NA samurai from a\Nland sealed away from the world.
+Dialogue: 50,0:27:51.26,0:27:55.02,Main-207+,,0,0,0,,[Gold Roger]\NA samurai from a\Nland sealed away from the world.
+Dialogue: 50,0:27:55.02,0:27:55.30,Main-207+,,0,0,0,,Ha. Sure hope I get to\Nmeet him someday!
+Dialogue: 50,0:27:55.30,0:27:58.10,Main-207+,,0,0,0,,Sure hope I get to\Nsee him someday!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:31.90,0:01:35.70,Episode-Title-207+,,0,0,0,,{\c&HF9F8F9&\1a&HFF&\blur0.8\fad(734,0)\fscx110\fscy110\bord2.8\t(693,734,\1a&H00&)}Oden's Adventure
+Dialogue: 1,0:01:31.90,0:01:35.70,Episode-Title-207+,,0,0,0,,{\bord0\c&HF9F8F9&\blur0.8\fad(734,0)\fscx110\fscy110}Oden's Adventure
+Dialogue: 0,0:05:55.25,0:05:57.09,Captions-207+,,0,0,0,,{\an5\fad(439,0)\pos(960,540)\fnRoboto\bord0\blur0.8\b1\fscx400\fscy400}Two Weeks Later
+Dialogue: 1,0:12:08.33,0:12:08.37,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1886.27,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.37,0:12:08.41,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1697.79,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.41,0:12:08.45,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1583.83,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.45,0:12:08.49,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1512.93,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.49,0:12:08.54,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1471.18,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.54,0:12:08.58,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1448.61,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.58,0:12:08.62,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1435.69,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.62,0:12:08.66,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1428.75,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.66,0:12:08.70,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1425.22,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 1,0:12:08.70,0:12:11.75,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1424,570)\fnDFGKanTeiRyu-XB-CP\bord0\fscx162\fscy162\c&H6118F7&\blur1}Amatsuki Toki
+Dialogue: 0,0:12:08.33,0:12:08.37,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1886.27,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1503.18 720.16 l 1503.18 341.96 1207.64 274.31 1207.64 873.35 m 1471.43 471.72 l 2358.46 471.72 2358.46 352.76 1471.43 352.76 m 1493.17 571 l 2279.8 571 2294.29 716.9 1496.28 717.93 m 2267.27 454.74 l 2267.27 589.09 2364.18 600.07 2346.74 447.63 m 2014.77 468.29 l 2014.77 573.71 2023.27 574.42 2023.27 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.37,0:12:08.41,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1697.79,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1314.7 720.16 l 1314.7 341.96 1019.16 274.31 1019.16 873.35 m 1282.95 471.72 l 2169.98 471.72 2169.98 352.76 1282.94 352.76 m 1304.69 571 l 2091.32 571 2105.81 716.9 1307.8 717.93 m 2078.79 454.74 l 2078.79 589.09 2175.7 600.07 2158.26 447.63 m 1826.29 468.29 l 1826.29 573.71 1834.79 574.42 1834.79 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.41,0:12:08.45,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1583.83,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1200.74 720.16 l 1200.74 341.96 905.2 274.31 905.2 873.35 m 1168.99 471.72 l 2056.02 471.72 2056.02 352.76 1168.98 352.76 m 1190.73 571 l 1977.36 571 1991.85 716.9 1193.84 717.93 m 1964.83 454.74 l 1964.83 589.09 2061.74 600.07 2044.3 447.63 m 1712.33 468.29 l 1712.33 573.71 1720.83 574.42 1720.83 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.45,0:12:08.49,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1512.93,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1129.84 720.16 l 1129.84 341.96 834.3 274.31 834.3 873.35 m 1098.09 471.72 l 1985.12 471.72 1985.12 352.76 1098.09 352.76 m 1119.83 571 l 1906.46 571 1920.95 716.9 1122.94 717.93 m 1893.93 454.74 l 1893.93 589.09 1990.84 600.07 1973.4 447.63 m 1641.43 468.29 l 1641.43 573.71 1649.93 574.42 1649.93 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.49,0:12:08.54,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1471.18,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1088.09 720.16 l 1088.09 341.96 792.55 274.31 792.55 873.35 m 1056.34 471.72 l 1943.37 471.72 1943.37 352.76 1056.34 352.76 m 1078.08 571 l 1864.71 571 1879.2 716.9 1081.19 717.93 m 1852.18 454.74 l 1852.18 589.09 1949.09 600.07 1931.65 447.63 m 1599.68 468.29 l 1599.68 573.71 1608.18 574.42 1608.18 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.54,0:12:08.58,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1448.61,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1065.52 720.16 l 1065.52 341.96 769.98 274.31 769.98 873.35 m 1033.77 471.72 l 1920.8 471.72 1920.8 352.76 1033.77 352.76 m 1055.51 571 l 1842.14 571 1856.63 716.9 1058.62 717.93 m 1829.61 454.74 l 1829.61 589.09 1926.52 600.07 1909.08 447.63 m 1577.11 468.29 l 1577.11 573.71 1585.61 574.42 1585.61 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.58,0:12:08.62,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1435.69,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1052.6 720.16 l 1052.6 341.96 757.06 274.31 757.06 873.35 m 1020.85 471.72 l 1907.88 471.72 1907.88 352.76 1020.85 352.76 m 1042.59 571 l 1829.22 571 1843.71 716.9 1045.7 717.93 m 1816.69 454.74 l 1816.69 589.09 1913.6 600.07 1896.16 447.63 m 1564.19 468.29 l 1564.19 573.71 1572.69 574.42 1572.69 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.62,0:12:08.66,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1428.75,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1045.66 720.16 l 1045.66 341.96 750.12 274.31 750.12 873.35 m 1013.91 471.72 l 1900.94 471.72 1900.94 352.76 1013.91 352.76 m 1035.65 571 l 1822.28 571 1836.77 716.9 1038.76 717.93 m 1809.75 454.74 l 1809.75 589.09 1906.66 600.07 1889.22 447.63 m 1557.25 468.29 l 1557.25 573.71 1565.75 574.42 1565.75 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.66,0:12:08.70,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1425.22,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1042.13 720.16 l 1042.13 341.96 746.59 274.31 746.59 873.35 m 1010.38 471.72 l 1897.41 471.72 1897.41 352.76 1010.38 352.76 m 1032.12 571 l 1818.75 571 1833.24 716.9 1035.23 717.93 m 1806.22 454.74 l 1806.22 589.09 1903.13 600.07 1885.69 447.63 m 1553.72 468.29 l 1553.72 573.71 1562.22 574.42 1562.22 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 0,0:12:08.70,0:12:11.75,Captions-207+,,0,0,0,,{\alpha&H00&\pos(1424,570)\fnDFGKanTeiRyu-XB-CP\bord15\1a&HFF&\fscx162\fscy162\c&H5A15FA&\blur1\iclip(m 1040.91 720.16 l 1040.91 341.96 745.37 274.31 745.37 873.35 m 1009.16 471.72 l 1896.19 471.72 1896.19 352.76 1009.16 352.76 m 1030.9 571 l 1817.53 571 1832.02 716.9 1034.01 717.93 m 1805 454.74 l 1805 589.09 1901.91 600.07 1884.47 447.63 m 1552.5 468.29 l 1552.5 573.71 1561 574.42 1561 467.93)\3c&HF6F7FC&}Amatsuki Toki
+Dialogue: 1,0:12:18.43,0:12:22.68,Captions-207+,,0,0,0,,{\fad(475,0)\fnKakumin Web\b1\bord0\pos(966.5,610)\an8\blur0.8\fscx110\fscy110\c&HF5F4F4&}A Certain Nearby Island
+Dialogue: 0,0:12:18.43,0:12:22.68,Captions-207+,,0,0,0,,{\fad(475,0)\fnKakumin Web\b1\bord2.5\1a&HFF&\blur0.8\pos(966.5,610)\an8\fscx110\fscy110\t(0,475,\1a&H00&)\c&HF5F4F4&\3c&H030403&}A Certain Nearby Island
+Dialogue: 1,0:15:37.92,0:15:40.63,Captions-207+,,0,0,0,,{\fad(476,0)\fnKakumin Web\b1\bord0\pos(963,610)\an8\blur0.8\fscx110\fscy110\c&HF5F4F4&}The Next Day
+Dialogue: 0,0:15:37.92,0:15:40.63,Captions-207+,,0,0,0,,{\fad(476,0)\fnKakumin Web\b1\bord2.5\1a&HFF&\blur0.8\pos(963,610)\an8\fscx110\fscy110\t(0,476,\1a&H00&)\c&HF5F4F4&\3c&H030403&}The Next Day
+Dialogue: 1,0:17:37.62,0:17:41.37,Captions-207+,,0,0,0,,{\fad(103,0)\fnKakumin Web\b1\bord0\pos(474,475)\an8\blur0.8\fscx110\fscy110\c&HF8F7F7&}Captain Karma\NCephaloctopus Pirates
+Dialogue: 0,0:17:37.62,0:17:41.37,Captions-207+,,0,0,0,,{\fad(103,0)\fnKakumin Web\b1\bord2.5\1a&HFF&\blur0.8\pos(474,475)\an8\fscx110\fscy110\t(0,103,\1a&H00&)\c&HF8F7F7&\3c&H030403&}Captain Karma\NCephaloctopus Pirates
+Dialogue: 1,0:27:23.29,0:27:27.63,Captions-207+,,0,0,0,,{\c&H000000&\fad(644,0)\t(0,644,\c&HF5F4F4&)\fnKakumin Web\b1\bord0\pos(963,610)\an8\blur0.8\fscx110\fscy110}In Another Sea
+Dialogue: 0,0:27:23.29,0:27:27.63,Captions-207+,,0,0,0,,{\c&H000000&\fad(644,0)\t(0,644,\c&HF5F4F4&)\fnKakumin Web\b1\bord2.5\1a&HFF&\blur0.8\pos(963,610)\an8\fscx110\fscy110\t(0,644,\1a&H00&)\3c&H030403&}In Another Sea
+Dialogue: 1,0:27:58.49,0:28:01.87,Captions-207+,,0,0,0,,{\fad(437,0)\fnKakumin Web\b1\bord0\pos(1483.5,475)\an8\blur1\fscx110\fscy110\c&HF1F0F1&}Gold Roger\NA Great Pirate
+Dialogue: 0,0:27:58.49,0:28:01.87,Captions-207+,,0,0,0,,{\fad(437,0)\fnKakumin Web\b1\bord2.5\1a&HFF&\blur1\pos(1483.5,475)\an8\fscx110\fscy110\t(0,437,\1a&H00&)\c&HF1F0F1&\3c&H030403&}Gold Roger\NA Great Pirate
+Dialogue: 0,0:08:31.32,0:08:31.82,Captions-207+,,0,0,0,,
+Dialogue: 0,0:08:31.32,0:08:31.82,Captions-207+,,0,0,0,,
+Dialogue: 8,0:08:26.53,0:08:31.82,Captions-207+,,0,0,0,,{\an5\fad(0,435)\fnDFGKanTeiRyu-XB-CP\bord0\shad0\c&H000000&\pos(1721,225)}Wano
+Dialogue: 0,0:25:34.22,0:25:37.22,Captions-207+,,0,0,0,,
+Dialogue: 0,0:25:34.22,0:25:34.22,Captions-207+,,0,0,0,,
+Dialogue: 0,0:25:29.76,0:25:34.22,Captions-207+,,0,0,0,,{\pos(640,383)\fscx251\fscy238\fnbrush-tipTerrence\bord0\c&H665F5B&\blur0.8}South Blue
+Dialogue: 1,0:25:29.76,0:25:34.22,Captions-207+,,0,0,0,,{\pos(1289,419)\fscx242\fscy235\frz355\fnbrush-tipTerrence\bord0\c&H5D534C&\blur0.8\be1}East Blue
+Dialogue: 0,0:25:29.76,0:25:31.89,Captions-207+,,0,0,0,,{\pos(633,861)\fscx235\fscy231\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8}West Blue
+Dialogue: 0,0:25:31.89,0:25:32.01,Captions-207+,,0,0,0,,{\pos(633,861)\fscx235\fscy231\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8\clip(m 216 0 b 216 0 1788 0 1788 0 1788 0 1785 23 1785 23 1785 23 1778 79 1778 79 1778 79 1757 246 1757 246 1757 246 1689 792 1689 792 1689 792 1665 984 1665 984 1665 984 1657 1047 1657 1047 1657 1047 1653 1080 1653 1080 1653 1080 614 1080 614 1080 612 1080 608 1080 607 1079 605 1078 601 1069 600 1066 597 1062 593 1058 590 1055 580 1046 561 1040 549 1031 546 1029 538 1023 536 1020 535 1017 537 1008 537 1004 537 1004 539 978 539 978 539 978 542 964 542 964 543 952 537 941 527 935 524 933 521 932 517 931 519 921 524 923 531 919 543 912 543 913 554 908 554 908 570 901 570 901 570 901 603 882 603 882 603 882 646 870 646 870 651 868 656 864 660 862 677 851 688 842 697 824 700 820 704 811 704 807 704 805 703 802 702 800 701 792 700 788 694 781 690 778 684 775 679 773 667 768 656 766 643 770 643 770 602 786 602 786 602 786 592 788 592 788 592 788 567 796 567 796 567 796 545 803 545 803 545 803 528 805 528 805 528 805 521 807 521 807 510 809 488 811 479 815 473 817 470 819 465 822 465 822 435 840 435 840 435 840 409 857 409 857 409 857 400 861 400 861 393 864 385 870 378 871 378 871 332 626 332 626 332 626 270 288 270 288 270 288 235 104 235 104 235 104 223 35 223 35 223 35 216 0 216 0)}West Blue
+Dialogue: 0,0:25:32.01,0:25:32.14,Captions-207+,,0,0,0,,{\pos(633,861)\fscx235\fscy231\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8\clip(m 305 0 b 305 0 1752 0 1752 0 1752 0 1749 61 1749 61 1749 61 1748 72 1748 72 1748 72 1747 93 1747 93 1747 93 1746 103 1746 103 1746 103 1745 126 1745 126 1745 126 1744 140 1744 140 1744 140 1742 176 1742 176 1742 176 1741 190 1741 190 1741 190 1739 226 1739 226 1739 226 1738 236 1738 236 1738 236 1737 259 1737 259 1737 259 1736 276 1736 276 1736 276 1735 286 1735 286 1735 286 1734 309 1734 309 1734 309 1733 323 1733 323 1733 323 1731 359 1731 359 1731 359 1730 373 1730 373 1730 373 1728 409 1728 409 1728 409 1727 419 1727 419 1727 419 1726 442 1726 442 1726 442 1725 459 1725 459 1725 459 1724 469 1724 469 1724 469 1723 492 1723 492 1723 492 1722 506 1722 506 1722 506 1720 542 1720 542 1720 542 1719 552 1719 552 1719 552 1718 575 1718 575 1718 575 1717 592 1717 592 1717 592 1716 602 1716 602 1716 602 1715 625 1715 625 1715 625 1714 639 1714 639 1714 639 1712 675 1712 675 1712 675 1711 692 1711 692 1711 692 1710 702 1710 702 1710 702 1710 711 1710 711 1710 711 1709 724 1709 724 1709 724 1708 735 1708 735 1708 735 1707 758 1707 758 1707 758 1706 772 1706 772 1706 772 1704 808 1704 808 1704 808 1703 821 1703 821 1703 821 1701 858 1701 858 1701 858 1700 875 1700 875 1700 875 1699 885 1699 885 1699 885 1698 908 1698 908 1698 908 1697 918 1697 918 1697 918 1697 927 1697 927 1697 927 1696 940 1696 940 1696 940 1695 958 1695 958 1695 958 1694 968 1694 968 1694 968 1693 991 1693 991 1693 991 1692 1001 1692 1001 1692 1001 1692 1011 1692 1011 1692 1011 1691 1018 1691 1018 1691 1018 1691 1027 1691 1027 1691 1027 1690 1038 1690 1038 1690 1038 1689 1054 1689 1054 1689 1054 1688 1080 1688 1080 1688 1080 715 1080 715 1080 715 1080 717 1073 717 1073 719 1068 719 1057 719 1051 719 1051 717 1032 717 1032 718 1024 716 1021 714 1014 710 1001 707 995 696 987 686 979 663 971 653 960 650 958 646 953 645 950 643 946 647 934 648 929 648 929 654 894 654 894 654 888 655 882 653 876 650 870 643 866 638 862 646 851 657 849 669 846 669 846 685 840 685 840 694 837 703 833 712 829 712 829 735 816 735 816 735 816 757 811 757 811 773 807 796 796 807 784 816 774 827 755 826 741 825 728 811 717 799 714 795 713 789 712 784 712 771 712 761 716 749 720 749 720 690 739 690 739 690 739 643 745 643 745 625 746 607 747 591 754 591 754 555 776 555 776 555 776 534 786 534 786 534 786 528 791 528 791 521 795 498 806 491 807 482 808 465 805 456 804 456 804 423 800 423 800 423 800 403 799 403 799 403 799 381 790 381 790 381 790 309 766 309 766 309 766 276 755 276 755 276 755 277 732 277 732 277 732 277 718 277 718 277 718 278 706 278 706 278 706 279 670 279 670 279 670 280 657 280 657 280 657 280 644 280 644 280 644 281 629 281 629 281 629 281 615 281 615 281 615 282 603 282 603 282 603 282 589 282 589 282 589 283 577 283 577 283 577 284 540 284 540 284 540 285 527 285 527 285 527 285 514 285 514 285 514 286 499 286 499 286 499 286 485 286 485 286 485 287 473 287 473 287 473 287 460 287 460 287 460 288 448 288 448 288 448 289 411 289 411 289 411 290 396 290 396 290 396 292 335 292 335 292 335 293 318 293 318 293 318 293 304 293 304 293 304 294 292 294 292 294 292 294 278 294 278 294 278 295 266 295 266 295 266 296 229 296 229 296 229 297 214 297 214 297 214 298 179 298 179 298 179 299 165 299 165 299 165 299 152 299 152 299 152 300 137 300 137 300 137 300 123 300 123 300 123 301 111 301 111 301 111 302 74 302 74 302 74 303 59 303 59 303 59 304 24 304 24 304 24 305 12 305 12 305 12 305 0 305 0)}West Blue
+Dialogue: 0,0:25:32.14,0:25:32.26,Captions-207+,,0,0,0,,{\pos(633,861)\fscx235\fscy231\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8\clip(m 317 0 b 317 0 1696 0 1696 0 1696 0 1696 12 1696 12 1696 12 1695 29 1695 29 1695 29 1694 45 1694 45 1694 45 1693 62 1693 62 1693 62 1692 81 1692 81 1692 81 1690 122 1690 122 1690 122 1689 132 1689 132 1689 132 1689 140 1689 140 1689 140 1688 158 1688 158 1688 158 1687 175 1687 175 1687 175 1686 190 1686 190 1686 190 1684 231 1684 231 1684 231 1683 241 1683 241 1683 241 1683 249 1683 249 1683 249 1682 267 1682 267 1682 267 1681 277 1681 277 1681 277 1681 286 1681 286 1681 286 1680 304 1680 304 1680 304 1679 321 1679 321 1679 321 1678 336 1678 336 1678 336 1676 376 1676 376 1676 376 1675 387 1675 387 1675 387 1675 395 1675 395 1675 395 1674 413 1674 413 1674 413 1673 427 1673 427 1673 427 1671 468 1671 468 1671 468 1670 482 1670 482 1670 482 1668 523 1668 523 1668 523 1667 533 1667 533 1667 533 1667 541 1667 541 1667 541 1666 559 1666 559 1666 559 1665 569 1665 569 1665 569 1665 577 1665 577 1665 577 1664 596 1664 596 1664 596 1663 606 1663 606 1663 606 1663 614 1663 614 1663 614 1662 632 1662 632 1662 632 1661 646 1661 646 1661 646 1659 687 1659 687 1659 687 1658 701 1658 701 1658 701 1657 723 1657 723 1657 723 1656 738 1656 738 1656 738 1655 755 1655 755 1655 755 1653 796 1653 796 1653 796 1652 806 1652 806 1652 806 1652 814 1652 814 1652 814 1651 833 1651 833 1651 833 1650 843 1650 843 1650 843 1650 851 1650 851 1650 851 1649 869 1649 869 1649 869 1648 883 1648 883 1648 883 1646 924 1646 924 1646 924 1645 934 1645 934 1645 934 1645 942 1645 942 1645 942 1644 960 1644 960 1644 960 1643 974 1643 974 1643 974 1641 1015 1641 1015 1641 1015 1640 1025 1640 1025 1640 1025 1640 1036 1640 1036 1640 1036 1639 1048 1639 1048 1639 1048 1638 1062 1638 1062 1638 1062 1637 1080 1637 1080 1637 1080 734 1080 734 1080 734 1080 747 1054 747 1054 747 1054 768 1011 768 1011 768 1011 776 994 776 994 778 990 781 986 781 981 780 972 775 960 769 953 760 944 746 939 735 933 725 927 718 920 712 911 706 903 710 895 713 886 715 877 721 850 720 841 720 835 718 832 714 828 712 827 707 824 707 821 707 818 715 813 717 811 725 804 726 806 735 804 735 804 763 798 763 798 783 791 799 779 808 775 808 775 834 769 834 769 834 769 844 765 844 765 858 759 858 760 870 750 885 739 897 728 897 707 897 703 896 695 894 692 889 682 870 674 858 673 849 673 832 679 823 682 823 682 804 687 804 687 804 687 779 696 779 696 779 696 758 700 758 700 743 704 726 705 710 706 696 707 684 706 671 712 671 712 655 721 655 721 655 721 606 746 606 746 597 751 581 760 571 761 557 764 542 763 528 761 528 761 518 761 518 761 518 761 485 754 485 754 485 754 474 754 474 754 471 754 464 754 461 755 453 757 441 766 435 772 432 775 426 784 423 786 423 786 403 792 403 792 403 792 342 806 342 806 342 806 342 794 342 794 342 794 341 782 341 782 341 782 339 704 339 704 339 704 338 687 338 687 338 687 338 671 338 671 338 671 337 655 337 655 337 655 337 639 337 639 337 639 336 623 336 623 336 623 336 607 336 607 336 607 335 591 335 591 335 591 335 575 335 575 335 575 334 559 334 559 334 559 334 543 334 543 334 543 333 527 333 527 333 527 331 448 331 448 331 448 330 432 330 432 330 432 330 415 330 415 330 415 329 399 329 399 329 399 329 383 329 383 329 383 328 367 328 367 328 367 328 350 328 350 328 350 327 336 327 336 327 336 327 319 327 319 327 319 326 303 326 303 326 303 326 288 326 288 326 288 325 272 325 272 325 272 325 256 325 256 325 256 324 240 324 240 324 240 324 224 324 224 324 224 323 208 323 208 323 208 323 191 323 191 323 191 322 177 322 177 322 177 322 160 322 160 322 160 321 144 321 144 321 144 320 97 320 97 320 97 319 80 319 80 319 80 317 0 317 0)}West Blue
+Dialogue: 0,0:25:32.26,0:25:34.22,Captions-207+,,0,0,0,,{\pos(633,861)\fscx235\fscy231\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8\clip(m 316 0 b 316 0 1715 0 1715 0 1715 0 1716 42 1716 42 1716 42 1717 54 1717 54 1717 54 1717 69 1717 69 1717 69 1718 81 1718 81 1718 81 1718 96 1718 96 1718 96 1719 113 1719 113 1719 113 1719 127 1719 127 1719 127 1720 139 1720 139 1720 139 1721 178 1721 178 1721 178 1722 193 1722 193 1722 193 1723 231 1723 231 1723 231 1724 245 1724 245 1724 245 1724 258 1724 258 1724 258 1725 274 1725 274 1725 274 1725 289 1725 289 1725 289 1726 301 1726 301 1726 301 1727 340 1727 340 1727 340 1728 355 1728 355 1728 355 1729 393 1729 393 1729 393 1730 408 1730 408 1730 408 1730 423 1730 423 1730 423 1731 435 1731 435 1731 435 1731 450 1731 450 1731 450 1732 462 1732 462 1732 462 1733 501 1733 501 1733 501 1734 516 1734 516 1734 516 1734 531 1734 531 1734 531 1735 543 1735 543 1735 543 1737 607 1737 607 1737 607 1738 624 1738 624 1738 624 1738 639 1738 639 1738 639 1739 651 1739 651 1739 651 1739 665 1739 665 1739 665 1740 677 1740 677 1740 677 1741 716 1741 716 1741 716 1742 731 1742 731 1742 731 1743 769 1743 769 1743 769 1744 783 1744 783 1744 783 1744 796 1744 796 1744 796 1745 812 1745 812 1745 812 1745 827 1745 827 1745 827 1746 839 1746 839 1746 839 1747 878 1747 878 1747 878 1748 893 1748 893 1748 893 1750 956 1750 956 1750 956 1751 973 1751 973 1751 973 1753 1037 1753 1037 1753 1037 1754 1049 1754 1049 1754 1049 1754 1064 1754 1064 1754 1064 1755 1080 1755 1080 1755 1080 740 1080 740 1080 747 1070 757 1062 766 1054 766 1054 782 1040 782 1040 789 1035 797 1030 803 1024 809 1017 810 1008 811 999 813 989 813 988 812 978 811 962 810 948 799 935 789 923 761 914 754 908 750 904 746 899 744 894 744 894 740 888 740 888 739 884 742 874 743 870 743 870 747 855 747 855 750 839 762 813 743 803 746 798 748 798 752 795 755 792 759 787 763 785 766 784 774 784 777 783 777 783 801 777 801 777 801 777 823 769 823 769 823 769 835 764 835 764 835 764 851 755 851 755 856 753 863 754 868 752 868 752 881 747 881 747 895 741 904 738 916 727 923 721 927 719 931 710 934 705 936 697 936 692 936 688 936 684 934 680 929 672 915 662 906 660 903 659 895 659 891 659 880 659 867 664 856 667 856 667 835 674 835 674 835 674 815 679 815 679 806 682 797 685 788 685 788 685 780 685 780 685 780 685 750 687 750 687 742 687 716 691 709 693 709 693 693 702 693 702 693 702 666 717 666 717 666 717 648 727 648 727 648 727 631 733 631 733 623 736 614 740 606 739 606 739 587 738 587 738 587 738 563 737 563 737 563 737 540 734 540 734 528 732 511 727 500 731 491 734 486 739 479 746 476 749 474 753 470 755 460 761 435 762 419 770 412 773 409 779 406 786 405 789 403 795 401 797 398 799 391 799 388 799 388 799 354 801 354 801 354 801 338 802 338 802 338 802 338 788 338 788 338 788 337 776 337 776 337 776 335 681 335 681 335 681 334 664 334 664 334 664 334 643 334 643 334 643 333 627 333 627 333 627 333 605 333 605 333 605 332 589 332 589 332 589 332 567 332 567 332 567 331 554 331 554 331 554 331 532 331 532 331 532 330 515 330 515 330 515 330 494 330 494 330 494 329 478 329 478 329 478 328 420 328 420 328 420 327 403 327 403 327 403 327 381 327 381 327 381 326 368 326 368 326 368 326 346 326 346 326 346 325 329 325 329 325 329 324 271 324 271 324 271 323 254 323 254 323 254 322 197 322 197 322 197 321 180 321 180 321 180 319 85 319 85 319 85 318 68 318 68 318 68 318 47 318 47 318 47 317 33 317 33 317 33 316 0 316 0)}West Blue
+Dialogue: 0,0:25:29.76,0:25:34.22,Captions-207+,,0,0,0,,{\pos(1212,863)\fscx200\fscy200\fnbrush-tipTerrence\bord0\c&H3C3937&\blur0.8}North
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.13,0:00:27.26,Episode-Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.13,0:00:27.26,Episode-Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.13,0:00:27.26,Episode-Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\c&H000000&}Feeso\NGalaxy 9000\NGigglebot
+Dialogue: 1,0:00:25.13,0:00:27.26,Episode-Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\4a&HFF&}Feeso\NGalaxy 9000\NGigglebot
+Dialogue: 2,0:00:25.13,0:00:27.26,Episode-Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\4a&HFF&}Feeso\NGalaxy 9000\NGigglebot
+Dialogue: 0,0:00:27.34,0:00:29.51,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\pos(1293,615)}Quality Control
+Dialogue: 1,0:00:27.34,0:00:29.51,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\pos(1293,615)}Quality Control
+Dialogue: 0,0:00:27.34,0:00:29.51,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx105\fscy105\c&H000000&\pos(1315,666)}Dimelo\NPepperjack\NPhosCity\NScolines\NZenef
+Dialogue: 1,0:00:27.34,0:00:29.51,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx105\fscy105\4a&HFF&\pos(1315,666)}Dimelo\NPepperjack\NPhosCity\NScolines\NZenef
+Dialogue: 2,0:00:27.34,0:00:29.51,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx105\fscy105\4a&HFF&\pos(1315,666)}Dimelo\NPepperjack\NPhosCity\NScolines\NZenef
+Dialogue: 0,0:00:30.85,0:00:32.56,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.85,0:00:32.56,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.85,0:00:32.56,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\pos(358,705)}Gab\NPhosCity
+Dialogue: 1,0:00:30.85,0:00:32.56,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(358,705)}Gab\NPhosCity
+Dialogue: 2,0:00:30.85,0:00:32.56,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(358,705)}Gab\NPhosCity
+Dialogue: 0,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.27,Episode-Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.36,0:00:40.61,Episode-Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\c&H000000&}Graphics
+Dialogue: 1,0:00:39.36,0:00:40.61,Episode-Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.36,0:00:40.61,Episode-Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.36,0:00:40.61,Episode-Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.36,0:00:40.61,Episode-Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.65,0:00:43.07,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\pos(800,620)}Translation
+Dialogue: 1,0:00:40.65,0:00:43.07,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\pos(800,620)}Translation
+Dialogue: 0,0:00:40.65,0:00:43.07,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\pos(820,671)}Crunchyroll\NChloelyy\NPamkinPinguin
+Dialogue: 1,0:00:40.65,0:00:43.07,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\pos(820,671)}Crunchyroll\NChloelyy\NPamkinPinguin
+Dialogue: 2,0:00:40.65,0:00:43.07,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\pos(820,671)}Crunchyroll\NChloelyy\NPamkinPinguin
+Dialogue: 0,0:00:43.19,0:00:44.70,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\pos(806,660)}Closed Captioning
+Dialogue: 1,0:00:43.19,0:00:44.70,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\pos(806,660)}Closed Captioning
+Dialogue: 0,0:00:43.19,0:00:44.70,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\pos(830,708)}NateTheBird
+Dialogue: 1,0:00:43.19,0:00:44.70,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(830,708)}NateTheBird
+Dialogue: 2,0:00:43.19,0:00:44.70,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(830,708)}NateTheBird
+Dialogue: 0,0:00:44.74,0:00:45.99,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\pos(810,818)}Timing
+Dialogue: 1,0:00:44.74,0:00:45.99,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\pos(810,818)}Timing
+Dialogue: 0,0:00:44.74,0:00:45.99,Episode-Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\pos(834,865)}NateTheBird
+Dialogue: 1,0:00:44.74,0:00:45.99,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(834,865)}NateTheBird
+Dialogue: 2,0:00:44.74,0:00:45.99,Episode-Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\pos(834,865)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.49,Episode-Credits-207+,,0,0,0,,{\pos(813,767)\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&}Karaoke
+Dialogue: 1,0:00:47.24,0:00:48.49,Episode-Credits-207+,,0,0,0,,{\pos(813,767)\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&}Karaoke
+Dialogue: 0,0:00:47.24,0:00:48.49,Episode-Credits-207+,,0,0,0,,{\pos(831,818)\blur0.3\bord4\fscx110\fscy110\c&H000000&}KaitouYahiko
+Dialogue: 1,0:00:47.24,0:00:48.49,Episode-Credits-207+,,0,0,0,,{\pos(831,818)\blur0.4\bord0\fscx110\fscy110\4a&HFF&}KaitouYahiko
+Dialogue: 2,0:00:47.24,0:00:48.49,Episode-Credits-207+,,0,0,0,,{\pos(831,818)\blur0.4\bord0\fscx110\fscy110\4a&HFF&}KaitouYahiko
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Dialogue: 0,0:00:00.27,0:00:03.14,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:00:03.14,0:00:06.34,OnePaceLyrics,,0,0,0,,Head for that unknown edge of the ocean
+Dialogue: 0,0:00:06.34,0:00:10.73,OnePaceLyrics,,0,0,0,,LET’S SAIL ON right now, hoist your sails up high
+Dialogue: 0,0:00:10.73,0:00:13.72,OnePaceLyrics,,0,0,0,,Riding on the wind
+Dialogue: 0,0:00:18.85,0:00:23.06,OnePaceLyrics,,0,0,0,,DON’T GIVE UP, it’s time to finish what we started
+Dialogue: 0,0:00:23.25,0:00:26.03,OnePaceLyrics,,0,0,0,,So don't you grow disheartened
+Dialogue: 0,0:00:26.34,0:00:29.79,OnePaceLyrics,,0,0,0,,Laugh the tears away through the storm
+Dialogue: 0,0:00:29.99,0:00:34.22,OnePaceLyrics,,0,0,0,,SHOUT IT OUT, when you feel down always remember
+Dialogue: 0,0:00:34.56,0:00:36.82,OnePaceLyrics,,0,0,0,,That’s what your friends are there for
+Dialogue: 0,0:00:36.85,0:00:38.98,OnePaceLyrics,,0,0,0,,Y’know there’s no point in fronting,
+Dialogue: 0,0:00:38.98,0:00:42.90,OnePaceLyrics,,0,0,0,,your crew will always have your back
+Dialogue: 0,0:00:43.27,0:00:47.00,OnePaceLyrics,,0,0,0,,Even in the face of utter darkness
+Dialogue: 0,0:00:47.23,0:00:49.99,OnePaceLyrics,,0,0,0,,C’mon, BRAVE IT OUT We’ll be alright
+Dialogue: 0,0:00:50.29,0:00:53.78,OnePaceLyrics,,0,0,0,,Together you know that we’ll never lose a fight
+Dialogue: 0,0:00:54.00,0:00:56.77,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:00:56.79,0:00:59.63,OnePaceLyrics,,0,0,0,,Head for that unknown edge of the ocean
+Dialogue: 0,0:00:59.93,0:01:04.21,OnePaceLyrics,,0,0,0,,All great journeys starts with a single step
+Dialogue: 0,0:01:04.28,0:01:05.22,OnePaceLyrics,,0,0,0,,DREAMIN’ ON
+Dialogue: 0,0:01:05.22,0:01:08.00,OnePaceLyrics,,0,0,0,,Open up the borderless map, then
+Dialogue: 0,0:01:08.00,0:01:10.74,OnePaceLyrics,,0,0,0,,Raise the flag we swore to defend
+Dialogue: 0,0:01:10.89,0:01:13.63,OnePaceLyrics,,0,0,0,,We’ll never stop until we’ve reached the top
+Dialogue: 0,0:01:13.70,0:01:18.10,OnePaceLyrics,,0,0,0,,Just be true to yourself until the end
+Dialogue: 0,0:01:18.23,0:01:22.94,OnePaceLyrics,,0,0,0,,Set sail and grab it, DREAMIN ON
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;2
+Data: 3,_aegi_folddata,e1;1;2
+Data: 4,_aegi_folddata,e0;1;3
+Data: 5,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e0;1;4
+Data: 7,_aegi_folddata,e1;1;4

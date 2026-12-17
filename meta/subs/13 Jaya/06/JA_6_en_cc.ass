@@ -1,0 +1,409 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Title-207-,Agency FB,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,120,100,1.1,0,1,2.2,0,2,23,23,383,1
+Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Warning,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Roger Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.71,0:01:49.73,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:24.35,0:00:24.37,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:49.71,0:01:59.71,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:02:17.07,0:02:19.12,Main-207-,Luffy,0,0,0,,[LUFFY]\NSomething's wrong\Nwith these things!
+Dialogue: 100,0:02:19.12,0:02:20.83,Main-207-,Luffy,0,0,0,,They aren't normal!
+Dialogue: 50,0:02:21.04,0:02:22.38,Main-207+,Luffy,0,0,0,,{\an8}[screams]
+Dialogue: 100,0:02:21.91,0:02:24.08,Main-207-,Luffy,0,0,0,,What's wrong with this forest?
+Dialogue: 50,0:02:24.08,0:02:25.75,Main-207-,Chopper,0,0,0,,Duuuuu!
+Dialogue: 50,0:02:29.30,0:02:30.50,Main-207-,Chopper,0,0,0,,[CHOPPER]\NIt's his fault!
+Dialogue: 100,0:02:30.50,0:02:31.42,Main-207-,Luffy,0,0,0,,[LUFFY]\NWhose?
+Dialogue: 100,0:02:31.42,0:02:32.13,Main-207-,Chopper,0,0,0,,[CHOPPER]\NThe South Bird!
+Dialogue: 100,0:02:32.13,0:02:34.55,Main-207-,Chopper,0,0,0,,It's him! He's\Ncontrolling the bugs!
+Dialogue: 100,0:02:34.55,0:02:37.76,Main-207-,Luffy,0,0,0,,[LUFFY]\NHe can control\Nbugs and guide ships?
+Dialogue: 50,0:02:45.06,0:02:47.15,Main-207-,Usopp,0,0,0,,Shh! Quiet.
+Dialogue: 100,0:02:47.15,0:02:48.27,Main-207-,Usopp,0,0,0,,You guys hear anything?
+Dialogue: 100,0:02:52.74,0:02:54.07,Main-207-,Sanji,0,0,0,,Somethin'.
+Dialogue: 100,0:02:54.07,0:02:56.49,Main-207-,Sanji,0,0,0,,But it sure doesn't\Nsound like any bird to me.
+Dialogue: 100,0:02:56.49,0:02:57.91,Main-207-,Sanji,0,0,0,,Up there!
+Dialogue: 50,0:02:58.99,0:02:59.53,Main-207-,Sanji,0,0,0,,[SANJI]\NWhat the...?
+Dialogue: 100,0:02:59.53,0:03:00.49,Main-207-,Sanji,0,0,0,,What are they? Boulders?
+Dialogue: 100,0:03:00.49,0:03:02.33,Main-207-,Sanji,0,0,0,,Yeah, it looks\Nlike an avalanche!
+Dialogue: 100,0:03:02.33,0:03:04.33,Main-207-,Sanji,0,0,0,,No, you're wrong! They're bugs!
+Dialogue: 50,0:03:04.33,0:03:05.37,Main-207-,Sanji,0,0,0,,[SANJI]\NLadybugs!
+Dialogue: 50,0:03:05.92,0:03:07.21,Main-207-,Usopp,0,0,0,,[USOPP]\NBig ones!
+Dialogue: 50,0:03:09.29,0:03:11.42,Main-207-,Usopp,0,0,0,,Heh heh heh! Heh heh heh!
+Dialogue: 50,0:03:12.46,0:03:12.96,Main-207-,Zoro,0,0,0,,[ZORO]\NUgh.
+Dialogue: 100,0:03:13.63,0:03:15.30,Main-207-,Zoro,0,0,0,,There's no end to them!
+Dialogue: 100,0:03:15.92,0:03:17.93,Main-207-,Zoro,0,0,0,,They just keep popping up!
+Dialogue: 100,0:03:17.93,0:03:19.30,Main-207-,Zoro,0,0,0,,Stupid crickets!
+Dialogue: 100,0:03:19.30,0:03:22.64,Main-207-,Zoro,0,0,0,,Oh, come on! You think\Nyou can beat me? Do ya?
+Dialogue: 50,0:03:22.97,0:03:24.73,Main-207-,South Bird,0,0,0,,[SOUTH BIRD]\NDuuuuu!
+Dialogue: 50,0:03:24.73,0:03:25.73,Main-207-,Robin,0,0,0,,[ROBIN]\NI wish those birds
+Dialogue: 100,0:03:25.73,0:03:28.10,Main-207-,Robin,0,0,0,,were as easy to see\Nas they are to hear.
+Dialogue: 100,0:03:28.65,0:03:30.06,Main-207-,Sanji,0,0,0,,[SANJI]\NA slug that size\Nneeds a lot of salt!
+Dialogue: 100,0:03:31.11,0:03:33.40,Main-207-,Sanji,0,0,0,,How can you think of cooking\Nat a time like this?
+Dialogue: 100,0:03:33.40,0:03:36.11,Main-207-,Sanji,0,0,0,,[SANJI]\NI'm not. Salt dissolves slugs, idiot!
+Dialogue: 50,0:03:37.36,0:03:38.07,Main-207-,Sanji,0,0,0,,I'm sick of all this running!
+Dialogue: 100,0:03:38.78,0:03:39.87,Main-207-,Chopper,0,0,0,,Let's stand and fight!
+Dialogue: 100,0:03:39.87,0:03:41.91,Main-207-,Chopper,0,0,0,,Come on, you bugs, bring it on!
+Dialogue: 50,0:03:41.91,0:03:42.62,Main-207-,Chopper,0,0,0,,[CHOPPER]\NNo, Luffy!
+Dialogue: 100,0:03:42.62,0:03:44.79,Main-207-,Chopper,0,0,0,,Just one sting\Nand you're history!
+Dialogue: 100,0:03:45.79,0:03:46.71,Main-207-,Usopp,0,0,0,,[USOPP]\NFireflies!
+Dialogue: 100,0:03:46.71,0:03:47.29,Main-207-,Nami,0,0,0,,[NAMI]\NPretty!
+Dialogue: 50,0:03:47.29,0:03:48.79,Main-207-,Usopp,0,0,0,,Eww! Roaches!
+Dialogue: 100,0:03:49.29,0:03:50.50,Main-207-,Usopp,0,0,0,,[USOPP]\NPigs!
+Dialogue: 100,0:03:50.96,0:03:52.92,Main-207-,Usopp,0,0,0,,Yeah!
+Dialogue: 50,0:03:52.21,0:03:53.67,Main-207+,Usopp,0,0,0,,{\an8}[giggles]
+Dialogue: 50,0:03:54.72,0:03:55.42,Main-207+,South Bird,0,0,0,,{\an8}[laughs]
+Dialogue: 100,0:04:01.30,0:04:03.10,Main-207-,Lily,0,0,0,,Oh! I'll say!
+Dialogue: 100,0:04:03.10,0:04:04.10,Main-207-,Lily,0,0,0,,Look at this!
+Dialogue: 100,0:04:04.10,0:04:06.06,Main-207-,Lily,0,0,0,,That's a fine piece of gold!
+Dialogue: 50,0:04:06.60,0:04:09.06,Main-207-,Cricket,0,0,0,,[CRICKET]\NHuh? No way.
+Dialogue: 100,0:04:09.56,0:04:12.86,Main-207-,Cricket,0,0,0,,You punks have no\Nright to take that gold!
+Dialogue: 50,0:04:13.52,0:04:14.52,Main-207-,Sarquiss,0,0,0,,[SARQUISS]\NHuh?
+Dialogue: 100,0:04:14.52,0:04:15.53,Main-207-,Cricket,0,0,0,,No right?
+Dialogue: 100,0:04:15.53,0:04:17.99,Main-207-,Sarquiss,0,0,0,,I'll show ya what\Ngives us the right!
+Dialogue: 50,0:04:20.20,0:04:21.95,Main-207-,Sarquiss,0,0,0,,{\fad(150,150)}Big Chop!
+Dialogue: 100,0:04:26.12,0:04:27.66,Main-207-,Sarquiss,0,0,0,,Oh, you damn fool!
+Dialogue: 100,0:04:30.21,0:04:32.92,Main-207-,Sarquiss,0,0,0,,We're way stronger than you\Nand your pals, old man!
+Dialogue: 100,0:04:33.25,0:04:35.92,Main-207-,Sarquiss,0,0,0,,I'd say that alone gives us\Nthe right to take what we want,
+Dialogue: 100,0:04:35.92,0:04:37.55,Main-207-,Sarquiss,0,0,0,,when we want, don't you?
+Dialogue: 50,0:04:37.55,0:04:39.26,Main-207-,Sarquiss,0,0,0,,Come on! Let's dance!
+Dialogue: 100,0:04:39.26,0:04:41.38,Main-207-,Sarquiss,0,0,0,,If you don't mind,\NI'm cutting in!
+Dialogue: 100,0:04:42.01,0:04:44.51,Main-207-,Sarquiss,0,0,0,,{\fad(150,150)}Havoc sonar!
+Dialogue: 50,0:04:44.23,0:04:50.45,Main-207+,Sarquiss,0,0,0,,{\an8}[wails]
+Dialogue: 100,0:04:55.78,0:04:56.57,Main-207-,Bellamy,0,0,0,,Lousy!
+Dialogue: 50,0:04:56.57,0:04:57.94,Main-207-,Bellamy,0,0,0,,[BELLAMY]\NSarquiss, no!
+Dialogue: 100,0:04:58.74,0:05:00.65,Main-207-,Bellamy,0,0,0,,I'm going to finish\Nhim off my way!
+Dialogue: 100,0:05:02.78,0:05:04.37,Main-207-,Bellamy,0,0,0,,It's him again.
+Dialogue: 100,0:05:04.37,0:05:07.33,Main-207-,Bellamy,0,0,0,,The one with those\NSpring-Spring Fruit powers.
+Dialogue: 100,0:05:07.91,0:05:09.97,Main-207-,Bellamy,0,0,0,,Shojo, run,\Nget out of there now!
+Dialogue: 50,0:05:09.97,0:05:11.21,Main-207-,Bellamy,0,0,0,,{\fad(150,150)}[BELLAMY]\NSpring...
+Dialogue: 50,0:05:11.21,0:05:14.17,Main-207+,Bellamy,0,0,0,,{\an8}[wails]
+Dialogue: 50,0:05:13.50,0:05:15.85,Main-207-,Bellamy,0,0,0,,{\fad(150,150)}[BELLAMY]\N...Sniper!
+Dialogue: 100,0:05:17.67,0:05:18.92,Main-207-,Bellamy,0,0,0,,No! Shojo!
+Dialogue: 100,0:05:32.52,0:05:35.11,Flashbacks-207-,Shojo,0,0,0,,[SHOJO]\NOld-timer! Look what we found!
+Dialogue: 100,0:05:35.11,0:05:37.78,Flashbacks-207-,Shojo,0,0,0,,Gold! A bell-shaped ingot!
+Dialogue: 50,0:05:37.23,0:05:40.65,Main-207+,Masira,0,0,0,,{\an8}[laughs]
+Dialogue: 100,0:05:48.87,0:05:51.54,Flashbacks-207-,Masira,0,0,0,,[MASIRA]\NLook! It's just like\Nit says here in the logbook!
+Dialogue: 100,0:05:51.54,0:05:52.62,Flashbacks-207-,Masira,0,0,0,,Gold bells!
+Dialogue: 100,0:05:52.62,0:05:54.33,Main-207-,Masira,0,0,0,,The story's true!
+Dialogue: 100,0:05:58.34,0:06:01.05,Main-207-,Bellamy,0,0,0,,{\q2}[BELLAMY]\NWe're done here. Load up! Let's go!
+Dialogue: 100,0:06:02.22,0:06:05.22,Main-207-,Bellamy,0,0,0,,And as for you,\Nold man, grow up!
+Dialogue: 50,0:06:04.51,0:06:05.39,Main-207+,Bellamy,0,0,0,,{\an8}[laughs]
+Dialogue: 100,0:06:05.22,0:06:07.80,Main-207-,Bellamy,0,0,0,,This "City of Gold"\Nis just a fairy tale!
+Dialogue: 100,0:06:07.80,0:06:09.81,Main-207-,Bellamy,0,0,0,,That liar, Noland,\Ndreamt it all up!
+Dialogue: 100,0:06:10.31,0:06:12.60,Main-207-,Bellamy,0,0,0,,If you want to be a pirate\Nin this new era,
+Dialogue: 100,0:06:12.60,0:06:14.02,Main-207-,Bellamy,0,0,0,,you've got to wise up.
+Dialogue: 100,0:06:14.02,0:06:17.23,Main-207-,Bellamy,0,0,0,,Your dreams will\Nnever come true! Ever!
+Dialogue: 50,0:06:17.06,0:06:20.31,Main-207+,Masira,0,0,0,,{\an8}[laughter]
+Dialogue: 100,0:06:20.86,0:06:24.24,Flashbacks-207-,Masira,0,0,0,,[MASIRA]\NThe City of Gold\Ndoes exist! Hehe!
+Dialogue: 100,0:06:25.16,0:06:27.03,Flashbacks-207-,Cricket,0,0,0,,[CRICKET laughs]\NHey, guys! Take it easy!
+Dialogue: 50,0:06:27.03,0:06:29.08,Main-207-,Cricket,0,0,0,,My house is pretty small!
+Dialogue: 100,0:06:30.29,0:06:32.41,Main-207-,Cricket,0,0,0,,Ya know something, junior?
+Dialogue: 50,0:06:36.46,0:06:38.09,Main-207-,Cricket,0,0,0,,[coughs]
+Dialogue: 100,0:06:44.05,0:06:47.34,Main-207-,Cricket,0,0,0,,A worthless little punk like you\Nwho is too afraid to believe
+Dialogue: 50,0:06:47.34,0:06:51.14,Main-207-,Cricket,0,0,0,,in dreams doesn't have\Nthe right to call himself a pirate.
+Dialogue: 50,0:06:52.77,0:06:54.48,Main-207-,Cricket,0,0,0,,What was that?
+Dialogue: 100,0:07:03.32,0:07:05.36,Main-207-,Zoro,0,0,0,,[ZORO]\NIt's like trying\Nto find a needle in a haystack.
+Dialogue: 100,0:07:05.36,0:07:06.45,Main-207-,Zoro,0,0,0,,We didn't even see one.
+Dialogue: 100,0:07:06.45,0:07:08.53,Main-207-,Luffy,0,0,0,,[LUFFY]\NWell, we did, but we\Ncould never get close enough
+Dialogue: 100,0:07:08.53,0:07:11.54,Main-207-,Luffy,0,0,0,,to grab it thanks\Nto all those stupid bugs.
+Dialogue: 100,0:07:12.12,0:07:14.33,Main-207-,Luffy,0,0,0,,All we did was run.
+Dialogue: 100,0:07:14.33,0:07:16.62,Main-207-,Luffy,0,0,0,,So seven people\Ncouldn't catch one bird?
+Dialogue: 100,0:07:16.62,0:07:17.62,Main-207-,Luffy,0,0,0,,That's pathetic!
+Dialogue: 100,0:07:17.62,0:07:19.38,Main-207-,Luffy,0,0,0,,C'mon, would you\Nget it together, guys!
+Dialogue: 100,0:07:19.38,0:07:20.25,Main-207-,Luffy,0,0,0,,You're one to talk.
+Dialogue: 100,0:07:21.59,0:07:22.92,Main-207-,Nami,0,0,0,,[sighs]\NWe've been doing this for hours!
+Dialogue: 100,0:07:22.92,0:07:24.84,Main-207-,Nami,0,0,0,,I don't think I can run anymore!
+Dialogue: 50,0:07:27.01,0:07:28.22,Main-207-,Nami,0,0,0,,Duuuuu!
+Dialogue: 50,0:07:28.97,0:07:31.64,Main-207-,South Bird,0,0,0,,Du du du du du! Duu duu!
+Dialogue: 100,0:07:32.72,0:07:35.23,Main-207-,South Bird,0,0,0,,He just said, "You\Nmorons think you can catch us?
+Dialogue: 100,0:07:35.23,0:07:36.44,Main-207-,South Bird,0,0,0,,Hah! Good one!"
+Dialogue: 50,0:07:36.98,0:07:38.27,Main-207-,South Bird,0,0,0,,Morons? What nerve!
+Dialogue: 100,0:07:38.27,0:07:40.06,Main-207-,South Bird,0,0,0,,Hey, birdbrain,\NI'll give you a "good one,"
+Dialogue: 100,0:07:40.06,0:07:41.86,Main-207-,South Bird,0,0,0,,right between your eyes!
+Dialogue: 50,0:07:42.48,0:07:44.86,Main-207-,Robin,0,0,0,,Duu! Duu!
+Dialogue: 100,0:07:48.78,0:07:50.74,Main-207-,Robin,0,0,0,,[ROBIN]\NI can grab it if I can see it.
+Dialogue: 50,0:07:51.08,0:07:53.24,Main-207-,Robin,0,0,0,,Duuuuu!
+Dialogue: 100,0:07:56.20,0:07:57.12,Main-207-,Luffy,0,0,0,,[LUFFY]\NHey, Pops!
+Dialogue: 100,0:07:57.12,0:07:59.21,Main-207-,Luffy,0,0,0,,We caught one of those birds!
+Dialogue: 100,0:08:00.04,0:08:01.38,Main-207-,Luffy,0,0,0,,Pops! What happened?
+Dialogue: 50,0:08:01.75,0:08:02.84,Main-207-,Usopp,0,0,0,,[USOPP]\NMasira!
+Dialogue: 50,0:08:03.46,0:08:04.63,Main-207-,Sanji,0,0,0,,[SANJI]\NShojo!
+Dialogue: 100,0:08:05.80,0:08:06.51,Main-207-,Nami,0,0,0,,[NAMI]\NWhat the...?
+Dialogue: 100,0:08:06.51,0:08:07.92,Main-207-,Nami,0,0,0,,What happened here?
+Dialogue: 100,0:08:09.01,0:08:10.51,Main-207-,Sanji,0,0,0,,[SANJI]\NI've got a better question.
+Dialogue: 100,0:08:10.51,0:08:12.01,Main-207-,Sanji,0,0,0,,Who did this?
+Dialogue: 100,0:08:12.01,0:08:13.51,Main-207-,Usopp,0,0,0,,Hey, gimme a hand!
+Dialogue: 100,0:08:13.51,0:08:15.77,Main-207-,Usopp,0,0,0,,[USOPP]\NAahh! The Going Merry!
+Dialogue: 100,0:08:15.77,0:08:16.93,Main-207-,Usopp,0,0,0,,What happened to her?
+Dialogue: 100,0:08:17.31,0:08:18.18,Main-207-,Usopp,0,0,0,,Who did this?
+Dialogue: 100,0:08:18.18,0:08:19.69,Main-207-,Usopp,0,0,0,,When I find out,\Nthey're gonna be sorry
+Dialogue: 100,0:08:19.69,0:08:22.02,Main-207-,Usopp,0,0,0,,they ever laid a finger\Non her, the savages!
+Dialogue: 100,0:08:22.02,0:08:22.82,Main-207-,Usopp,0,0,0,,Dammit!
+Dialogue: 100,0:08:23.40,0:08:24.23,Main-207-,Cricket,0,0,0,,[CRICKET]\NSorry, kid.
+Dialogue: 50,0:08:24.23,0:08:25.53,Main-207-,Cricket,0,0,0,,You're alive!
+Dialogue: 100,0:08:26.56,0:08:27.93,Main-207-,Cricket,0,0,0,,{\an1\q2\pos(326,1053)}– Don't try to move, okay?\N– I'm really sorry about this.
+Dialogue: 50,0:08:27.97,0:08:29.68,Main-207-,,0,0,0,,{\an1\q2\pos(326,1053)}– Just take it easy!\N– I'm really sorry about this.
+Dialogue: 100,0:08:29.61,0:08:32.91,Main-207-,Cricket,0,0,0,,We did everything we could\Nto stop them, but it wasn't enough.
+Dialogue: 100,0:08:32.91,0:08:35.24,Main-207-,Cricket,0,0,0,,They made us\Nlook pretty pathetic.
+Dialogue: 100,0:08:35.24,0:08:37.41,Main-207-,Cricket,0,0,0,,We gotta get movin', though.
+Dialogue: 100,0:08:37.41,0:08:39.25,Main-207-,Cricket,0,0,0,,Your ship's not\Ngonna patch itself up.
+Dialogue: 50,0:08:39.75,0:08:42.42,Main-207-,Cricket,0,0,0,,Hold on, Pops. Wait!\NTell us what happened first!
+Dialogue: 100,0:08:42.42,0:08:43.21,Main-207-,Cricket,0,0,0,,Who did this to you?
+Dialogue: 100,0:08:44.17,0:08:44.96,Main-207-,Cricket,0,0,0,,Calm down.
+Dialogue: 100,0:08:44.96,0:08:45.67,Main-207-,Cricket,0,0,0,,It's okay.
+Dialogue: 100,0:08:45.67,0:08:46.84,Main-207-,Cricket,0,0,0,,Don't worry about it.
+Dialogue: 100,0:08:46.84,0:08:48.84,Main-207-,Cricket,0,0,0,,It doesn't matter anymore.
+Dialogue: 100,0:08:48.84,0:08:51.09,Main-207-,Cricket,0,0,0,,Did you have any\Nluck finding a...
+Dialogue: 50,0:08:51.09,0:08:53.05,Main-207-,Cricket,0,0,0,,Duuu.
+Dialogue: 100,0:08:53.64,0:08:55.97,Main-207-,Cricket,0,0,0,,Look at that. You got\Nyourself a South Bird.
+Dialogue: 100,0:08:55.97,0:08:57.18,Main-207-,Cricket,0,0,0,,Nice job.
+Dialogue: 100,0:08:57.77,0:08:59.06,Main-207-,Cricket,0,0,0,,They're hard to catch.
+Dialogue: 100,0:08:59.85,0:09:00.69,Main-207-,Nami,0,0,0,,[NAMI]\NLuffy!
+Dialogue: 50,0:09:00.69,0:09:01.19,Main-207-,Nami,0,0,0,,Huh?
+Dialogue: 50,0:09:01.19,0:09:03.94,Main-207-,Nami,0,0,0,,Cricket's gold! It's all gone!
+Dialogue: 100,0:09:09.44,0:09:10.40,Main-207-,Zoro,0,0,0,,That stuff?
+Dialogue: 100,0:09:10.40,0:09:11.16,Main-207-,Zoro,0,0,0,,It's junk.
+Dialogue: 100,0:09:11.16,0:09:12.16,Main-207-,Zoro,0,0,0,,Just forget it.
+Dialogue: 100,0:09:12.16,0:09:13.49,Main-207-,Zoro,0,0,0,,It doesn't matter.
+Dialogue: 100,0:09:13.49,0:09:15.16,Main-207-,Zoro,0,0,0,,Your dream is more important.
+Dialogue: 100,0:09:15.16,0:09:16.70,Main-207-,Zoro,0,0,0,,We have to get\Nyou to the Knock–
+Dialogue: 100,0:09:16.70,0:09:18.79,Main-207-,Zoro,0,0,0,,Forget it?\NHow can you say that?
+Dialogue: 100,0:09:18.79,0:09:20.37,Main-207-,Zoro,0,0,0,,Think about what it\Ntook to get that gold!
+Dialogue: 100,0:09:20.37,0:09:22.42,Main-207-,Zoro,0,0,0,,Ten years of diving\Nto the bottom of the ocean!
+Dialogue: 100,0:09:22.42,0:09:25.00,Main-207-,Zoro,0,0,0,,Subjecting your body to all\Nthe pressures of the deep!
+Dialogue: 50,0:09:25.88,0:09:27.00,Main-207-,Cricket,0,0,0,,Shut up!
+Dialogue: 50,0:09:29.96,0:09:31.68,Main-207-,Cricket,0,0,0,,I'm serious.
+Dialogue: 100,0:09:31.68,0:09:34.47,Main-207-,Cricket,0,0,0,,That gold, and what\Nhappens to it, is our problem.
+Dialogue: 50,0:09:34.47,0:09:35.26,Main-207-,Cricket,0,0,0,,Got it?
+Dialogue: 100,0:09:36.18,0:09:39.14,Main-207-,Cricket,0,0,0,,Your ship's in no shape\Nto make it to the Knock-Up Stream.
+Dialogue: 100,0:09:39.14,0:09:41.77,Main-207-,Cricket,0,0,0,,If we can get all the Saruyama\NAlliance crew here,
+Dialogue: 100,0:09:41.77,0:09:44.35,Main-207-,Cricket,0,0,0,,they'll have it fixed\Nand reinforced by morning.
+Dialogue: 100,0:09:45.27,0:09:47.94,Main-207-,Cricket,0,0,0,,You'll still be able\Nto set sail tomorrow.
+Dialogue: 100,0:09:48.73,0:09:49.69,Main-207-,Cricket,0,0,0,,Listen.
+Dialogue: 100,0:09:49.69,0:09:51.36,Main-207-,Cricket,0,0,0,,Everything will be all right.
+Dialogue: 100,0:09:51.36,0:09:53.70,Main-207-,Cricket,0,0,0,,We will send you to the sky,\NI promise that.
+Dialogue: 50,0:09:54.20,0:09:55.41,Main-207-,Cricket,0,0,0,,Old-timer.
+Dialogue: 50,0:09:57.37,0:09:58.37,Main-207-,Cricket,0,0,0,,Hey, Luffy.
+Dialogue: 100,0:10:05.25,0:10:07.25,Main-207-,Nami,0,0,0,,That's Bellamy's mark!
+Dialogue: 50,0:10:09.21,0:10:10.67,Main-207-,Nami,0,0,0,,You want any help?
+Dialogue: 100,0:10:11.17,0:10:12.63,Main-207-,Nami,0,0,0,,I'll handle this one alone.
+Dialogue: 100,0:10:12.63,0:10:14.05,Main-207-,Nami,0,0,0,,[NAMI]\NLuffy, don't be stupid!
+Dialogue: 100,0:10:14.05,0:10:15.18,Main-207-,Nami,0,0,0,,We don't have time for this!
+Dialogue: 100,0:10:15.18,0:10:17.60,Main-207-,Nami,0,0,0,,We have to set\Nsail in three hours!
+Dialogue: 100,0:10:21.48,0:10:22.85,Main-207-,Luffy,0,0,0,,[LUFFY]\NIf I follow the coast,
+Dialogue: 100,0:10:22.85,0:10:25.23,Main-207-,Luffy,0,0,0,,will that take me all\Nthe way back to Mock Town?
+Dialogue: 100,0:10:25.23,0:10:26.52,Main-207-,Luffy,0,0,0,,Yes, I believe it will.
+Dialogue: 50,0:10:29.07,0:10:31.94,Main-207-,Luffy,0,0,0,,Hey, where are you goin'?
+Dialogue: 100,0:10:32.40,0:10:33.32,Main-207-,Luffy,0,0,0,,Don't be an idiot!
+Dialogue: 50,0:10:33.32,0:10:36.74,Main-207-,Luffy,0,0,0,,You can't possibly take on\Nthis Bellamy guy all by yourself!
+Dialogue: 100,0:10:37.24,0:10:39.58,Main-207-,Luffy,0,0,0,,If you wanna stop him, use this.
+Dialogue: 100,0:10:40.87,0:10:43.00,Main-207-,Luffy,0,0,0,,Kid. Don't do it.
+Dialogue: 100,0:10:46.79,0:10:49.25,Main-207-,Luffy,0,0,0,,I'll be back by morning, guys.
+Dialogue: 50,0:10:49.43,0:10:50.76,Main-207+,Drunkard,0,0,0,,{\an8}[DRUNKARD taking a leak]
+Dialogue: 100,0:10:50.55,0:10:52.21,Main-207-,Man,0,0,0,,Well, lookee there!
+Dialogue: 50,0:10:52.21,0:10:56.38,Main-207-,Man,0,0,0,,Wow! Looks like the ole moon's\Nright out there under the water!
+Dialogue: 100,0:10:56.38,0:10:58.80,Main-207-,Man,0,0,0,,Guess my eyesight's\Nreally gettin' bad!
+Dialogue: 100,0:10:58.80,0:11:00.26,Main-207-,Man,0,0,0,,I better get my eyes checked
+Dialogue: 100,0:11:00.26,0:11:03.48,Main-207-,Man,0,0,0,,or I'm gonna end up\Nfallin' off this dock!
+Dialogue: 50,0:11:03.48,0:11:04.68,Main-207-,Man,0,0,0,,Hahah!
+Dialogue: 100,0:11:04.68,0:11:05.69,Main-207-,Man,0,0,0,,Imagine that!
+Dialogue: 100,0:11:05.69,0:11:07.86,Main-207-,Man,0,0,0,,A pirate with bad eyesight!
+Dialogue: 100,0:11:07.86,0:11:08.94,Main-207-,Man,0,0,0,,Me?
+Dialogue: 100,0:11:08.94,0:11:12.07,Main-207-,Man,0,0,0,,I think I'd rather lose one eye\Nthan have two bad ones!
+Dialogue: 50,0:11:12.07,0:11:13.32,Main-207-,Man,0,0,0,,Hahah.
+Dialogue: 100,0:11:13.32,0:11:14.94,Main-207-,Man,0,0,0,,'Least I'd get an eyepatch!
+Dialogue: 50,0:11:15.46,0:11:16.63,Main-207-,Man,0,0,0,,[laughs]
+Dialogue: 100,0:11:16.86,0:11:18.49,Main-207-,Man,0,0,0,,A fancy one, too!
+Dialogue: 50,0:11:18.49,0:11:19.24,Main-207-,Man,0,0,0,,Hey!
+Dialogue: 100,0:11:19.24,0:11:20.53,Main-207-,Man,0,0,0,,Whadda ya know!
+Dialogue: 100,0:11:20.53,0:11:21.74,Main-207-,Man,0,0,0,,A newspaper!
+Dialogue: 100,0:11:21.74,0:11:24.41,Main-207-,Man,0,0,0,,It must be the really\Nearly edition!
+Dialogue: 100,0:11:25.12,0:11:27.25,Main-207-,Man,0,0,0,,Huh? This ain't no paper!
+Dialogue: 100,0:11:27.25,0:11:29.38,Main-207-,Man,0,0,0,,It's a stack of wanted posters!
+Dialogue: 100,0:11:29.38,0:11:30.50,Main-207-,Man,0,0,0,,Oh, boy.
+Dialogue: 100,0:11:30.50,0:11:33.09,Main-207-,Man,0,0,0,,What is this town comin'\Nto when low-life scum outnumber
+Dialogue: 50,0:11:33.09,0:11:35.76,Main-207-,Man,0,0,0,,the fine, upstanding\Ncitizens like myself?
+Dialogue: 100,0:11:36.68,0:11:37.47,Main-207-,Man,0,0,0,,Huh?
+Dialogue: 100,0:11:37.47,0:11:40.47,Main-207-,Man,0,0,0,,It's those spineless guys\Nfrom this afternoon!
+Dialogue: 100,0:11:40.47,0:11:41.47,Main-207-,Man,0,0,0,,Hah!
+Dialogue: 100,0:11:41.47,0:11:42.97,Main-207-,Man,0,0,0,,That loony kid talkin'\Nabout the island
+Dialogue: 100,0:11:42.97,0:11:45.48,Main-207-,Man,0,0,0,,in the sky was a riot!
+Dialogue: 100,0:11:45.48,0:11:46.44,Main-207-,Man,0,0,0,,What was he worth?
+Dialogue: 100,0:11:46.44,0:11:49.06,Main-207-,Man,0,0,0,,Thirty million? Hmm?
+Dialogue: 50,0:11:49.58,0:11:50.63,Main-207-,Man,0,0,0,,[laughs]
+Dialogue: 100,0:11:50.73,0:11:53.61,Main-207-,Man,0,0,0,,I guess my eyesight really\Nis gettin' pretty bad!
+Dialogue: 100,0:11:53.61,0:11:57.82,Main-207-,Man,0,0,0,,So one, ten, one hundred,\None thousand,
+Dialogue: 100,0:11:57.82,0:12:01.32,Main-207-,Man,0,0,0,,ten thousand,\None hundred thousand?
+Dialogue: 100,0:12:01.95,0:12:04.95,Main-207-,Man,0,0,0,,I think I'm gonna need\Nsome reading glasses!
+Dialogue: 100,0:12:06.04,0:12:08.67,Main-207-,Man,0,0,0,,One hundred thousand.
+Dialogue: 100,0:12:08.67,0:12:11.71,Main-207-,Man,0,0,0,,O-One million.
+Dialogue: 100,0:12:11.71,0:12:16.67,Main-207-,Man,0,0,0,,One hundred million?
+Dialogue: 100,0:12:19.88,0:12:21.68,Flashbacks-207-,Nami,0,0,0,,[NAMI]\NThree hours, Luffy!
+Dialogue: 100,0:12:25.14,0:12:26.31,Flashbacks-207-,Nami,0,0,0,,That's all you've got!
+Dialogue: 100,0:12:26.31,0:12:27.60,Flashbacks-207-,Nami,0,0,0,,If you take any longer...
+Dialogue: 100,0:12:31.65,0:12:34.27,Flashbacks-207-,Nami,0,0,0,,[NAMI]\Nwe're going to lose\Nour chance to go to sky island,
+Dialogue: 100,0:12:34.27,0:12:36.82,Flashbacks-207-,Nami,0,0,0,,and it's going\Nto be all your fault!
+Dialogue: 100,0:12:36.82,0:12:37.78,Flashbacks-207-,Nami,0,0,0,,He's in bad shape!
+Dialogue: 100,0:12:37.78,0:12:40.28,Flashbacks-207-,Nami,0,0,0,,It looks like he's been diving\Ndangerously like this for years,
+Dialogue: 100,0:12:40.28,0:12:41.49,Flashbacks-207-,Nami,0,0,0,,coming up too quick,
+Dialogue: 100,0:12:41.49,0:12:44.66,Flashbacks-207-,Nami,0,0,0,,and not giving the gas bubbles\Nenough time to fully dissipate!
+Dialogue: 100,0:12:47.66,0:12:49.46,Flashbacks-207-,Nami,0,0,0,,All I'm doing is following\Nwhat I believe
+Dialogue: 50,0:12:49.46,0:12:50.79,Main-207-,Nami,0,0,0,,to be my destiny.
+Dialogue: 100,0:12:50.79,0:12:53.13,Flashbacks-207-,Nami,0,0,0,,This is a battle\Nbetween me and Noland.
+Dialogue: 100,0:12:56.00,0:12:58.72,Flashbacks-207-,Nami,0,0,0,,I'm really sorry, kid.
+Dialogue: 50,0:12:58.72,0:13:02.47,Main-207-,Luffy,0,0,0,,We did what we could to stop them,\Nbut it wasn't enough.
+Dialogue: 50,0:13:05.22,0:13:07.64,Main-207-,Luffy,0,0,0,,[LUFFY]\NBellamy!
+Dialogue: 100,0:13:10.39,0:13:12.40,Main-207-,Sarquiss,0,0,0,,[SARQUISS]\NThose apes really cracked me up!
+Dialogue: 100,0:13:12.40,0:13:15.44,Main-207-,Sarquiss,0,0,0,,It was hilarious when they\Nwere all bloody and had tears
+Dialogue: 100,0:13:15.44,0:13:17.03,Main-207-,Sarquiss,0,0,0,,and snot runnin'\Nall down their faces,
+Dialogue: 50,0:13:17.03,0:13:20.24,Main-207-,Sarquiss,0,0,0,,and started cryin', "Old-timer!"
+Dialogue: 50,0:13:20.74,0:13:22.62,Main-207+,Edi,0,0,0,,{\an8}[laughs]
+Dialogue: 100,0:13:22.41,0:13:23.53,Main-207-,Edi,0,0,0,,If he really meant so much,
+Dialogue: 100,0:13:23.53,0:13:25.78,Main-207-,Edi,0,0,0,,they should have done\Na better job of protecting him!
+Dialogue: 100,0:13:26.12,0:13:26.62,Main-207-,Edi,0,0,0,,Right?
+Dialogue: 100,0:13:26.62,0:13:28.83,Main-207-,Edi,0,0,0,,Yeah, those guys were so lame!
+Dialogue: 50,0:13:28.37,0:13:29.83,Main-207+,Edi,0,0,0,,{\an8}[laughs]
+Dialogue: 100,0:13:29.66,0:13:31.12,Main-207-,Edi,0,0,0,,Hey, what did you expect?
+Dialogue: 100,0:13:31.12,0:13:32.17,Main-207-,Edi,0,0,0,,The same thing would\Nhave happened
+Dialogue: 100,0:13:32.17,0:13:34.08,Main-207-,Edi,0,0,0,,to anyone else\Nas stupid as them!
+Dialogue: 100,0:13:34.08,0:13:37.42,Main-207-,Edi,0,0,0,,Taking on a big-time pirate\Nworth 55 million berries
+Dialogue: 100,0:13:37.42,0:13:38.38,Main-207-,Edi,0,0,0,,like Bellamy?
+Dialogue: 100,0:13:38.38,0:13:39.88,Main-207-,Edi,0,0,0,,That's just insane!
+Dialogue: 50,0:13:41.76,0:13:43.84,Main-207-,Drunkard,0,0,0,,[DRUNKARD]\NBad news!
+Dialogue: 50,0:13:43.84,0:13:45.39,Main-207-,Patron A,0,0,0,,[PATRON A]\NThis better be good.
+Dialogue: 100,0:13:47.72,0:13:48.68,Main-207-,Man,0,0,0,,Those guys!
+Dialogue: 100,0:13:48.68,0:13:50.27,Main-207-,Man,0,0,0,,The ones that were here\Nthis afternoon!
+Dialogue: 50,0:13:50.27,0:13:50.85,Main-207-,Man,0,0,0,,They...
+Dialogue: 100,0:13:51.60,0:13:52.81,Main-207-,Man,0,0,0,,Bellamy!
+Dialogue: 100,0:13:52.81,0:13:55.48,Main-207-,Man,0,0,0,,What on earth are you\Nstill doing here?
+Dialogue: 100,0:13:55.48,0:13:59.94,Main-207-,Man,0,0,0,,{\q2}You... You've gotta get outta here this instant!\NI'm serious! You're in terrible danger!
+Dialogue: 100,0:13:59.94,0:14:02.95,Main-207-,Man,0,0,0,,Tch! What are you\Ntalking about?
+Dialogue: 100,0:14:02.95,0:14:04.95,Main-207-,Man,0,0,0,,How am I in danger?
+Dialogue: 100,0:14:30.06,0:14:33.10,Main-207-,Luffy,0,0,0,,Those two together\Nare worth 160 million!
+Dialogue: 100,0:14:33.10,0:14:34.98,Main-207-,Luffy,0,0,0,,Their bounties are higher\Nthan yours, Bellamy!
+Dialogue: 100,0:14:34.98,0:14:35.85,Main-207-,Luffy,0,0,0,,Know what that means?
+Dialogue: 100,0:14:35.85,0:14:37.56,Main-207-,Luffy,0,0,0,,You're dead meat!
+Dialogue: 100,0:14:37.56,0:14:39.07,Main-207-,Luffy,0,0,0,,And so are we!
+Dialogue: 100,0:14:39.36,0:14:40.86,Main-207-,Pirate 3,0,0,0,,We were laughing at them!
+Dialogue: 100,0:14:40.86,0:14:42.61,Main-207-,Pirate 3,0,0,0,,I think we messed\Nwith the wrong people!
+Dialogue: 100,0:14:42.61,0:14:43.70,Main-207-,Pirate 3,0,0,0,,They'll kill us!
+Dialogue: 100,0:14:43.70,0:14:45.57,Main-207-,Pirate 3,0,0,0,,Ya think they remember\Nwhat we look like?
+Dialogue: 100,0:14:45.57,0:14:46.66,Main-207-,Bellamy,0,0,0,,We should get out of here!
+Dialogue: 50,0:14:46.66,0:14:47.49,Main-207-,Bellamy,0,0,0,,Now!
+Dialogue: 100,0:14:50.04,0:14:51.37,Main-207-,Bellamy,0,0,0,,I've never heard of anyone
+Dialogue: 100,0:14:51.37,0:14:54.08,Main-207-,Bellamy,0,0,0,,having a bounty\Nworth 100 million before.
+Dialogue: 50,0:14:54.78,0:15:00.33,Main-207+,Bellamy,0,0,0,,{\an8}[BELLAMY laughs]
+Dialogue: 100,0:15:00.25,0:15:02.13,Main-207-,Bellamy,0,0,0,,Hey, hey, hey, hey!
+Dialogue: 100,0:15:02.13,0:15:04.51,Main-207-,Bellamy,0,0,0,,All it takes to scare\Nyou big, tough guys
+Dialogue: 100,0:15:04.51,0:15:06.38,Main-207-,Bellamy,0,0,0,,are some little scraps of paper?
+Dialogue: 100,0:15:06.88,0:15:09.14,Main-207-,Luffy,0,0,0,,What, do you all have\Nempty sockets for eyes?
+Dialogue: 100,0:15:09.14,0:15:11.68,Main-207-,Luffy,0,0,0,,You saw their scrawny,\Nlittle leader!
+Dialogue: 100,0:15:13.48,0:15:14.64,Main-207-,Luffy,0,0,0,,[LUFFY]\NMade it!
+Dialogue: 100,0:15:14.64,0:15:16.14,Main-207-,Luffy,0,0,0,,This is nothing but a sham!
+Dialogue: 100,0:15:16.14,0:15:18.10,Main-207-,Luffy,0,0,0,,Here, I'll explain\Nit to you morons!
+Dialogue: 100,0:15:18.10,0:15:20.44,Main-207-,Luffy,0,0,0,,See, there are pirates\Nlike these losers who fake
+Dialogue: 50,0:15:20.44,0:15:23.69,Main-207-,Luffy,0,0,0,,their own wanted posters just\Nto make a name for themselves!
+Dialogue: 100,0:15:24.15,0:15:27.11,Main-207-,Luffy,0,0,0,,The fakers win fights\Nwithout throwing a single punch!
+Dialogue: 100,0:15:27.11,0:15:30.37,Main-207-,Luffy,0,0,0,,Their enemies take one look\Nat the bogus bounties, turn tail,
+Dialogue: 100,0:15:30.37,0:15:33.24,Main-207-,Luffy,0,0,0,,and run just like\Nyou sorry excuses for pirates
+Dialogue: 50,0:15:33.24,0:15:34.66,Main-207-,Luffy,0,0,0,,are doing right now!
+Dialogue: 100,0:15:34.66,0:15:36.33,Main-207-,Luffy,0,0,0,,You saw them! They're weak!
+Dialogue: 100,0:15:36.33,0:15:37.50,Main-207-,Luffy,0,0,0,,They didn't even fight back!
+Dialogue: 100,0:15:37.50,0:15:39.67,Main-207-,Luffy,0,0,0,,But now you're all scared.
+Dialogue: 100,0:15:39.67,0:15:40.92,Main-207-,Luffy,0,0,0,,Pathetic!
+Dialogue: 100,0:15:40.92,0:15:42.38,Main-207-,Pirate 6,0,0,0,,Thanks, Bellamy!
+Dialogue: 100,0:15:42.38,0:15:44.59,Main-207-,Pirate 6,0,0,0,,Hey, they almost pulled\None over on us, huh?
+Dialogue: 100,0:15:44.59,0:15:45.80,Main-207-,Pirate 7,0,0,0,,Yeah, he's right!
+Dialogue: 100,0:15:45.80,0:15:48.30,Main-207-,Pirate 7,0,0,0,,Besides, someone with a bounty\Nof 100 million would
+Dialogue: 100,0:15:48.30,0:15:50.39,Main-207-,Pirate 7,0,0,0,,have had to have pulled off\Nsome pretty big capers.
+Dialogue: 100,0:15:50.39,0:15:52.18,Main-207-,Pirate 7,0,0,0,,He looked pretty young,\Nif you ask me.
+Dialogue: 100,0:15:52.18,0:15:53.43,Main-207-,Pirate 7,0,0,0,,And if that kid's so wanted,
+Dialogue: 50,0:15:53.43,0:15:55.98,Main-207-,Pirate 7,0,0,0,,how come we've never seen\Nhis picture in the papers before?
+Dialogue: 100,0:15:55.98,0:15:57.27,Main-207-,Pirate 8,0,0,0,,Good point.
+Dialogue: 100,0:15:57.27,0:15:59.69,Main-207-,Pirate 8,0,0,0,,I've never heard of any kid\Nin a straw hat, have you?
+Dialogue: 50,0:16:00.10,0:16:01.36,Main-207-,Patron A,0,0,0,,[PATRON A]\NI got to admit!
+Dialogue: 100,0:16:01.36,0:16:03.73,Main-207-,Patron A,0,0,0,,I was pretty scared\Nthere for a moment!
+Dialogue: 50,0:16:10.32,0:16:11.95,Main-207-,Luffy,0,0,0,,[LUFFY]\NBellamy!
+Dialogue: 50,0:16:11.95,0:16:12.66,Main-207-,Luffy,0,0,0,,Where are you?
+Dialogue: 100,0:16:26.67,0:16:29.13,Main-207-,Luffy,0,0,0,,Heh. Excuse me, gentlemen.
+Dialogue: 50,0:16:37.39,0:16:38.68,Main-207-,Luffy,0,0,0,,[LUFFY]\NHey!
+Dialogue: 50,0:16:44.65,0:16:45.94,Main-207-,Luffy,0,0,0,,Well, speak of the devil.
+Dialogue: 100,0:16:45.94,0:16:48.15,Main-207-,Luffy,0,0,0,,We were just talking about you.
+Dialogue: 100,0:16:48.15,0:16:50.49,Main-207-,Luffy,0,0,0,,You got something\Nyou wanna say to me, kid?
+Dialogue: 100,0:16:51.03,0:16:52.24,Main-207-,Bellamy,0,0,0,,I do.
+Dialogue: 50,0:16:52.24,0:16:55.49,Main-207-,Bellamy,0,0,0,,Give back Pops' gold!\NEvery bit of it! Right now!
+Dialogue: 150,0:00:25.64,0:00:29.64,Main-207-,Music,0,0,0,,{\an8}[♪ "Hikari e" by Vic Mignogna]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:49.76,0:01:55.43,Title-207-,,0,0,0,,{\blur0.8\fad(851,1066)\bord1.9\c&H000000&\1a&HFF&\t(809,851,\1a&H00&)\t(4604,4646,\1a&HFF&)}The Hundred-Million Man
+Dialogue: 1,0:01:49.76,0:01:55.43,Title-207-,,0,0,0,,{\blur0.7\fad(851,1025)\c&HE7E6E5&\bord0\4a&HFF&}The Hundred-Million Man
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:05.28,0:00:07.78,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Video Editing
+Dialogue: 0,0:00:05.28,0:00:07.78,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Sewil
+Dialogue: 0,0:00:07.78,0:00:10.28,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Graphics
+Dialogue: 0,0:00:07.78,0:00:10.28,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Datenshi
+Dialogue: 0,0:00:10.29,0:00:12.79,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Quality Control
+Dialogue: 0,0:00:10.29,0:00:12.79,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Galaxy 9000\NPepperjack\NZenef\NNateTheBird
+Dialogue: 0,0:00:12.79,0:00:15.29,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Karaoke
+Dialogue: 0,0:00:12.79,0:00:15.29,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}KaitouYahiko
+Dialogue: 0,0:00:15.29,0:00:17.79,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Soundtracking
+Dialogue: 0,0:00:15.29,0:00:17.79,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Halee
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Timing
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:20.30,0:00:22.92,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Closed Captioning
+Dialogue: 0,0:00:20.30,0:00:22.92,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}NateTheBird
+Dialogue: 0,0:00:22.92,0:00:25.42,Credits-207-,,0,0,0,,{\pos(44,59)\fscx120\fscy120\bord3.3}Translation
+Dialogue: 0,0:00:22.92,0:00:25.42,Credits-207-,,0,0,0,,{\pos(89,120)\fscx145\fscy145\bord3.5}Funimation\NGaijin\NPamkinPinguin\Nrangicus
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(44,259)\fscx120\fscy120\bord3.3}Typesetting
+Dialogue: 0,0:00:17.79,0:00:20.29,Credits-207-,,0,0,0,,{\pos(89,320)\fscx145\fscy145\bord3.5}Gab
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:07.07,0:00:11.37,Roger Monologue,Gold Roger,0,0,0,,[GOLD ROGER]\NThe world... What a glorious place!
+Dialogue: 0,0:00:11.37,0:00:15.66,Roger Monologue,Gold Roger,0,0,0,,Seek freedom, and it will lie\Nstretched out before your eyes.
+Dialogue: 0,0:00:16.70,0:00:21.25,Roger Monologue,Gold Roger,0,0,0,,If the endless dream guides\Nyour restless spirit, seize it!
+Dialogue: 0,0:00:21.25,0:00:24.46,Roger Monologue,Gold Roger,0,0,0,,{\fad(0,400)}Raise your flag and stand tall!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e0;1;10
+Data: 10,_aegi_folddata,e1;1;10
+Data: 11,_aegi_folddata,e1;1;9
+Data: 12,_aegi_folddata,e0;1;11
+Data: 13,_aegi_folddata,e1;1;11

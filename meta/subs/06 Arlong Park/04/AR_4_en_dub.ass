@@ -1,0 +1,524 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1440
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Episode Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
+Style: Episode Title-207-,M+ 1c Pace,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Opening-Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:50.01,0:01:50.03,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:47.90,0:00:47.92,Default,Merged OP,0,0,0,,
+Dialogue: 50,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 50,0:01:50.01,0:02:00.01,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:01.15,0:00:01.31,Opening-Roger-Monologue,Narrator,0,0,0,,{\clip(m 918.03 993.05 l 787.54 899.23 1059.97 894.66 1050.81 1070.85)}{\i1}Wealth, {\alpha&HFF&}fame, power...{\i0}
+Dialogue: 0,0:00:01.31,0:00:01.40,Opening-Roger-Monologue,Narrator,0,0,0,,{\clip(m 503.66 1057.12 l 327.37 887.8 1089.73 892.37 1075.99 1052.54)}{\i1}Wealth, {\alpha&HFF&}fame, power...
+Dialogue: 0,0:00:01.40,0:00:01.71,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, {\alpha&HFF&}fame, power...{\i0}
+Dialogue: 0,0:00:01.71,0:00:02.37,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, fame, {\alpha&HFF&}power...{\i0}
+Dialogue: 0,0:00:02.37,0:00:02.94,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Wealth, fame, power...{\i0}
+Dialogue: 0,0:00:02.94,0:00:04.44,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}Gold Roger, the King of the Pirates,{\i0}
+Dialogue: 0,0:00:04.44,0:00:07.36,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}attained this and everything else\Nthe world had to offer.
+Dialogue: 0,0:00:07.36,0:00:10.82,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}And his dying words drove\Ncountless souls to the seas.
+Dialogue: 0,0:00:10.82,0:00:12.37,Opening-Roger-Monologue,Gold Roger,0,0,0,,You want my treasure?
+Dialogue: 0,0:00:12.37,0:00:13.70,Opening-Roger-Monologue,Gold Roger,0,0,0,,You can have it!
+Dialogue: 0,0:00:13.70,0:00:17.04,Opening-Roger-Monologue,Gold Roger,0,0,0,,I left everything I gathered\Ntogether in one place.
+Dialogue: 0,0:00:17.04,0:00:19.25,Opening-Roger-Monologue,Gold Roger,0,0,0,,Now you just have to find it!
+Dialogue: 0,0:00:20.92,0:00:23.75,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}These words lured\Nmen to the Grand Line
+Dialogue: 0,0:00:23.75,0:00:26.92,Opening-Roger-Monologue,Narrator,0,0,0,,{\i1}in pursuit of dreams greater than\Nthey'd ever dared to imagine!
+Dialogue: 0,0:00:26.92,0:00:29.85,Opening-Roger-Monologue,Narrator,0,0,0,,{\fad(0,400)\i1}This is the time known as\Nthe Great Pirate Era!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}===============================DIALOGUE============================
+Dialogue: 100,0:01:54.18,0:01:57.51,Main-207-,Luffy,0,0,0,,'Kay. So tell us all about it.\NI gotta admit, I'm curious.
+Dialogue: 100,0:01:57.51,0:01:59.06,Main-207-,Luffy,0,0,0,,– I'll pass.\N– Hey, wait!
+Dialogue: 100,0:01:59.52,0:02:01.52,Main-207-,Luffy,0,0,0,,I don't care about her past.
+Dialogue: 100,0:02:01.52,0:02:02.98,Main-207-,Sanji,0,0,0,,Where are you going, Luffy?
+Dialogue: 100,0:02:02.98,0:02:04.19,Main-207-,Luffy,0,0,0,,For a walk.
+Dialogue: 100,0:02:04.19,0:02:05.10,Main-207-,Usopp,0,0,0,,A walk?!
+Dialogue: 100,0:02:05.10,0:02:07.44,Main-207-,Usopp,0,0,0,,Do you mean you're not\Ngonna listen to this?!
+Dialogue: 100,0:02:07.44,0:02:08.19,Main-207-,Luffy,0,0,0,,Nope.
+Dialogue: 100,0:02:10.11,0:02:10.98,Main-207-,Luffy,0,0,0,,Who's he?
+Dialogue: 100,0:02:12.11,0:02:14.82,Main-207-,Zoro,0,0,0,,Don't mind him.\NThat's just how he is.
+Dialogue: 100,0:02:16.12,0:02:18.28,Main-207-,Zoro,0,0,0,,We'll hear you out.\NThough I can tell you right now,
+Dialogue: 100,0:02:18.28,0:02:20.29,Main-207-,Zoro,0,0,0,,I don't think it's\Ngonna change anything.
+Dialogue: 100,0:02:20.29,0:02:22.75,Main-207-,Zoro,0,0,0,,Well, I'll listen too.
+Dialogue: 100,0:02:22.75,0:02:25.92,Main-207-,Zoro,0,0,0,,{\q2}It might help me make some sense out\Nof everything that's going on around here.
+Dialogue: 100,0:02:25.92,0:02:28.88,Main-207-,Zoro,0,0,0,,Me too! I wanna know all about her!
+Dialogue: 100,0:02:30.80,0:02:32.30,Main-207-,Nojiko,0,0,0,,Now he's asleep.
+Dialogue: 100,0:02:32.30,0:02:34.55,Main-207-,Nojiko,0,0,0,,Hey, you said you'd hear her out!
+Dialogue: 100,0:02:37.22,0:02:38.89,Main-207-,Nojiko,0,0,0,,Mm. I see.
+Dialogue: 100,0:02:39.68,0:02:41.77,Main-207-,Nojiko,0,0,0,,This is why it was hard for her.
+Dialogue: 100,0:02:48.02,0:02:48.98,Main-207-,Nami,0,0,0,,I fell asleep.
+Dialogue: 100,0:02:49.77,0:02:51.94,Main-207-,Nami,0,0,0,,Oh, no! Nojiko?
+Dialogue: 100,0:02:53.65,0:02:55.61,Main-207-,Nami,0,0,0,,I wonder where she ran off to.
+Dialogue: 100,0:03:01.66,0:03:04.04,Thoughts-207-,Nami,0,0,0,,Just a little more, Bellemere.
+Dialogue: 100,0:03:06.37,0:03:09.92,Thoughts-207-,Nami,0,0,0,,Just a little more and\Neverything will be ours again.
+Dialogue: 100,0:03:09.92,0:03:14.63,Thoughts-207-,Nami,0,0,0,,Cocoyashi Village,\Nthe tangerine farm, everything!
+Dialogue: 100,0:03:21.35,0:03:23.85,Thoughts-207-,Nami,0,0,0,,It's taken eight years.
+Dialogue: 100,0:03:34.44,0:03:35.24,Main-207-,Nami,0,0,0,,It's done!
+Dialogue: 100,0:03:35.99,0:03:37.32,Main-207-,Nami,0,0,0,,It's done!
+Dialogue: 100,0:03:37.78,0:03:39.41,Main-207-,Nami,0,0,0,,Yay!
+Dialogue: 100,0:03:45.58,0:03:48.00,Main-207-,Nami,0,0,0,,Now if I could just get that book.
+Dialogue: 100,0:03:58.18,0:03:59.43,Main-207-,Obasan,0,0,0,,Hey, is that you, Nami?
+Dialogue: 100,0:03:59.80,0:04:01.26,Main-207-,Obasan,0,0,0,,Do you need any help there?
+Dialogue: 100,0:04:02.68,0:04:04.22,Main-207-,Nami,0,0,0,,No, I'm just looking.
+Dialogue: 100,0:04:04.22,0:04:06.06,Main-207-,Nami,0,0,0,,I'll be going now.
+Dialogue: 100,0:04:14.94,0:04:17.24,Main-207-,Genzo,0,0,0,,Heh. That's too bad.
+Dialogue: 100,0:04:17.74,0:04:20.49,Main-207-,Genzo,0,0,0,,Damn it, Nami! Not again!
+Dialogue: 100,0:04:21.70,0:04:23.33,Main-207-,Villager A,0,0,0,,Sticky fingers, eh, Nami?
+Dialogue: 100,0:04:23.33,0:04:24.95,Main-207-,Nami,0,0,0,,Let me go!
+Dialogue: 100,0:04:24.95,0:04:26.70,Main-207-,Nami,0,0,0,,I'm not a cat!
+Dialogue: 100,0:04:27.87,0:04:29.21,Main-207-,Nami,0,0,0,,You little urchin!
+Dialogue: 100,0:04:29.21,0:04:32.79,Main-207-,Nami,0,0,0,,How many times do I have to tell\Nyou that stealing is wrong?
+Dialogue: 100,0:04:32.79,0:04:34.59,Main-207-,Nami,0,0,0,,How else am I going\Nto get what I need?
+Dialogue: 100,0:04:34.59,0:04:35.96,Main-207-,Nami,0,0,0,,I don't have any money.
+Dialogue: 100,0:04:36.92,0:04:38.42,Main-207-,Nami,0,0,0,,Cheapskate!
+Dialogue: 100,0:04:40.51,0:04:42.43,Main-207-,Genzo,0,0,0,,Bellemere!
+Dialogue: 100,0:04:42.43,0:04:44.14,Main-207-,Genzo,0,0,0,,{\q2}Bellemere... I caught her stealing again.
+Dialogue: 100,0:04:44.14,0:04:45.97,Main-207-,Genzo,0,0,0,,Now open up this door!
+Dialogue: 100,0:04:50.02,0:04:50.90,Main-207-,Bellemere,0,0,0,,What do you want now?
+Dialogue: 100,0:04:51.35,0:04:53.86,Main-207-,Bellemere,0,0,0,,You're back. That was a quick trip.
+Dialogue: 100,0:04:53.86,0:04:55.02,Main-207-,Bellemere,0,0,0,,I got a ride.
+Dialogue: 100,0:04:55.52,0:05:00.24,Main-207-,Bellemere,0,0,0,,Listen, you better get control of her\Nbefore she winds up in a jail cell!
+Dialogue: 100,0:05:01.03,0:05:02.28,Main-207-,Bellemere,0,0,0,,Thanks for the advice.
+Dialogue: 100,0:05:02.99,0:05:06.37,Main-207-,Bellemere,0,0,0,,Haven't you ever seen somethin'\Nyou've wanted and just taken it?
+Dialogue: 100,0:05:06.37,0:05:08.25,Main-207-,Bellemere,0,0,0,,{\i1}You're{\i0} the reason she acts this way!
+Dialogue: 100,0:05:08.25,0:05:10.54,Main-207-,Bellemere,0,0,0,,Relax, I'm just kidding.
+Dialogue: 100,0:05:10.54,0:05:13.42,Main-207-,Bellemere,0,0,0,,I hope you were kind\Nenough to pay for her.
+Dialogue: 100,0:05:13.42,0:05:15.09,Main-207-,Bellemere,0,0,0,,Uh, Bellemere.
+Dialogue: 100,0:05:15.46,0:05:16.59,Main-207-,Bellemere,0,0,0,,Thanks so much.
+Dialogue: 100,0:05:16.59,0:05:18.30,Main-207-,Bellemere,0,0,0,,I don't have the money right now.
+Dialogue: 100,0:05:18.30,0:05:20.05,Main-207-,Bellemere,0,0,0,,I'll pay you somehow.
+Dialogue: 100,0:05:20.67,0:05:22.80,Main-207-,Bellemere,0,0,0,,Does that sound good?
+Dialogue: 100,0:05:24.39,0:05:26.76,Main-207-,Genzo,0,0,0,,You can't say things like that!
+Dialogue: 100,0:05:29.06,0:05:31.14,Main-207-,Nami,0,0,0,,Look, he's as red as a beet.
+Dialogue: 100,0:05:36.11,0:05:38.90,Main-207-,Bellemere,0,0,0,,Now then, laugh it up\Nwhile you still can, Nami.
+Dialogue: 100,0:05:40.28,0:05:42.45,Main-207-,Nami,0,0,0,,I'm sorry!
+Dialogue: 100,0:05:42.95,0:05:46.20,Main-207-,Nami,0,0,0,,It's just that I... I really\Nneed that book, Bellemere.
+Dialogue: 100,0:05:46.62,0:05:49.58,Main-207-,Nami,0,0,0,,Then why didn't you ask me\Nif I would buy it for you?
+Dialogue: 100,0:05:50.91,0:05:53.21,Main-207-,Nami,0,0,0,,{\q2}Because I know you can't afford it.
+Dialogue: 100,0:05:53.21,0:05:54.50,Main-207-,Nami,0,0,0,,Of course I can.
+Dialogue: 100,0:05:54.50,0:05:56.79,Main-207-,Nami,0,0,0,,There's money left over\Nfrom the last harvest.
+Dialogue: 100,0:05:56.79,0:05:58.59,Main-207-,Nami,0,0,0,,But I heard them in the village.
+Dialogue: 100,0:05:59.05,0:06:03.13,Main-207-,Nami,0,0,0,,{\q2}They said the weather's been so good lately\Nthat everyone's tangerines will sell,
+Dialogue: 100,0:06:03.13,0:06:06.76,Main-207-,Nami,0,0,0,,which means we can't raise our price\Nor we may not be able to sell at all!
+Dialogue: 100,0:06:06.76,0:06:08.85,Main-207-,Bellemere,0,0,0,,They don't know\Nwhat they're talking about.
+Dialogue: 100,0:06:08.85,0:06:11.02,Main-207-,Nojiko,0,0,0,,Way to go, Nami.
+Dialogue: 100,0:06:11.02,0:06:14.06,Main-207-,Nojiko,0,0,0,,If I had stolen it, there's\Nno way I would have been caught.
+Dialogue: 100,0:06:14.60,0:06:15.19,Main-207-,Nami,0,0,0,,Ow!
+Dialogue: 100,0:06:15.19,0:06:17.52,Main-207-,Nami,0,0,0,,No more stealing, right?
+Dialogue: 100,0:06:17.52,0:06:20.48,Main-207-,Nojiko,0,0,0,,I was just joking, that's all.
+Dialogue: 100,0:06:20.48,0:06:21.99,Main-207-,Nojiko,0,0,0,,That really hurt.
+Dialogue: 100,0:06:26.87,0:06:32.33,Main-207-,Nojiko,0,0,0,,{\q2}I'm sorry. But one thing's for sure,\Nthe maps you draw are so amazing, Nami.
+Dialogue: 100,0:06:33.62,0:06:37.25,Main-207-,Nojiko,0,0,0,,I see you can draw land maps\Nnow as well as sea charts.
+Dialogue: 100,0:06:38.08,0:06:40.80,Main-207-,Nojiko,0,0,0,,That's a map\Nof our island, isn't it?
+Dialogue: 100,0:06:41.84,0:06:45.76,Main-207-,Nojiko,0,0,0,,Nobody will believe that such a little\Ngirl drew this all by herself.
+Dialogue: 100,0:06:47.26,0:06:50.72,Main-207-,Nojiko,0,0,0,,I wanted the book so I'd be able\Nto start studying navigation.
+Dialogue: 100,0:06:51.14,0:06:52.85,Main-207-,Nojiko,0,0,0,,Navigation as well?
+Dialogue: 100,0:06:52.85,0:06:54.68,Main-207-,Nami,0,0,0,,You're gonna be a navigator?
+Dialogue: 100,0:06:54.68,0:06:58.77,Main-207-,Nami,0,0,0,,{\q2}That's right, I'm going to guide\Nships around all the oceans of the world.
+Dialogue: 100,0:06:58.77,0:07:00.23,Main-207-,Nami,0,0,0,,{\fad(0,979)}It'll be great!
+Dialogue: 100,0:07:01.07,0:07:04.74,Main-207-,Nami,0,0,0,,And I'll be able to make maps\Nof all the far-off places I'll go.
+Dialogue: 100,0:07:05.65,0:07:10.28,Main-207-,Nami,0,0,0,,{\q2}So, this island map is the first step\Ntoward realizing your dream, is that it?
+Dialogue: 100,0:07:11.20,0:07:12.37,Main-207-,Nami,0,0,0,,Mm-hmm!
+Dialogue: 100,0:07:13.33,0:07:15.54,Main-207-,Bellemere,0,0,0,,A world map, huh?
+Dialogue: 100,0:07:15.54,0:07:17.96,Main-207-,Bellemere,0,0,0,,Nami, your dream\Nis going to come true.
+Dialogue: 100,0:07:17.96,0:07:19.58,Main-207-,Bellemere,0,0,0,,I have no doubt.
+Dialogue: 100,0:07:29.55,0:07:31.60,Main-207-,Bellemere,0,0,0,,– Hey, uh, Bellemere?\N– Hm?
+Dialogue: 100,0:07:31.60,0:07:34.27,Main-207-,Bellemere,0,0,0,,Why haven't you been\Neating dinner with us lately?
+Dialogue: 100,0:07:34.27,0:07:36.18,Main-207-,Bellemere,0,0,0,,I've been eating tangerines.
+Dialogue: 100,0:07:36.18,0:07:38.56,Main-207-,Nojiko,0,0,0,,I've just been on a diet, that's all.
+Dialogue: 100,0:07:38.56,0:07:40.19,Main-207-,Nojiko,0,0,0,,{\q2}Then I don't want to eat either.
+Dialogue: 100,0:07:40.19,0:07:42.23,Main-207-,Nojiko,0,0,0,,What's with all of the drama?
+Dialogue: 100,0:07:42.23,0:07:44.65,Main-207-,Nojiko,0,0,0,,You need to eat because\Nyou are a growing girl.
+Dialogue: 100,0:07:44.65,0:07:46.40,Main-207-,Nojiko,0,0,0,,Why do you keep lying to us?
+Dialogue: 100,0:07:46.40,0:07:50.41,Main-207-,Nojiko,0,0,0,,{\q2}You're not eating because we don't have\Nenough money to buy food. That's why.
+Dialogue: 100,0:07:50.41,0:07:50.99,Main-207-,Nami,0,0,0,,Really?!
+Dialogue: 100,0:07:51.32,0:07:53.99,Main-207-,Bellemere,0,0,0,,You're starving yourself\Nso that we won't go hungry.
+Dialogue: 100,0:07:54.29,0:07:58.33,Main-207-,Bellemere,0,0,0,,Tangerines replenish my skin\Nwith the power of liquid sunlight.
+Dialogue: 100,0:07:58.33,0:08:01.84,Main-207-,Bellemere,0,0,0,,And they are the only reason I am still\Nsuch a ravishing beauty even though
+Dialogue: 100,0:08:01.84,0:08:03.96,Main-207-,Bellemere,0,0,0,,I am in my extreme late twenties.
+Dialogue: 100,0:08:03.96,0:08:05.80,Main-207-,Bellemere,0,0,0,,But your hands are all yellow.
+Dialogue: 100,0:08:05.80,0:08:07.63,Main-207-,Bellemere,0,0,0,,Would you just shut up\Nand eat your food already!
+Dialogue: 100,0:08:09.51,0:08:12.01,Main-207-,Bellemere,0,0,0,,And here you go, Nami! All done!
+Dialogue: 100,0:08:12.01,0:08:13.85,Main-207-,Bellemere,0,0,0,,A Bellemere one-of-a-kind original!
+Dialogue: 100,0:08:14.22,0:08:15.89,Main-207-,Bellemere,0,0,0,,Oh, great... a hand-me-down.
+Dialogue: 100,0:08:15.89,0:08:18.27,Main-207-,Bellemere,0,0,0,,Yeah, that's true. But it suits you.
+Dialogue: 100,0:08:18.27,0:08:19.64,Main-207-,Bellemere,0,0,0,,See, look.
+Dialogue: 100,0:08:19.64,0:08:21.60,Main-207-,Bellemere,0,0,0,,But the lion used to be a sunflower.
+Dialogue: 100,0:08:22.06,0:08:23.19,Main-207-,Bellemere,0,0,0,,Quit complaining.
+Dialogue: 100,0:08:23.19,0:08:26.69,Main-207-,Bellemere,0,0,0,,You have to take my hand-me-downs,\Nor you won't get any new clothes.
+Dialogue: 100,0:08:26.69,0:08:30.91,Main-207-,Bellemere,0,0,0,,But it's not fair. You get new clothes\Nall the time and mine are all used.
+Dialogue: 100,0:08:30.91,0:08:32.87,Main-207-,Bellemere,0,0,0,,I get old clothes too, ya know.
+Dialogue: 100,0:08:32.87,0:08:35.41,Main-207-,Bellemere,0,0,0,,So just suck it up, Nami,\Nand take what you get.
+Dialogue: 100,0:08:35.41,0:08:36.37,Main-207-,Bellemere,0,0,0,,Understand?
+Dialogue: 100,0:08:36.37,0:08:39.42,Main-207-,Bellemere,0,0,0,,We didn't come from\Nthe same parents anyway.
+Dialogue: 100,0:08:39.42,0:08:42.38,Main-207-,Bellemere,0,0,0,,We're not real sisters, so who cares?!
+Dialogue: 100,0:08:42.38,0:08:43.29,Main-207-,Bellemere,0,0,0,,Nami!
+Dialogue: 100,0:08:51.51,0:08:52.84,Main-207-,Nojiko,0,0,0,,Bellemere, please.
+Dialogue: 100,0:08:58.93,0:09:01.31,Main-207-,Bellemere,0,0,0,,So what if you don't\Nhave the same parents.
+Dialogue: 100,0:09:04.65,0:09:08.24,Main-207-,Nami,0,0,0,,I don't ever want to hear you\Nsay anything like that again.
+Dialogue: 100,0:09:08.61,0:09:10.70,Main-207-,Nami,0,0,0,,I... don't care...
+Dialogue: 100,0:09:10.70,0:09:12.32,Main-207-,Nami,0,0,0,,You're not even our real mother!
+Dialogue: 100,0:09:12.32,0:09:14.70,Main-207-,Nami,0,0,0,,You're just some lady\Nwho's taking care of us!
+Dialogue: 100,0:09:14.70,0:09:18.45,Main-207-,Nami,0,0,0,,{\q2}You wish we'd never come here so you\Ncould buy clothes and food for yourself!
+Dialogue: 100,0:09:19.58,0:09:21.83,Main-207-,Nami,0,0,0,,You'd be better off\Nwithout us, wouldn't you!
+Dialogue: 100,0:09:21.83,0:09:25.13,Main-207-,Nami,0,0,0,,That way you could be selfish\Nand do whatever you want.
+Dialogue: 100,0:09:25.50,0:09:29.13,Main-207-,Nami,0,0,0,,I wish... I wish someone rich\Nwould've adopted us
+Dialogue: 100,0:09:29.13,0:09:31.55,Main-207-,Nami,0,0,0,,instead of a stinky loser like you!
+Dialogue: 100,0:09:39.14,0:09:40.93,Main-207-,Nami,0,0,0,,Well... fine.
+Dialogue: 100,0:09:42.06,0:09:46.52,Main-207-,Nami,0,0,0,,{\q2}If you hate it here so much, you can go\Nfind someplace else to live if you want.
+Dialogue: 100,0:09:46.52,0:09:47.90,Main-207-,Nami,0,0,0,,I didn't sign up for this.
+Dialogue: 100,0:09:48.32,0:09:50.94,Main-207-,Nami,0,0,0,,Stop fighting! Please, just stop!
+Dialogue: 100,0:09:50.94,0:09:52.74,Main-207-,Nojiko,0,0,0,,I'm never coming back!
+Dialogue: 100,0:09:53.53,0:09:56.87,Main-207-,Nojiko,0,0,0,,Nami, stop! Nami!
+Dialogue: 100,0:10:04.67,0:10:06.25,Main-207-,Nojiko,0,0,0,,Bellemere... um...
+Dialogue: 100,0:10:06.58,0:10:09.84,Main-207-,Nojiko,0,0,0,,The three of us are a family.\NThat's the truth!
+Dialogue: 100,0:10:09.84,0:10:14.34,Main-207-,Nojiko,0,0,0,,And you know Nami feels the same...\Nno matter what she said.
+Dialogue: 100,0:10:16.01,0:10:18.01,Main-207-,Nojiko,0,0,0,,Look who's being the adult here.
+Dialogue: 100,0:10:18.01,0:10:20.85,Main-207-,Nami,0,0,0,,I blew up and you're\Nthe level-headed one.
+Dialogue: 100,0:10:21.56,0:10:23.64,Main-207-,Nami,0,0,0,,Why don't you go and find Nami?
+Dialogue: 100,0:10:23.64,0:10:26.81,Main-207-,Nami,0,0,0,,I'll make something special for dinner\Nand we can all make up, okay?
+Dialogue: 100,0:10:41.95,0:10:44.66,Main-207-,Villager,0,0,0,,Sorry, lady. Two for five\Nis the lowest price I can offer.
+Dialogue: 100,0:10:44.66,0:10:46.96,Main-207-,Villager D,0,0,0,,Is that really your best offer?
+Dialogue: 100,0:10:47.50,0:10:50.42,Main-207-,Villager F,0,0,0,,Half off!\NToday only! Fresh produce!
+Dialogue: 100,0:10:50.42,0:10:53.26,Main-207-,Villager G,0,0,0,,You won't find a lower\Nprice anywhere today!
+Dialogue: 100,0:10:53.26,0:10:55.59,Main-207-,Genzo,0,0,0,,I guarantee it or your money back.
+Dialogue: 100,0:11:04.14,0:11:05.56,Main-207-,Genzo,0,0,0,,So you've run away from home
+Dialogue: 100,0:11:05.56,0:11:08.44,Main-207-,Genzo,0,0,0,,and come to the village.\NNow what's the plan?
+Dialogue: 100,0:11:10.61,0:11:12.61,Main-207-,Genzo,0,0,0,,Drink before it gets cold.
+Dialogue: 100,0:11:15.20,0:11:18.87,Main-207-,Genzo,0,0,0,,{\q2}Bellemere would be so much happier\Nif she didn't have to take care of us.
+Dialogue: 100,0:11:19.87,0:11:21.99,Main-207-,Genzo,0,0,0,,And why would you say that?
+Dialogue: 100,0:11:21.99,0:11:25.00,Main-207-,Genzo,0,0,0,,Well, you need a lot of money\Nto take care of two kids,
+Dialogue: 100,0:11:25.00,0:11:29.04,Main-207-,Genzo,0,0,0,,and because of me, the whole\Nvillage hates her right now.
+Dialogue: 100,0:11:29.04,0:11:30.67,Main-207-,Genzo,0,0,0,,That's progress.
+Dialogue: 100,0:11:30.67,0:11:32.67,Main-207-,Genzo,0,0,0,,At least you're considering others.
+Dialogue: 100,0:11:33.76,0:11:36.42,Main-207-,Genzo,0,0,0,,But don't worry,\Nwhen Bellemere was your age,
+Dialogue: 100,0:11:36.42,0:11:39.34,Main-207-,Genzo,0,0,0,,she was a complete nightmare\Nterrorizing the entire village.
+Dialogue: 100,0:11:39.34,0:11:40.60,Main-207-,Genzo,0,0,0,,Is that... the truth?
+Dialogue: 100,0:11:40.60,0:11:43.22,Main-207-,Genzo,0,0,0,,Sure, even now\Nthe villagers look at her
+Dialogue: 100,0:11:43.22,0:11:45.68,Main-207-,Genzo / Nami,0,0,0,,– as some kind of a screw-up.\N– Huh?
+Dialogue: 100,0:11:45.68,0:11:48.65,Main-207-,Genzo,0,0,0,,So you can imagine how surprised\Neveryone in the village was
+Dialogue: 100,0:11:48.65,0:11:50.98,Main-207-,Genzo,0,0,0,,when she joined up\Nwith the Marines, huh?
+Dialogue: 100,0:11:50.98,0:11:54.61,Main-207-,Genzo,0,0,0,,Marines? You mean\NBellemere was in the Marines?
+Dialogue: 100,0:11:54.61,0:11:55.65,Main-207-,Genzo,0,0,0,,That's right.
+Dialogue: 100,0:12:04.16,0:12:06.54,Main-207-,Genzo,0,0,0,,She said she couldn't\Nstand by and do nothing
+Dialogue: 100,0:12:06.54,0:12:09.58,Main-207-,Genzo,0,0,0,,while pirates killed innocent people.
+Dialogue: 100,0:12:09.58,0:12:11.58,Main-207-,Genzo,0,0,0,,Then she left the village.
+Dialogue: 100,0:12:18.80,0:12:22.18,Main-207-,Genzo,0,0,0,,She was teetering\Non the verge of death when...
+Dialogue: 100,0:12:23.93,0:12:27.73,Flashbacks-207-,Bellemere,0,0,0,,If this is the end,\Nthen so be it.
+Dialogue: 100,0:12:32.48,0:12:33.32,Main-207-,Bellemere,0,0,0,,Huh?
+Dialogue: 100,0:12:45.66,0:12:47.41,Flashbacks-207-,Bellemere,0,0,0,,Your little sister?
+Dialogue: 100,0:12:52.08,0:12:54.38,Flashbacks-207-,Nojiko,0,0,0,,Mn-mm. I found her.
+Dialogue: 100,0:13:04.47,0:13:06.31,Flashbacks-207-,Nojiko,0,0,0,,How did she survive?
+Dialogue: 100,0:13:21.49,0:13:24.37,Main-207-,Genzo,0,0,0,,{\q2}That innocent child was you, Nami.
+Dialogue: 100,0:13:25.37,0:13:30.04,Main-207-,Genzo,0,0,0,,{\q2}And seeing how precious you were gave\NBellemere the right reasons to live again.
+Dialogue: 100,0:13:40.59,0:13:42.59,Flashbacks-207-,Villager H,0,0,0,,It is a ship! I knew it!
+Dialogue: 100,0:13:42.59,0:13:45.43,Flashbacks-207-,Villager I,0,0,0,,Who on earth would be out\Nin such a terrible storm?
+Dialogue: 100,0:13:55.02,0:13:57.40,Flashbacks-207-,Bellemere,0,0,0,,Doctor! I need a doctor!
+Dialogue: 100,0:13:57.86,0:14:00.90,Flashbacks-207-,Doctor,0,0,0,,What's going on?\NWhat happened to you, Bellemere?
+Dialogue: 100,0:14:00.90,0:14:02.15,Flashbacks-207-,Doctor,0,0,0,,Bellemere?!
+Dialogue: 100,0:14:02.15,0:14:03.24,Flashbacks-207-,Doctor,0,0,0,,Did somebody call for a doctor?
+Dialogue: 100,0:14:06.37,0:14:07.70,Flashbacks-207-,Doctor,0,0,0,,Whose are these children?
+Dialogue: 100,0:14:07.70,0:14:09.29,Flashbacks-207-,Bellemere,0,0,0,,Doctor! They're burning up.
+Dialogue: 100,0:14:09.29,0:14:10.95,Flashbacks-207-,Bellemere,0,0,0,,I'm afraid they might be really sick.
+Dialogue: 100,0:14:10.95,0:14:12.08,Flashbacks-207-,Bellemere,0,0,0,,Please, help them!
+Dialogue: 100,0:14:12.08,0:14:13.42,Flashbacks-207-,Doctor,0,0,0,,Give them here.
+Dialogue: 100,0:14:15.54,0:14:19.50,Flashbacks-207-,Doctor,0,0,0,,{\q2}All right. And we'd better mend up those\Nnasty wounds of yours as well, young lady.
+Dialogue: 100,0:14:19.50,0:14:20.51,Flashbacks-207-,Bellemere,0,0,0,,Never mind me.
+Dialogue: 100,0:14:21.19,0:14:25.47,Flashbacks-207-,Bellemere,0,0,0,,{\t(3299,4320,1,\c&HF3F4EF&\3c&HF3F4EF&\4c&HF3F4EF&)\t(4300,4300,\alpha&HFF&)}Please, just don't let them die!\NYou have to save them!
+Dialogue: 100,0:14:25.47,0:14:30.43,Flashbacks-207-,Bellemere,0,0,0,,{\t(4485,0,1,\c&HF3F4EF&\3c&HF3F4EF&\4c&HF3F4EF&)}I'm begging you, Doctor!
+Dialogue: 100,0:14:32.77,0:14:35.90,Flashbacks-207-,Bellemere,0,0,0,,I don't believe it.\NSay that whole thing again.
+Dialogue: 100,0:14:36.36,0:14:39.11,Flashbacks-207-,Bellemere,0,0,0,,I said I'm going to try to be\Nthe mother of these two girls.
+Dialogue: 100,0:14:39.11,0:14:40.15,Flashbacks-207-,Bellemere,0,0,0,,It's that simple.
+Dialogue: 100,0:14:40.48,0:14:41.44,Flashbacks-207-,Bellemere,0,0,0,,No way!
+Dialogue: 100,0:14:41.44,0:14:46.20,Flashbacks-207-,Bellemere,0,0,0,,{\q2}That's insane! You are far too immature\Nto handle this much responsibility.
+Dialogue: 100,0:14:46.20,0:14:48.45,Flashbacks-207-,Bellemere,0,0,0,,You can't handle them by yourself.
+Dialogue: 100,0:14:48.45,0:14:49.66,Flashbacks-207-,Bellemere,0,0,0,,Just hand them over to the author–
+Dialogue: 100,0:14:49.66,0:14:52.37,Flashbacks-207-,Bellemere,0,0,0,,I've made up my mind!
+Dialogue: 100,0:14:52.37,0:14:54.41,Flashbacks-207-,All,0,0,0,,You can't deny that I'm an adult.
+Dialogue: 100,0:14:54.41,0:14:55.83,Flashbacks-207-,All,0,0,0,,And what I lived through as a Marine
+Dialogue: 100,0:14:55.83,0:14:58.84,Flashbacks-207-,All,0,0,0,,has given me the right to be\Ntreated with more respect.
+Dialogue: 100,0:14:58.84,0:15:02.59,Flashbacks-207-,All,0,0,0,,I'm perfectly capable of taking\Ncare of these two girls.
+Dialogue: 100,0:15:02.59,0:15:06.47,Flashbacks-207-,All,0,0,0,,And nothing can stop me from\Nraising them to be wonderful girls.
+Dialogue: 100,0:15:08.10,0:15:10.64,Flashbacks-207-,All,0,0,0,,So now we're going\Nto be a family together.
+Dialogue: 100,0:15:10.64,0:15:14.18,Flashbacks-207-,All,0,0,0,,Nami and Nojiko have\Nrenewed my love of life.
+Dialogue: 100,0:15:19.11,0:15:23.57,Main-207-,All,0,0,0,,{\q2}The bond between the three of you girls\Ngoes far deeper than any "normal" family.
+Dialogue: 100,0:15:27.86,0:15:30.28,Main-207-,All,0,0,0,,Nami! I {\i1}thought{\i0} I'd find you here.
+Dialogue: 100,0:15:30.28,0:15:31.45,Main-207-,Nami,0,0,0,,Nojiko?
+Dialogue: 100,0:15:31.99,0:15:34.66,Main-207-,Nojiko,0,0,0,,Come on! Bellemere's waiting for us.
+Dialogue: 100,0:15:34.66,0:15:36.62,Main-207-,Nojiko,0,0,0,,She's making us a special supper.
+Dialogue: 100,0:15:38.96,0:15:39.58,Main-207-,Nojiko,0,0,0,,Sure!
+Dialogue: 100,0:15:40.34,0:15:41.84,Main-207-,Nojiko,0,0,0,,I think she's making your favorite.
+Dialogue: 100,0:15:41.84,0:15:44.26,Main-207-,Nojiko / Nami,0,0,0,,– Omelets with tangerine sauce.\N– Yay!
+Dialogue: 100,0:15:47.05,0:15:50.26,Main-207-,Nami,0,0,0,,– I love omelets!\N– All right!
+Dialogue: 100,0:15:55.73,0:15:58.73,Main-207-,Villager,0,0,0,,Pirates are coming! Everybody run!
+Dialogue: 100,0:15:58.73,0:16:00.65,Main-207-,Villager,0,0,0,,Pirates!
+Dialogue: 100,0:16:00.65,0:16:03.69,Main-207-,Villager P,0,0,0,,Quick, the pirates are coming! Hide!
+Dialogue: 100,0:16:15.04,0:16:17.12,Main-207-,Villager,0,0,0,,– The Arlong Pirates!\N– Arlong?!
+Dialogue: 100,0:16:17.12,0:16:19.46,Main-207-,Villager,0,0,0,,– That's impossible.\N– Why would fishmen
+Dialogue: 100,0:16:19.46,0:16:21.29,Main-207-,Villager,0,0,0,,from the Grand Line come here?
+Dialogue: 100,0:16:21.29,0:16:24.92,Main-207-,Villager U,0,0,0,,{\q2}The rumor about the split\Nbetween the Fishman Pirates must be true.
+Dialogue: 100,0:16:24.92,0:16:26.76,Main-207-,Genzo,0,0,0,,Nami! Nojiko!
+Dialogue: 100,0:16:26.76,0:16:27.67,Main-207-,Nami,0,0,0,,Genzo!
+Dialogue: 100,0:16:28.55,0:16:31.47,Main-207-,Nami,0,0,0,,It's too dangerous for you here.\NGo hide in the woods.
+Dialogue: 100,0:16:31.97,0:16:32.97,Main-207-,Nami,0,0,0,,But what about...?
+Dialogue: 100,0:16:32.97,0:16:34.56,Main-207-,Genzo,0,0,0,,You must go! Now!
+Dialogue: 100,0:16:45.82,0:16:49.15,Main-207-,Fishmen,0,0,0,,Greetings and salutations,\Nyou pathetic little humans.
+Dialogue: 100,0:16:49.15,0:16:54.49,Main-207-,Fishmen,0,0,0,,{\q2}From this moment on, this entire island and\Nits inhabitants are a part of my domain.
+Dialogue: 100,0:16:54.49,0:16:56.12,Main-207-,Fishmen,0,0,0,,Yeah!
+Dialogue: 100,0:16:56.12,0:16:57.79,Main-207-,Arlong,0,0,0,,Listen closely.
+Dialogue: 100,0:16:57.79,0:17:02.92,Main-207-,Arlong,0,0,0,,{\q2}From now on, the first day of every month\Nyou will buy your lives from me!
+Dialogue: 100,0:17:04.92,0:17:09.30,Main-207-,Arlong,0,0,0,,A hundred thousand berries for adults,\Nfifty thousand for children.
+Dialogue: 100,0:17:09.30,0:17:11.72,Main-207-,Arlong,0,0,0,,Those who cannot pay... will die!
+Dialogue: 100,0:17:14.30,0:17:16.18,Main-207-,Nami,0,0,0,,What should we do, Nojiko?
+Dialogue: 100,0:17:17.02,0:17:18.93,Main-207-,Nami,0,0,0,,We don't have that much money.
+Dialogue: 100,0:17:18.93,0:17:21.77,Main-207-,Nami,0,0,0,,Maybe the fishmen won't\Nbe able to find our house.
+Dialogue: 100,0:17:21.77,0:17:23.48,Main-207-,Nami,0,0,0,,You can't see it from here.
+Dialogue: 100,0:17:28.36,0:17:30.57,Main-207-,Nami,0,0,0,,Is that it? So what's the haul?
+Dialogue: 100,0:17:30.99,0:17:33.53,Main-207-,Fishman,0,0,0,,About 25 million, give or take.
+Dialogue: 100,0:17:34.24,0:17:35.95,Main-207-,Fishman,0,0,0,,You all shall live!
+Dialogue: 100,0:17:39.62,0:17:42.37,Main-207-,Villager,0,0,0,,It looks like we each\Nhave to pay 100,000 berries
+Dialogue: 100,0:17:42.37,0:17:45.29,Main-207-,Villager,0,0,0,,to these fishmen\Nevery month just to stay alive!
+Dialogue: 100,0:17:45.29,0:17:47.71,Main-207-,Villager,0,0,0,,No, there's no way we could survive.
+Dialogue: 100,0:17:47.71,0:17:50.09,Main-207-,Villager,0,0,0,,We don't have a choice.\NWe should just be happy
+Dialogue: 100,0:17:50.09,0:17:52.68,Main-207-,Villager,0,0,0,,that nobody in the village\Nhas been killed yet.
+Dialogue: 100,0:17:52.68,0:17:56.22,Thoughts-207-,Genzo,0,0,0,,If all they want is money,\Nthat's an easy price to pay.
+Dialogue: 100,0:17:57.56,0:18:01.27,Thoughts-207-,Villager,0,0,0,,I just hope they leave without\Nnoticing Bellemere's house.
+Dialogue: 100,0:18:01.27,0:18:04.69,Thoughts-207-,Villager,0,0,0,,With two children\Nshe'd need 200,000 berries.
+Dialogue: 100,0:18:04.69,0:18:07.06,Thoughts-207-,Villager,0,0,0,,There's no way she\Nhas that much saved.
+Dialogue: 100,0:18:09.69,0:18:11.28,Main-207-,Arlong,0,0,0,,It's time to leave.
+Dialogue: 100,0:18:11.65,0:18:13.49,Main-207-,Genzo,0,0,0,,Come, brothers.
+Dialogue: 100,0:18:16.66,0:18:19.58,Main-207-,Fishman J,0,0,0,,Arlong! There's smoke coming\Nfrom outside the village!
+Dialogue: 100,0:18:20.41,0:18:21.41,Main-207-,Arlong,0,0,0,,Huh?
+Dialogue: 100,0:18:26.42,0:18:28.50,Main-207-,Bellemere,0,0,0,,Okay! Let's see...
+Dialogue: 100,0:18:29.05,0:18:33.80,Main-207-,Bellemere,0,0,0,,{\q2}Delicious! There isn't anything quite\Nas tasty as my special tangerine sauce.
+Dialogue: 100,0:18:33.80,0:18:35.97,Main-207-,Bellemere,0,0,0,,Nami and Nojiko are gonna love it.
+Dialogue: 100,0:18:36.39,0:18:39.85,Main-207-,Bellemere,0,0,0,,It looks like chimney smoke\Nfrom somebody's house.
+Dialogue: 100,0:18:39.85,0:18:42.81,Main-207-,Bellemere,0,0,0,,Oh? We almost missed that one.
+Dialogue: 100,0:18:45.31,0:18:46.65,Main-207-,Nami & Nojiko,0,0,0,,Bellemere.
+Dialogue: 100,0:18:46.98,0:18:49.11,Main-207-,Nami,0,0,0,,All right! Let's go, guys. Heh.
+Dialogue: 100,0:18:51.69,0:18:53.11,Main-207-,Villager X,0,0,0,,This is bad!
+Dialogue: 100,0:18:53.11,0:18:55.16,Main-207-,Villager,0,0,0,,The pirates are going\Nto Bellemere's house.
+Dialogue: 100,0:18:59.49,0:19:01.87,Main-207-,Arlong,0,0,0,,Genzo, look!\NNojiko and Nami are gone!
+Dialogue: 100,0:19:01.87,0:19:02.95,Main-207-,Arlong,0,0,0,,What did you say?!
+Dialogue: 100,0:19:02.95,0:19:05.79,Main-207-,Arlong,0,0,0,,I think the duck\Nneeds another ten minutes.
+Dialogue: 100,0:19:05.79,0:19:07.96,Main-207-,Arlong,0,0,0,,And the stew is almost ready.
+Dialogue: 100,0:19:07.96,0:19:12.55,Main-207-,Arlong,0,0,0,,{\q2}This is definitely gonna blow my budget,\Nbut sometimes you gotta live a little.
+Dialogue: 100,0:19:19.89,0:19:21.14,Main-207-,Nami,0,0,0,,Bellemere...
+Dialogue: 100,0:19:21.93,0:19:23.48,Main-207-,Nami,0,0,0,,Bellemere!
+Dialogue: 100,0:19:24.81,0:19:27.14,Main-207-,Nami,0,0,0,,Bellemere's gonna be killed!
+Dialogue: 100,0:19:33.98,0:19:36.32,Main-207-,Villager A,0,0,0,,We will not abandon Bellemere!
+Dialogue: 100,0:19:37.24,0:19:38.91,Thoughts-207-,Genzo,0,0,0,,Damn it, why did this happen!
+Dialogue: 100,0:19:39.62,0:19:41.28,Thoughts-207-,Genzo,0,0,0,,Hold on, Bellemere!
+Dialogue: 100,0:19:45.00,0:19:46.33,Main-207-,Bellemere,0,0,0,,Oh, they're here.
+Dialogue: 100,0:19:54.46,0:19:57.22,Main-207-,Bellemere,0,0,0,,It's open! Come in!
+Dialogue: 100,0:19:57.63,0:19:58.80,Main-207-,Bellemere,0,0,0,,Why, thanks.
+Dialogue: 100,0:20:22.91,0:20:25.79,Main-207-,Bellemere,0,0,0,,I guess you weren't\Nexpecting a former Marine.
+Dialogue: 100,0:20:27.00,0:20:31.25,Main-207-,Bellemere,0,0,0,,{\q2}Now what would a pirate from the Grand\NLine want with Cocoyashi Village?
+Dialogue: 100,0:20:37.13,0:20:38.88,Main-207-,Bellemere,0,0,0,,What's so funny?
+Dialogue: 100,0:20:38.88,0:20:40.47,Main-207-,Arlong,0,0,0,,Hahahahaha!
+Dialogue: 100,0:20:45.52,0:20:49.85,Main-207-,Arlong,0,0,0,,Useless... Foolish...\NStupid... Empty... Worthless.
+Dialogue: 100,0:20:49.85,0:20:54.06,Main-207-,Arlong,0,0,0,,All of you humans... You have\Nno strength to speak of.
+Dialogue: 100,0:20:55.11,0:20:56.36,Main-207-,Nami,0,0,0,,Hahahaha!
+Dialogue: 100,0:21:01.49,0:21:03.91,Main-207-,Nami,0,0,0,,We'll help her escape\Nthrough the back door.
+Dialogue: 100,0:21:03.91,0:21:05.70,Main-207-,Nami,0,0,0,,What if the pirates are already there?
+Dialogue: 100,0:21:06.41,0:21:06.91,Main-207-,Nami,0,0,0,,It'll be okay.
+Dialogue: 100,0:21:06.91,0:21:07.66,Main-207-,Doctor,0,0,0,,Stop!
+Dialogue: 100,0:21:11.83,0:21:12.33,Main-207-,Doctor,0,0,0,,Doctor!
+Dialogue: 100,0:21:12.33,0:21:13.75,Main-207-,Doctor,0,0,0,,You can't go back home.
+Dialogue: 100,0:21:14.25,0:21:16.59,Main-207-,Nojiko / Doctor,0,0,0,,– What?\N– But we have to save Bellemere!
+Dialogue: 100,0:21:16.59,0:21:19.55,Main-207-,Doctor,0,0,0,,Nojiko, Nami...!\NQuiet and listen to me...
+Dialogue: 100,0:21:19.55,0:21:23.72,Main-207-,Doctor,0,0,0,,There will be times... times\Nin life like this moment now...
+Dialogue: 100,0:21:23.72,0:21:27.68,Main-207-,Doctor,0,0,0,,when you have to learn the truth\Nno matter how hard it is to take.
+Dialogue: 100,0:21:28.27,0:21:28.89,Main-207-,Nojiko,0,0,0,,Doctor!
+Dialogue: 100,0:21:31.23,0:21:33.69,Main-207-,Bellemere,0,0,0,,Bellemere, no!
+Dialogue: 100,0:21:33.69,0:21:38.28,Main-207-,Bellemere,0,0,0,,Auuuugh!
+Dialogue: 100,0:21:41.28,0:21:42.66,Thoughts-207-,Bellemere,0,0,0,,It's no use.
+Dialogue: 100,0:21:42.66,0:21:46.74,Thoughts-207-,Bellemere,0,0,0,,These guys are real monsters\Nand I'm going to die.
+Dialogue: 100,0:21:47.04,0:21:49.20,Thoughts-207-,Bellemere,0,0,0,,Nojiko. Nami.
+Dialogue: 100,0:21:49.20,0:21:50.70,Main-207-,Genzo,0,0,0,,Bellemere!
+Dialogue: 100,0:21:50.70,0:21:53.62,Main-207-,Genzo,0,0,0,,Don't waste your life\Nbecause you're a stubborn fool.
+Dialogue: 100,0:21:53.62,0:21:55.38,Main-207-,Genzo,0,0,0,,There's no reason for this fight
+Dialogue: 100,0:21:55.38,0:21:58.38,Main-207-,Genzo,0,0,0,,when it can be resolved with\Na simple exchange of money.
+Dialogue: 100,0:22:00.88,0:22:03.30,Main-207-,Genzo,0,0,0,,Just pay the fee, and I'll stop.
+Dialogue: 100,0:22:03.30,0:22:06.97,Main-207-,Genzo,0,0,0,,A hundred thousand for each adult\Nand fifty thousand for each kid, if any.
+Dialogue: 100,0:22:06.97,0:22:10.64,Main-207-,Genzo,0,0,0,,If you can pay for your whole family,\NI'd gladly spare your lives.
+Dialogue: 100,0:22:11.27,0:22:11.98,Main-207-,Genzo,0,0,0,,Family?
+Dialogue: 100,0:22:14.69,0:22:16.65,Main-207-,Genzo,0,0,0,,How much money do you have...?
+Dialogue: 100,0:22:16.65,0:22:18.69,Main-207-,Genzo,0,0,0,,You need two hundred thousand.
+Dialogue: 100,0:22:20.03,0:22:21.28,Main-207-,Genzo,0,0,0,,I don't have it...
+Dialogue: 100,0:22:21.99,0:22:23.66,Main-207-,Genzo,0,0,0,,I'm not even close.
+Dialogue: 100,0:22:25.28,0:22:27.83,Main-207-,Genzo,0,0,0,,Hey, the table is set\Nfor three in here.
+Dialogue: 100,0:22:27.83,0:22:32.54,Main-207-,Genzo,0,0,0,,Oh, a family of three. Hahahaha!
+Dialogue: 100,0:22:34.42,0:22:36.46,Main-207-,Genzo,0,0,0,,It's for me and my friend...
+Dialogue: 100,0:22:38.09,0:22:42.17,Main-207-,Genzo,0,0,0,,We were supposed to have a nice\Ndinner tonight before you came.
+Dialogue: 100,0:22:43.13,0:22:46.68,Main-207-,Genzo,0,0,0,,Come, Bellemere, I know you've\Nmade something wonderful.
+Dialogue: 100,0:22:46.68,0:22:48.47,Main-207-,Genzo,0,0,0,,Pay them before our food gets cold.
+Dialogue: 100,0:22:48.47,0:22:49.31,Main-207-,Genzo,0,0,0,,Genzo.
+Dialogue: 100,0:22:49.68,0:22:53.14,Main-207-,Genzo,0,0,0,,Just pay the pirates...\Nand then they'll leave us alone.
+Dialogue: 100,0:22:54.06,0:22:56.02,Main-207-,Genzo,0,0,0,,Now everyone is saved.
+Dialogue: 100,0:22:56.77,0:22:57.98,Main-207-,Genzo,0,0,0,,It's true...
+Dialogue: 100,0:22:57.98,0:23:02.48,Main-207-,Genzo,0,0,0,,The village register shows no record\Nof her marrying or giving birth...
+Dialogue: 100,0:23:02.48,0:23:04.07,Main-207-,Genzo,0,0,0,,She's always been single.
+Dialogue: 100,0:23:08.12,0:23:09.37,Main-207-,Doctor,0,0,0,,Listen...
+Dialogue: 100,0:23:09.37,0:23:13.33,Main-207-,Doctor,0,0,0,,There's no way that the pirates\Nwill ever find out about you...
+Dialogue: 100,0:23:13.33,0:23:16.25,Main-207-,Doctor,0,0,0,,But you have to leave\Nthis island immediately...
+Dialogue: 100,0:23:16.25,0:23:18.13,Main-207-,Doctor,0,0,0,,And don't ever look back.
+Dialogue: 100,0:23:18.13,0:23:21.50,Main-207-,Doctor,0,0,0,,It's the only way for all\Nthree of you to survive.
+Dialogue: 100,0:23:21.50,0:23:23.72,Main-207-,Doctor,0,0,0,,We can't afford it any other way.
+Dialogue: 100,0:23:23.72,0:23:25.80,Main-207-,Doctor,0,0,0,,You're much too young\Nto be at sea alone,
+Dialogue: 100,0:23:25.80,0:23:29.10,Main-207-,Doctor,0,0,0,,but you've survived before\Nand if there's even a chance...
+Dialogue: 100,0:23:29.10,0:23:29.72,Main-207-,Nami,0,0,0,,No.
+Dialogue: 100,0:23:30.93,0:23:32.39,Main-207-,Nami,0,0,0,,I don't want to.
+Dialogue: 100,0:23:32.89,0:23:36.35,Main-207-,Nami,0,0,0,,I... I want to stay in this village.
+Dialogue: 100,0:23:36.35,0:23:38.98,Main-207-,Nami,0,0,0,,It's because... we're poor.
+Dialogue: 100,0:23:38.98,0:23:41.19,Main-207-,Nami,0,0,0,,That's why we can't stay together.
+Dialogue: 100,0:23:42.48,0:23:45.74,Main-207-,Nami,0,0,0,,Why? Why can't they just go away?
+Dialogue: 100,0:23:48.03,0:23:51.24,Main-207-,Nami,0,0,0,,Well then... now we can all be safe.
+Dialogue: 100,0:23:51.24,0:23:53.20,Main-207-,Nojiko,0,0,0,,Fine, we'll leave this island.
+Dialogue: 100,0:23:53.20,0:23:54.16,Secondary-207-,Nojiko,0,0,0,,Nojiko.
+Dialogue: 100,0:23:54.16,0:23:57.04,Main-207-,Nojiko,0,0,0,,We have to leave\Nor Bellemere will die!
+Dialogue: 100,0:24:12.93,0:24:16.39,Main-207-,Bellemere,0,0,0,,Wait!\NWho said I was paying for me?
+Dialogue: 100,0:24:17.35,0:24:20.77,Main-207-,Bellemere,0,0,0,,That money I gave up\Nwas for my two daughters...
+Dialogue: 100,0:24:20.77,0:24:22.52,Main-207-,Bellemere,0,0,0,,But I can't pay you.
+Dialogue: 100,0:24:23.78,0:24:24.32,Main-207-,Arlong,0,0,0,,{\an8}Hmmm?
+Dialogue: 100,0:24:24.32,0:24:25.90,Main-207-,Arlong,0,0,0,,What are you doing?
+Dialogue: 100,0:24:25.90,0:24:27.57,Main-207-,Bellemere,0,0,0,,It's okay...
+Dialogue: 100,0:24:27.57,0:24:30.32,Main-207-,Bellemere,0,0,0,,I... have to do this for my family.
+Dialogue: 100,0:24:30.82,0:24:33.12,Main-207-,Bellemere,0,0,0,,Even if it costs me my life.
+Dialogue: 100,0:24:35.16,0:24:36.16,Main-207-,Bellemere,0,0,0,,Stupid girl.
+Dialogue: 100,0:24:36.54,0:24:42.54,Main-207-,Bellemere,0,0,0,,It's true the three of us aren't\Nrelated by blood, but we're family...
+Dialogue: 100,0:24:42.54,0:24:45.13,Main-207-,Bellemere,0,0,0,,All I've ever wanted\Nwas to be their mother.
+Dialogue: 100,0:24:46.84,0:24:49.63,Main-207-,Nami,0,0,0,,And now... I can be.
+Dialogue: 100,0:24:51.09,0:24:53.26,Main-207-,Nami & Nojiko,0,0,0,,Bellemere!
+Dialogue: 100,0:24:51.14,0:24:52.64,Secondary-207-,Nami,0,0,0,,{\an8}Wait! No!
+Dialogue: 100,0:24:53.26,0:24:55.35,Flashbacks-207-,Nami,0,0,0,,I wish someone rich\Nwould've adopted us
+Dialogue: 100,0:24:55.35,0:24:57.22,Flashbacks-207-,Nami,0,0,0,,instead of a stinky loser like you!
+Dialogue: 100,0:24:57.64,0:24:59.64,Main-207-,Nami,0,0,0,,It was a lie!
+Dialogue: 100,0:24:59.64,0:25:00.90,Main-207-,Nami,0,0,0,,I was lying, Bellemere!
+Dialogue: 100,0:25:00.90,0:25:02.60,Main-207-,Nojiko,0,0,0,,Bellemere!
+Dialogue: 100,0:25:16.87,0:25:18.29,Main-207-,Nami,0,0,0,,Don't cry, girls...
+Dialogue: 100,0:25:18.29,0:25:19.75,Main-207-,Nami,0,0,0,,I wish I could have...
+Dialogue: 100,0:25:19.75,0:25:22.50,Main-207-,Nami,0,0,0,,I could have provided for you better...
+Dialogue: 100,0:25:22.50,0:25:26.30,Main-207-,Nami,0,0,0,,I wish... I could have been a better\Nmother to the both of you.
+Dialogue: 100,0:25:26.30,0:25:27.63,Main-207-,Nami,0,0,0,,Don't say that!
+Dialogue: 100,0:25:27.63,0:25:29.59,Main-207-,Nami,0,0,0,,We don't need anything,\Njust don't die!
+Dialogue: 100,0:25:29.59,0:25:31.18,Main-207-,Nami,0,0,0,,Don't ever leave us!
+Dialogue: 100,0:25:31.18,0:25:34.64,Main-207-,Nami,0,0,0,,You need to see the map I'm\Ngoing to draw of the whole world!
+Dialogue: 100,0:25:36.31,0:25:38.64,Main-207-,Nami,0,0,0,,Yes... your map...
+Dialogue: 100,0:25:38.64,0:25:40.98,Main-207-,Nami,0,0,0,,Go and make your dreams come true.
+Dialogue: 100,0:25:44.19,0:25:45.56,Main-207-,Nami,0,0,0,,For me.
+Dialogue: 100,0:25:45.56,0:25:47.57,Main-207-,Nami,0,0,0,,Bellemere, no!
+Dialogue: 100,0:25:50.24,0:25:52.40,Main-207-,Arlong,0,0,0,,So these are your daughters.
+Dialogue: 100,0:25:55.03,0:25:56.74,Main-207-,Arlong,0,0,0,,Yeah, that's right...
+Dialogue: 100,0:25:56.74,0:25:59.50,Main-207-,Arlong,0,0,0,,And you have to promise me\Nthat you'll leave them alone.
+Dialogue: 100,0:25:59.50,0:26:03.17,Main-207-,Arlong,0,0,0,,No problem... as long\Nas you die like a good girl.
+Dialogue: 100,0:26:03.17,0:26:04.17,Main-207-,Nami,0,0,0,,Help us.
+Dialogue: 100,0:26:15.39,0:26:16.80,Main-207-,Nami,0,0,0,,Well then...
+Dialogue: 100,0:26:16.80,0:26:21.02,Main-207-,Nami,0,0,0,,Don't kill them, boys.\NNo, just teach them a lesson.
+Dialogue: 100,0:26:21.64,0:26:23.98,Main-207-,Nami,0,0,0,,Now to set an example.
+Dialogue: 100,0:26:27.44,0:26:27.94,Main-207-,Nami,0,0,0,,Ahh!
+Dialogue: 100,0:26:28.48,0:26:31.40,Main-207-,Nami,0,0,0,,Hmph! You ready to die?
+Dialogue: 100,0:26:41.70,0:26:43.29,Main-207-,Arlong,0,0,0,,Nojiko... Nami!
+Dialogue: 100,0:26:46.83,0:26:47.71,Main-207-,Nami,0,0,0,,Love you...
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}================================ INSERT SONG =================================
+Dialogue: 100,0:10:29.32,0:10:35.20,Main-207-,Genzo,0,0,0,,♪
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}================================ INSERT SONG =================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================SIGNS AND TITLE=========================
+Dialogue: 50,0:01:50.05,0:01:53.13,Episode Title-207-,,0,0,0,,{\blur0.5\fad(978,0)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(936,978,\1a&H00&)}Bell-mère
+Dialogue: 51,0:01:50.05,0:01:53.13,Episode Title-207-,,0,0,0,,{\blur0.5\fad(978,0)\c&HE7E6E6&\bord0\4a&HFF&}Bell-mère
+Dialogue: 50,0:03:33.36,0:03:37.32,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an8\bord4.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,168)\c&H000000&\3c&H000000&\1a&HFF&\t(437,479,\1a&H00&)}Nami (8 Years Ago)
+Dialogue: 51,0:03:33.36,0:03:37.32,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,168)\c&HFAF9FA&\4a&HFF&}Nami (8 Years Ago)
+Dialogue: 50,0:04:27.50,0:04:32.46,Captions-207-,,0,0,0,,{\blur0.7\fad(476,480)\an8\bord4\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&H000000&\3c&H000000&\1a&HFF&\t(434,476,\1a&H00&)\t(4480,4522,\1a&HFF&)}Genzo (8 Years Ago)
+Dialogue: 51,0:04:27.50,0:04:32.46,Captions-207-,,0,0,0,,{\blur0.7\fad(476,480)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&HFAFAFB&\4a&HFF&}Genzo (8 Years Ago)
+Dialogue: 50,0:04:47.39,0:04:50.90,Captions-207-,,0,0,0,,{\blur0.7\fad(481,0)\an8\bord4.5\fnDFPGiHi-W7-Strp Pace\fscx85\fscy90\pos(720,80)\c&H000000&\3c&H000000&\1a&HFF&\t(439,481,\1a&H00&)}Bell-mère\NNami and Nojiko's\NFoster Mother
+Dialogue: 51,0:04:47.39,0:04:50.90,Captions-207-,,0,0,0,,{\blur0.7\fad(481,0)\an8\bord0\fnDFPGiHi-W7-Strp Pace\fscx85\fscy90\pos(720,80)\c&HFAF9FA&\4a&HFF&}Bell-mère\NNami and Nojiko's\NFoster Mother
+Dialogue: 50,0:06:08.89,0:06:11.27,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an8\bord4\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&H000000&\3c&H000000&\1a&HFF&\t(437,479,\1a&H00&)}Nojiko (8 Years Ago)
+Dialogue: 51,0:06:08.89,0:06:11.27,Captions-207-,,0,0,0,,{\blur0.7\fad(479,0)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&HFAFAFB&\4a&HFF&}Nojiko (8 Years Ago)
+Dialogue: 50,0:10:36.62,0:10:41.54,Captions-207-,,0,0,0,,{\blur0.7\fad(475,0)\an8\bord4\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&H000000&\3c&H000000&\1a&HFF&\t(433,475,\1a&H00&)}Cocoyashi Village
+Dialogue: 51,0:10:36.62,0:10:41.54,Captions-207-,,0,0,0,,{\blur0.7\fad(475,0)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,635)\c&HFAFAFB&\4a&HFF&}Cocoyashi Village
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}===============================CREDITS==============================
+Dialogue: 50,0:00:01.77,0:00:04.28,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord3\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Video Editing
+Dialogue: 51,0:00:01.77,0:00:04.28,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 50,0:00:01.77,0:00:04.28,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Gigglebot\NZenef
+Dialogue: 51,0:00:01.77,0:00:04.28,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Gigglebot\NZenef
+Dialogue: 50,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(600,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Soundtracking
+Dialogue: 51,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(600,607)\blur0.6\bord0\4a&HFF&}Soundtracking
+Dialogue: 50,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Halee
+Dialogue: 51,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,607)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Halee
+Dialogue: 50,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(600,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Graphics
+Dialogue: 51,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(600,607)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 50,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(600,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(558,600,\1a&H00&)\t(1893,1935,\1a&HFF&)}Datenshi
+Dialogue: 51,0:00:04.28,0:00:06.78,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(600,607)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Datenshi
+Dialogue: 50,0:00:06.78,0:00:10.78,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,603)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)\t(3397,3439,\1a&HFF&)}Quality Control
+Dialogue: 51,0:00:06.78,0:00:10.78,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,603)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 50,0:00:06.78,0:00:10.78,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,603)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)\t(3397,3439,\1a&HFF&)}DolphinWeabu\NFeeso\NGalaxy 9000\NHonoka\NPepperjack\NScolines\NNateTheBird
+Dialogue: 51,0:00:06.78,0:00:10.78,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,603)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}DolphinWeabu\NFeeso\NGalaxy 9000\NHonoka\NPepperjack\NScolines\NNateTheBird
+Dialogue: 50,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(606,601)\blur0.6\bord3\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}Karaoke
+Dialogue: 51,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(606,601)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 50,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(606,601)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}KaitouYahiko
+Dialogue: 51,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(606,601)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}KaitouYahiko
+Dialogue: 50,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601)\blur0.6\bord3\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}Timing
+Dialogue: 51,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601)\blur0.6\bord0\4a&HFF&}Timing
+Dialogue: 50,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:10.78,0:00:13.28,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:13.28,0:00:16.79,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}Dubtitles
+Dialogue: 51,0:00:13.28,0:00:16.79,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord0\4a&HFF&}Dubtitles
+Dialogue: 50,0:00:13.28,0:00:16.79,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(609,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}NateTheBird
+Dialogue: 51,0:00:13.28,0:00:16.79,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,600)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}NateTheBird
+Dialogue: 50,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Raws
+Dialogue: 51,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord0\4a&HFF&}Raws
+Dialogue: 50,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Neo-Raws
+Dialogue: 51,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Neo-Raws
+Dialogue: 50,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Translation
+Dialogue: 51,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord0\4a&HFF&}Translation
+Dialogue: 50,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}danpmss\NFunimation\NGaijin\NPamkinPinguin
+Dialogue: 51,0:00:16.79,0:00:19.25,Episode Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}danpmss\NFunimation\NGaijin\NPamkinPinguin
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=16}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=17}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e0;1;2
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e1;1;2
+Data: 7,_aegi_folddata,e1;1;1
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e1;1;9
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e1;1;11
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e1;1;13
+Data: 14,_aegi_folddata,e0;1;15
+Data: 15,_aegi_folddata,e1;1;15
+Data: 16,_aegi_folddata,e0;1;16
+Data: 17,_aegi_folddata,e1;1;16

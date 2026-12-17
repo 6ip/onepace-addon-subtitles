@@ -1,0 +1,818 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Secondary-207+,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Captions,Roboto,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.55,0,2,15,15,30,1
+Style: Sign-Letter,Ampersand,75,&H0009090A,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.03,0:00:00.05,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.92,0:01:49.94,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:26.26,0:00:26.28,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:02:32.51,0:02:42.50,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:51.01,0:01:55.97,Main-207+,Luffy,0,0,0,,[LUFFY] This is great! Hahahahaha!
+Dialogue: 100,0:01:56.30,0:01:58.64,Main-207+,Luffy,0,0,0,,You're the best, horse fish!
+Dialogue: 100,0:01:59.64,0:02:01.48,Main-207+,Usopp,0,0,0,,[USOPP] We might not be\Ntraveling in style,
+Dialogue: 100,0:02:01.48,0:02:03.64,Main-207+,Usopp,0,0,0,,but I gotta admit,\Nthis sure is handy!
+Dialogue: 100,0:02:03.64,0:02:05.94,Main-207+,Usopp,0,0,0,,I never thought riding\Na fish would be so comfy!
+Dialogue: 100,0:02:05.94,0:02:07.69,Main-207+,Child A,0,0,0,,[CHILD A] Over here! Over here!
+Dialogue: 100,0:02:07.69,0:02:09.15,Main-207+,Child B,0,0,0,,[CHILD B] 'Kay, here it comes!
+Dialogue: 100,0:02:09.15,0:02:10.86,Main-207+,Child C,0,0,0,,[CHILD C] No problem!
+Dialogue: 100,0:02:10.86,0:02:11.90,Main-207+,Child A,0,0,0,,[CHILD D] Oh no! It's too high!
+Dialogue: 100,0:02:11.90,0:02:12.90,Main-207+,Child A,0,0,0,,[CHILD A] Get ready!
+Dialogue: 100,0:02:12.90,0:02:13.78,Main-207+,Child B,0,0,0,,[CHILD B] Watch out!
+Dialogue: 100,0:02:13.78,0:02:14.36,Main-207+,Child A,0,0,0,,[CHILD A] I got it!
+Dialogue: 100,0:02:14.36,0:02:17.91,Main-207+,Child C,0,0,0,,[CHILD C] Ah man, no fair!\NYou did that last time, too!
+Dialogue: 100,0:02:17.91,0:02:19.28,Main-207+,Child A,0,0,0,,[CHILD D] I was gonna get that one!
+Dialogue: 100,0:02:20.49,0:02:22.25,Main-207+,Child A,0,0,0,,I wanna play, too!
+Dialogue: 100,0:02:24.25,0:02:25.88,Main-207+,Usopp,0,0,0,,[USOPP] Ahhh...
+Dialogue: 100,0:02:25.88,0:02:28.88,Main-207+,Usopp,0,0,0,,I didn't think there'd be canals\Nrunning by people's houses, too!
+Dialogue: 100,0:02:28.88,0:02:30.21,Main-207+,Usopp,0,0,0,,They're everywhere!
+Dialogue: 105,0:02:31.80,0:02:33.17,Main-207+,Nami,0,0,0,,[NAMI] I'm trying to follow the map,
+Dialogue: 105,0:02:33.17,0:02:35.26,Main-207+,Nami,0,0,0,,but I don't want to miss anything!
+Dialogue: 100,0:02:36.51,0:02:39.18,Main-207+,Luffy,0,0,0,,Hey there, buddy!
+Dialogue: 100,0:02:39.18,0:02:40.76,Main-207+,Luffy,0,0,0,,[LUFFY] Right back at 'cha!
+Dialogue: 100,0:02:42.52,0:02:43.18,Main-207+,Man D,0,0,0,,[MAN D] Hey!\NYou with the long nose!
+Dialogue: 100,0:02:43.18,0:02:43.68,Main-207+,Man,0,0,0,,Huh?
+Dialogue: 100,0:02:44.48,0:02:46.94,Main-207+,Usopp,0,0,0,,Uh, we're about to go against the flow.
+Dialogue: 100,0:02:46.94,0:02:50.07,Main-207+,Usopp,0,0,0,,Is that okay? We're not\Nsupposed to go up, are we?
+Dialogue: 100,0:02:55.86,0:02:58.49,Main-207+,Nami,0,0,0,,[NAMI] Wait, wrong way!\NGo right! Right!
+Dialogue: 100,0:02:59.20,0:03:02.45,Main-207+,Nami,0,0,0,,Awesome! You horse fish\Ncan swim uphill, too?!
+Dialogue: 100,0:03:02.45,0:03:03.95,Main-207+,Nami,0,0,0,,What can't you do?!
+Dialogue: 100,0:03:06.87,0:03:09.79,Main-207+,Luffy,0,0,0,,[LUFFY] Look! The canals go\Non top of the buildings!
+Dialogue: 100,0:03:09.79,0:03:10.88,Main-207+,Nami,0,0,0,,[NAMI] Who cares?!
+Dialogue: 100,0:03:10.88,0:03:12.96,Main-207+,Nami,0,0,0,,We're going the wrong way!
+Dialogue: 100,0:03:12.96,0:03:14.88,Main-207+,Nami,0,0,0,,We need to go to the shopping district!
+Dialogue: 100,0:03:14.88,0:03:17.22,Main-207+,Nami,0,0,0,,Why? What's the rush?
+Dialogue: 100,0:03:17.22,0:03:19.76,Main-207+,Nami,0,0,0,,You wanna see the rest\Nof the city, don't you?
+Dialogue: 100,0:03:22.64,0:03:26.64,Main-207+,Usopp,0,0,0,,[USOPP] Ahhh! Look! Look!\NDo something! Turn around!
+Dialogue: 100,0:03:26.64,0:03:27.19,Main-207+,Luffy,0,0,0,,[LUFFY laughs] Oh yeah,
+Dialogue: 100,0:03:27.19,0:03:29.19,Main-207+,Luffy,0,0,0,,we're up pretty high, aren't we?
+Dialogue: 100,0:03:29.19,0:03:31.44,Main-207+,Usopp,0,0,0,,[USOPP] That not what I want to hear.
+Dialogue: 100,0:03:47.58,0:03:49.29,Main-207-,Nami,0,0,0,,[laughs]
+Dialogue: 100,0:03:49.29,0:03:50.88,Main-207+,Nami,0,0,0,,Aaaaaahhh! Help me!
+Dialogue: 100,0:03:50.88,0:03:52.17,Main-207+,Nami,0,0,0,,We're falling, we're\Nfalling, we're falling,
+Dialogue: 100,0:03:52.17,0:03:53.80,Main-207+,Nami,0,0,0,,we're falling, we're falling,\Nwe're falling, we're falling!
+Dialogue: 100,0:04:07.02,0:04:09.19,Main-207+,Nami,0,0,0,,[NAMI] UGH!\NStop showing off!
+Dialogue: 100,0:04:13.73,0:04:14.65,Main-207+,Nami,0,0,0,,Huh?
+Dialogue: 100,0:04:15.57,0:04:18.11,Main-207+,Merchant Man A,0,0,0,,[MERCHANT MAN A] Best prices\Nin town! Check us out!
+Dialogue: 100,0:04:18.11,0:04:19.11,Main-207+,Merchant Man B,0,0,0,,[MERCHANT MAN B] Take a look over here!
+Dialogue: 100,0:04:19.11,0:04:20.66,Main-207+,Merchant Man C,0,0,0,,I promise you won't regret it!
+Dialogue: 100,0:04:20.66,0:04:22.24,Main-207+,Merchant Man C,0,0,0,,[MERCHANT MAN C] We're\Nstarting our 50% off sale!
+Dialogue: 100,0:04:22.24,0:04:23.41,Main-207+,Merchant Man C,0,0,0,,Don't miss it!
+Dialogue: 100,0:04:27.58,0:04:29.25,Main-207+,Merchant Man D,0,0,0,,[MERCHANT MAN D] We've got rare goods
+Dialogue: 100,0:04:29.25,0:04:31.54,Main-207+,Merchant Man D,0,0,0,,for the distinguished customer!
+Dialogue: 100,0:04:31.54,0:04:34.84,Main-207+,Luffy,0,0,0,,[LUFFY] Ah! Oh man!\NCheck out all the stuff!
+Dialogue: 100,0:04:34.84,0:04:37.30,Main-207+,Nami,0,0,0,,[NAMI] We ended up in the\Nshopping district after all!
+Dialogue: 100,0:04:37.30,0:04:39.93,Main-207+,Nami,0,0,0,,Wait. You guys took\Na shortcut, didn't you?
+Dialogue: 100,0:04:41.89,0:04:43.18,Main-207+,Nami,0,0,0,,I'm sorry!
+Dialogue: 100,0:04:43.18,0:04:45.72,Main-207+,Nami,0,0,0,,You're a lot smarter\Nthan I gave you credit for!
+Dialogue: 100,0:04:45.72,0:04:48.02,Main-207+,Usopp,0,0,0,,[USOPP] This has gotta be the\Nbiggest market I've ever seen!
+Dialogue: 100,0:04:48.02,0:04:50.90,Main-207+,Luffy,0,0,0,,[LUFFY] Uh-huh.\NWhoa! Look!
+Dialogue: 100,0:04:50.90,0:04:52.40,Main-207+,Luffy,0,0,0,,That bull is huge!
+Dialogue: 100,0:04:52.40,0:04:55.36,Main-207+,Usopp,0,0,0,,[USOPP] Whoa! Should we move?\NIt's coming straight at us!
+Dialogue: 100,0:05:01.78,0:05:03.66,Main-207+,Usopp,0,0,0,,[USOPP] That thing is scary!
+Dialogue: 100,0:05:03.66,0:05:05.03,Main-207+,Luffy,0,0,0,,[LUFFY] You think he eats people?
+Dialogue: 100,0:05:05.03,0:05:07.29,Main-207+,Nami,0,0,0,,[NAMI] I wonder if this\None is a "King"?
+Dialogue: 100,0:05:07.29,0:05:09.70,Main-207+,Usopp,0,0,0,,Huh? What's with them?
+Dialogue: 100,0:05:09.70,0:05:12.12,Main-207+,Usopp,0,0,0,,They're all wearing\Nmasks. That's weird.
+Dialogue: 100,0:05:12.12,0:05:14.67,Main-207+,Usopp,0,0,0,,Wow. Neat. They're pretty.
+Dialogue: 100,0:05:14.67,0:05:16.59,Main-207+,Usopp,0,0,0,,They must be going to a party.
+Dialogue: 100,0:05:18.59,0:05:20.80,Main-207+,Usopp,0,0,0,,What's up? See something?
+Dialogue: 100,0:05:21.09,0:05:24.55,Main-207+,Man,0,0,0,,Freshly made water-water\Noctopus dumplings for sale!
+Dialogue: 100,0:05:25.89,0:05:28.02,Main-207+,Merchant Lady B,0,0,0,,Three water-water\Ncroquettes, coming up!
+Dialogue: 100,0:05:28.02,0:05:29.93,Main-207+,Merchant Lady B,0,0,0,,I didn't know they sold food!
+Dialogue: 100,0:05:29.93,0:05:32.48,Main-207+,Merchant Lady B,0,0,0,,I'm hungry!\NLet's buy everything!
+Dialogue: 100,0:05:33.35,0:05:34.90,Main-207+,Luffy,0,0,0,,Wait! Go back!
+Dialogue: 100,0:05:34.90,0:05:37.19,Main-207+,Usopp,0,0,0,,[USOPP] Hey, Luffy!\NWhere're you going?!
+Dialogue: 100,0:05:38.07,0:05:39.28,Main-207+,Usopp,0,0,0,,I dunno... Ask my ride!
+Dialogue: 100,0:05:39.90,0:05:40.90,Main-207+,Nami,0,0,0,,{\q2}[NAMI and USOPP]\N– Huh?\N– Huh?
+Dialogue: 100,0:05:45.74,0:05:48.95,Main-207+,Merchant Lady B,0,0,0,,Hello, there!\NHow may I help you?
+Dialogue: 100,0:05:48.95,0:05:51.62,Main-207+,Merchant Lady B,0,0,0,,I see,so you were hungry, too!
+Dialogue: 100,0:05:51.62,0:05:52.46,Main-207+,Merchant Lady B,0,0,0,,[MERCHANT LADY B] Water-water meat
+Dialogue: 100,0:05:52.46,0:05:54.33,Main-207+,Merchant Lady B,0,0,0,,is the Yagara's favorite food.
+Dialogue: 100,0:05:54.33,0:05:56.29,Main-207+,Merchant Lady B,0,0,0,,Although we usually cook it for humans.
+Dialogue: 100,0:05:56.29,0:05:59.38,Main-207+,Merchant Lady B,0,0,0,,Meat, huh?\NI'll take ten please!
+Dialogue: 100,0:05:59.38,0:06:00.80,Main-207+,Merchant Lady B,0,0,0,,[MERCHANT LADY B] They're\Nso good that the cooks
+Dialogue: 100,0:06:00.80,0:06:03.26,Main-207+,Merchant Lady B,0,0,0,,from the Gourmet Town\Ncome buy them in secret!
+Dialogue: 100,0:06:03.26,0:06:05.47,Main-207+,Merchant Lady B,0,0,0,,Bet you've never had\Nanything like it, huh?
+Dialogue: 100,0:06:08.31,0:06:13.98,Main-207+,Luffy,0,0,0,,So soft! Yummy!
+Dialogue: 100,0:06:13.98,0:06:15.65,Main-207+,Usopp,0,0,0,,Whoa, really? They're good?!
+Dialogue: 100,0:06:15.65,0:06:17.27,Main-207+,Usopp,0,0,0,,Let me try one, Luffy!
+Dialogue: 100,0:06:17.27,0:06:19.90,Main-207+,Usopp,0,0,0,,No way! I'm not sharing!
+Dialogue: 100,0:06:19.90,0:06:22.11,Main-207+,Usopp,0,0,0,,[USOPP] Nami, he's being mean!
+Dialogue: 100,0:06:22.11,0:06:23.86,Main-207+,Usopp,0,0,0,,Make him share with me!
+Dialogue: 100,0:06:24.74,0:06:25.95,Main-207+,Nami,0,0,0,,[NAMI] More masks.
+Dialogue: 100,0:06:25.95,0:06:28.16,Main-207+,Nami,0,0,0,,People all over town are wearing them.
+Dialogue: 100,0:06:32.83,0:06:33.33,Main-207+,Usopp,0,0,0,,[USOPP] Nami!
+Dialogue: 100,0:06:28.99,0:06:31.33,Main-207+,Nami,0,0,0,,[NAMI] There's something\Nstrange about this.
+Dialogue: 100,0:06:33.33,0:06:34.96,Main-207+,Usopp,0,0,0,,[USOPP] Nami! Are you listening?!
+Dialogue: 100,0:06:37.54,0:06:38.34,Main-207+,Nami,0,0,0,,[NAMI] This is it.
+Dialogue: 100,0:06:38.34,0:06:40.50,Main-207+,Nami,0,0,0,,As soon as we take\Nthe water gate elevator,
+Dialogue: 100,0:06:40.50,0:06:43.09,Main-207+,Nami,0,0,0,,we'll be at shipbuilding\Nisland in no time.
+Dialogue: 100,0:06:45.26,0:06:47.26,Main-207+,Nami,0,0,0,,What's this water gate thing?
+Dialogue: 100,0:06:47.26,0:06:49.51,Main-207+,Nami,0,0,0,,[NAMI] It's that tower\Nright ahead of us.
+Dialogue: 100,0:06:56.02,0:06:58.15,Main-207+,Elevator Girl A,0,0,0,,[ELEVATOR GIRL A] Attention everyone!
+Dialogue: 100,0:06:58.77,0:07:01.11,Main-207+,Elevator Girl A,0,0,0,,The elevator is ready to go.
+Dialogue: 100,0:07:01.11,0:07:02.74,Main-207+,Elevator Girl A,0,0,0,,Bulls and riders enter now!
+Dialogue: 100,0:07:02.74,0:07:05.78,Main-207+,Elevator Girl A,0,0,0,,[ELEVATOR GIRL A] Proceed in\Nan orderly fashion, please!
+Dialogue: 100,0:07:05.78,0:07:08.03,Main-207+,Elevator Girl A,0,0,0,,All aboard for shipbuilding island
+Dialogue: 100,0:07:08.03,0:07:10.70,Main-207+,Elevator Girl A,0,0,0,,and downtown Water\NSeven at this time!
+Dialogue: 100,0:07:11.41,0:07:14.04,Main-207+,Elevator Girl A,0,0,0,,Passengers should enter\Nthe elevator quickly.
+Dialogue: 100,0:07:14.04,0:07:17.21,Main-207+,Elevator Girl A,0,0,0,,The gate will be closing\Nin only one minute!
+Dialogue: 100,0:07:19.25,0:07:21.63,Main-207+,Elevator Girl A,0,0,0,,Something crazy's gonna\Nhappen, I just know it!
+Dialogue: 100,0:07:27.55,0:07:29.89,Main-207+,Luffy,0,0,0,,[LUFFY] The gate closed! It's starting!
+Dialogue: 100,0:07:30.68,0:07:33.39,Main-207+,Usopp,0,0,0,,[USOPP] We're going up!\NWe're going up! We're going up!
+Dialogue: 100,0:07:37.56,0:07:40.73,Main-207+,Nami,0,0,0,,I see! First you go in.\NThe gate shuts.
+Dialogue: 100,0:07:40.73,0:07:42.48,Main-207+,Nami,0,0,0,,The water fills the elevator,
+Dialogue: 100,0:07:42.48,0:07:44.82,Main-207+,Nami,0,0,0,,and then everybody\Nfloats to the top!
+Dialogue: 100,0:07:44.82,0:07:49.24,Main-207+,Nami,0,0,0,,I still don't get it\Nbut it sure is awesome!
+Dialogue: 100,0:07:49.91,0:07:52.91,Main-207+,Nami,0,0,0,,[NAMI] They really do use\Nwater for everything here!
+Dialogue: 100,0:07:59.88,0:08:00.58,Main-207+,Sanji,0,0,0,,[SANJI] Hey!
+Dialogue: 100,0:08:01.04,0:08:03.55,Main-207+,Sanji,0,0,0,,[mumbling] Who you callin' Moss Head, jerk?
+Dialogue: 100,0:08:04.84,0:08:05.55,Main-207+,Sanji,0,0,0,,You awake?
+Dialogue: 100,0:08:06.55,0:08:07.47,Main-207+,Sanji,0,0,0,,Huh...?
+Dialogue: 100,0:08:07.47,0:08:09.05,Main-207+,Sanji,0,0,0,,You know where Robin went?
+Dialogue: 100,0:08:09.05,0:08:10.97,Main-207+,Sanji,0,0,0,,She's not on the ship.
+Dialogue: 100,0:08:10.97,0:08:12.47,Main-207+,Sanji,0,0,0,,Hmmm...
+Dialogue: 100,0:08:12.47,0:08:14.52,Main-207+,Sanji,0,0,0,,Oh, I remember.
+Dialogue: 100,0:08:14.52,0:08:17.35,Main-207+,Sanji,0,0,0,,She... uh... said she\Nwas going out with Chopper.
+Dialogue: 100,0:08:17.35,0:08:18.27,Main-207+,Sanji,0,0,0,,What?
+Dialogue: 100,0:08:18.27,0:08:20.73,Main-207+,Sanji,0,0,0,,They were doing\Nsome shopping, I think.
+Dialogue: 100,0:08:20.73,0:08:21.52,Main-207+,Sanji,0,0,0,,[SANJI] What the hell?!
+Dialogue: 100,0:08:21.52,0:08:24.40,Main-207+,Sanji,0,0,0,,Does that mean I'm stuck\Non this ship alone with you?!
+Dialogue: 100,0:08:24.73,0:08:27.82,Main-207+,Sanji,0,0,0,,That's gotta be the most\Nboring thing in the world!
+Dialogue: 100,0:08:27.82,0:08:30.16,Main-207+,Zoro,0,0,0,,[ZORO] Yep. That's why I'm sleeping.
+Dialogue: 100,0:08:30.95,0:08:33.08,Main-207+,Zoro,0,0,0,,Fine. I need to do\Nour grocery shopping,
+Dialogue: 100,0:08:33.08,0:08:34.70,Main-207+,Zoro,0,0,0,,so I'm taking off, too.
+Dialogue: 100,0:08:34.70,0:08:36.83,Main-207+,Zoro,0,0,0,,Take good care of the boat while I'm gone.
+Dialogue: 100,0:08:37.70,0:08:39.54,Main-207-,Zoro,0,0,0,,[snores]
+Dialogue: 100,0:08:40.50,0:08:43.00,Main-207+,Zoro,0,0,0,,Asleep already, huh?\NWhatever.
+Dialogue: 100,0:08:43.00,0:08:44.80,Main-207+,Zoro,0,0,0,,Keep up the good work.
+Dialogue: 100,0:09:13.82,0:09:16.74,Main-207+,Luffy,0,0,0,,[LUFFY] We made it!
+Dialogue: 100,0:09:20.16,0:09:21.66,Main-207+,Luffy,0,0,0,,[LUFFY] So this is the best shipyard
+Dialogue: 100,0:09:21.66,0:09:23.29,Main-207+,Luffy,0,0,0,,in the whole world, huh?
+Dialogue: 100,0:09:23.29,0:09:25.84,Main-207+,Luffy,0,0,0,,It's even fancier than\Nthe rest of the town!
+Dialogue: 100,0:09:31.59,0:09:33.26,Main-207+,Usopp,0,0,0,,[USOPP] They've got a lot\Nmore ground to work with
+Dialogue: 100,0:09:33.26,0:09:35.72,Main-207+,Usopp,0,0,0,,than the residential\Ndistrict, that's for sure.
+Dialogue: 100,0:09:39.06,0:09:42.19,Main-207+,Usopp,0,0,0,,Everything's huge! So cool!
+Dialogue: 100,0:09:43.85,0:09:46.90,Main-207+,Usopp,0,0,0,,Of course it's cool,\Nthis place is the best!
+Dialogue: 100,0:09:55.07,0:09:56.99,Main-207+,Usopp,0,0,0,,[USOPP] There's a bunch\Nof people over there.
+Dialogue: 100,0:09:57.58,0:09:59.58,Main-207+,Usopp,0,0,0,,Think something's going\Non at the shipyard?
+Dialogue: 100,0:09:59.58,0:10:01.50,Main-207+,Luffy,0,0,0,,[LUFFY] Let's go check\Nit out! Go, Yagara!
+Dialogue: 100,0:10:10.00,0:10:11.01,Main-207+,Woman B,0,0,0,,[WOMAN B] Look! Over there!
+Dialogue: 100,0:10:11.01,0:10:14.01,Main-207+,Woman B,0,0,0,,It's Lucci!\NHe's so handsome!
+Dialogue: 100,0:10:15.18,0:10:16.47,Main-207+,Busybody Man A,0,0,0,,[BUSYBODY MAN A] Paulie's here today too,\Nright?
+Dialogue: 100,0:10:16.47,0:10:18.26,Main-207+,Busybody Man B,0,0,0,,[BUSYBODY MAN B] Who cares\Nabout those guys, huh?!
+Dialogue: 100,0:10:18.26,0:10:20.18,Main-207+,Busybody Man,0,0,0,,Now Lulu, that's a real man.
+Dialogue: 100,0:10:20.18,0:10:22.14,Main-207+,Busybody Man,0,0,0,,Just look at that moustache!
+Dialogue: 100,0:10:22.14,0:10:22.81,Main-207+,Busybody Man C,0,0,0,,[BUSYBODY MAN C] Whatever!
+Dialogue: 100,0:10:22.81,0:10:24.60,Main-207+,Luffy,0,0,0,,Nobody's manlier than Tilestone!
+Dialogue: 100,0:10:26.73,0:10:28.02,Main-207+,Luffy,0,0,0,,[LUFFY] Hey mister.
+Dialogue: 100,0:10:28.02,0:10:28.57,Main-207+,Luffy,0,0,0,,Hmm?
+Dialogue: 100,0:10:28.57,0:10:30.15,Main-207+,Man,0,0,0,,What's this crowd about?
+Dialogue: 100,0:10:30.15,0:10:32.82,Main-207+,Man,0,0,0,,Oh. It was just some\Nboneheaded pirates
+Dialogue: 100,0:10:32.82,0:10:35.53,Main-207+,Man,0,0,0,,trying to pick a fight\Nwith the shipwrights again.
+Dialogue: 100,0:10:36.16,0:10:37.78,Main-207+,Man,0,0,0,,Y'know happens all the time.
+Dialogue: 100,0:10:37.78,0:10:40.20,Main-207+,Man,0,0,0,,But our guys sent\N'em packing, like always.
+Dialogue: 100,0:10:40.99,0:10:42.58,Main-207+,Man,0,0,0,,Those pirates'll\Nnever learn their lesson.
+Dialogue: 100,0:10:42.58,0:10:43.96,Main-207+,Man,0,0,0,,Whoa, that's nuts.
+Dialogue: 100,0:10:43.96,0:10:45.83,Main-207+,Usopp,0,0,0,,The shipwrights can beat up pirates?
+Dialogue: 100,0:10:45.83,0:10:47.96,Main-207+,Usopp,0,0,0,,Ah, you must be tourists, huh?
+Dialogue: 100,0:10:47.96,0:10:49.96,Main-207+,Nami,0,0,0,,The shipwrights are, well...
+Dialogue: 100,0:10:49.96,0:10:51.96,Main-207+,Nami,0,0,0,,...they're like celebrities to us.
+Dialogue: 100,0:10:51.96,0:10:54.84,Main-207+,Nami,0,0,0,,In fact, you might say that this\Ncrowd is their fan club.
+Dialogue: 100,0:10:54.84,0:10:57.76,Main-207+,Nami,0,0,0,,We're always watching\Nthe Galley-La Company.
+Dialogue: 100,0:10:57.76,0:10:59.05,Main-207+,Nami,0,0,0,,They're strong.
+Dialogue: 100,0:10:59.05,0:11:00.97,Main-207+,Nami,0,0,0,,They're skilled.
+Dialogue: 100,0:11:00.97,0:11:04.64,Main-207+,Nami,0,0,0,,And they're the pride of every\Ncitizen in Water Seven.
+Dialogue: 100,0:11:08.44,0:11:11.65,Main-207+,Nami,0,0,0,,Wow. I can't wait to meet them!
+Dialogue: 100,0:11:12.23,0:11:13.53,Main-207+,Nami,0,0,0,,[NAMI] Hey, Luffy.
+Dialogue: 100,0:11:13.53,0:11:14.19,Main-207+,Luffy,0,0,0,,[LUFFY] Huh?
+Dialogue: 100,0:11:14.94,0:11:17.53,Main-207+,Usopp,0,0,0,,Let's hurry up and get\Nthe gold traded in, okay?
+Dialogue: 100,0:11:17.53,0:11:18.32,Main-207+,Usopp,0,0,0,,This is fun.
+Dialogue: 100,0:11:18.32,0:11:19.87,Main-207+,Usopp,0,0,0,,But it can wait 'til later.
+Dialogue: 100,0:11:33.80,0:11:34.51,Main-207+,Robin,0,0,0,,[ROBIN] It says that we're
+Dialogue: 100,0:11:34.51,0:11:36.34,Main-207+,Robin,0,0,0,,in the backstreet shopping district.
+Dialogue: 100,0:11:36.34,0:11:38.18,Main-207+,Chopper,0,0,0,,[CHOPPER] It seems awfully\Ncrowded for a backstreet,
+Dialogue: 100,0:11:38.18,0:11:39.43,Main-207+,Chopper,0,0,0,,if you ask me.
+Dialogue: 100,0:11:40.72,0:11:44.10,Main-207+,Chopper,0,0,0,,Kinda neat that they have\Nplaces to walk around, though.
+Dialogue: 100,0:11:44.10,0:11:46.10,Main-207+,Chopper,0,0,0,,They must've put a lot of thought\Ninto the town's design.
+Dialogue: 100,0:11:46.10,0:11:46.98,Main-207+,Chopper,0,0,0,,[CHOPPER] Yeah.
+Dialogue: 100,0:11:50.15,0:11:51.56,Main-207+,Chopper,0,0,0,,[CHOPPER] What is that guy selling?!
+Dialogue: 100,0:11:51.56,0:11:52.86,Main-207+,Chopper,0,0,0,,It looks creepy!
+Dialogue: 100,0:11:52.86,0:11:54.90,Main-207+,Robin,0,0,0,,[ROBIN] It's just a mask shop.
+Dialogue: 100,0:11:56.44,0:11:58.78,Main-207+,Robin,0,0,0,,I noticed a lot of people\Naround town wearing them,
+Dialogue: 100,0:11:58.78,0:12:00.07,Main-207+,Robin,0,0,0,,so they must buy them from there.
+Dialogue: 100,0:12:00.07,0:12:01.24,Main-207+,Robin,0,0,0,,It's something you wear?
+Dialogue: 100,0:12:01.24,0:12:02.62,Main-207+,Robin,0,0,0,,I thought that was their face!
+Dialogue: 100,0:12:02.62,0:12:04.33,Main-207+,Robin,0,0,0,,Wow that's a big relief!
+Dialogue: 100,0:12:07.62,0:12:08.79,Main-207+,Robin,0,0,0,,[ROBIN] It seems the people here
+Dialogue: 100,0:12:08.79,0:12:11.00,Main-207+,Robin,0,0,0,,take the Sea Train\Nto San Faldo Island,
+Dialogue: 100,0:12:11.00,0:12:13.25,Main-207+,Robin,0,0,0,,where they hold a costume\Ncarnival every day.
+Dialogue: 100,0:12:13.25,0:12:14.88,Main-207+,Chopper,0,0,0,,[CHOPPER] Huh? How do you know that?
+Dialogue: 100,0:12:14.88,0:12:16.34,Main-207+,Chopper,0,0,0,,We just got here!
+Dialogue: 100,0:12:16.34,0:12:18.93,Main-207+,Robin,0,0,0,,[ROBIN] The people walking\Nby are talking about it.
+Dialogue: 100,0:12:18.93,0:12:22.26,Main-207+,Chopper,0,0,0,,[CHOPPER] Whoa and you\Nhear everything they say?
+Dialogue: 100,0:12:22.26,0:12:23.89,Main-207+,Chopper,0,0,0,,I can't help it.
+Dialogue: 100,0:12:25.06,0:12:26.31,Main-207+,Chopper,0,0,0,,Ever since I was young,
+Dialogue: 100,0:12:26.31,0:12:28.52,Main-207+,Chopper,0,0,0,,I've made it a habit\Nto keep a critical eye
+Dialogue: 100,0:12:28.52,0:12:30.56,Main-207+,Chopper,0,0,0,,and ear on my environment.
+Dialogue: 100,0:12:32.02,0:12:34.73,Main-207+,Chopper,0,0,0,,Wow, Robin that's cool.
+Dialogue: 100,0:12:39.57,0:12:41.70,Main-207+,Robin,0,0,0,,[ROBIN] Huh... Doctor.
+Dialogue: 100,0:12:41.70,0:12:42.41,Main-207+,Chopper,0,0,0,,[CHOPPER] Hm?
+Dialogue: 100,0:12:42.95,0:12:45.24,Main-207+,Robin,0,0,0,,[ROBIN] See that? I think\Nwe found your bookstore.
+Dialogue: 100,0:12:45.24,0:12:46.45,Main-207+,Robin,0,0,0,,Oh! Really?
+Dialogue: 100,0:12:47.12,0:12:49.46,Main-207+,Robin,0,0,0,,Can we go inside now?!
+Dialogue: 100,0:12:50.16,0:12:52.13,Main-207+,Robin,0,0,0,,[ROBIN chuckles] Of course. Be my guest.
+Dialogue: 100,0:12:52.13,0:12:54.54,Main-207+,Robin,0,0,0,,Today is the best day ever!
+Dialogue: 100,0:13:06.56,0:13:09.02,Main-207+,Blueno,0,0,0,,[BLUENO] CP9.
+Dialogue: 100,0:13:24.37,0:13:27.33,Main-207+,Chopper,0,0,0,,Hey! What're you waiting for?!
+Dialogue: 100,0:13:55.15,0:13:59.15,Thoughts-207+,Chopper,0,0,0,,[thinking] If I'm in my human\Nform maybe it'll be okay?
+Dialogue: 100,0:14:00.65,0:14:03.49,Main-207+,Woman,0,0,0,,My! What a funny mask!
+Dialogue: 100,0:14:03.49,0:14:05.16,Main-207+,Woman,0,0,0,,What's your costume?
+Dialogue: 100,0:14:05.16,0:14:08.62,Main-207+,Chopper,0,0,0,,Oh... uh... a human reindeer?
+Dialogue: 100,0:14:08.62,0:14:12.54,Main-207+,Chopper,0,0,0,,Hmm! Ahahaha! As long\Nas you're having fun, right?
+Dialogue: 100,0:14:15.67,0:14:16.54,Thoughts-207+,Chopper,0,0,0,,Hey, wait.
+Dialogue: 100,0:14:22.84,0:14:23.84,Main-207+,Chopper,0,0,0,,Robin?
+Dialogue: 100,0:14:25.05,0:14:28.18,Main-207+,Chopper,0,0,0,,[CHOPPER] Hello? Robin?!
+Dialogue: 100,0:15:05.59,0:15:08.64,Main-207+,Man,0,0,0,,Pity, I was hoping that we\Ncould kill you in your sleep.
+Dialogue: 100,0:15:12.56,0:15:15.31,Main-207+,Man,0,0,0,,You bastards sure\Ngot a lot of nerve.
+Dialogue: 100,0:15:15.31,0:15:16.52,Main-207+,Man,0,0,0,,Who are you?
+Dialogue: 100,0:15:17.85,0:15:19.90,Main-207+,Luffy,0,0,0,,[LUFFY] O-One hundred million berries?!
+Dialogue: 100,0:15:19.90,0:15:21.32,Main-207+,Usopp,0,0,0,,[USOPP] Keep it down, stupid!
+Dialogue: 100,0:15:21.32,0:15:22.73,Main-207+,Usopp,0,0,0,,You want the whole\Ncity to know how much
+Dialogue: 100,0:15:22.73,0:15:23.90,Main-207+,Usopp,0,0,0,,cash we're lugging around?!
+Dialogue: 100,0:15:23.90,0:15:26.36,Secondary-207+,Luffy,0,0,0,,[LUFFY] You're really gonna give\Nus that much money, mister?!
+Dialogue: 100,0:15:26.36,0:15:27.78,Secondary-207+,Usopp,0,0,0,,[USOPP] Play it cool, Luffy!
+Dialogue: 100,0:15:27.78,0:15:29.87,Secondary-207+,Usopp,0,0,0,,You gotta handle these\Nthings like a professional!
+Dialogue: 100,0:15:30.37,0:15:31.41,Main-207+,Owner Man A,0,0,0,,[OWNER MAN A] It may sound like a lot,
+Dialogue: 100,0:15:31.41,0:15:33.08,Main-207+,Usopp,0,0,0,,but that's most\Ncertainly what it's worth.
+Dialogue: 100,0:15:33.08,0:15:35.83,Main-207+,Usopp,0,0,0,,It has historical value and high purity.
+Dialogue: 100,0:15:36.87,0:15:38.38,Main-207+,Usopp,0,0,0,,With a hundred million we can make
+Dialogue: 100,0:15:38.38,0:15:40.21,Main-207+,Usopp,0,0,0,,the Merry even better than before!
+Dialogue: 100,0:15:40.21,0:15:42.38,Main-207+,Usopp,0,0,0,,[USOPP] No kidding! And we'll\Nhave plenty to spare!
+Dialogue: 100,0:15:42.38,0:15:45.22,Main-207+,Usopp,0,0,0,,Then we'll spend the rest of on a big\Nstatue to put on the deck!
+Dialogue: 100,0:15:45.22,0:15:46.55,Main-207+,Luffy,0,0,0,,[LUFFY] No. No, we won't.
+Dialogue: 100,0:15:46.55,0:15:47.55,Main-207+,Owner Man A,0,0,0,,[OWNER MAN A] Well that's wonderful,
+Dialogue: 100,0:15:47.55,0:15:48.76,Main-207+,Usopp,0,0,0,,I'm glad you accept the amount.
+Dialogue: 100,0:15:48.76,0:15:51.51,Main-207+,Usopp,0,0,0,,Now I need you thumbprint\Nand signature here.
+Dialogue: 100,0:15:51.51,0:15:54.22,Main-207+,Usopp,0,0,0,,After that, I'll prepare\Nyour money lickety-split.
+Dialogue: 100,0:15:54.22,0:15:56.52,Main-207+,Luffy,0,0,0,,[LUFFY] You can have both\Nmy thumbs if you want 'em!
+Dialogue: 100,0:15:56.52,0:15:57.19,Main-207+,Usopp,0,0,0,,[USOPP] Mine, too!
+Dialogue: 100,0:15:57.19,0:15:59.56,Main-207+,Usopp,0,0,0,,The more thumbs the better, right?
+Dialogue: 100,0:16:10.20,0:16:12.16,Main-207+,Luffy,0,0,0,,What's up?\NGiving him a toe print?
+Dialogue: 100,0:16:12.16,0:16:13.45,Main-207+,Luffy,0,0,0,,Before we sign anything,
+Dialogue: 100,0:16:13.45,0:16:18.00,Main-207+,Luffy,0,0,0,,there are three things I'd\Nlike to say. Mr. Appraiser.
+Dialogue: 100,0:16:18.62,0:16:21.33,Main-207+,Luffy,0,0,0,,First, I forgot to mention this
+Dialogue: 100,0:16:21.33,0:16:23.80,Main-207+,Luffy,0,0,0,,but he's got a one hundred\Nmillion bounty on his head.
+Dialogue: 100,0:16:25.13,0:16:30.22,Main-207+,Luffy,0,0,0,,Second, I don't accept\Nthe appraisal you gave us.
+Dialogue: 100,0:16:30.22,0:16:33.26,Main-207+,Luffy,0,0,0,,Third, if you try to lie to us again.
+Dialogue: 100,0:16:33.97,0:16:37.23,Main-207+,Luffy,0,0,0,,It'll be the last lie you\Never tell. You got that?
+Dialogue: 100,0:16:38.89,0:16:41.40,Main-207+,Owner Man A,0,0,0,,[OWNER MAN A] Please forgive me!
+Dialogue: 100,0:16:41.73,0:16:44.40,Main-207+,Usopp,0,0,0,,Three hundred million?!
+Dialogue: 100,0:16:44.40,0:16:46.40,Main-207+,Usopp,0,0,0,,This is like a dream come true!
+Dialogue: 100,0:16:47.36,0:16:48.44,Main-207+,Usopp,0,0,0,,Skypeia paid off after all!
+Dialogue: 100,0:16:48.44,0:16:50.66,Main-207+,Usopp,0,0,0,,I never thought I'd see the day!
+Dialogue: 100,0:16:50.66,0:16:52.41,Main-207+,Usopp,0,0,0,,Y'know, I always\Nwanted to be filthy rich!
+Dialogue: 100,0:16:52.41,0:16:53.66,Main-207+,Usopp,0,0,0,,It's our money, too!
+Dialogue: 100,0:16:53.66,0:16:55.28,Main-207+,Owner Man A,0,0,0,,[OWNER MAN A] Uh... p-pleasure\Ndoing business with you.
+Dialogue: 100,0:16:55.28,0:16:56.33,Main-207+,Usopp,0,0,0,,[USOPP] I don't feel comfortable having
+Dialogue: 100,0:16:56.33,0:16:58.50,Main-207+,Usopp,0,0,0,,all this money in one place, guys!
+Dialogue: 100,0:16:58.50,0:17:01.08,Main-207+,Usopp,0,0,0,,It's scary!\NI mean, what if I trip
+Dialogue: 100,0:17:01.08,0:17:03.67,Main-207+,Usopp,0,0,0,,and it all falls out or something?
+Dialogue: 100,0:17:03.67,0:17:07.38,Main-207+,Usopp,0,0,0,,That was great! You sure\Nwere scary back there, Nami!
+Dialogue: 100,0:17:07.38,0:17:09.63,Main-207+,Usopp,0,0,0,,I estimated 300\Nmillion from the start,
+Dialogue: 100,0:17:09.63,0:17:11.76,Main-207+,Usopp,0,0,0,,but I figured he\Nwouldn't give it up easy.
+Dialogue: 100,0:17:11.76,0:17:13.64,Main-207+,Usopp,0,0,0,,You really gotta work on your game face.
+Dialogue: 100,0:17:13.64,0:17:14.64,Main-207+,Usopp,0,0,0,,Good thing I was there.
+Dialogue: 100,0:17:14.64,0:17:15.64,Main-207+,Usopp,0,0,0,,Cut it out!
+Dialogue: 100,0:17:15.64,0:17:18.52,Main-207+,Usopp,0,0,0,,You're making me nervous\Nswinging that around!
+Dialogue: 100,0:17:18.52,0:17:22.19,Main-207+,Usopp,0,0,0,,Well, whatever, we got our money\Nnow and that's what matters.
+Dialogue: 100,0:17:23.48,0:17:24.94,Main-207+,Usopp,0,0,0,,Aaaahhh!
+Dialogue: 100,0:17:24.94,0:17:26.44,Main-207+,Usopp,0,0,0,,You dropped it!
+Dialogue: 100,0:17:26.44,0:17:27.90,Main-207+,Usopp,0,0,0,,Don't let it fall in the river!
+Dialogue: 100,0:17:32.07,0:17:35.20,Main-207+,Usopp,0,0,0,,Phew! That woulda been bad\Nif the money got wet, huh?
+Dialogue: 100,0:17:37.12,0:17:39.41,Main-207+,Usopp,0,0,0,,If you lose my money,\Nyou're paying in blood!
+Dialogue: 100,0:17:41.08,0:17:43.54,Main-207+,Usopp,0,0,0,,I'm sorry. V-Very sorry.
+Dialogue: 100,0:17:43.54,0:17:46.63,Main-207+,Usopp,0,0,0,,So please don't\Nbreak my face anymore.
+Dialogue: 100,0:17:47.46,0:17:49.17,Main-207+,Franky Family Noneck,0,0,0,,[FRANKY FAMILY NONECK] Whoa,\Ndid you hear that?
+Dialogue: 100,0:17:50.72,0:17:52.09,Main-207+,Man,0,0,0,,Sure did!
+Dialogue: 100,0:18:00.10,0:18:03.06,Main-207+,Man,0,0,0,,You don't know\Nwho we are?! Really?
+Dialogue: 100,0:18:03.06,0:18:05.73,Main-207+,Man,0,0,0,,'Cause we sure know\Nyou, Pirate Hunter!
+Dialogue: 100,0:18:07.82,0:18:10.32,Main-207+,Man,0,0,0,,[ZAMBAI] Babies stop crying\Nwhen they hear our name!
+Dialogue: 100,0:18:10.32,0:18:12.99,Main-207+,Man,0,0,0,,A collection of bounty hunters.
+Dialogue: 100,0:18:13.49,0:18:14.11,Main-207+,Man,0,0,0,,We are The Franky Family!
+Dialogue: 100,0:18:14.11,0:18:15.24,Main-207+,Man,0,0,0,,Ain't no doubt about it,\Nthose are the Straw Hats.
+Dialogue: 100,0:18:15.24,0:18:16.58,Main-207+,Man,0,0,0,,was a sweet deal,\Nbut this is way sweeter.
+Dialogue: 100,0:18:16.58,0:18:17.53,Main-207+,Man,0,0,0,,Now, if you don't mind,
+Dialogue: 100,0:18:17.53,0:18:19.54,Main-207+,Man,0,0,0,,I think we'll be taking\Nthat 60 million bounty
+Dialogue: 100,0:18:19.54,0:18:21.00,Main-207+,Man,0,0,0,,you've got on your head.
+Dialogue: 100,0:18:21.00,0:18:22.08,Main-207+,Man,0,0,0,,When we're done with you,
+Dialogue: 100,0:18:22.08,0:18:23.92,Main-207+,Man,0,0,0,,we'll wait inside that cabin of yours
+Dialogue: 100,0:18:23.92,0:18:25.33,Main-207+,Man,0,0,0,,and ambush the rest of your\Ncrew when they get back!
+Dialogue: 100,0:18:25.33,0:18:26.21,Main-207+,Man,0,0,0,,If we meet up with the rest
+Dialogue: 100,0:18:26.21,0:18:27.40,Main-207+,Man,0,0,0,,of the gang and get\N'em to help us out,
+Dialogue: 100,0:18:27.40,0:18:27.83,Main-207+,Man,0,0,0,,we can make twice the money\Nwith only half the hard work!
+Dialogue: 100,0:18:28.59,0:18:31.09,Main-207+,Man,0,0,0,,We're gonna be rolling\Nin the dough in no time!
+Dialogue: 100,0:18:32.55,0:18:33.63,Main-207+,Man,0,0,0,,It's my lucky day!
+Dialogue: 100,0:18:37.10,0:18:38.35,Main-207+,Usopp,0,0,0,,Lucky, huh?
+Dialogue: 100,0:18:41.06,0:18:42.98,Main-207+,Nami,0,0,0,,We'll see about that, now won't we?
+Dialogue: 100,0:18:52.74,0:18:54.03,Main-207+,Man,0,0,0,,{\fad(150,150)}Two-Sword Style.
+Dialogue: 100,0:18:55.74,0:18:56.95,Main-207+,Man,0,0,0,,{\fad(150,150)}Rhino...
+Dialogue: 100,0:18:56.95,0:18:58.07,Main-207+,Man,0,0,0,,{\fad(150,150)}...Cycle!
+Dialogue: 100,0:19:03.62,0:19:04.66,Main-207-,Man,0,0,0,,[sighs]
+Dialogue: 100,0:19:09.54,0:19:10.84,Main-207+,Man,0,0,0,,Back to sleep.
+Dialogue: 100,0:19:12.96,0:19:14.97,Main-207+,Usopp,0,0,0,,Ah... man!
+Dialogue: 100,0:19:17.93,0:19:19.22,Main-207+,Usopp,0,0,0,,[USOPP] I dunno, Nami.
+Dialogue: 100,0:19:19.22,0:19:21.93,Main-207+,Usopp,0,0,0,,Maybe we should take the cash\Nback to the ship after all.
+Dialogue: 100,0:19:21.93,0:19:23.85,Main-207+,Nami,0,0,0,,[NAMI] That'd be a\Ncomplete waste of time.
+Dialogue: 100,0:19:23.85,0:19:25.89,Main-207+,Nami,0,0,0,,The shipyard is right around the corner.
+Dialogue: 100,0:19:25.89,0:19:28.48,Main-207+,Luffy,0,0,0,,Come on. You don't\Nhave to ride so far away.
+Dialogue: 100,0:19:28.48,0:19:29.86,Main-207+,Luffy,0,0,0,,Let me play with the money.
+Dialogue: 100,0:19:29.86,0:19:32.90,Main-207+,Luffy,0,0,0,,Anyway, we'll probably head\Nback to the Merry soon enough.
+Dialogue: 100,0:19:32.90,0:19:34.24,Main-207+,Luffy,0,0,0,,After we meet with the shipwrights,
+Dialogue: 100,0:19:34.24,0:19:35.95,Main-207+,Luffy,0,0,0,,I'm sure they'll need\Nto look at the damages
+Dialogue: 100,0:19:35.95,0:19:37.32,Main-207+,Luffy,0,0,0,,before they can give us a quote.
+Dialogue: 100,0:19:37.32,0:19:39.12,Main-207+,Luffy,0,0,0,,I didn't think of it that way.
+Dialogue: 100,0:19:39.12,0:19:40.78,Main-207+,Luffy,0,0,0,,I guess I can watch\Nthe money 'til then.
+Dialogue: 100,0:19:41.20,0:19:43.50,Main-207+,Luffy,0,0,0,,I've never carried so much\Ncash at once, that's all.
+Dialogue: 100,0:19:43.50,0:19:44.91,Main-207+,Luffy,0,0,0,,I don't know how to handle it.
+Dialogue: 100,0:19:44.91,0:19:46.58,Main-207+,Nami,0,0,0,,[NAMI] Well, that's only natural.
+Dialogue: 100,0:19:46.58,0:19:47.75,Main-207+,Nami,0,0,0,,Just don't flail it around
+Dialogue: 100,0:19:47.75,0:19:49.88,Main-207+,Nami,0,0,0,,and throw it in any\Nrivers and you'll be fine.
+Dialogue: 100,0:19:49.88,0:19:52.04,Main-207+,Luffy,0,0,0,,[LUFFY] Ooh! They're selling\Nwater buns over there!
+Dialogue: 100,0:19:52.04,0:19:53.21,Main-207+,Luffy,0,0,0,,Let's buy a hundred of 'em!
+Dialogue: 100,0:19:55.46,0:19:55.97,Main-207+,Nami,0,0,0,,{\q2}[NAMI and USOPP]\N– Shut up.\N– Shut up.
+Dialogue: 100,0:19:54.26,0:19:54.96,Main-207+,Luffy,0,0,0,,[LUFFY] How 'bout a thousand?
+Dialogue: 100,0:19:54.96,0:19:55.46,Main-207+,Nami,0,0,0,,{\q2}[NAMI and USOPP]\N– Shut up.\N– Shut up.
+Dialogue: 100,0:19:57.30,0:19:57.80,Main-207+,Luffy,0,0,0,,[LUFFY] How 'bout...
+Dialogue: 100,0:19:55.97,0:19:57.30,Main-207+,Nami / Luffy,0,0,0,,{\q2}[NAMI and USOPP]\N– Shut up.\N– Shut up.
+Dialogue: 100,0:19:57.80,0:19:58.88,Main-207+,Luffy,0,0,0,,[LUFFY] Okay.
+Dialogue: 100,0:20:11.69,0:20:13.78,Main-207+,Luffy,0,0,0,,Right. Back to the shipyard.
+Dialogue: 100,0:20:13.78,0:20:16.65,Main-207+,Luffy,0,0,0,,And it looks like the crowd's\Ncleared out, too.
+Dialogue: 100,0:20:17.70,0:20:18.95,Main-207+,Usopp,0,0,0,,[USOPP chuckles] Well, that's good.
+Dialogue: 100,0:20:18.95,0:20:19.66,Main-207+,Luffy,0,0,0,,We have enough to deal
+Dialogue: 100,0:20:19.66,0:20:22.62,Main-207+,Luffy,0,0,0,,with without the shipwright\Nfan club getting in the way.
+Dialogue: 100,0:20:22.62,0:20:24.83,Main-207+,Luffy,0,0,0,,[LUFFY] All we gotta do\Nis find that ice guy.
+Dialogue: 100,0:20:24.83,0:20:27.62,Main-207+,Usopp,0,0,0,,Uh wait. What's his name again?
+Dialogue: 100,0:20:27.62,0:20:29.29,Main-207+,Nami,0,0,0,,[NAMI] It's Iceburg.
+Dialogue: 100,0:20:29.29,0:20:31.38,Main-207+,Nami,0,0,0,,Oh yeah, now\NI remember... Ice Pops.
+Dialogue: 100,0:20:31.38,0:20:33.17,Main-207+,Nami,0,0,0,,The old lady back\Nat the train station said
+Dialogue: 100,0:20:33.17,0:20:34.38,Main-207+,Nami,0,0,0,,that's who we needed to talk to,
+Dialogue: 100,0:20:34.38,0:20:35.67,Main-207+,Nami,0,0,0,,but now that I think about it,
+Dialogue: 100,0:20:35.67,0:20:37.34,Main-207+,Nami,0,0,0,,we don't know anything\Nabout him, do we?
+Dialogue: 100,0:20:37.34,0:20:38.59,Main-207+,Nami,0,0,0,,Well, it's the only lead we've got.
+Dialogue: 100,0:20:38.59,0:20:40.51,Main-207+,Nami,0,0,0,,I don't know even\Nhow this place works.
+Dialogue: 100,0:20:40.51,0:20:42.60,Main-207+,Nami,0,0,0,,Is it okay to just walk right in?
+Dialogue: 100,0:20:42.60,0:20:44.26,Main-207+,Luffy,0,0,0,,[LUFFY] That's what I'm doing!
+Dialogue: 100,0:20:44.26,0:20:45.43,Main-207+,Nami,0,0,0,,{\q2}[NAMI and USOPP]\N– Not again.\N– Not again.
+Dialogue: 100,0:20:46.89,0:20:49.06,Main-207+,Kaku,0,0,0,,Hold it right there.
+Dialogue: 100,0:20:49.44,0:20:50.40,Main-207+,Kaku,0,0,0,,[KAKU] You've got\Na lot of gumption
+Dialogue: 100,0:20:50.40,0:20:52.10,Main-207+,Kaku,0,0,0,,just waltzing in like that.
+Dialogue: 100,0:20:52.65,0:20:54.15,Main-207+,Kaku,0,0,0,,[KAKU] Why don't we\Ntake a step over here.
+Dialogue: 100,0:20:54.15,0:20:55.82,Main-207+,Kaku,0,0,0,,Then we can talk.
+Dialogue: 100,0:20:56.78,0:20:58.49,Main-207+,Kaku,0,0,0,,Don't worry. It's not personal.
+Dialogue: 100,0:20:58.49,0:20:59.90,Main-207+,Kaku,0,0,0,,You're outsiders is all.
+Dialogue: 100,0:20:59.90,0:21:01.78,Main-207+,Kaku,0,0,0,,So you're not allowed inside the plant.
+Dialogue: 100,0:21:03.99,0:21:05.41,Main-207+,Kaku,0,0,0,,[KAKU] Upsey daisy.
+Dialogue: 100,0:21:09.37,0:21:11.83,Main-207+,Kaku,0,0,0,,All right champ, what brings\Nyou to the docks today?
+Dialogue: 100,0:21:12.29,0:21:13.88,Main-207+,Kaku,0,0,0,,C'mon Usopp, I know it's you.
+Dialogue: 100,0:21:13.88,0:21:16.63,Main-207+,Kaku,0,0,0,,I'm right here, Luffy. Idiot!
+Dialogue: 100,0:21:16.63,0:21:18.80,Main-207+,Kaku,0,0,0,,Oh, now that I look at it,\Nhis nose is square.
+Dialogue: 100,0:21:19.13,0:21:20.72,Main-207+,Usopp,0,0,0,,Anyway that aside.
+Dialogue: 100,0:21:20.72,0:21:23.01,Main-207+,Usopp,0,0,0,,We came here to see\NIceburg, if that's all right.
+Dialogue: 100,0:21:23.01,0:21:26.89,Main-207+,Usopp,0,0,0,,Hmm... Is that so, little\Nmiss? Are you customers?
+Dialogue: 100,0:21:26.89,0:21:28.39,Main-207+,Usopp,0,0,0,,Oh, that's nifty.
+Dialogue: 100,0:21:28.39,0:21:29.98,Main-207+,Usopp,0,0,0,,Not every day\Nthat youngsters come here
+Dialogue: 100,0:21:29.98,0:21:32.48,Main-207+,Usopp,0,0,0,,with a letter of introduction\Nfrom Granny Kokoro.
+Dialogue: 100,0:21:32.48,0:21:35.23,Main-207+,Usopp,0,0,0,,Uh... Hold on, how old are you?
+Dialogue: 100,0:21:35.23,0:21:36.65,Main-207+,Usopp,0,0,0,,I'm 23, why do you ask?
+Dialogue: 100,0:21:36.65,0:21:38.98,Main-207+,Usopp,0,0,0,,You know, for someone who's\Nhardly any older than us,
+Dialogue: 100,0:21:38.98,0:21:41.90,Main-207+,Usopp,0,0,0,,you sure do talk like an old man.
+Dialogue: 100,0:21:41.90,0:21:43.24,Main-207+,Kaku,0,0,0,,Hahahaha!\NI get that a lot.
+Dialogue: 100,0:21:43.24,0:21:44.49,Main-207+,Kaku,0,0,0,,So, do you know Iceburg,
+Dialogue: 100,0:21:44.49,0:21:46.24,Main-207+,Kaku,0,0,0,,or did we come to the wrong place?
+Dialogue: 100,0:21:46.24,0:21:47.91,Main-207+,Kaku,0,0,0,,Well, of course I know Iceburg.
+Dialogue: 100,0:21:47.91,0:21:49.75,Main-207+,Kaku,0,0,0,,Why, I'd say that everyone\Nhere knows him,
+Dialogue: 100,0:21:49.75,0:21:51.87,Main-207+,Kaku,0,0,0,,seeing as he's the mayor\Nof the city and all.
+Dialogue: 100,0:21:52.29,0:21:56.17,Main-207+,Kaku,0,0,0,,Wow. Ice Pops\Nis an important guy, huh?
+Dialogue: 100,0:21:56.17,0:21:57.75,Main-207+,Kaku,0,0,0,,[KAKU] Darn skippy he is.
+Dialogue: 100,0:21:57.75,0:22:00.13,Main-207+,Kaku,0,0,0,,He's also the president\Nof our Galley-La Company
+Dialogue: 100,0:22:00.13,0:22:02.30,Main-207+,Kaku,0,0,0,,and manager of the sea\Ntrain on top of that.
+Dialogue: 100,0:22:02.30,0:22:04.05,Main-207+,Kaku,0,0,0,,I didn't know he\Nwas such a big deal!
+Dialogue: 100,0:22:04.05,0:22:06.72,Main-207+,Kaku,0,0,0,,[KAKU] I had a feeling you\Nweren't from around here.
+Dialogue: 100,0:22:06.72,0:22:08.22,Main-207+,Kaku,0,0,0,,Iceburg is pretty\Nfamous in these parts.
+Dialogue: 100,0:22:08.22,0:22:09.89,Main-207+,Kaku,0,0,0,,But do you know where we can find him?
+Dialogue: 100,0:22:09.89,0:22:12.73,Main-207+,Kaku,0,0,0,,[KAKU] Hmmm, that's\Nthe question, isn't it?
+Dialogue: 100,0:22:12.73,0:22:14.69,Main-207+,Kaku,0,0,0,,He keeps pretty busy, of course.
+Dialogue: 100,0:22:14.69,0:22:17.19,Main-207+,Kaku,0,0,0,,Hunting him down can be a chore sometimes.
+Dialogue: 100,0:22:17.19,0:22:18.90,Main-207+,Nami,0,0,0,,[NAMI] But you work for him, right?
+Dialogue: 100,0:22:18.90,0:22:20.53,Main-207+,Nami,0,0,0,,Can't you get in touch somehow?
+Dialogue: 100,0:22:20.53,0:22:21.44,Main-207+,Nami,0,0,0,,I suppose I could,
+Dialogue: 100,0:22:21.44,0:22:23.61,Main-207+,Nami,0,0,0,,but it seems like you're\Nin a hurry to get this done.
+Dialogue: 100,0:22:23.61,0:22:25.91,Main-207+,Nami,0,0,0,,[NAMI] Not exactly, but...
+Dialogue: 100,0:22:26.49,0:22:28.95,Main-207+,Nami,0,0,0,,Hahahaha...\NIt's fine, I understand.
+Dialogue: 100,0:22:28.95,0:22:31.29,Main-207+,Kaku,0,0,0,,You're itching to have\Nyour ship looked at, right?
+Dialogue: 100,0:22:31.87,0:22:33.83,Main-207+,Kaku,0,0,0,,Where did you anchor it?
+Dialogue: 100,0:22:33.83,0:22:36.42,Main-207+,Kaku,0,0,0,,Uh, it's over by the rocky cape.
+Dialogue: 100,0:22:36.42,0:22:38.63,Main-207+,Kaku,0,0,0,,[KAKU] All-righty then. I'll\Nskedaddle over there real quick.
+Dialogue: 100,0:22:38.63,0:22:40.76,Main-207+,Kaku,0,0,0,,If I take a gander\Nat your ship beforehand,
+Dialogue: 100,0:22:40.76,0:22:43.26,Main-207+,Kaku,0,0,0,,you can start talking cost\Nwith Iceburg right away.
+Dialogue: 100,0:22:43.26,0:22:45.01,Main-207+,Kaku,0,0,0,,As I said, he's very busy,
+Dialogue: 100,0:22:45.01,0:22:46.89,Main-207+,Kaku,0,0,0,,so I'm sure he'll be grateful as well.
+Dialogue: 100,0:22:46.89,0:22:50.47,Main-207+,Kaku,0,0,0,,Wait, skedaddle like how?\NOn a Yagara or what?
+Dialogue: 100,0:22:50.47,0:22:51.81,Main-207+,Kaku,0,0,0,,[KAKU] Hahahaha.
+Dialogue: 100,0:22:51.81,0:22:54.56,Main-207+,Kaku,0,0,0,,I thought we were trying\Nto save time!
+Dialogue: 100,0:22:54.56,0:22:56.27,Main-207+,Kaku,0,0,0,,If you folks can hang\Ntight for ten minutes,
+Dialogue: 100,0:22:56.27,0:22:58.44,Main-207+,Kaku,0,0,0,,I should be back in two\Nshakes of a lamb's tail.
+Dialogue: 100,0:22:58.44,0:23:00.44,Main-207+,Kaku,0,0,0,,Just ten minutes?
+Dialogue: 100,0:23:00.44,0:23:03.11,Main-207+,Kaku,0,0,0,,[KAKU] That's right.\NOr your money back.
+Dialogue: 100,0:23:06.41,0:23:07.62,Main-207+,Luffy,0,0,0,,[LUFFY] Whoa!
+Dialogue: 100,0:23:09.78,0:23:11.45,Main-207+,Usopp,0,0,0,,[USOPP] He's fast!
+Dialogue: 100,0:23:12.91,0:23:14.12,Main-207+,Kaku,0,0,0,,[KAKU] Alley-oop!
+Dialogue: 100,0:23:14.83,0:23:17.79,Main-207+,Kaku,0,0,0,,WHOA! He flew!
+Dialogue: 100,0:23:20.13,0:23:21.92,Main-207+,Kaku,0,0,0,,Wait, where's he going?
+Dialogue: 100,0:23:21.92,0:23:23.26,Main-207+,All three,0,0,0,,If he jumps off the edge he'll...
+Dialogue: 100,0:23:23.26,0:23:24.67,Main-207+,All three,0,0,0,,{\q2}[ALL THREE]\N– Fall!\N– Fall!
+Dialogue: 100,0:23:24.67,0:23:27.51,Main-207+,All three,0,0,0,,No! Come back!
+Dialogue: 100,0:23:32.02,0:23:34.43,Main-207+,Usopp,0,0,0,,Hahaha!
+Dialogue: 100,0:23:35.60,0:23:37.44,Main-207+,Usopp,0,0,0,,So cool!
+Dialogue: 100,0:23:37.44,0:23:39.94,Main-207+,Usopp,0,0,0,,Yeah, but is he gonna be okay?
+Dialogue: 100,0:23:39.94,0:23:41.02,Main-207+,Iceberg,0,0,0,,Don't worry.
+Dialogue: 100,0:23:41.02,0:23:43.57,Main-207+,Iceberg,0,0,0,,He's always soaring through town.
+Dialogue: 100,0:23:44.40,0:23:44.99,Main-207+,Iceberg,0,0,0,,Huh?
+Dialogue: 100,0:23:44.99,0:23:48.32,Main-207+,Iceberg,0,0,0,,[ICEBURG] They call\Nhim the "Mountain Wind."
+Dialogue: 100,0:23:48.32,0:23:49.57,Main-207+,Iceberg,0,0,0,,If you didn't know,
+Dialogue: 100,0:23:49.57,0:23:53.70,Main-207+,Iceberg,0,0,0,,he's the Galley-La Company's\NDock One Carpentry Foreman.
+Dialogue: 100,0:23:54.83,0:23:55.83,Main-207+,Iceberg,0,0,0,,Kaku.
+Dialogue: 100,0:24:00.00,0:24:03.17,Main-207+,Sanji,0,0,0,,[SANJI] I see. So this\Nis the city of water, huh?
+Dialogue: 100,0:24:03.80,0:24:05.34,Main-207+,Sanji,0,0,0,,Pretty impressive place.
+Dialogue: 100,0:24:05.34,0:24:07.47,Main-207+,Sanji,0,0,0,,Lives up to its name, that's for sure.
+Dialogue: 100,0:24:07.47,0:24:08.68,Main-207+,Sanji,0,0,0,,I mean, look around!
+Dialogue: 100,0:24:08.68,0:24:11.01,Main-207+,Sanji,0,0,0,,Clean water, clean\Nstreets, fresh food,
+Dialogue: 100,0:24:11.01,0:24:13.51,Main-207+,Sanji,0,0,0,,and most importantly,\Nplenty of cute girls.
+Dialogue: 100,0:24:13.51,0:24:15.27,Main-207+,Sanji,0,0,0,,This place has it all.
+Dialogue: 100,0:24:15.27,0:24:16.35,Main-207+,Sanji,0,0,0,,Take my word for it,
+Dialogue: 100,0:24:16.35,0:24:17.77,Main-207+,Sanji,0,0,0,,this is the perfect place to take
+Dialogue: 100,0:24:17.77,0:24:20.77,Main-207+,Sanji,0,0,0,,that special someone\Non a romantic stroll.
+Dialogue: 100,0:24:20.77,0:24:24.32,Main-207+,Sanji,0,0,0,,But why stop at one when\NI have two lovely ladies?
+Dialogue: 100,0:24:26.32,0:24:29.78,Main-207+,Sanji,0,0,0,,This one is Nami and this\None here is Robin!
+Dialogue: 100,0:24:29.78,0:24:31.95,Main-207+,Shop Lady A,0,0,0,,[SHOP LADY A] You're\Nscaring away the customers!
+Dialogue: 100,0:24:31.95,0:24:33.37,Main-207+,Shop Lady A,0,0,0,,Stop making that creepy face
+Dialogue: 100,0:24:33.37,0:24:36.08,Main-207+,Shop Lady A,0,0,0,,and tell me which water-water\Ncabbage you want already!
+Dialogue: 100,0:24:36.08,0:24:37.33,Main-207+,Sanji,0,0,0,,I'll take both of them.
+Dialogue: 100,0:24:37.33,0:24:39.16,Main-207+,Sanji,0,0,0,,Oh, and there was something\NI wanted to ask you.
+Dialogue: 100,0:24:39.16,0:24:40.79,Main-207+,Sanji,0,0,0,,I'm looking for some\Nlocal specialties
+Dialogue: 100,0:24:40.79,0:24:42.29,Main-207+,Sanji,0,0,0,,that're in season right now.
+Dialogue: 100,0:24:42.29,0:24:43.13,Main-207+,Sanji,0,0,0,,So what've you got?
+Dialogue: 100,0:24:43.63,0:24:46.34,Main-207+,Sanji,0,0,0,,[SANJI] Let's see uh this way?
+Dialogue: 100,0:24:47.46,0:24:50.34,Main-207+,Sanji,0,0,0,,This place sure is a pain\Nwhen you have to walk.
+Dialogue: 100,0:24:52.43,0:24:54.51,Main-207+,Sanji,0,0,0,,If I don't stop running\Ninto dead ends
+Dialogue: 100,0:24:54.51,0:24:56.31,Main-207+,Sanji,0,0,0,,and start figuring out\Nwhere the hell I am.
+Dialogue: 100,0:24:56.31,0:24:58.94,Main-207+,Sanji,0,0,0,,This food's gonna go bad before\NI make it back to the Merry.
+Dialogue: 100,0:24:58.94,0:25:01.02,Main-207+,Sanji,0,0,0,,Don't tell me Zoro's brain fungus
+Dialogue: 100,0:25:01.02,0:25:02.90,Main-207+,Sanji,0,0,0,,is starting to spread to me, too.
+Dialogue: 100,0:25:09.32,0:25:12.82,Main-207+,Sanji,0,0,0,,Oh! Robin, boy am\NI glad to see you!
+Dialogue: 100,0:25:12.82,0:25:15.24,Main-207+,Sanji,0,0,0,,It's me, Sanji! Yoo hoo!
+Dialogue: 100,0:25:15.83,0:25:18.25,Main-207+,Sanji,0,0,0,,Robin! Look!
+Dialogue: 100,0:25:19.37,0:25:20.29,Main-207+,Sanji,0,0,0,,Huh?
+Dialogue: 100,0:25:22.12,0:25:23.79,Main-207+,Sanji,0,0,0,,She disappeared.
+Dialogue: 100,0:25:23.79,0:25:25.88,Main-207+,Sanji,0,0,0,,Looks like another dead-end to me.
+Dialogue: 100,0:25:26.88,0:25:29.51,Main-207+,Sanji,0,0,0,,The only way to go\Nis up, but there's...
+Dialogue: 100,0:25:33.09,0:25:34.39,Main-207+,Sanji,0,0,0,,Usopp?
+Dialogue: 100,0:25:34.85,0:25:37.35,Main-207+,Sanji,0,0,0,,Man, I don't know what's\Nup with this place.
+Dialogue: 100,0:25:38.27,0:25:40.14,Main-207+,Sanji,0,0,0,,I'm not going crazy, am I?
+Dialogue: 100,0:25:52.82,0:25:55.82,Main-207+,Kaku,0,0,0,,[KAKU] Well lookie here.\NThat must be the one.
+Dialogue: 100,0:25:59.75,0:26:00.91,Main-207+,Kaku,0,0,0,,[KAKU] Pardon me.
+Dialogue: 100,0:26:04.21,0:26:06.25,Thoughts-207+,Zoro,0,0,0,,[thinking] Oh, it's just Usopp.
+Dialogue: 100,0:26:06.88,0:26:07.92,Main-207+,Zoro,0,0,0,,My goodness,
+Dialogue: 100,0:26:07.92,0:26:09.71,Main-207+,Zoro,0,0,0,,I know they told me\Ntheir ship needed repairs,
+Dialogue: 100,0:26:09.71,0:26:11.88,Main-207+,Zoro,0,0,0,,but I didn't think it\Nwould be in shambles!
+Dialogue: 100,0:26:15.09,0:26:17.93,Main-207+,Zoro,0,0,0,,We should start by replacing this mast.
+Dialogue: 100,0:26:19.89,0:26:22.60,Main-207+,Zoro,0,0,0,,[ZORO thinking] Wait. That's not right.
+Dialogue: 100,0:26:22.60,0:26:25.65,Main-207+,Zoro,0,0,0,,Hey, I see you!\NDon't move! You hear me?!
+Dialogue: 100,0:26:25.65,0:26:28.52,Main-207+,Zoro,0,0,0,,Oh pardon. I didn't\Nintend to disturb your nap.
+Dialogue: 100,0:26:28.52,0:26:31.28,Main-207+,Usopp,0,0,0,,[USOPP] Jeez! That was\Na big surprise!
+Dialogue: 100,0:26:31.28,0:26:34.28,Main-207+,Luffy,0,0,0,,[LUFFY] I've never seen\Nsomeone jump that far before!
+Dialogue: 100,0:26:35.16,0:26:35.91,Main-207+,Iceberg,0,0,0,,[ICEBURG] Mmwell, my craftsmen are
+Dialogue: 100,0:26:35.91,0:26:37.53,Main-207+,Iceberg,0,0,0,,the best in the business\Nfor a reason.
+Dialogue: 100,0:26:37.53,0:26:38.83,Main-207+,Iceberg,0,0,0,,Who is this guy?
+Dialogue: 100,0:26:38.83,0:26:39.95,Main-207+,Luffy,0,0,0,,Don't ask me.
+Dialogue: 100,0:26:39.95,0:26:41.50,Main-207+,Iceberg,0,0,0,,[ICEBURG] Extraordinary\Nships are not born
+Dialogue: 100,0:26:41.50,0:26:43.25,Main-207+,Iceberg,0,0,0,,from ordinary circumstances.
+Dialogue: 100,0:26:43.25,0:26:46.79,Main-207+,Iceberg,0,0,0,,They require a nearly\Nsuperhuman level of skill.
+Dialogue: 100,0:26:46.79,0:26:48.00,Main-207+,Iceberg,0,0,0,,By the way, Kalifa.
+Dialogue: 100,0:26:48.00,0:26:49.96,Main-207+,Kalifa,0,0,0,,I've already finished\Nthe background check.
+Dialogue: 100,0:26:49.96,0:26:51.96,Main-207+,Kalifa,0,0,0,,The one in the middle is Straw Hat Luffy.
+Dialogue: 100,0:26:51.96,0:26:56.18,Main-207+,Kalifa,0,0,0,,His crew also includes Pirate\NHunter Zoro and Nico Robin.
+Dialogue: 100,0:26:56.43,0:26:59.14,Main-207+,Kalifa,0,0,0,,Their combined bounty is two\Nhundred thirty-nine million.
+Dialogue: 100,0:26:59.14,0:27:01.52,Main-207+,Kalifa,0,0,0,,They have four other members\Nwithout posted bounties.
+Dialogue: 100,0:27:01.52,0:27:03.43,Main-207+,Kalifa,0,0,0,,And their crew was formed\Nin the East Blue.
+Dialogue: 100,0:27:04.31,0:27:05.48,Main-207+,Kalifa,0,0,0,,Named after their captain,
+Dialogue: 100,0:27:05.48,0:27:07.86,Main-207+,Kalifa,0,0,0,,they're known simply\Nas the Straw Hat Pirates.
+Dialogue: 100,0:27:07.86,0:27:09.40,Thoughts-207+,Kalifa,0,0,0,,[thinking] They've really\Ngot our number.
+Dialogue: 100,0:27:09.40,0:27:12.90,Main-207+,Iceberg,0,0,0,,I see. Welcome.\NMy name is Iceburg.
+Dialogue: 100,0:27:12.90,0:27:14.61,Main-207+,Iceberg,0,0,0,,I'm the boss here.
+Dialogue: 100,0:27:14.61,0:27:17.07,Main-207+,Iceberg,0,0,0,,And this is a mouse I just picked up.
+Dialogue: 100,0:27:17.07,0:27:21.33,Main-207+,Iceberg,0,0,0,,Its name is... let's see... Tyrannosaurus.
+Dialogue: 100,0:27:21.33,0:27:23.62,Main-207+,Iceberg,0,0,0,,I'll need some rodent food and a cage.
+Dialogue: 100,0:27:23.62,0:27:25.71,Main-207+,Kalifa,0,0,0,,[KALIFA] I've already\Ntaken care of that, Sir.
+Dialogue: 100,0:27:25.71,0:27:27.33,Main-207+,Kalifa,0,0,0,,Mmwell! Amazing work, Kalifa!
+Dialogue: 100,0:27:27.33,0:27:30.59,Main-207+,Kalifa,0,0,0,,Just doing my job.\NSpeaking of which.
+Dialogue: 100,0:27:30.59,0:27:32.67,Main-207+,Kalifa,0,0,0,,You're due at a hotel\Nin Chiza for lunch
+Dialogue: 100,0:27:32.67,0:27:34.67,Main-207+,Kalifa,0,0,0,,with a glassware factory executive.
+Dialogue: 100,0:27:34.67,0:27:36.22,Main-207+,Kalifa,0,0,0,,After that, you're\Nset to make a speech
+Dialogue: 100,0:27:36.22,0:27:38.68,Main-207+,Kalifa,0,0,0,,at Liguria Square\Nand once that's finished.
+Dialogue: 100,0:27:38.68,0:27:41.43,Main-207+,Kalifa,0,0,0,,You'll be meeting with Mr.\NBimine, the mayor of Pucci.
+Dialogue: 100,0:27:41.43,0:27:42.47,Main-207+,Kalifa,0,0,0,,Their local newspaper
+Dialogue: 100,0:27:42.47,0:27:44.77,Main-207+,Kalifa,0,0,0,,is scheduled\Nto interview you as well.
+Dialogue: 100,0:27:44.77,0:27:46.44,Main-207+,Kalifa,0,0,0,,Oh, and when you\Nreturn to the office,
+Dialogue: 100,0:27:46.44,0:27:48.23,Main-207+,Kalifa,0,0,0,,there's a folder full\Nof important documents
+Dialogue: 100,0:27:48.23,0:27:49.48,Main-207+,Kalifa,0,0,0,,I need your signature on.
+Dialogue: 100,0:27:50.19,0:27:51.52,Main-207+,Kalifa,0,0,0,,I don't wanna.
+Dialogue: 100,0:27:52.44,0:27:55.15,Main-207+,Kalifa,0,0,0,,Very well, then I'll cancel\Neverything for you.
+Dialogue: 100,0:27:55.15,0:27:57.20,Main-207+,Iceberg,0,0,0,,Hold on, you're\Nnot serious are you?!
+Dialogue: 100,0:27:57.20,0:27:58.45,Main-207+,Iceberg,0,0,0,,[ICEBURG] What's the point in having power
+Dialogue: 100,0:27:58.45,0:28:00.41,Main-207+,Iceberg,0,0,0,,if I don't get to do what I want?
+Dialogue: 100,0:28:00.41,0:28:01.58,Main-207+,Iceberg,0,0,0,,If that's how you run things,
+Dialogue: 100,0:28:01.58,0:28:03.41,Main-207+,Iceberg,0,0,0,,you've gotta be the worst\Nmayor in the world!
+Dialogue: 100,0:28:03.41,0:28:05.20,Main-207+,Iceberg,0,0,0,,Yeah Pops, that's pretty lazy.
+Dialogue: 100,0:28:05.20,0:28:07.21,Main-207+,Iceberg,0,0,0,,So hold on, are you\Nsure this is the guy
+Dialogue: 100,0:28:07.21,0:28:08.79,Main-207+,Iceberg,0,0,0,,that old lady was talking about?
+Dialogue: 100,0:28:08.79,0:28:10.63,Main-207+,Kalifa,0,0,0,,Uh-huh. He's the guy, all right.
+Dialogue: 100,0:28:10.63,0:28:12.75,Main-207+,Kalifa,0,0,0,,[KALIFA] How dare you!
+Dialogue: 100,0:28:19.34,0:28:20.97,Main-207+,Nami,0,0,0,,What's the big idea, lady?!
+Dialogue: 100,0:28:20.97,0:28:22.56,Main-207+,Nami,0,0,0,,[NAMI] That was scary!
+Dialogue: 100,0:28:28.44,0:28:30.81,Main-207+,Kalifa,0,0,0,,I won't stand here\Nand let you insolent louts
+Dialogue: 100,0:28:30.81,0:28:33.48,Main-207+,Kalifa,0,0,0,,disrespect one of the world's\Nleading ship engineers.
+Dialogue: 100,0:28:33.48,0:28:34.94,Main-207+,Kalifa,0,0,0,,Hey, what's going on over there?
+Dialogue: 100,0:28:35.53,0:28:36.61,Main-207+,Man,0,0,0,,Iceburg's secretary just flipped out
+Dialogue: 100,0:28:36.61,0:28:37.61,Main-207+,Man,0,0,0,,on some pirates, again!
+Dialogue: 100,0:28:37.61,0:28:38.99,Main-207+,Man,0,0,0,,I wish she'd flip out on me!
+Dialogue: 100,0:28:38.99,0:28:40.07,Main-207+,Kalifa,0,0,0,,Pardon me.
+Dialogue: 100,0:28:40.07,0:28:42.45,Main-207+,Kalifa,0,0,0,,I get a bit carried away\Nfrom time to time.
+Dialogue: 100,0:28:42.45,0:28:45.24,Main-207+,Kalifa,0,0,0,,Still, Iceburg is a respected\Nfigure here in Water Seven,
+Dialogue: 100,0:28:45.24,0:28:46.91,Main-207+,Kalifa,0,0,0,,so try to show some courtesy.
+Dialogue: 100,0:28:46.91,0:28:49.67,Main-207+,Iceberg,0,0,0,,Yes. Please don't provoke Kalifa.
+Dialogue: 100,0:28:49.67,0:28:52.08,Main-207+,Iceberg,0,0,0,,When she lashes out in anger...
+Dialogue: 100,0:28:52.08,0:28:53.71,Main-207+,Iceberg,0,0,0,,...her aim sucks.
+Dialogue: 100,0:28:55.42,0:28:57.17,Main-207+,Iceberg,0,0,0,,We might've hurt his feelings,\Nbut you hurt his face!
+Dialogue: 100,0:28:57.17,0:28:59.09,Main-207+,Iceberg,0,0,0,,You're way meaner than us!
+Dialogue: 100,0:28:59.09,0:29:01.22,Main-207+,Iceberg,0,0,0,,Putting all that behind us,\Nif you're Iceburg,
+Dialogue: 100,0:29:01.22,0:29:02.76,Main-207+,Iceberg,0,0,0,,you're the man we're looking for.
+Dialogue: 100,0:29:02.76,0:29:05.35,Main-207+,Iceberg,0,0,0,,Here, we brought a letter\Nof introduction for you to look at.
+Dialogue: 100,0:29:05.35,0:29:07.27,Main-207+,Iceberg,0,0,0,,From Granny Kokoro?
+Dialogue: 100,0:29:08.10,0:29:10.31,Main-207+,Iceberg,0,0,0,,Take a look at their ship it says.
+Dialogue: 100,0:29:10.85,0:29:12.31,Main-207+,Iceberg,0,0,0,,Aaaah!
+Dialogue: 100,0:29:12.31,0:29:13.98,Main-207+,Iceberg,0,0,0,,What?! Are you serious?!
+Dialogue: 100,0:29:13.98,0:29:16.48,Main-207+,Iceberg,0,0,0,,There has to be something\Nwe can do to change your mind!
+Dialogue: 100,0:29:16.48,0:29:18.28,Main-207+,Iceberg,0,0,0,,If money's the issue, we can pay!
+Dialogue: 100,0:29:18.28,0:29:19.28,Main-207+,Iceberg,0,0,0,,If you're really the best,
+Dialogue: 100,0:29:19.28,0:29:21.95,Main-207+,Iceberg,0,0,0,,then you've gotta be\Nthe one to fix our Merry!
+Dialogue: 100,0:29:21.95,0:29:22.74,Main-207+,Iceberg,0,0,0,,C'mon, we're begging!
+Dialogue: 100,0:29:22.74,0:29:23.28,Main-207+,Iceberg,0,0,0,,[ICEBURG] Okay.
+Dialogue: 100,0:29:23.28,0:29:25.45,Main-207+,Iceberg,0,0,0,,That's it?! You don't\Nneed to think about it?
+Dialogue: 100,0:29:25.45,0:29:26.79,Main-207+,Iceberg,0,0,0,,[ICEBURG] Nope.
+Dialogue: 100,0:29:26.79,0:29:27.66,Main-207+,Iceberg,0,0,0,,Then why'd you tear up the letter?!
+Dialogue: 100,0:29:27.66,0:29:29.46,Main-207+,Iceberg,0,0,0,,The lipstick mark\Nwas creeping me out.
+Dialogue: 100,0:29:29.46,0:29:30.92,Main-207+,Iceberg,0,0,0,,Even so, Granny Kokoro and I
+Dialogue: 100,0:29:30.92,0:29:32.46,Main-207+,Iceberg,0,0,0,,have been drinking\Nbuddies for years.
+Dialogue: 100,0:29:33.17,0:29:34.38,Main-207+,Iceberg,0,0,0,,Mmwell and since\NKaku has already gone
+Dialogue: 100,0:29:34.38,0:29:35.46,Main-207+,Iceberg,0,0,0,,to make an assessment for me,
+Dialogue: 100,0:29:35.46,0:29:37.59,Main-207+,Iceberg,0,0,0,,it would seem like a waste\Nto turn you down now.
+Dialogue: 100,0:29:37.59,0:29:38.42,Main-207+,Iceberg,0,0,0,,Wouldn't you say?
+Dialogue: 100,0:29:40.47,0:29:42.72,Main-207+,Iceberg,0,0,0,,Besides, it's not like I had\Nanything better to do.
+Dialogue: 100,0:29:42.72,0:29:44.64,Main-207+,Iceberg,0,0,0,,Let me show you around\Nthe factory, sound good?
+Dialogue: 100,0:29:44.64,0:29:46.26,Main-207+,Luffy,0,0,0,,[LUFFY] Sweet! Bring it on!
+Dialogue: 100,0:29:46.26,0:29:47.39,Main-207+,Luffy,0,0,0,,Come along with me then.
+Dialogue: 100,0:29:47.39,0:29:49.22,Main-207+,Usopp,0,0,0,,Did he seriously cancel all of his
+Dialogue: 100,0:29:49.22,0:29:50.23,Main-207+,Usopp,0,0,0,,meetings just to give us a tour?
+Dialogue: 100,0:29:50.23,0:29:54.02,Main-207+,Usopp,0,0,0,,Yeah! You gotta let me sit\Non all the cool ships, okay?
+Dialogue: 100,0:29:54.02,0:29:56.44,Main-207+,Usopp,0,0,0,,[USOPP] Oh, right... the money.
+Dialogue: 100,0:29:56.44,0:30:00.03,Main-207+,Usopp,0,0,0,,Wait, what? No!\NNo, no, no, no, no!
+Dialogue: 100,0:30:00.03,0:30:00.57,Main-207+,Usopp,0,0,0,,NOOOOO!
+Dialogue: 100,0:30:03.86,0:30:06.45,Main-207+,Usopp,0,0,0,,Hey! What's wrong\NUsopp? Come on!
+Dialogue: 100,0:30:08.20,0:30:10.45,Main-207+,Usopp,0,0,0,,The-The-The money...\NIt... it disappeared!
+Dialogue: 100,0:30:11.91,0:30:13.58,Main-207+,Nami,0,0,0,,[NAMI] Did you drop it somewhere?!
+Dialogue: 100,0:30:13.58,0:30:15.21,Main-207+,Usopp,0,0,0,,[USOPP] I don't know!
+Dialogue: 100,0:30:18.84,0:30:21.05,Main-207+,Usopp,0,0,0,,Hey! Over there!
+Dialogue: 100,0:30:27.80,0:30:29.77,Main-207+,Usopp,0,0,0,,[USOPP] Wait! Who are you?!
+Dialogue: 100,0:30:29.77,0:30:32.98,Main-207+,Usopp,0,0,0,,Why are you taking our money...\NI mean, give it back!
+Dialogue: 100,0:30:32.98,0:30:36.77,Main-207+,Usopp,0,0,0,,We need it, you jerks!\NDo you hear me?! Hey!
+Dialogue: 100,0:30:38.52,0:30:40.28,Main-207+,Usopp,0,0,0,,Thanks for the cash!
+Dialogue: 100,0:30:40.28,0:30:43.15,Main-207+,Usopp,0,0,0,,[USOPP] Give us our money back!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 5,0:01:50.17,0:01:52.46,Episode-Title-207+,,0,0,0,,{\fs112.5\c&H000000&\1a&HFF&\blur0.9\fad(600,0)\t(555,600,\1a&H00&)}Mr. Iceburg
+Dialogue: 6,0:01:50.17,0:01:52.46,Episode-Title-207+,,0,0,0,,{\fs112.5\bord0\c&H000000&\4a&HFF&\blur0.9\fad(600,0)\t(0,200,0.5,\c&H979797&)\t(0,200,\c&HB5B5B5&)\t(200,400,\c&HEEEEEF&)\t(400,600,\c&HFFFFFF&)}Mr. Iceburg
+Dialogue: 0,0:11:26.33,0:11:33.17,Captions,,0,0,0,,{\pos(1636.5,583.5)\c&H000000&\1a&HFF&\blur0.9\fad(400,400)\t(355,400,\1a&H00&)\t(6440,6485,\1a&HFF&)}Backstreets Shopping District\NWater Seven
+Dialogue: 1,0:11:26.33,0:11:33.17,Captions,,0,0,0,,{\pos(1636.5,583.5)\bord0\4a&HFF&\blur0.9\fad(400,400)}Backstreets Shopping District\NWater Seven
+Dialogue: 0,0:15:17.47,0:15:23.90,Captions,,0,0,0,,{\pos(1699.5,444)\c&H000000&\1a&HFF&\blur0.9\fad(400,0)\t(355,400,\1a&H00&)}Currency Exchange
+Dialogue: 1,0:15:17.47,0:15:23.90,Captions,,0,0,0,,{\pos(1699.5,444)\bord0\4a&HFF&\blur0.9\fad(400,0)}Currency Exchange
+Dialogue: 0,0:21:06.74,0:21:11.83,Captions,,0,0,0,,{\fs75\pos(960,607.5)\c&H000000&\1a&HFF&\blur0.9\fad(500,0)\t(455,500,\1a&H00&)}Kaku\N{\fs60}Shipwright\NGalley-La Company
+Dialogue: 1,0:21:06.74,0:21:11.83,Captions,,0,0,0,,{\fs75\pos(960,607.5)\bord0\4a&HFF&\blur0.9\fad(500,0)}Kaku\N{\fs60}Shipwright\NGalley-La Company
+Dialogue: 0,0:27:09.48,0:27:14.40,Captions,,0,0,0,,{\fs75\c&H000000&\1a&HFF&\blur0.9\fad(600,600)\t(555,600,\1a&H00&)\t(4320,4365,\1a&HFF&)\pos(416.2,764)}Iceburg\N{\fs60}Water Seven Mayor\N&\NGalley-La Company President
+Dialogue: 1,0:27:09.48,0:27:14.40,Captions,,0,0,0,,{\fs75\bord0\4a&HFF&\blur0.9\fad(600,600)\pos(416.2,764)}Iceburg\N{\fs60}Water Seven Mayor\N&\NGalley-La Company President
+Dialogue: 0,0:28:28.35,0:28:33.48,Captions,,0,0,0,,{\fs75\c&H000000&\1a&HFF&\blur0.9\fad(500,0)\t(455,500,\1a&H00&)\pos(968,607.5)}Kalifa\N{\fs60}Iceburg's Beautiful Secretary
+Dialogue: 1,0:28:28.35,0:28:33.48,Captions,,0,0,0,,{\fs75\bord0\4a&HFF&\blur0.9\fad(500,0)\pos(968,607.5)}Kalifa\N{\fs60}Iceburg's Beautiful Secretary
+Dialogue: 0,0:29:05.34,0:29:05.39,Sign-Letter,,0,0,0,,{\pos(514.74,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.39,0:29:05.51,Sign-Letter,,0,0,0,,{\pos(514.75,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.51,0:29:05.64,Sign-Letter,,0,0,0,,{\pos(514.74,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.64,0:29:05.84,Sign-Letter,,0,0,0,,{\pos(514.75,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.84,0:29:05.89,Sign-Letter,,0,0,0,,{\pos(514.74,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.89,0:29:06.05,Sign-Letter,,0,0,0,,{\pos(514.75,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.05,0:29:06.59,Sign-Letter,,0,0,0,,{\pos(514.77,218.66)\fscx192.59\fscy192.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.59,0:29:06.64,Sign-Letter,,0,0,0,,{\pos(514.77,218.66)\fscx192.58\fscy192.58\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.64,0:29:06.72,Sign-Letter,,0,0,0,,{\pos(514.78,218.66)\fscx192.58\fscy192.58\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.72,0:29:06.80,Sign-Letter,,0,0,0,,{\pos(514.8,218.67)\fscx192.58\fscy192.58\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.80,0:29:06.84,Sign-Letter,,0,0,0,,{\pos(514.78,218.66)\fscx192.58\fscy192.58\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.84,0:29:06.89,Sign-Letter,,0,0,0,,{\pos(514.63,218.61)\fscx192.61\fscy192.61\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.89,0:29:06.93,Sign-Letter,,0,0,0,,{\pos(519.01,223.63)\fscx191.51\fscy191.51\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.93,0:29:06.97,Sign-Letter,,0,0,0,,{\pos(530.43,236.21)\fscx188.63\fscy188.63\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:06.97,0:29:07.01,Sign-Letter,,0,0,0,,{\pos(545.53,253.34)\fscx184.8\fscy184.8\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.01,0:29:07.05,Sign-Letter,,0,0,0,,{\pos(564.35,274.62)\fscx180.03\fscy180.03\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.05,0:29:07.10,Sign-Letter,,0,0,0,,{\pos(584.16,296.67)\fscx175.03\fscy175.03\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.10,0:29:07.14,Sign-Letter,,0,0,0,,{\pos(605.53,320.43)\fscx169.63\fscy169.63\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.14,0:29:07.18,Sign-Letter,,0,0,0,,{\pos(627.33,345.12)\fscx164.1\fscy164.1\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.18,0:29:07.22,Sign-Letter,,0,0,0,,{\pos(649.39,370.1)\fscx158.51\fscy158.51\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.22,0:29:07.26,Sign-Letter,,0,0,0,,{\pos(669.51,392.56)\fscx153.42\fscy153.42\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.26,0:29:07.30,Sign-Letter,,0,0,0,,{\pos(689.24,414.62)\fscx148.44\fscy148.44\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.30,0:29:07.35,Sign-Letter,,0,0,0,,{\pos(707.72,435.9)\fscx143.74\fscy143.74\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.35,0:29:07.39,Sign-Letter,,0,0,0,,{\pos(727.92,458.65)\fscx138.62\fscy138.62\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.39,0:29:07.43,Sign-Letter,,0,0,0,,{\pos(743.89,476.26)\fscx134.59\fscy134.59\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.43,0:29:07.47,Sign-Letter,,0,0,0,,{\pos(760.46,494.89)\fscx130.4\fscy130.4\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.47,0:29:07.51,Sign-Letter,,0,0,0,,{\pos(775.75,512.43)\fscx126.51\fscy126.51\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.51,0:29:07.55,Sign-Letter,,0,0,0,,{\pos(790.71,528.96)\fscx122.72\fscy122.72\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.55,0:29:07.60,Sign-Letter,,0,0,0,,{\pos(804.28,544.29)\fscx119.29\fscy119.29\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.60,0:29:07.64,Sign-Letter,,0,0,0,,{\pos(816.51,558.42)\fscx116.19\fscy116.19\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.64,0:29:07.68,Sign-Letter,,0,0,0,,{\pos(828.45,571.56)\fscx113.17\fscy113.17\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.68,0:29:07.72,Sign-Letter,,0,0,0,,{\pos(840,584.76)\fscx110.26\fscy110.26\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.72,0:29:07.76,Sign-Letter,,0,0,0,,{\pos(849.45,595.49)\fscx107.84\fscy107.84\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.76,0:29:07.80,Sign-Letter,,0,0,0,,{\pos(858.27,605.22)\fscx105.62\fscy105.62\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.80,0:29:07.85,Sign-Letter,,0,0,0,,{\pos(866.75,614.77)\fscx103.47\fscy103.47\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.85,0:29:07.89,Sign-Letter,,0,0,0,,{\pos(874.39,623.02)\fscx101.55\fscy101.55\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.89,0:29:07.93,Sign-Letter,,0,0,0,,{\pos(880.5,630)\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.93,0:29:07.97,Sign-Letter,,0,0,0,,{\pos(886.22,636.24)\fscx98.55\fscy98.55\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:07.97,0:29:08.01,Sign-Letter,,0,0,0,,{\pos(889.92,640.78)\fscx97.61\fscy97.61\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.01,0:29:08.05,Sign-Letter,,0,0,0,,{\pos(892.12,643.65)\fscx97.05\fscy97.05\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.05,0:29:08.14,Sign-Letter,,0,0,0,,{\pos(893.64,644.85)\fscx96.66\fscy96.66\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.14,0:29:08.18,Sign-Letter,,0,0,0,,{\pos(893.67,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.18,0:29:08.22,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.22,0:29:08.26,Sign-Letter,,0,0,0,,{\pos(893.7,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.26,0:29:08.35,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.35,0:29:08.39,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.66\fscy96.66\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.39,0:29:08.51,Sign-Letter,,0,0,0,,{\pos(893.67,644.85)\fscx96.66\fscy96.66\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.51,0:29:08.55,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.55,0:29:08.68,Sign-Letter,,0,0,0,,{\pos(893.67,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.68,0:29:08.76,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.76,0:29:08.81,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.81,0:29:08.93,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.93,0:29:08.97,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:08.97,0:29:09.01,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.01,0:29:09.06,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.06,0:29:09.10,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.10,0:29:09.14,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.14,0:29:09.18,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.18,0:29:09.31,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.31,0:29:09.43,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.43,0:29:09.47,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.47,0:29:09.51,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.51,0:29:09.64,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.64,0:29:09.68,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.68,0:29:09.72,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.72,0:29:09.76,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.76,0:29:09.93,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.93,0:29:09.97,Sign-Letter,,0,0,0,,{\pos(893.67,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:09.97,0:29:10.01,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:10.01,0:29:10.06,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:10.06,0:29:10.10,Sign-Letter,,0,0,0,,{\pos(893.68,644.85)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:10.10,0:29:10.14,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:10.14,0:29:10.18,Sign-Letter,,0,0,0,,{\pos(893.7,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:10.18,0:29:10.31,Sign-Letter,,0,0,0,,{\pos(893.68,644.87)\fscx96.65\fscy96.65\frz16\blur0.9}Take a look  {\frz29}at their ship.
+Dialogue: 0,0:29:05.34,0:29:06.59,Sign-Letter,,0,0,0,,{\pos(1014.51,666.43)\fscx192.59\fscy192.59\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:06.59,0:29:06.84,Sign-Letter,,0,0,0,,{\pos(1014.52,666.42)\fscx192.58\fscy192.58\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:06.84,0:29:06.89,Sign-Letter,,0,0,0,,{\pos(1014.47,666.43)\fscx192.61\fscy192.61\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:06.89,0:29:06.93,Sign-Letter,,0,0,0,,{\pos(1015.98,668.91)\fscx191.51\fscy191.51\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:06.93,0:29:06.97,Sign-Letter,,0,0,0,,{\pos(1019.92,674.77)\fscx188.63\fscy188.63\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:06.97,0:29:07.01,Sign-Letter,,0,0,0,,{\pos(1025.1,683)\fscx184.8\fscy184.8\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.01,0:29:07.05,Sign-Letter,,0,0,0,,{\pos(1031.52,693.2)\fscx180.03\fscy180.03\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.05,0:29:07.10,Sign-Letter,,0,0,0,,{\pos(1038.36,703.61)\fscx175.03\fscy175.03\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.10,0:29:07.14,Sign-Letter,,0,0,0,,{\pos(1045.71,714.81)\fscx169.63\fscy169.63\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.14,0:29:07.18,Sign-Letter,,0,0,0,,{\pos(1053.18,726.64)\fscx164.1\fscy164.1\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.18,0:29:07.22,Sign-Letter,,0,0,0,,{\pos(1060.74,738.64)\fscx158.51\fscy158.51\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.22,0:29:07.26,Sign-Letter,,0,0,0,,{\pos(1067.62,749.25)\fscx153.42\fscy153.42\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.26,0:29:07.30,Sign-Letter,,0,0,0,,{\pos(1074.43,759.74)\fscx148.44\fscy148.44\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.30,0:29:07.35,Sign-Letter,,0,0,0,,{\pos(1080.7,770.09)\fscx143.74\fscy143.74\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.35,0:29:07.39,Sign-Letter,,0,0,0,,{\pos(1087.63,780.95)\fscx138.62\fscy138.62\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.39,0:29:07.43,Sign-Letter,,0,0,0,,{\pos(1093.15,789.2)\fscx134.59\fscy134.59\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.43,0:29:07.47,Sign-Letter,,0,0,0,,{\pos(1098.83,798.08)\fscx130.4\fscy130.4\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.47,0:29:07.51,Sign-Letter,,0,0,0,,{\pos(1104.05,806.57)\fscx126.51\fscy126.51\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.51,0:29:07.55,Sign-Letter,,0,0,0,,{\pos(1109.17,814.29)\fscx122.72\fscy122.72\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.55,0:29:07.60,Sign-Letter,,0,0,0,,{\pos(1113.84,821.64)\fscx119.29\fscy119.29\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.60,0:29:07.64,Sign-Letter,,0,0,0,,{\pos(1118.01,828.57)\fscx116.19\fscy116.19\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.64,0:29:07.68,Sign-Letter,,0,0,0,,{\pos(1122.13,834.69)\fscx113.17\fscy113.17\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.68,0:29:07.72,Sign-Letter,,0,0,0,,{\pos(1126.11,841.11)\fscx110.26\fscy110.26\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.72,0:29:07.76,Sign-Letter,,0,0,0,,{\pos(1129.31,846.23)\fscx107.84\fscy107.84\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.76,0:29:07.80,Sign-Letter,,0,0,0,,{\pos(1132.37,850.78)\fscx105.62\fscy105.62\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.80,0:29:07.85,Sign-Letter,,0,0,0,,{\pos(1135.24,855.33)\fscx103.47\fscy103.47\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.85,0:29:07.89,Sign-Letter,,0,0,0,,{\pos(1137.93,859.14)\fscx101.55\fscy101.55\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.89,0:29:07.93,Sign-Letter,,0,0,0,,{\pos(1140,862.5)\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.93,0:29:07.97,Sign-Letter,,0,0,0,,{\pos(1141.93,865.37)\fscx98.55\fscy98.55\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:07.97,0:29:08.01,Sign-Letter,,0,0,0,,{\pos(1143.21,867.72)\fscx97.61\fscy97.61\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.01,0:29:08.05,Sign-Letter,,0,0,0,,{\pos(1143.96,869.28)\fscx97.05\fscy97.05\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.05,0:29:08.14,Sign-Letter,,0,0,0,,{\pos(1144.48,869.58)\fscx96.66\fscy96.66\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.14,0:29:08.18,Sign-Letter,,0,0,0,,{\pos(1144.48,869.58)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.18,0:29:08.35,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.35,0:29:08.47,Sign-Letter,,0,0,0,,{\pos(1144.5,869.58)\fscx96.66\fscy96.66\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.47,0:29:08.51,Sign-Letter,,0,0,0,,{\pos(1144.48,869.57)\fscx96.66\fscy96.66\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.51,0:29:08.55,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.55,0:29:08.72,Sign-Letter,,0,0,0,,{\pos(1144.48,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:08.72,0:29:09.06,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:09.06,0:29:09.10,Sign-Letter,,0,0,0,,{\pos(1144.48,869.58)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:09.10,0:29:09.93,Sign-Letter,,0,0,0,,{\pos(1144.5,869.58)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:09.93,0:29:09.97,Sign-Letter,,0,0,0,,{\pos(1144.48,869.58)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:09.97,0:29:10.01,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:10.01,0:29:10.06,Sign-Letter,,0,0,0,,{\pos(1144.48,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:10.06,0:29:10.10,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:10.10,0:29:10.14,Sign-Letter,,0,0,0,,{\pos(1144.48,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:10.14,0:29:10.18,Sign-Letter,,0,0,0,,{\pos(1144.5,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Dialogue: 0,0:29:10.18,0:29:10.31,Sign-Letter,,0,0,0,,{\pos(1144.48,869.57)\fscx96.65\fscy96.65\frz21.15\fs67.5\blur0.9}Kokoro
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord4\c&H000000&}Video Editing
+Dialogue: 1,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord0\4a&HFF&}Video Editing
+Dialogue: 2,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 0,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Galaxy 9000
+Dialogue: 1,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Galaxy 9000
+Dialogue: 0,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord4\c&H000000&}Graphics
+Dialogue: 1,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord0\4a&HFF&}Graphics
+Dialogue: 2,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 0,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Datenshi
+Dialogue: 1,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Datenshi
+Dialogue: 0,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord4\c&H000000&}Karaoke
+Dialogue: 1,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord0\4a&HFF&}Karaoke
+Dialogue: 2,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 0,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord4\fscx130\fscy130\c&H000000&}KaitouYahiko
+Dialogue: 1,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord4\c&H000000&}Quality Control
+Dialogue: 1,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord0\4a&HFF&}Quality Control
+Dialogue: 2,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 0,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NNateTheBird
+Dialogue: 1,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NNateTheBird
+Dialogue: 0,0:00:55.08,0:01:02.42,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord3.7\c&H000000&}Soundtracking                    Halee
+Dialogue: 1,0:00:55.08,0:01:02.42,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord0\4a&HFF&}Soundtracking                    Halee
+Dialogue: 0,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord3.9\fscx95\fscy95\c&H000000&}Timing
+Dialogue: 1,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 2,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.6\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 0,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord3.9\fscx130\fscy130\c&H000000&}NateTheBird
+Dialogue: 1,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}NateTheBird
+Dialogue: 0,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.5\bord4\c&H000000&}Closed Captioning
+Dialogue: 1,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.5\bord0\4a&HFF&}Closed Captioning
+Dialogue: 2,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.6\bord0\4a&HFF&}Closed Captioning
+Dialogue: 0,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\pos(843,757)\blur0.5\bord4\fscx130\fscy130\c&H000000&}NateTheBird
+Dialogue: 1,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\pos(843,757)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}NateTheBird
+Dialogue: 0,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord4\fscx95\c&H000000&}Translation
+Dialogue: 1,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 2,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.6\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 0,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Crunchyroll\NGaijin
+Dialogue: 1,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Crunchyroll\NGaijin
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

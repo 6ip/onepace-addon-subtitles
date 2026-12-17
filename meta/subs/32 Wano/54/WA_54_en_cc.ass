@@ -1,0 +1,757 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c Pace,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.88,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:19.00,0:00:19.02,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:48.17,0:01:58.16,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:45.17,0:01:48.17,Main-207+,Momonosuke,0,0,0,,[gasps] The whole island\Nfloating in the sky?
+Dialogue: 100,0:01:48.17,0:01:52.38,Main-207+,Momonosuke,0,0,0,,This is like a dream.\NNo! A nightmare!
+Dialogue: 100,0:01:53.34,0:01:57.43,Main-207+,Momonosuke,0,0,0,,How can we hope to defeat Kaido?\NHis strength is too great!
+Dialogue: 100,0:01:58.64,0:02:02.48,Main-207+,Queen,0,0,0,,[QUEEN] What? Why are you here? No way!
+Dialogue: 100,0:02:04.77,0:02:07.11,Main-207+,Queen,0,0,0,,[QUEEN] Marco the Phoenix!
+Dialogue: 100,0:02:07.11,0:02:09.48,Main-207+,Chopper,0,0,0,,We need a lot of fire, now!
+Dialogue: 100,0:02:10.86,0:02:12.57,Main-207+,Marco,0,0,0,,In that case, here you go!
+Dialogue: 100,0:02:12.57,0:02:14.61,Main-207+,Marco,0,0,0,,[gasps, screams] Hot, hot, hot!
+Dialogue: 100,0:02:16.53,0:02:17.95,Main-207+,Brook,0,0,0,,What are you doing?
+Dialogue: 100,0:02:18.24,0:02:18.62,Main-207+,Queen,0,0,0,,No, no! It's hot! I'm burning!
+Dialogue: 100,0:02:18.62,0:02:19.91,Main-207+,Chopper,0,0,0,,Oh no, it's hot! It's so hot!
+Dialogue: 100,0:02:19.91,0:02:21.04,Main-207+,Chopper,0,0,0,,I'm burning from the inside out!
+Dialogue: 100,0:02:21.04,0:02:24.25,Main-207+,Brook,0,0,0,,Damn it! Is this some\Nkind of joke to you?
+Dialogue: 100,0:02:24.25,0:02:26.71,Main-207+,Brook,0,0,0,,We thought you were an ally\Nand this is what you do?
+Dialogue: 100,0:02:27.13,0:02:28.63,Main-207+,Zoro,0,0,0,,Explain yourself.
+Dialogue: 100,0:02:28.63,0:02:29.75,Main-207+,Zoro,0,0,0,,[ZORO] Or die!
+Dialogue: 100,0:02:33.34,0:02:36.51,Main-207+,Marco,0,0,0,,Boy, somebody has\Na real short fuse.
+Dialogue: 100,0:02:38.14,0:02:40.64,Main-207+,Chopper,0,0,0,,All right, don't worry, Chopper!\NI'll put it out for you!
+Dialogue: 100,0:02:42.35,0:02:45.69,Main-207+,Chopper,0,0,0,,Ah, my arm bones! I'm burning!
+Dialogue: 100,0:02:45.69,0:02:48.98,Main-207+,Chopper,0,0,0,,Or not? Well, this is unique.
+Dialogue: 100,0:02:49.56,0:02:52.15,Main-207+,Chopper,0,0,0,,It's all right, my friend! Relax!
+Dialogue: 100,0:02:52.15,0:02:53.86,Main-207+,Chopper,0,0,0,,But the fire!
+Dialogue: 100,0:02:53.86,0:02:56.78,Main-207+,Chopper,0,0,0,,Oh wait. Uh... I'm not burning.
+Dialogue: 100,0:02:56.78,0:02:58.20,Main-207+,Chopper,0,0,0,,I'm totally okay!
+Dialogue: 100,0:02:58.20,0:03:01.99,Main-207+,Chopper,0,0,0,,It's warm and comfy\Nlike a perfect summer day.
+Dialogue: 100,0:03:01.99,0:03:03.08,Main-207+,Chopper,0,0,0,,It feels so nice.
+Dialogue: 100,0:03:03.08,0:03:04.87,Main-207+,Tristan & Miyagi,0,0,0,,{\q2}[TRISTAN, MIYAGI]\N– Dr. Chopper!\N– Dr. Chopper!
+Dialogue: 100,0:03:05.66,0:03:07.92,Main-207+,Miyagi,0,0,0,,We're ready to begin\Nproduction of the antibodies,
+Dialogue: 100,0:03:07.92,0:03:10.25,Main-207+,Miyagi,0,0,0,,if you-gara would come this way!
+Dialogue: 100,0:03:13.34,0:03:16.93,Main-207+,Miyagi,0,0,0,,My goodness!\NIt's a swarm of Ice Oni!
+Dialogue: 100,0:03:16.93,0:03:20.18,Main-207+,Chopper,0,0,0,,[CHOPPER] Miyagi! Tristan!\NRun for it! Hurry!
+Dialogue: 100,0:03:20.51,0:03:22.39,Main-207+,Marco,0,0,0,,Might as well get 'em all, I guess!
+Dialogue: 100,0:03:25.73,0:03:28.35,Main-207+,Marco,0,0,0,,{\fad(150,150)}[MARCO] Phoenix Pyreapple!
+Dialogue: 100,0:03:28.35,0:03:31.73,Main-207-,Marco,0,0,0,,[ALL groan]
+Dialogue: 100,0:03:32.73,0:03:34.19,Main-207-,Omasa,0,0,0,,[OMASA groans]
+Dialogue: 100,0:03:34.53,0:03:37.90,Main-207-,Beast Pirate B,0,0,0,,[BEAST PIRATE B screaming]
+Dialogue: 100,0:03:38.70,0:03:41.24,Main-207+,Samurai G,0,0,0,,Wait, this is kind of nice, actually.
+Dialogue: 100,0:03:44.08,0:03:46.83,Main-207+,Samurai G,0,0,0,,[SAMURAI G groaning] I can feel\Nthe chill melting away already!
+Dialogue: 100,0:03:50.96,0:03:53.34,Main-207+,Korioni,0,0,0,,[groaning] What was I doing?
+Dialogue: 100,0:03:53.34,0:03:55.21,Main-207+,Hyogoro,0,0,0,,Are you all right?
+Dialogue: 100,0:03:55.21,0:03:56.34,Main-207+,Hyogoro,0,0,0,,You had me worried there,
+Dialogue: 100,0:03:56.34,0:03:58.18,Main-207+,Hyogoro,0,0,0,,but it seems you\Ncame to your senses!
+Dialogue: 100,0:03:59.68,0:04:01.60,Main-207+,Hyogoro,0,0,0,,You sure scared me!
+Dialogue: 100,0:04:02.68,0:04:05.27,Main-207+,Marco,0,0,0,,The only thing I did was raise\Ntheir body temperature.
+Dialogue: 100,0:04:05.60,0:04:07.10,Main-207+,Marco,0,0,0,,The second their stamina runs out,
+Dialogue: 100,0:04:07.10,0:04:10.10,Main-207+,Marco,0,0,0,,they'll start going berserk,\Njust like before.
+Dialogue: 100,0:04:10.10,0:04:12.90,Main-207+,Marco,0,0,0,,So you better use the time\Nwhile you've still got it.
+Dialogue: 100,0:04:12.90,0:04:14.69,Main-207-,Marco,0,0,0,,[gasps]
+Dialogue: 100,0:04:16.40,0:04:18.03,Main-207+,Chopper,0,0,0,,You're a lifesaver!
+Dialogue: 100,0:04:18.53,0:04:21.36,Main-207+,Chopper,0,0,0,,A little time is all I needed!
+Dialogue: 100,0:04:21.36,0:04:25.70,Main-207+,Chopper,0,0,0,,Tristan, Miyagi!\NYou okay over there?
+Dialogue: 100,0:04:27.12,0:04:28.25,Main-207+,Tristan,0,0,0,,Yes, it seems!
+Dialogue: 100,0:04:28.25,0:04:30.04,Main-207+,Tristan,0,0,0,,Just shaken up, is all!
+Dialogue: 100,0:04:30.04,0:04:32.63,Main-207+,Tristan,0,0,0,,All right then, let's get down to it!
+Dialogue: 100,0:04:32.63,0:04:35.50,Main-207+,Tristan,0,0,0,,Since we're clear for now,\Nwe'll get right to work!
+Dialogue: 100,0:04:35.50,0:04:37.13,Main-207+,Chopper,0,0,0,,Thanks a bunch!
+Dialogue: 100,0:04:37.13,0:04:39.84,Main-207+,Chopper,0,0,0,,Guess they're using space\Nin that tower! Okay!
+Dialogue: 100,0:04:42.34,0:04:44.05,Main-207+,Queen,0,0,0,,[growls] I'll kill you!
+Dialogue: 100,0:04:44.81,0:04:46.89,Main-207+,Queen,0,0,0,,Stupid bird and stupid raccoon,
+Dialogue: 100,0:04:46.89,0:04:49.27,Main-207+,Queen,0,0,0,,playing doctor and messing\Nup all my stuff!
+Dialogue: 100,0:04:49.27,0:04:50.94,Main-207+,Queen,0,0,0,,Hey, you morons!
+Dialogue: 100,0:04:50.94,0:04:51.98,Main-207+,Queen,0,0,0,,You don't really think he's gonna
+Dialogue: 100,0:04:51.98,0:04:53.90,Main-207+,Queen,0,0,0,,spare his own enemies, do you?
+Dialogue: 100,0:04:53.90,0:04:55.69,Main-207+,Queen,0,0,0,,He's gonna save his buddies
+Dialogue: 100,0:04:55.69,0:04:57.19,Main-207+,Queen,0,0,0,,and they're gonna finish you off!
+Dialogue: 100,0:04:58.78,0:05:00.40,Main-207+,Queen,0,0,0,,I dunno. Our friends are gonna die.
+Dialogue: 100,0:05:00.40,0:05:02.70,Main-207+,Queen,0,0,0,,That's right, they'll die!
+Dialogue: 100,0:05:02.70,0:05:05.99,Main-207+,Queen,0,0,0,,Then you're all gonna die\Nunless you get rid of that pest
+Dialogue: 100,0:05:05.99,0:05:08.62,Main-207+,Queen,0,0,0,,and bring back\Nmy antibody immediately!
+Dialogue: 100,0:05:09.20,0:05:10.50,Main-207+,Marco,0,0,0,,Simple enough.
+Dialogue: 100,0:05:10.50,0:05:12.12,Main-207+,Marco,0,0,0,,I can lend a hand\Nwithout much effort,
+Dialogue: 100,0:05:12.12,0:05:14.21,Main-207+,Marco,0,0,0,,but it seems like we're overstaffed.
+Dialogue: 100,0:05:14.21,0:05:16.09,Main-207+,Marco,0,0,0,,Roronoa, listen up!
+Dialogue: 100,0:05:16.09,0:05:17.25,Main-207+,Marco,0,0,0,,I think you might be better off
+Dialogue: 100,0:05:17.25,0:05:19.42,Main-207+,Marco,0,0,0,,fighting Kaido on the roof right now.
+Dialogue: 100,0:05:20.97,0:05:23.51,Main-207+,Marco,0,0,0,,Having trouble getting up there?
+Dialogue: 100,0:05:23.51,0:05:25.26,Main-207+,Marco,0,0,0,,Why not let me fly you, then?
+Dialogue: 100,0:05:25.26,0:05:26.76,Main-207+,Marco,0,0,0,,You Straw Hats are way too strong
+Dialogue: 100,0:05:26.76,0:05:29.43,Main-207+,Marco,0,0,0,,to be dealing\Nwith a buncha small fries.
+Dialogue: 100,0:05:30.56,0:05:32.35,Main-207+,Brook,0,0,0,,But we can't leave yet!
+Dialogue: 100,0:05:32.35,0:05:34.02,Main-207+,Brook,0,0,0,,We still have to protect Chopper!
+Dialogue: 100,0:05:34.02,0:05:35.06,Main-207-,Hyogoro,0,0,0,,[HYOGORO grunts]
+Dialogue: 100,0:05:35.56,0:05:37.69,Main-207-,Beast Pirates,0,0,0,,[BEAST PIRATES groan]
+Dialogue: 100,0:05:37.69,0:05:39.94,Main-207+,Hyogoro,0,0,0,,It's fine, Mister Skeleton.
+Dialogue: 100,0:05:39.94,0:05:41.44,Main-207+,Hyogoro,0,0,0,,We can handle this.
+Dialogue: 100,0:05:41.44,0:05:43.95,Main-207+,Hyogoro,0,0,0,,We won't let any harm\Ncome to Mister Raccoon.
+Dialogue: 100,0:05:43.95,0:05:45.57,Main-207+,Hyogoro,0,0,0,,You have my word!
+Dialogue: 100,0:05:49.41,0:05:49.91,Main-207+,Hyogoro,0,0,0,,Let's
+Dialogue: 100,0:05:49.91,0:05:52.54,Main-207+,Chopper,0,0,0,,Let's give it our best!\NWe've got this!
+Dialogue: 100,0:05:52.54,0:05:55.13,Main-207-,Apoo,0,0,0,,[panting]
+Dialogue: 100,0:05:57.50,0:06:00.46,Main-207+,Apoo,0,0,0,,Hold up! I'm not done with you yet!
+Dialogue: 100,0:06:00.96,0:06:01.55,Main-207-,Apoo,0,0,0,,[ALL gasp]
+Dialogue: 100,0:06:03.01,0:06:04.09,Main-207+,Apoo,0,0,0,,[gasps] Apoo!
+Dialogue: 100,0:06:05.30,0:06:06.43,Main-207+,Apoo,0,0,0,,Check it!
+Dialogue: 100,0:06:06.43,0:06:10.39,Main-207+,Apoo,0,0,0,,You punks better give me back\Nthat antibody or else!
+Dialogue: 100,0:06:13.69,0:06:15.27,Main-207+,Apoo,0,0,0,,[panting] They'll kill me\Nif I don't get it.
+Dialogue: 100,0:06:15.65,0:06:16.86,Main-207+,Apoo,0,0,0,,I can't lose now.
+Dialogue: 100,0:06:16.86,0:06:19.07,Main-207+,Apoo,0,0,0,,I'm fighting for my life, damn it!
+Dialogue: 100,0:06:19.90,0:06:21.15,Main-207+,Apoo,0,0,0,,Seriously?
+Dialogue: 100,0:06:21.15,0:06:23.24,Main-207+,Apoo,0,0,0,,Very well. Have at you!
+Dialogue: 100,0:06:23.24,0:06:25.95,Main-207+,Apoo,0,0,0,,One more enemy,\Nthen we'll be on our way.
+Dialogue: 100,0:06:25.95,0:06:27.82,Main-207-,Apoo,0,0,0,,[yells]
+Dialogue: 100,0:06:27.82,0:06:30.49,Main-207+,Samurai,0,0,0,,Flee to the tower, Mister\NRaccoon. We're all right!
+Dialogue: 100,0:06:37.21,0:06:37.88,Main-207-,Beast Pirates,0,0,0,,[gasps]
+Dialogue: 100,0:06:39.88,0:06:40.50,Main-207-,All,0,0,0,,[ALL gasp]
+Dialogue: 100,0:06:44.46,0:06:45.00,Main-207+,Queen,0,0,0,,Well, that's new.
+Dialogue: 100,0:06:45.00,0:06:49.09,Main-207+,Queen,0,0,0,,[BEAST PIRATES] Apoo, no!
+Dialogue: 100,0:06:50.93,0:06:52.31,Main-207+,Queen,0,0,0,,That's new.
+Dialogue: 100,0:06:52.31,0:06:53.89,Main-207+,Queen,0,0,0,,He betrayed us?
+Dialogue: 100,0:06:53.89,0:06:56.23,Main-207+,Jinbe,0,0,0,,So, does that mean we should\Nattack him to protect Apoo?
+Dialogue: 100,0:06:58.19,0:06:58.94,Main-207-,Chopper,0,0,0,,[APOO groans]
+Dialogue: 100,0:07:03.61,0:07:07.82,Main-207+,Drake,0,0,0,,[DRAKE] Roronoa Zoro, if you\Ncan trust me as your ally,
+Dialogue: 100,0:07:07.82,0:07:10.08,Main-207+,Drake,0,0,0,,let me handle this and go ahead!
+Dialogue: 100,0:07:13.04,0:07:14.83,Main-207+,Zoro,0,0,0,,Well, if nothing else,\Nit looks like you've got
+Dialogue: 100,0:07:14.83,0:07:17.46,Main-207+,Zoro,0,0,0,,a knack for betting\Non the right horse.
+Dialogue: 100,0:07:18.75,0:07:21.88,Main-207+,Luffy,0,0,0,,Hey, Sanji! Where are you?
+Dialogue: 100,0:07:21.88,0:07:23.26,Main-207+,Jinbe,0,0,0,,If I had to guess
+Dialogue: 100,0:07:23.63,0:07:26.22,Main-207+,Jinbe,0,0,0,,I'd wager that he sensed\Na powerful enemy nearby
+Dialogue: 100,0:07:26.22,0:07:28.39,Main-207+,Jinbe,0,0,0,,and he's holding them off\Non the third floor.
+Dialogue: 100,0:07:28.39,0:07:29.55,Main-207+,Luffy,0,0,0,,I didn't think of that!
+Dialogue: 100,0:07:29.93,0:07:32.43,Main-207+,Luffy,0,0,0,,Guess my Observation\NHaki's still weak.
+Dialogue: 100,0:07:32.89,0:07:35.85,Main-207+,Luffy,0,0,0,,He can't be far from here,\Nbut I can't sense Sanji at all!
+Dialogue: 100,0:07:35.85,0:07:37.52,Main-207-,Luffy,0,0,0,,[JIMBEI laughs]
+Dialogue: 100,0:07:40.69,0:07:43.40,Main-207+,Luffy,0,0,0,,Did you feel something\Njust now? Enemies?
+Dialogue: 100,0:07:43.40,0:07:46.57,Main-207+,Jinbe,0,0,0,,Indeed. Many of them.
+Dialogue: 100,0:07:46.57,0:07:49.41,Main-207+,Jinbe,0,0,0,,Nearby. Ready to strike.
+Dialogue: 100,0:07:49.41,0:07:52.03,Main-207+,Jinbe,0,0,0,,It seems they're quite\Nformidable as well.
+Dialogue: 100,0:07:58.25,0:08:00.21,Main-207+,Jinbe,0,0,0,,One of us is going\Nto have to stay behind
+Dialogue: 100,0:08:00.21,0:08:02.17,Main-207+,Jinbe,0,0,0,,and keep these foes occupied.
+Dialogue: 100,0:08:02.17,0:08:03.59,Main-207-,Jinbe,0,0,0,,[who's who PIRATES cackling]
+Dialogue: 100,0:08:04.17,0:08:07.26,Main-207+,Jinbe,0,0,0,,You go on ahead.\NI'll draw their attention.
+Dialogue: 100,0:08:07.26,0:08:07.80,Main-207+,Jinbe,0,0,0,,Suck
+Dialogue: 100,0:08:13.56,0:08:15.35,Main-207+,Franky,0,0,0,,{\fad(150,150)\i1}Launcher!{\i0}
+Dialogue: 100,0:08:26.57,0:08:30.91,Main-207+,Franky,0,0,0,,[FRANKY] Now that is how\Nyou make a mess of things!
+Dialogue: 100,0:08:30.91,0:08:34.54,Main-207+,Franky,0,0,0,,{\fad(150,150)\i1}General Cannon!{\i0}
+Dialogue: 100,0:08:34.54,0:08:36.45,Main-207+,Sasaki,0,0,0,,Damn it! Get back!
+Dialogue: 100,0:08:42.17,0:08:43.04,Main-207+,Sasaki,0,0,0,,Huh?
+Dialogue: 100,0:08:45.21,0:08:46.46,Main-207+,Sasaki,0,0,0,,[SASAKI] You think I'm just gonna
+Dialogue: 100,0:08:46.46,0:08:49.30,Main-207+,Sasaki,0,0,0,,let you blow everything up?
+Dialogue: 100,0:08:51.14,0:08:54.01,Main-207+,Sasaki,0,0,0,,[SASAKI] Don't push it, little robot!
+Dialogue: 100,0:08:55.64,0:08:58.14,Main-207+,Franky,0,0,0,,Wow, that is one hell\Nof an upgrade, brother!
+Dialogue: 100,0:09:03.19,0:09:05.86,Main-207+,Franky,0,0,0,,[FRANKY] I love me a good dinosaur!
+Dialogue: 100,0:09:09.24,0:09:10.86,Main-207+,Franky,0,0,0,,[FRANKY] A triceratops, huh?
+Dialogue: 100,0:09:10.86,0:09:11.91,Main-207+,Sasaki,0,0,0,,[SASAKI] What of it?
+Dialogue: 100,0:09:11.91,0:09:15.78,Main-207+,Sasaki,0,0,0,,Dinosaurs are the strongest\Ncreatures that ever lived!
+Dialogue: 100,0:09:16.45,0:09:20.00,Main-207+,Sasaki,0,0,0,,[SASAKI] You're gonna get\Nscrapped, you giant tin can!
+Dialogue: 100,0:09:20.00,0:09:22.17,Main-207+,Franky,0,0,0,,[FRANKY] Who you calling a tin can?
+Dialogue: 100,0:09:23.12,0:09:25.17,Main-207+,Franky,0,0,0,,Wapometal never loses its luster!
+Dialogue: 100,0:09:42.27,0:09:44.65,Main-207+,Samurai M,0,0,0,,[SAMURAI M] It's the Tobi Roppo!
+Dialogue: 100,0:09:52.90,0:09:56.20,Main-207+,Page One,0,0,0,,[PAGE ONE] Little pests. Where did they go?
+Dialogue: 100,0:09:56.83,0:09:59.79,Main-207+,Ulti,0,0,0,,[ULTI] I'm ever-ever\Nso cross, brother dear!
+Dialogue: 100,0:09:59.79,0:10:02.87,Main-207+,Ulti,0,0,0,,Why, I just might\Ncrush that bitch's head
+Dialogue: 100,0:10:02.87,0:10:04.92,Main-207+,Ulti,0,0,0,,into a thousand little pieces!
+Dialogue: 100,0:10:25.65,0:10:27.61,Main-207+,Sanji,0,0,0,,[gasps] Damn it! What is this?
+Dialogue: 100,0:10:28.48,0:10:30.28,Main-207+,Sanji,0,0,0,,[gasps] Get this crap off me!
+Dialogue: 100,0:10:30.28,0:10:32.94,Main-207+,Black Maria,0,0,0,,[BLACK MARIA] Don't tire yourself out already.
+Dialogue: 100,0:10:33.49,0:10:36.70,Main-207+,Black Maria,0,0,0,,After all, the fun's just starting.
+Dialogue: 100,0:10:37.24,0:10:38.87,Main-207-,Black Maria,0,0,0,,[SANJI gasps]
+Dialogue: 100,0:10:38.87,0:10:41.08,Main-207+,Black Maria,0,0,0,,[BLACK MARIA] Are you a gentleman, or not?
+Dialogue: 100,0:10:41.08,0:10:44.87,Main-207+,Black Maria,0,0,0,,You said you loved me.\NWas that a lie?
+Dialogue: 100,0:10:50.21,0:10:51.05,Main-207-,Black Maria,0,0,0,,[gasps]
+Dialogue: 100,0:10:51.67,0:10:54.05,Main-207-,Chopper,0,0,0,,[GIFTERS giggling]
+Dialogue: 100,0:10:54.05,0:10:56.80,Main-207+,Black Maria,0,0,0,,[BLACK MARIA chuckles] I've been\Nlooking for a cute pet like you.
+Dialogue: 100,0:10:56.80,0:10:59.14,Main-207+,Black Maria,0,0,0,,I think I just might\Nkeep you forever!
+Dialogue: 100,0:10:59.14,0:11:01.97,Main-207+,Sanji,0,0,0,,I already told you.\NI have to go!
+Dialogue: 100,0:11:01.97,0:11:04.94,Main-207+,Sanji,0,0,0,,My captain is counting\Non me! And yet...
+Dialogue: 100,0:11:05.48,0:11:08.23,Main-207-,Sanji,0,0,0,,[ALL chuckling]
+Dialogue: 100,0:11:08.23,0:11:09.40,Main-207+,Sanji,0,0,0,,[SANJI] There's women.
+Dialogue: 100,0:11:09.40,0:11:13.40,Main-207+,Sanji,0,0,0,,Everywhere I look,\Nladies, ladies, ladies!
+Dialogue: 100,0:11:16.57,0:11:19.53,Main-207+,Sanji,0,0,0,,Could this be... heaven?
+Dialogue: 100,0:11:20.66,0:11:23.04,Main-207+,Gifter C,0,0,0,,[GIFTER C gasps]\NI think the man's lost his mind.
+Dialogue: 100,0:11:23.04,0:11:24.00,Main-207+,Black Maria,0,0,0,,[BLACK MARIA chuckles] Yes, well.
+Dialogue: 100,0:11:24.00,0:11:26.33,Main-207+,Black Maria,0,0,0,,He's lucky he's still good-looking.
+Dialogue: 100,0:11:30.21,0:11:31.38,Main-207+,Who's-Who,0,0,0,,[sighs] Of course.
+Dialogue: 100,0:11:31.38,0:11:34.26,Main-207+,Who's-Who,0,0,0,,Straw Hat and his crew managed\Nto break through our forces.
+Dialogue: 100,0:11:34.26,0:11:36.26,Main-207+,Who's-Who,0,0,0,,That's no good for Kaido.
+Dialogue: 100,0:11:36.26,0:11:37.80,Main-207+,Who's-Who,0,0,0,,This is a real mess.
+Dialogue: 100,0:11:38.05,0:11:39.68,Main-207-,Who's-Who,0,0,0,,[WHO'S-WHO pirate a groans]
+Dialogue: 100,0:11:41.05,0:11:43.77,Main-207+,Who's-Who,0,0,0,,Could you hold on for a sec?
+Dialogue: 100,0:11:43.77,0:11:46.60,Main-207+,Who's-Who,0,0,0,,I don't like you\Npicking on my underlings.
+Dialogue: 100,0:11:48.31,0:11:49.27,Main-207+,Who's-Who,0,0,0,,[OTAMA] Hihimaru!
+Dialogue: 100,0:11:50.69,0:11:53.57,Main-207+,Who's-Who,0,0,0,,I thought a former warlord\Nwould show some restraint,
+Dialogue: 100,0:11:53.57,0:11:57.28,Main-207+,Who's-Who,0,0,0,,but you came out swinging\Nlike a common thug.
+Dialogue: 100,0:11:57.28,0:12:01.07,Main-207+,Jinbe,0,0,0,,[JINBE] I'll have you know, I'm the helmsman\Nof the Straw Hat Pirates now.
+Dialogue: 100,0:12:01.07,0:12:04.16,Main-207+,Jinbe,0,0,0,,If you want to speak of manners,\Nthen use my proper title!
+Dialogue: 100,0:12:04.16,0:12:07.00,Main-207+,Jinbe,0,0,0,,My mistake. It has been a while.
+Dialogue: 100,0:12:07.00,0:12:09.00,Main-207+,Jinbe,0,0,0,,But I saw you when\Nyou were a Warlord,
+Dialogue: 100,0:12:09.00,0:12:11.21,Main-207+,Jinbe,0,0,0,,so that stuck with me.
+Dialogue: 100,0:12:11.21,0:12:12.42,Main-207+,Jinbe,0,0,0,,You what?
+Dialogue: 100,0:12:13.13,0:12:15.30,Main-207+,Who's-Who,0,0,0,,Well, enough about all that.
+Dialogue: 100,0:12:15.30,0:12:18.22,Main-207+,Jinbe,0,0,0,,[JINBE] Out with it. Who are you?
+Dialogue: 100,0:12:18.22,0:12:21.34,Main-207+,Jinbe,0,0,0,,Who indeed. I do wonder.
+Dialogue: 100,0:12:21.34,0:12:26.14,Main-207+,Jinbe,0,0,0,,I'll find out soon either way\Nafter I tear off that mask.
+Dialogue: 100,0:12:27.94,0:12:29.90,Main-207+,Jinbe,0,0,0,,[chuckles] Not that easy, pal.
+Dialogue: 100,0:12:29.90,0:12:30.40,Main-207+,Jinbe,0,0,0,,It's a storehouse.
+Dialogue: 100,0:12:37.03,0:12:37.53,Main-207+,Yamato,0,0,0,,[SHINOBU] I
+Dialogue: 100,0:12:37.53,0:12:39.11,Main-207+,Yamato,0,0,0,,[YAMATO] But I doubt\Nanyone will come here,
+Dialogue: 100,0:12:39.11,0:12:40.91,Main-207+,Yamato,0,0,0,,so we can hide at least.
+Dialogue: 100,0:12:41.62,0:12:44.12,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] Uh,\Ndo you know what this is?
+Dialogue: 100,0:12:44.12,0:12:45.66,Main-207+,Yamato,0,0,0,,[YAMATO] A statue of a dragon.
+Dialogue: 100,0:12:46.08,0:12:48.20,Main-207+,Yamato,0,0,0,,It used to be at the entrance\Nof the island,
+Dialogue: 100,0:12:48.20,0:12:51.21,Main-207+,Yamato,0,0,0,,but my friend broke it,\Nso they tossed it in here.
+Dialogue: 100,0:12:51.88,0:12:53.08,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] Your friend?
+Dialogue: 100,0:12:55.21,0:12:56.71,Main-207+,Skull,0,0,0,,{\fad(0,650)}Several years ago,
+Dialogue: 100,0:12:57.76,0:13:00.30,Main-207+,Skull,0,0,0,,he came here in hopes\Nof killing my father.
+Dialogue: 100,0:13:09.56,0:13:12.19,Main-207+,Ace,0,0,0,,[ACE] That's weird. No one's here.
+Dialogue: 100,0:13:14.56,0:13:16.36,Main-207-,Yamato,0,0,0,,[YAMATO yells]
+Dialogue: 100,0:13:18.28,0:13:19.44,Main-207-,Yamato,0,0,0,,[YAMATO gasps]
+Dialogue: 100,0:13:21.86,0:13:23.53,Main-207+,Yamato,0,0,0,,Intruder alert!
+Dialogue: 100,0:13:24.32,0:13:26.99,Main-207+,Ace,0,0,0,,I'm here for Kaido, not for you!
+Dialogue: 100,0:13:26.99,0:13:28.79,Main-207-,Ace,0,0,0,,[grunts]
+Dialogue: 100,0:13:28.79,0:13:30.83,Main-207-,Narrator,0,0,0,,[BEAST PIRATES scream]
+Dialogue: 100,0:13:33.17,0:13:34.25,Main-207+,Cornelia,0,0,0,,[CORNELIA] What now, Ace?
+Dialogue: 100,0:13:34.25,0:13:36.75,Main-207+,Ace,0,0,0,,[ACE] I got this.\NYou guys save the kids.
+Dialogue: 100,0:13:36.75,0:13:38.05,Main-207+,Skull,0,0,0,,[SKULL] On it!
+Dialogue: 100,0:13:38.05,0:13:38.96,Main-207+,Cornelia,0,0,0,,[CORNELIA] Good luck!
+Dialogue: 100,0:13:41.84,0:13:43.68,Main-207+,Ace,0,0,0,,You're persistent, aren't ya?
+Dialogue: 100,0:13:49.10,0:13:52.10,Main-207+,Ace,0,0,0,,Who the hell are you?\NTell me your name!
+Dialogue: 100,0:13:52.10,0:13:54.35,Main-207+,Yamato,0,0,0,,You tell me yours!
+Dialogue: 100,0:13:54.35,0:13:55.61,Main-207-,Yamato,0,0,0,,[grunts]
+Dialogue: 100,0:13:58.28,0:13:59.78,Main-207+,Ace,0,0,0,,My name's Ace!
+Dialogue: 100,0:13:59.78,0:14:02.74,Main-207+,Ace,0,0,0,,And I'm not leaving\Ntill I take Kaido's head!
+Dialogue: 100,0:14:04.99,0:14:07.70,Main-207+,Cornelia,0,0,0,,[CORNELIA] I found them!\NOver here, hurry!
+Dialogue: 100,0:14:09.87,0:14:12.83,Main-207+,Cornelia,0,0,0,,Don't be afraid.\NWe came here to rescue you.
+Dialogue: 100,0:14:12.83,0:14:14.79,Main-207+,Cornelia,0,0,0,,Come on. Let's get you out of here.
+Dialogue: 100,0:14:15.21,0:14:16.71,Main-207-,Girls,0,0,0,,[GIRLS gasp]
+Dialogue: 100,0:14:17.21,0:14:17.75,Main-207-,Ace,0,0,0,,[ACE grunting]
+Dialogue: 100,0:14:24.01,0:14:25.84,Main-207+,Ace,0,0,0,,[ACE] You're pretty strong.
+Dialogue: 100,0:14:30.35,0:14:34.14,Main-207+,Cornelia,0,0,0,,[CORNELIA] Ace! We have the kids\Nwith us, everyone's okay.
+Dialogue: 100,0:14:34.14,0:14:37.61,Main-207+,Cornelia,0,0,0,,But the bad news is there's\Nno sign of Kaido anywhere here!
+Dialogue: 100,0:14:37.61,0:14:38.19,Main-207+,Ace,0,0,0,,[ACE] What?
+Dialogue: 100,0:14:38.19,0:14:40.90,Main-207+,Yamato,0,0,0,,My father is off on an expedition.
+Dialogue: 100,0:14:40.90,0:14:44.65,Main-207+,Yamato,0,0,0,,And not only him,\Nhis officers are gone, too!
+Dialogue: 100,0:14:45.03,0:14:46.11,Main-207+,Ace,0,0,0,,[MOMONOSUKE gasps] Your father?
+Dialogue: 100,0:14:47.41,0:14:48.87,Main-207+,Cornelia,0,0,0,,So Kaido has a daughter
+Dialogue: 100,0:14:48.87,0:14:50.74,Main-207+,Cornelia,0,0,0,,and he left her in charge\Nof the whole place?
+Dialogue: 100,0:14:53.04,0:14:54.96,Main-207+,Yamato,0,0,0,,I am Yamato!
+Dialogue: 100,0:14:54.96,0:14:58.25,Main-207+,Yamato,0,0,0,,Now I think it's time we all\Nstop this pointless violence!
+Dialogue: 100,0:14:58.25,0:15:00.55,Main-207+,Yamato,0,0,0,,If you have time\Nto wonder who I am,
+Dialogue: 100,0:15:00.55,0:15:02.21,Main-207+,Yamato,0,0,0,,get out of here right now,
+Dialogue: 100,0:15:02.21,0:15:05.38,Main-207+,Yamato,0,0,0,,and take those children\Nback to their families!
+Dialogue: 100,0:15:06.43,0:15:08.85,Main-207+,Ace,0,0,0,,I'd be happy to do just that.
+Dialogue: 100,0:15:08.85,0:15:11.43,Main-207+,Ace,0,0,0,,But will Kaido forgive you\Nfor letting us go?
+Dialogue: 100,0:15:11.43,0:15:14.89,Main-207+,Yamato,0,0,0,,I have no obligation\Nto protect this island for him.
+Dialogue: 100,0:15:24.15,0:15:26.86,Main-207+,Cornelia,0,0,0,,Ready? We'll have you\Nback home in no time!
+Dialogue: 100,0:15:26.86,0:15:29.20,Main-207+,Cornelia,0,0,0,,Don't worry! Your families\Nare waiting for you!
+Dialogue: 100,0:15:29.57,0:15:30.37,Main-207+,Girl,0,0,0,,Yes, of course.
+Dialogue: 100,0:15:30.37,0:15:33.20,Main-207+,Girl,0,0,0,,Thank you. Thank you. I mean it!
+Dialogue: 100,0:15:33.20,0:15:35.29,Main-207+,Leonero,0,0,0,,Are you sure you wanna\Nstay here, Ace?
+Dialogue: 100,0:15:35.29,0:15:36.66,Main-207+,Leonero,0,0,0,,We're heading back to the mainland,
+Dialogue: 100,0:15:36.66,0:15:38.12,Main-207+,Leonero,0,0,0,,so you'll be on your own for now.
+Dialogue: 100,0:15:38.12,0:15:40.79,Main-207+,Ace,0,0,0,,It's fine. Better to get\Nthose kids home.
+Dialogue: 100,0:15:40.79,0:15:42.84,Main-207+,Ace,0,0,0,,I'll catch up to you guys later.
+Dialogue: 100,0:15:47.47,0:15:48.59,Main-207+,Ace,0,0,0,,[ACE] You say you're not a captain,
+Dialogue: 100,0:15:48.59,0:15:50.30,Main-207+,Ace,0,0,0,,but there's no way\Nsomeone as strong as you
+Dialogue: 100,0:15:50.30,0:15:51.76,Main-207+,Ace,0,0,0,,would just hang around here.
+Dialogue: 100,0:15:52.76,0:15:53.68,Main-207+,Ace,0,0,0,,Gimme your worst!
+Dialogue: 100,0:15:53.68,0:15:54.64,Main-207+,Yamato,0,0,0,,[YAMATO] You want a fight?
+Dialogue: 100,0:15:54.64,0:15:57.31,Main-207+,Yamato,0,0,0,,That's fine!\NI was bored, anyway!
+Dialogue: 100,0:16:08.78,0:16:11.41,Main-207+,Ace,0,0,0,,{\fad(150,150)}Fire Fist!
+Dialogue: 100,0:16:24.67,0:16:25.59,Main-207-,Ace,0,0,0,,[BOTH gasp]
+Dialogue: 100,0:16:31.39,0:16:32.68,Main-207+,Ace,0,0,0,,[ACE] Something's up.
+Dialogue: 100,0:16:32.68,0:16:35.89,Main-207+,Ace,0,0,0,,If you're this strong, then why\Naren't you going out to sea?
+Dialogue: 100,0:16:36.72,0:16:38.85,Main-207+,Yamato,0,0,0,,It's his fault that I'm stuck here.
+Dialogue: 100,0:16:41.98,0:16:44.90,Main-207+,Yamato,0,0,0,,all because I was born his child.
+Dialogue: 100,0:16:44.90,0:16:47.82,Main-207+,Ace,0,0,0,,Oh, really? So it's\Nall your father's fault?
+Dialogue: 100,0:16:48.65,0:16:50.82,Main-207+,Ace,0,0,0,,[ACE] Aren't you just making excuses?
+Dialogue: 100,0:16:55.95,0:16:57.66,Main-207+,Ace,0,0,0,,Everyone's the same.
+Dialogue: 100,0:16:58.79,0:17:00.67,Main-207+,Ace,0,0,0,,We can't choose our parents.
+Dialogue: 100,0:17:00.67,0:17:02.17,Main-207+,Ace,0,0,0,,You gotta make do.
+Dialogue: 100,0:17:02.96,0:17:05.00,Main-207+,Yamato,0,0,0,,[YAMATO] Do you think I'm stupid?
+Dialogue: 100,0:17:05.00,0:17:07.13,Main-207+,Yamato,0,0,0,,You don't have to tell me that!
+Dialogue: 100,0:17:07.13,0:17:09.26,Main-207+,Ace,0,0,0,,You say you get it, but do you?
+Dialogue: 100,0:17:10.68,0:17:13.18,Main-207+,Ace,0,0,0,,You hate your father,\Nbut you've given him power.
+Dialogue: 100,0:17:13.18,0:17:15.76,Main-207+,Ace,0,0,0,,He chained your hands,\Nbut right now you're
+Dialogue: 100,0:17:15.76,0:17:17.98,Main-207+,Ace,0,0,0,,letting him chain your heart, too!
+Dialogue: 100,0:17:18.02,0:17:20.02,Main-207-,Yamato,0,0,0,,[YAMATO gasps]
+Dialogue: 100,0:17:20.02,0:17:20.81,Main-207-,Ace,0,0,0,,[yells]
+Dialogue: 100,0:17:37.04,0:17:40.54,Main-207+,Ace,0,0,0,,[ACE] Yamato, why don't you\Ntell me what you really want?
+Dialogue: 100,0:17:36.54,0:17:37.04,Main-207+,Ace,0,0,0,,Yamato! Why don't you tell me\Nwhat you really want?
+Dialogue: 100,0:18:14.11,0:18:15.62,Main-207+,Yamato,0,0,0,,I understand now.
+Dialogue: 100,0:18:16.28,0:18:18.87,Main-207+,Yamato,0,0,0,,Somewhere in my heart,\NI've been holding myself back.
+Dialogue: 100,0:18:20.04,0:18:23.50,Main-207+,Yamato,0,0,0,,Before I knew it,\NI was afraid to even say it.
+Dialogue: 100,0:18:23.50,0:18:26.96,Main-207+,Yamato,0,0,0,,That I want to sail the world\Non a grand adventure!
+Dialogue: 100,0:18:26.96,0:18:30.13,Main-207+,Yamato,0,0,0,,That I want to be like Oden\Nand live my life freely!
+Dialogue: 100,0:18:31.09,0:18:34.38,Main-207+,Yamato,0,0,0,,I'll go to the sea.
+Dialogue: 100,0:18:34.38,0:18:36.89,Main-207+,Yamato,0,0,0,,I'll find a way off of this island!
+Dialogue: 100,0:18:36.89,0:18:40.35,Main-207+,Yamato,0,0,0,,I'll find a way to be free,\Njust like I always dreamed!
+Dialogue: 100,0:18:44.02,0:18:46.31,Main-207+,Ace,0,0,0,,Yeah! Now you're talking, Yamato!
+Dialogue: 100,0:18:46.31,0:18:47.44,Main-207-,Ace,0,0,0,,[YAMATO gasps]
+Dialogue: 100,0:18:51.19,0:18:53.03,Main-207-,Yamato,0,0,0,,[YAMATO gasps]
+Dialogue: 100,0:19:00.16,0:19:01.45,Main-207+,Ace,0,0,0,,[ACE] Much better.
+Dialogue: 100,0:19:03.00,0:19:04.83,Main-207+,Ace,0,0,0,,Did that clear things up for ya?
+Dialogue: 100,0:19:18.43,0:19:21.56,Main-207+,Ace,0,0,0,,[ACE laughs] And he came home\Nall busted up again!
+Dialogue: 100,0:19:22.14,0:19:24.56,Main-207+,Ace,0,0,0,,I laugh, but he really gave me
+Dialogue: 100,0:19:24.56,0:19:25.85,Main-207+,Ace,0,0,0,,a lotta trouble when we were kids!
+Dialogue: 100,0:19:25.85,0:19:27.44,Main-207+,Ace,0,0,0,,That little dope.
+Dialogue: 100,0:19:27.44,0:19:29.52,Main-207+,Yamato,0,0,0,,[YAMATO laughs] Your brother\Nsounds like so much fun!
+Dialogue: 100,0:19:29.52,0:19:30.27,Main-207+,Yamato,0,0,0,,Hell yeah!
+Dialogue: 100,0:19:31.98,0:19:33.69,Main-207+,Yamato,0,0,0,,[giggles] So. Who are\Nthe top pirates right now?
+Dialogue: 100,0:19:31.48,0:19:31.98,Main-207+,Yamato,0,0,0,,[giggles] So who are the\Ntop pirates right now?
+Dialogue: 100,0:19:33.69,0:19:36.24,Main-207+,Yamato,0,0,0,,Is anyone our age making\Na name for themselves?
+Dialogue: 100,0:19:36.24,0:19:39.12,Main-207+,Ace,0,0,0,,People our age? Let me think.
+Dialogue: 100,0:19:39.12,0:19:42.16,Main-207+,Ace,0,0,0,,The girls are crazy for some\NCaven-something guy.
+Dialogue: 100,0:19:42.16,0:19:43.33,Main-207+,Yamato,0,0,0,,[YAMATO] Oh yeah?
+Dialogue: 100,0:19:43.33,0:19:45.66,Main-207+,Ace,0,0,0,,Well, nobody is on my\Nlevel just yet,
+Dialogue: 100,0:19:45.66,0:19:47.58,Main-207+,Ace,0,0,0,,but each sea has\Ntheir own tough guy.
+Dialogue: 100,0:19:47.58,0:19:49.92,Main-207+,Ace,0,0,0,,and one of them just might\Nmake it big someday!
+Dialogue: 100,0:19:49.92,0:19:51.59,Main-207+,Ace,0,0,0,,Like who, like who?
+Dialogue: 100,0:19:51.59,0:19:54.71,Main-207+,Ace,0,0,0,,[ACE] Kid in the South Blue\Nand Law in the north
+Dialogue: 100,0:19:54.71,0:19:56.68,Main-207+,Ace,0,0,0,,and Bege in the west.
+Dialogue: 100,0:19:57.34,0:19:59.18,Main-207+,Ace,0,0,0,,[ACE] But the toughest one\Nis gonna show up
+Dialogue: 100,0:19:59.18,0:19:59.68,Main-207+,Ace,0,0,0,,[ACE] The toughest one is gonna\Nshow up a few years from now,
+Dialogue: 100,0:19:59.68,0:20:00.97,Main-207+,Ace,0,0,0,,a few years from now,\Nand that's my brother!
+Dialogue: 100,0:20:00.97,0:20:02.72,Main-207+,Ace,0,0,0,,and that's my brother!
+Dialogue: 100,0:20:02.72,0:20:03.89,Main-207-,Ace,0,0,0,,[YAMATO gasps]
+Dialogue: 100,0:20:03.89,0:20:06.48,Main-207+,Ace,0,0,0,,You'll see! He's gonna\Nmake a big wave!
+Dialogue: 100,0:20:06.48,0:20:07.85,Main-207+,Yamato,0,0,0,,Okay, I get it.
+Dialogue: 100,0:20:07.85,0:20:09.81,Main-207+,Yamato,0,0,0,,You really love this\Nbrother of yours!
+Dialogue: 100,0:20:09.81,0:20:11.82,Main-207+,Yamato,0,0,0,,Yeah, so what?\NYou gotta problem?
+Dialogue: 100,0:20:11.82,0:20:13.52,Main-207+,Yamato,0,0,0,,Ow, cut it out!
+Dialogue: 100,0:20:13.52,0:20:15.44,Main-207+,Yamato,0,0,0,,How do you like it, you stupid jerk?
+Dialogue: 100,0:20:15.44,0:20:16.44,Main-207+,Ace,0,0,0,,It hurts!
+Dialogue: 100,0:20:16.44,0:20:19.66,Main-207-,Ace & Yamato,0,0,0,,[ACE, YAMATO laughing]
+Dialogue: 100,0:20:21.07,0:20:23.16,Main-207+,Yamato,0,0,0,,And as for this statue, the truth is
+Dialogue: 100,0:20:23.16,0:20:25.45,Main-207+,Yamato,0,0,0,,I'm the one who attacked it first.
+Dialogue: 100,0:20:26.75,0:20:28.25,Main-207+,Yamato,0,0,0,,[YAMATO] But then Ace said
+Dialogue: 100,0:20:28.25,0:20:31.00,Main-207+,Yamato,0,0,0,,"Tell Kaido that this\Nis a warning from me!
+Dialogue: 100,0:20:31.00,0:20:31.92,Main-207+,Yamato,0,0,0,,I'll be back some day
+Dialogue: 100,0:20:31.92,0:20:34.38,Main-207+,Yamato,0,0,0,,to give his real face\Nthe same treatment!"
+Dialogue: 100,0:20:34.38,0:20:35.50,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] I see.
+Dialogue: 100,0:20:35.50,0:20:37.13,Main-207+,Momonosuke,0,0,0,,I did not know there\Nwas a pirate who
+Dialogue: 100,0:20:37.13,0:20:39.72,Main-207+,Momonosuke,0,0,0,,tried to save the Land\Nof Wano in the past.
+Dialogue: 100,0:20:39.72,0:20:42.18,Main-207+,Yamato,0,0,0,,[YAMATO] My father was angry, of course,
+Dialogue: 100,0:20:42.18,0:20:44.60,Main-207+,Yamato,0,0,0,,but in the end, he never met Ace.
+Dialogue: 100,0:20:45.43,0:20:46.56,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE gasps] Your father?
+Dialogue: 100,0:20:46.56,0:20:47.81,Main-207+,Yamato,0,0,0,,That means...
+Dialogue: 100,0:20:47.81,0:20:51.23,Main-207+,Yamato,0,0,0,,Oh, yeah. Did I not tell you\NKaido's my father?
+Dialogue: 100,0:20:51.23,0:20:52.48,Main-207-,Yamato,0,0,0,,[BOTH scream]
+Dialogue: 100,0:20:53.15,0:20:55.44,Main-207+,Yamato,0,0,0,,[YAMATO gasps] Oh, no!
+Dialogue: 100,0:20:55.44,0:20:57.19,Main-207+,Yamato,0,0,0,,C'mon, guys, you don't\Nhave to be afraid of me!
+Dialogue: 100,0:20:57.19,0:20:59.99,Main-207+,Yamato,0,0,0,,I hate Kaido! Even more\Nthan you do, I bet!
+Dialogue: 100,0:20:59.99,0:21:01.95,Main-207+,Yamato,0,0,0,,I told you I'm Oden, right?
+Dialogue: 100,0:21:01.95,0:21:03.41,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] That only\Nfills us with more doubt!
+Dialogue: 100,0:21:03.41,0:21:05.08,Main-207+,Yamato,0,0,0,,Should I explain it again?
+Dialogue: 100,0:21:05.08,0:21:06.83,Main-207+,Yamato,0,0,0,,Kaido's my enemy, okay?
+Dialogue: 100,0:21:06.83,0:21:09.04,Main-207+,Yamato,0,0,0,,I dream of sailing\Non a big adventure!
+Dialogue: 100,0:21:09.04,0:21:11.33,Main-207+,Yamato,0,0,0,,I'm Oden, who only\Nwants to be free!
+Dialogue: 100,0:21:11.33,0:21:13.17,Main-207+,Yamato,0,0,0,,Yes, sir. As you say.
+Dialogue: 100,0:21:13.17,0:21:15.42,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] We are at\Nyour mercy, mighty lord.
+Dialogue: 100,0:21:15.42,0:21:16.67,Main-207+,Yamato,0,0,0,,[YAMATO] Stop acting like that!
+Dialogue: 100,0:21:16.67,0:21:17.92,Main-207+,Yamato,0,0,0,,We're friends, aren't we?
+Dialogue: 100,0:21:17.92,0:21:19.34,Main-207+,Momonosuke,0,0,0,,But wait, Yamato.
+Dialogue: 100,0:21:19.34,0:21:22.84,Main-207+,Momonosuke,0,0,0,,This man who tried to save the Land\Nof Wano, where is he now?
+Dialogue: 100,0:21:22.84,0:21:25.76,Main-207+,Yamato,0,0,0,,[YAMATO] Well, Ace died two years ago.
+Dialogue: 100,0:21:25.76,0:21:26.76,Main-207-,Momonosuke,0,0,0,,[MOMONOSUKE gasps]
+Dialogue: 100,0:21:26.76,0:21:29.39,Main-207+,Tama,0,0,0,,You knew Ace?\NI didn't see that one coming!
+Dialogue: 100,0:21:29.39,0:21:31.60,Main-207+,Tama,0,0,0,,[OTAMA] Yeah! We were best buddies!
+Dialogue: 100,0:21:31.60,0:21:34.02,Main-207+,Tama,0,0,0,,I've been working so hard\Nto become a kunoichi,
+Dialogue: 100,0:21:34.02,0:21:36.73,Main-207+,Tama,0,0,0,,waiting for him to come\Nback to see me.
+Dialogue: 100,0:21:36.73,0:21:38.19,Main-207+,Tama,0,0,0,,But mean ole Luffy couldn't even
+Dialogue: 100,0:21:38.19,0:21:39.86,Main-207+,Tama,0,0,0,,break the news to me gently.
+Dialogue: 100,0:21:41.24,0:21:42.45,Main-207+,Luffy,0,0,0,,Did the fire fix me?
+Dialogue: 100,0:21:42.45,0:21:43.95,Flashbacks-207+,Luffy,0,0,0,,[LUFFY] Ace is dead now.
+Dialogue: 100,0:21:44.74,0:21:46.62,Main-207+,Tama,0,0,0,,[OTAMA] He just said it\Nout of the blue.
+Dialogue: 100,0:21:46.62,0:21:49.33,Main-207+,Tama,0,0,0,,It broke my heart\Ninto a thousand pieces.
+Dialogue: 100,0:21:49.33,0:21:52.25,Main-207+,Nami,0,0,0,,Sorry. He can be\Nlike that sometimes.
+Dialogue: 100,0:21:52.25,0:21:53.71,Main-207+,Nami,0,0,0,,He didn't mean to hurt you.
+Dialogue: 100,0:21:53.71,0:21:55.63,Main-207+,Nami,0,0,0,,But y'know, Otama
+Dialogue: 100,0:21:55.63,0:21:58.00,Main-207+,Nami,0,0,0,,Luffy's been through\Na lot of pain, too.
+Dialogue: 100,0:21:58.07,0:21:59.66,Main-207+,Nami,0,0,0,,{\an1\q2\pos(750.5,1053)}– It was tough.\N– Huh?
+Dialogue: 100,0:22:01.51,0:22:03.84,Main-207+,Queen,0,0,0,,Stop screwing up my party!
+Dialogue: 100,0:22:08.01,0:22:11.68,Main-207+,Queen,0,0,0,,Yo, losers!\NPluck that turkey's wings!
+Dialogue: 100,0:22:12.06,0:22:12.64,Main-207-,Momonosuke,0,0,0,,[BEAST PIRATES gasp]
+Dialogue: 100,0:22:12.64,0:22:15.77,Main-207+,Queen,0,0,0,,Don't just stand there,\Nkill that bozo!
+Dialogue: 100,0:22:17.19,0:22:18.32,Main-207+,Beast Pirate A,0,0,0,,Doesn't seem right.
+Dialogue: 100,0:22:18.32,0:22:20.40,Main-207+,Beast Pirate A,0,0,0,,I mean, that guy saved our lives!
+Dialogue: 100,0:22:20.40,0:22:21.57,Main-207+,Beast Pirate A,0,0,0,,Yeah. I know.
+Dialogue: 100,0:22:21.57,0:22:24.11,Main-207+,Queen,0,0,0,,But the boss will\Nkill us if we disobey!
+Dialogue: 100,0:22:25.03,0:22:27.58,Main-207+,Queen,0,0,0,,Do you want me\Nto smash your heads in?
+Dialogue: 100,0:22:27.58,0:22:30.12,Main-207+,Queen,0,0,0,,Now get your asses in there!
+Dialogue: 100,0:22:30.83,0:22:34.42,Main-207-,Marco,0,0,0,,[BEAST PIRATES yell]
+Dialogue: 100,0:22:34.83,0:22:36.54,Main-207+,Marco,0,0,0,,[MARCO] To be honest,\NI wasn't planning on
+Dialogue: 100,0:22:36.54,0:22:38.71,Main-207+,Marco,0,0,0,,going after Kaido, myself.
+Dialogue: 100,0:22:38.92,0:22:39.59,Main-207-,Marco,0,0,0,,[ROBIN, BROOK gasp]
+Dialogue: 100,0:22:39.59,0:22:41.71,Main-207+,Marco,0,0,0,,Nico Robin! Mister Bones!
+Dialogue: 100,0:22:41.71,0:22:45.47,Main-207+,Marco,0,0,0,,Do what you gotta do!\NRun to the castle!
+Dialogue: 100,0:22:45.47,0:22:46.76,Main-207+,Marco,0,0,0,,That's fine with me.
+Dialogue: 100,0:22:46.76,0:22:48.64,Main-207+,Beast Pirate A,0,0,0,,If you insist, then we're off!
+Dialogue: 100,0:22:48.64,0:22:51.02,Main-207+,Beast Pirate A,0,0,0,,You're gonna suffer, Marco!
+Dialogue: 100,0:22:51.31,0:22:52.27,Main-207-,Beast Pirate A,0,0,0,,[cackles]
+Dialogue: 100,0:22:58.82,0:23:00.57,Main-207+,Beast Pirate A,0,0,0,,Thought you could\Ntake all of us, huh?
+Dialogue: 100,0:23:00.57,0:23:02.24,Main-207+,Beast Pirate A,0,0,0,,You walked straight into your grave!
+Dialogue: 100,0:23:11.08,0:23:11.66,Main-207-,Marco,0,0,0,,[gasps]
+Dialogue: 100,0:23:13.12,0:23:14.46,Main-207+,Marco,0,0,0,,You guys ready?
+Dialogue: 100,0:23:14.87,0:23:16.37,Main-207+,Zoro,0,0,0,,Let's do this!
+Dialogue: 100,0:23:35.60,0:23:37.19,Main-207+,Queen,0,0,0,,C'mon, now how is that fair?
+Dialogue: 100,0:23:37.98,0:23:39.77,Main-207+,Marco,0,0,0,,This is great!
+Dialogue: 100,0:23:39.77,0:23:42.73,Main-207+,Marco,0,0,0,,[MARCO] You're about to face off\Nwith an Emperor, you know!
+Dialogue: 100,0:23:42.73,0:23:44.28,Main-207+,Marco,0,0,0,,You're not nervous at all?
+Dialogue: 100,0:23:44.65,0:23:45.70,Main-207+,Zoro,0,0,0,,[ZORO] Of course not.
+Dialogue: 100,0:23:45.70,0:23:47.16,Main-207+,Zoro,0,0,0,,What good would that do?
+Dialogue: 100,0:23:47.16,0:23:50.62,Main-207+,Marco,0,0,0,,My captain gives the order\Nand I follow. Simple as that.
+Dialogue: 100,0:23:50.95,0:23:53.45,Main-207+,Marco,0,0,0,,[MARCO] I'm counting on\NStraw Hat to pull through,
+Dialogue: 100,0:23:53.45,0:23:57.16,Main-207+,Marco,0,0,0,,and not just him, everyone\Nfrom the Worst Generation.
+Dialogue: 100,0:23:59.04,0:24:00.29,Thoughts-207+,Marco,0,0,0,,[MARCO] I wonder what Ace would've said
+Dialogue: 100,0:24:00.29,0:24:01.96,Thoughts-207+,Marco,0,0,0,,if he knew his brother\Nwas picking a fight
+Dialogue: 100,0:24:01.96,0:24:03.67,Thoughts-207+,Marco,0,0,0,,with an Emperor of the Sea.
+Dialogue: 100,0:24:04.59,0:24:06.30,Main-207+,Marco,0,0,0,,I'm begging. C'mon!
+Dialogue: 100,0:24:06.30,0:24:08.80,Main-207+,Whitebeard,0,0,0,,I said no. Now drop it!
+Dialogue: 100,0:24:11.64,0:24:14.10,Main-207+,Whitebeard,0,0,0,,[WHITEBEARD] How many times\Ndo we have to go over this?
+Dialogue: 100,0:24:14.72,0:24:17.35,Main-207+,Whitebeard,0,0,0,,I told you who the Second\NDivision Commander was
+Dialogue: 100,0:24:17.35,0:24:19.40,Main-207+,Whitebeard,0,0,0,,before you, didn't I?
+Dialogue: 100,0:24:19.40,0:24:22.69,Main-207+,Whitebeard,0,0,0,,And I told you why\Nthe position was vacant?
+Dialogue: 100,0:24:22.69,0:24:26.15,Main-207+,Izo,0,0,0,,Wano's isolationist policy\Nplayed a part in that, too.
+Dialogue: 100,0:24:26.15,0:24:27.24,Main-207+,Izo,0,0,0,,We didn't know.
+Dialogue: 100,0:24:27.74,0:24:31.16,Main-207+,Izo,0,0,0,,In other words,\Nsince no info got in or out,
+Dialogue: 100,0:24:31.16,0:24:34.37,Main-207+,Izo,0,0,0,,it was years before\Nwe heard Lord Oden died.
+Dialogue: 100,0:24:34.87,0:24:38.16,Main-207+,Marco,0,0,0,,We thought about forcing our way\Ninto Wano and starting a fight,
+Dialogue: 100,0:24:38.16,0:24:41.08,Main-207+,Marco,0,0,0,,but there's a hundred different\Nways that plan could go south.
+Dialogue: 100,0:24:41.08,0:24:44.17,Main-207+,Marco,0,0,0,,Win or lose, it'd take a heavy toll.
+Dialogue: 100,0:24:44.17,0:24:45.42,Main-207+,Ace,0,0,0,,Y'think so?
+Dialogue: 100,0:24:46.05,0:24:49.26,Main-207+,Ace,0,0,0,,Fine! Then why don't you\Nlet me go alone?
+Dialogue: 100,0:24:51.76,0:24:54.14,Main-207+,Ace,0,0,0,,[ACE] I made a promise.
+Dialogue: 100,0:24:54.64,0:24:58.43,Main-207+,Whitebeard,0,0,0,,Even Kozuki Oden\Ncouldn't defeat Kaido.
+Dialogue: 100,0:25:02.77,0:25:05.65,Main-207+,Whitebeard,0,0,0,,[WHITEBEARD] Don't overestimate yourself!
+Dialogue: 100,0:25:05.65,0:25:08.61,Main-207+,Whitebeard,0,0,0,,He'd crush you! Now sit down!
+Dialogue: 100,0:25:20.62,0:25:24.04,Main-207+,Blackbeard,0,0,0,,[laughs] Yeah, I remember\Nhow strong that Oden guy was!
+Dialogue: 100,0:25:24.04,0:25:25.96,Main-207+,Blackbeard,0,0,0,,But I know how you feel, Ace.
+Dialogue: 100,0:25:25.96,0:25:28.72,Main-207+,Blackbeard,0,0,0,,We're all searching\Nfor fame. For glory.
+Dialogue: 100,0:25:28.72,0:25:31.22,Main-207+,Marco,0,0,0,,It's not always about that.
+Dialogue: 100,0:25:31.22,0:25:34.93,Main-207+,Marco,0,0,0,,You don't get it, Teach.\NAce isn't looking for a prize.
+Dialogue: 100,0:25:36.39,0:25:37.47,Main-207+,Ace,0,0,0,,[ACE] Damn it.
+Dialogue: 100,0:25:37.47,0:25:38.22,Main-207+,Ace,0,0,0,,Hm?
+Dialogue: 100,0:25:40.73,0:25:42.90,Main-207+,Ace,0,0,0,,[ACE] I have to get stronger.
+Dialogue: 100,0:25:42.90,0:25:45.40,Main-207+,Ace,0,0,0,,I have to keep my promise!
+Dialogue: 100,0:25:45.40,0:25:48.36,Main-207+,Marco,0,0,0,,That's a heavy weight\Nyou decided to carry, Ace.
+Dialogue: 100,0:25:48.36,0:25:49.61,Main-207+,Marco,0,0,0,,I'm just saying.
+Dialogue: 100,0:25:49.90,0:25:52.74,Main-207+,Izo,0,0,0,,So if Pops ever lets you go, call me.
+Dialogue: 100,0:25:52.74,0:25:54.66,Main-207+,Izo,0,0,0,,I'd be happy to fight by your side.
+Dialogue: 100,0:25:54.66,0:25:56.70,Main-207+,Marco,0,0,0,,You can count me in, too.
+Dialogue: 100,0:25:57.45,0:26:00.25,Main-207+,Ace,0,0,0,,Oh yeah? Then we can win, easy.
+Dialogue: 100,0:26:00.25,0:26:01.00,Main-207-,Ace,0,0,0,,[gasps]
+Dialogue: 100,0:26:02.12,0:26:05.17,Main-207+,Marco,0,0,0,,[MARCO] A little optimism\Nis good, but come on.
+Dialogue: 100,0:26:05.17,0:26:07.09,Main-207-,Marco,0,0,0,,[laughs]
+Dialogue: 100,0:26:18.81,0:26:21.35,Main-207+,Queen,0,0,0,,[QUEEN] Come on, Marco,\Nyou don't really think
+Dialogue: 100,0:26:21.35,0:26:24.10,Main-207+,Queen,0,0,0,,we're just gonna stand here\Nand let you fly away!
+Dialogue: 100,0:26:24.10,0:26:27.52,Main-207+,Queen,0,0,0,,Besides, all those samurai\Nare probably dead!
+Dialogue: 100,0:26:27.52,0:26:29.07,Main-207+,Queen,0,0,0,,Why even bother?
+Dialogue: 100,0:26:29.69,0:26:31.36,Main-207+,King,0,0,0,,{\an8}[KING] Once we finish off Oden's son,
+Dialogue: 100,0:26:31.36,0:26:33.11,Main-207+,King,0,0,0,,{\an8}this fight will be over.
+Dialogue: 100,0:26:33.11,0:26:36.41,Main-207+,King,0,0,0,,{\an8}He will die along with the old\NWano, and from its ashes,
+Dialogue: 100,0:26:36.41,0:26:39.70,Main-207+,King,0,0,0,,{\an8}the pirate empire of New\NOnigashima will be born!
+Dialogue: 100,0:26:40.12,0:26:41.91,Main-207+,Marco,0,0,0,,[MARCO] You really think it's that easy?
+Dialogue: 100,0:26:41.91,0:26:43.58,Main-207+,Marco,0,0,0,,You're in for a rude awakening!
+Dialogue: 100,0:26:43.58,0:26:46.00,Main-207+,Queen,0,0,0,,[QUEEN] Shut yer trap, bird brain!
+Dialogue: 100,0:26:52.72,0:26:55.22,Main-207+,Queen,0,0,0,,[QUEEN] Damn it!\NWhat kind of power is that?
+Dialogue: 100,0:26:55.22,0:26:56.72,Main-207+,Queen,0,0,0,,Is this guy invincible?
+Dialogue: 100,0:26:58.68,0:26:59.85,Main-207+,Marco,0,0,0,,[MARCO] Be careful.
+Dialogue: 100,0:26:59.85,0:27:02.60,Main-207+,Marco,0,0,0,,You guys are facing\Na new generation now!
+Dialogue: 100,0:27:02.60,0:27:05.23,Main-207+,Queen,0,0,0,,[QUEEN] The Beast Pirates\Nwill destroy you
+Dialogue: 100,0:27:05.23,0:27:08.02,Main-207+,Queen,0,0,0,,and dominate the new era!
+Dialogue: 100,0:27:11.15,0:27:11.73,Main-207-,Marco,0,0,0,,[MARCO grunts]
+Dialogue: 100,0:27:13.94,0:27:14.82,Main-207-,King,0,0,0,,[KING gasps]
+Dialogue: 100,0:27:17.45,0:27:18.66,Main-207+,Queen,0,0,0,,[QUEEN] Dammit!
+Dialogue: 100,0:27:20.95,0:27:24.33,Main-207+,Zoro,0,0,0,,[ZORO] Marco, forget\Nthese losers, let's go!
+Dialogue: 100,0:27:24.66,0:27:25.96,Main-207+,Marco,0,0,0,,[MARCO] Get ready. On three.
+Dialogue: 100,0:27:25.96,0:27:26.46,Main-207+,Zoro,0,0,0,,I wasn't ready!
+Dialogue: 100,0:27:26.00,0:27:28.33,Main-207+,,0,0,0,,{\an1\q2\pos(842.5,1053)}– What?\N– Three!
+Dialogue: 100,0:27:30.25,0:27:32.50,Main-207-,Zoro,0,0,0,,[ZORO yells]
+Dialogue: 100,0:27:50.06,0:27:52.82,Main-207+,Yamato,0,0,0,,Um, yeah. I thought you knew.
+Dialogue: 100,0:27:52.82,0:27:55.36,Main-207+,Yamato,0,0,0,,Like I said, he kinda sounded cold
+Dialogue: 100,0:27:55.36,0:27:57.36,Main-207+,Yamato,0,0,0,,when he talked about his death.
+Dialogue: 100,0:27:58.30,0:28:00.14,Flashbacks-207+,Yamato,0,0,0,,{\t(1044,1770,1,\c&HFBFBFB&\3c&HFBFBFB&\4c&HFBFBFB&)}But Ace is dead now.
+Dialogue: 100,0:28:02.03,0:28:02.54,Main-207+,Yamato,0,0,0,,jerk!
+Dialogue: 100,0:28:01.53,0:28:02.03,Main-207+,Yamato,0,0,0,,I was the jerk!
+Dialogue: 100,0:28:02.54,0:28:04.45,Main-207+,Yamato,0,0,0,,I said awful things to Luffy!
+Dialogue: 100,0:28:04.45,0:28:06.00,Main-207+,Yamato,0,0,0,,I wouldn't worry,
+Dialogue: 100,0:28:06.00,0:28:09.71,Main-207+,Yamato,0,0,0,,that's just Luffy being\NLuffy, it'll be okay!
+Dialogue: 100,0:28:09.71,0:28:10.50,Main-207+,Yamato,0,0,0,,Yeah, but...
+Dialogue: 100,0:28:10.92,0:28:15.01,Main-207+,Yamato,0,0,0,,Big Bro! I gotta tell him I'm sorry!
+Dialogue: 100,0:28:15.01,0:28:17.55,Main-207+,Yamato,0,0,0,,I told you not to worry, right?
+Dialogue: 100,0:28:17.55,0:28:19.89,Main-207+,Yamato,0,0,0,,Well, anyway,\Nwe should work on that plan
+Dialogue: 100,0:28:19.89,0:28:20.39,Main-207+,Yamato,0,0,0,,We all know
+Dialogue: 100,0:28:20.39,0:28:22.10,Main-207+,Yamato,0,0,0,,you came up with, Otama!
+Dialogue: 100,0:28:22.10,0:28:23.35,Main-207+,Shinobu,0,0,0,,I know you got this!
+Dialogue: 100,0:28:27.81,0:28:34.57,Main-207+,Narrator,0,0,0,,Huh? W-Wait, so Roger had a son,\Nand he's Luffy's brother?
+Dialogue: 100,0:28:34.57,0:28:36.78,Main-207+,Narrator,0,0,0,,That's quite the friend you made!
+Dialogue: 100,0:28:36.78,0:28:39.53,Main-207+,Yamato,0,0,0,,[YAMATO] Yeah. Can you believe it?
+Dialogue: 100,0:28:39.53,0:28:42.49,Main-207+,Yamato,0,0,0,,Without knowing that,\Nyou brought Luffy to Wano!
+Dialogue: 100,0:28:42.49,0:28:43.91,Main-207+,Yamato,0,0,0,,[MOMONOSUKE] Indeed we did.
+Dialogue: 100,0:28:44.24,0:28:47.33,Main-207+,Yamato,0,0,0,,Pirates are as numerous\Nas stars in the sky,
+Dialogue: 100,0:28:47.33,0:28:48.96,Main-207+,Yamato,0,0,0,,and yet you met him.
+Dialogue: 100,0:28:48.96,0:28:51.67,Main-207+,Yamato,0,0,0,,Ace's promise will finally come true.
+Dialogue: 100,0:28:51.67,0:28:54.25,Main-207+,Yamato,0,0,0,,This can't be anything but destiny!
+Dialogue: 100,0:28:56.55,0:28:58.80,Main-207+,Yamato,0,0,0,,[YAMATO] I mean,\Nthe answer's in front of us.
+Dialogue: 100,0:28:58.80,0:28:59.93,Main-207+,Yamato,0,0,0,,The will of "D."
+Dialogue: 100,0:29:00.34,0:29:02.30,Main-207+,Yamato,0,0,0,,It's right there in Luffy's name!
+Dialogue: 100,0:29:02.30,0:29:03.30,Main-207-,Yamato,0,0,0,,[gasps]
+Dialogue: 100,0:29:18.19,0:29:19.36,Main-207+,Ace,0,0,0,,[laughs] Yummy!
+Dialogue: 100,0:29:23.45,0:29:25.62,Main-207+,Prometheus,0,0,0,,Oh yeah, tasty!
+Dialogue: 100,0:29:28.83,0:29:31.54,Main-207-,Zeus,0,0,0,,[ZEUS chewing]
+Dialogue: 100,0:29:31.54,0:29:33.83,Main-207+,Zeus,0,0,0,,[ZEUS] Now that's a snack!
+Dialogue: 100,0:29:37.17,0:29:40.05,Main-207+,Yamato,0,0,0,,[ZEUS] Good! I was so hungry!
+Dialogue: 100,0:29:40.05,0:29:45.01,Main-207+,Yamato,0,0,0,,But now I'm full.\NFull of raw power.
+Dialogue: 100,0:29:45.01,0:29:47.18,Main-207+,Yamato,0,0,0,,You boys enjoy your meal?
+Dialogue: 100,0:29:47.18,0:29:48.64,Main-207+,Yamato,0,0,0,,Yes, Mama!
+Dialogue: 100,0:29:48.64,0:29:50.18,Main-207+,Yamato,0,0,0,,I'm good to go!
+Dialogue: 100,0:29:52.19,0:29:54.73,Main-207+,Yamato,0,0,0,,[BIG MOM] Well, time's a wastin'!
+Dialogue: 100,0:30:06.49,0:30:09.16,Main-207+,Big Mom,0,0,0,,[BIG MOM] Straw Hat still hasn't shown up?
+Dialogue: 100,0:30:09.16,0:30:11.04,Main-207+,Big Mom,0,0,0,,Here's the deal, Kaido!
+Dialogue: 100,0:30:11.04,0:30:13.50,Main-207+,Big Mom,0,0,0,,Kill as many of the Straw\NHats as you like,
+Dialogue: 100,0:30:13.50,0:30:16.92,Main-207+,Big Mom,0,0,0,,but Miss Nico Robin\Nis coming with me.
+Dialogue: 100,0:30:16.92,0:30:18.46,Main-207+,Kaido,0,0,0,,Why do you need her?
+Dialogue: 100,0:30:18.46,0:30:21.80,Main-207+,Kaido,0,0,0,,Can't your three-eyed daughter\Nread the ancient text as well?
+Dialogue: 100,0:30:21.80,0:30:24.30,Main-207+,Big Mom,0,0,0,,Y'mean Pudding? I don't know!
+Dialogue: 100,0:30:24.30,0:30:27.56,Main-207+,Big Mom,0,0,0,,Her True Eye hasn't awakened.\NShe's too damn slow!
+Dialogue: 100,0:30:27.56,0:30:30.98,Main-207+,Kaido,0,0,0,,Fine. Have it your way, then.
+Dialogue: 100,0:30:33.60,0:30:34.19,Main-207-,Shishilian,0,0,0,,[gasps]
+Dialogue: 100,0:30:34.19,0:30:35.98,Main-207+,Shishilian,0,0,0,,Humble though our\Nstrength may be,
+Dialogue: 100,0:30:35.98,0:30:37.69,Main-207+,Shishilian,0,0,0,,we have held this staircase.
+Dialogue: 100,0:30:37.69,0:30:39.23,Main-207+,Shishilian,0,0,0,,Proceed this way.
+Dialogue: 100,0:30:39.23,0:30:41.74,Main-207+,Shishilian,0,0,0,,It shall lead you-gara\Nto the castle roof.
+Dialogue: 100,0:30:42.15,0:30:44.20,Main-207+,Shishilian,0,0,0,,Wow, thanks, Lion Viper!
+Dialogue: 100,0:30:44.20,0:30:45.86,Main-207+,Shishilian,0,0,0,,[SHISHILIAN] It's Shishilian.
+Dialogue: 100,0:30:45.86,0:30:48.20,Main-207+,Shishilian,0,0,0,,I won't forget how\Nyou helped Raizo!
+Dialogue: 100,0:30:48.20,0:30:49.54,Main-207+,Luffy,0,0,0,,You guys are really brave,
+Dialogue: 100,0:30:49.54,0:30:52.00,Main-207+,Luffy,0,0,0,,so promise me you'll hang in there.
+Dialogue: 100,0:30:52.00,0:30:55.29,Main-207+,Luffy,0,0,0,,Don't you worry, I'll handle Kaido.
+Dialogue: 100,0:30:55.29,0:30:57.67,Main-207-,SDH,0,0,0,,[minks cheering]
+Dialogue: 100,0:31:00.88,0:31:04.13,Main-207+,Big Mom,0,0,0,,[BIG MOM] Now, where exactly\Nare you gonna drop this island?
+Dialogue: 100,0:31:04.13,0:31:05.72,Main-207+,Kaido,0,0,0,,[KAIDO] In the middle of the capital.
+Dialogue: 100,0:31:05.72,0:31:08.14,Main-207+,Kaido,0,0,0,,There's a castle there\Nthat symbolizes the Kozuki.
+Dialogue: 100,0:31:11.06,0:31:13.68,Main-207+,Big Mom,0,0,0,,[laughs] You're not concerned\Nabout all the casualties?
+Dialogue: 100,0:31:13.68,0:31:15.48,Main-207+,Big Mom,0,0,0,,They're having a festival,\Naren't they?
+Dialogue: 100,0:31:15.48,0:31:17.48,Main-207+,Kaido,0,0,0,,That a joke?
+Dialogue: 100,0:31:17.48,0:31:19.52,Main-207+,Kaido,0,0,0,,Y'think slaves\Nare that hard to come by?
+Dialogue: 100,0:31:24.03,0:31:26.95,Main-207+,Kaido,0,0,0,,{\3c&HFFFFFF&\4c&HFFFFFF&\t(0,517,1,\3c&H000000&\4c&H000000&)\q2}[KAIDO] The new capital\Nwill be a sight to behold.
+Dialogue: 100,0:31:26.95,0:31:31.45,Main-207+,Big Mom,0,0,0,,Oh! Is that where it's hidden?
+Dialogue: 100,0:31:31.45,0:31:32.66,Main-207+,Big Mom,0,0,0,,The Road Poneglyph?
+Dialogue: 100,0:31:33.79,0:31:36.71,Main-207+,Big Mom,0,0,0,,You're not even trying\Nto hide your true intentions!
+Dialogue: 100,0:31:36.71,0:31:40.42,Main-207+,Big Mom,0,0,0,,Oh, get over it!\NThis isn't some battle of wits!
+Dialogue: 100,0:31:40.42,0:31:41.84,Main-207+,Big Mom,0,0,0,,Even after all this time,
+Dialogue: 100,0:31:41.84,0:31:44.38,Main-207+,Big Mom,0,0,0,,you're still like\Na little brother to me!
+Dialogue: 100,0:31:44.38,0:31:46.63,Main-207+,Big Mom,0,0,0,,That said, let me remind you.
+Dialogue: 100,0:31:46.63,0:31:49.55,Main-207+,Big Mom,0,0,0,,That day in God Valley,\Nwhen Rocks came to an end,
+Dialogue: 100,0:31:49.55,0:31:53.47,Main-207+,Big Mom,0,0,0,,it was me who gave you\Nthe Mythical Fish-Fish Fruit!
+Dialogue: 100,0:31:54.14,0:31:57.27,Main-207+,Big Mom,0,0,0,,That's a debt you'll owe\Nfor the rest of your life.
+Dialogue: 100,0:31:57.77,0:31:59.65,Main-207+,Kaido,0,0,0,,[KAIDO] Say what you like.
+Dialogue: 100,0:31:59.90,0:32:01.82,Main-207-,Kaido,0,0,0,,[BIG MOM chuckles]
+Dialogue: 100,0:32:05.36,0:32:08.24,Main-207+,Kaido,0,0,0,,[KAIDO] We'll settle this\Nafter we get our treasure.
+Dialogue: 100,0:32:08.24,0:32:10.91,Main-207+,Both,0,0,0,,{\pos(480,1057)}Let's get the One Piece!
+Dialogue: 100,0:32:08.24,0:32:10.91,Main-207+,Both,0,0,0,,{\pos(1440,1057)}Let's get the One Piece!
+Dialogue: 100,0:32:10.66,0:32:11.16,Main-207+,Both,0,0,0,,[BOTH] The One Piece, that is!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 2,0:01:34.78,0:01:39.62,Episode-Title-207+,,0,0,0,,{\q2\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.6\fad(734,0)}The Sake I Brewed to Drink With You
+Dialogue: 1,0:01:34.78,0:01:39.62,Episode-Title-207+,,0,0,0,,{\q2\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\fad(734,0)\t(692,734,\1a&H00&)}The Sake I Brewed to Drink With You
+Dialogue: 0,0:02:06.48,0:02:08.94,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx75\fscy75\fad(480,0)\pos(960,75)\3c&HF4F3F4&\1a&HFF&\t(438,480,\1a&H00&)}Marco the Phoenix\N\NFormer Whitebeard Pirate
+Dialogue: 1,0:02:06.48,0:02:08.94,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx75\fscy75\fad(480,0)\pos(960,75)}Marco the Phoenix\N\NFormer Whitebeard Pirate
+Dialogue: 0,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(1306,760)\bord4\blur0.8\fad(435,0)\1a&HFF&\t(393,435,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Miyagi, Mink Doctor
+Dialogue: 1,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(1306,760)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Miyagi, Mink Doctor
+Dialogue: 1,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(1306,760)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Miyagi, Mink Doctor
+Dialogue: 0,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(544,785)\bord4\blur0.8\fad(435,0)\1a&HFF&\t(393,435,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Tristan, Mink Nurse
+Dialogue: 1,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(544,785)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Tristan, Mink Nurse
+Dialogue: 1,0:03:09.63,0:03:12.05,Captions-207+,,0,0,0,,{\an2\pos(544,785)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Tristan, Mink Nurse
+Dialogue: 0,0:06:46.89,0:06:50.93,Captions-207+,,0,0,0,,{\an2\pos(800,690)\bord3\blur0.8\fad(435,0)\1a&HFF&\t(393,435,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx75\fscy75}X Drake\N{\fscx50\fscy50\bord2}Formerly of the Soaring Six\NAncient Saur-Saur Fruit: Allosaurus
+Dialogue: 1,0:06:46.89,0:06:50.93,Captions-207+,,0,0,0,,{\an2\pos(800,690)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx75\fscy75}X Drake\N{\fscx50\fscy50}Formerly of the Soaring Six\NAncient Saur-Saur Fruit: Allosaurus
+Dialogue: 1,0:06:46.89,0:06:50.93,Captions-207+,,0,0,0,,{\an2\pos(800,690)\bord0\blur0.8\fad(435,0)\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx75\fscy75}X Drake\N{\fscx50\fscy50}Formerly of the Soaring Six\NAncient Saur-Saur Fruit: Allosaurus
+Dialogue: 9,0:07:18.21,0:07:21.88,Captions-207+,,0,0,0,,{\an5\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\pos(1610,322)}4th Floor\N\N\N\NInside\N\Nthe Castle
+Dialogue: 0,0:08:21.86,0:08:26.57,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx70\fscy70\fad(359,0)\pos(1627,675)\3c&HF4F3F4&\1a&HFF&\t(317,359,\1a&H00&)}Right-Brain Tower\N\NInside the Dome
+Dialogue: 1,0:08:21.86,0:08:26.57,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx70\fscy70\fad(359,0)\pos(1627,675)}Right-Brain Tower\N\NInside the Dome
+Dialogue: 0,0:09:05.40,0:09:09.24,Captions-207+,,0,0,0,,{\an2\pos(374,700)\bord4\blur0.8\fad(477,0)\1a&HFF&\t(436,477,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Sasaki\N{\fscx75\fscy75}Soaring Six\N{\bord3}Ancient Saur-Saur Fruit: Triceratops
+Dialogue: 1,0:09:05.40,0:09:09.24,Captions-207+,,0,0,0,,{\an2\pos(374,700)\bord0\blur0.8\fad(477,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Sasaki\N{\fscx75\fscy75}Soaring Six\NAncient Saur-Saur Fruit: Triceratops
+Dialogue: 1,0:09:05.40,0:09:09.24,Captions-207+,,0,0,0,,{\an2\pos(374,700)\bord0\blur0.8\fad(477,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Sasaki\N{\fscx75\fscy75}Soaring Six\NAncient Saur-Saur Fruit: Triceratops
+Dialogue: 0,0:09:38.85,0:09:44.56,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx70\fscy70\fad(477,478)\pos(1672,550)\3c&HF4F3F4&\1a&HFF&\t(436,477,\1a&H00&)\t(5232,5274,\1a&HFF&)}Outside\N\Nthe Onigashima\N\NDome
+Dialogue: 1,0:09:38.85,0:09:44.56,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx70\fscy70\fad(477,478)\pos(1672,550)}Outside\N\Nthe Onigashima\N\NDome
+Dialogue: 0,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(283,575)\bord4\blur0.8\fad(190,0)\1a&HFF&\t(148,190,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Ulti\N{\fscx75\fscy75\bord3}Soaring Six\N{\fscx50\fscy50\bord2.5}Ancient Saur-Saur Fruit: Pachycephalosaurus
+Dialogue: 1,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(283,575)\bord0\blur0.8\fad(190,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Ulti\N{\fscx75\fscy75}Soaring Six\N{\fscx50\fscy50}Ancient Saur-Saur Fruit: Pachycephalosaurus
+Dialogue: 1,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(283,575)\bord0\blur0.8\fad(190,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Ulti\N{\fscx75\fscy75}Soaring Six\N{\fscx50\fscy50}Ancient Saur-Saur Fruit: Pachycephalosaurus
+Dialogue: 0,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(909,780)\bord4\blur0.8\fad(190,0)\1a&HFF&\t(148,190,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Page One\N{\fscx75\fscy75\bord3}Soaring Six\N{\fscx50\fscy50\bord2.5}Ancient Saur-Saur Fruit: Spinosaurus
+Dialogue: 1,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(909,780)\bord0\blur0.8\fad(190,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Page One\N{\fscx75\fscy75}Soaring Six\N{\fscx50\fscy50}Ancient Saur-Saur Fruit: Spinosaurus
+Dialogue: 1,0:09:44.81,0:09:48.36,Captions-207+,,0,0,0,,{\an2\pos(909,780)\bord0\blur0.8\fad(190,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Page One\N{\fscx75\fscy75}Soaring Six\N{\fscx50\fscy50}Ancient Saur-Saur Fruit: Spinosaurus
+Dialogue: 10,0:10:17.05,0:10:17.10,Captions-207+,,0,0,0,,{\clip(m 330.935 147.004 l 335.919 147.153 341.885 147.618 346.834 148.244 352.729 149.278 358.563 150.621 363.365 151.974 369.043 153.875 374.613 156.075 380.059 158.57 384.491 160.868 388.818 163.363 393.857 166.61 397.921 169.519 402.621 173.246 406.384 176.541 410.702 180.709 414.782 185.086 418.001 188.894 421.047 192.84 424.467 197.749 427.619 202.833 430.035 207.193 432.674 212.561 434.653 217.137 436.427 221.796 438.282 227.483 439.596 232.292 440.893 238.132 441.882 244.033 442.561 249.977 442.928 255.949 442.996 260.935 442.847 265.919 442.382 271.885 441.756 276.834 440.722 282.729 439.379 288.563 438.026 293.365 436.125 299.043 433.925 304.613 431.43 310.059 429.132 314.491 426.637 318.818 423.39 323.857 420.481 327.921 416.754 332.621 413.459 336.384 409.297 340.709 404.951 344.824 401.162 348.066 397.228 351.132 392.329 354.568 388.107 357.222 382.888 360.148 378.422 362.367 372.937 364.759 368.274 366.526 362.58 368.368 357.766 369.67 351.92 370.951 346.014 371.923 341.06 372.496 335.088 372.9 330.1 372.999 324.118 372.834 318.15 372.359 312.215 371.575 307.305 370.687 302.438 369.587 296.667 367.988 290.987 366.089 286.335 364.279 280.864 361.838 276.408 359.584 272.056 357.133 266.983 353.938 262.087 350.475 258.152 347.389 254.358 344.131 250 340 246.552 336.397 242.63 331.879 239.548 327.96 236.085 323.082 232.888 318.026 230.433 313.688 228.174 309.244 225.727 303.785 223.573 298.204 221.718 292.517 220.404 287.708 219.107 281.868 218.118 275.967 217.531 271.016 217.16 266.043 217.001 260.062 217.153 254.081 217.618 248.115 218.244 243.166 219.278 237.271 220.621 231.437 221.974 226.635 223.875 220.957 225.688 216.307 227.706 211.742 230.393 206.387 233.363 201.182 236.05 196.97 238.922 192.881 242.607 188.148 245.868 184.357 250 180 253.603 176.552 258.121 172.63 262.04 169.548 266.918 166.085 271.974 162.888 276.312 160.433 280.756 158.174 286.215 155.727 291.796 153.573 297.483 151.718 302.292 150.404 308.132 149.107 314.033 148.118 318.984 147.531 323.957 147.16 329.938 147.001 330.935 147.004)\an5\pos(330,260)\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Banquet Hall\N\N3rd Floor\N\NInside the Castle
+Dialogue: 10,0:10:17.10,0:10:17.14,Captions-207+,,0,0,0,,{\clip(m 281.107 117.701 l 399.213 117.7 406.026 121.202 412.089 124.686 417.992 128.439 423.722 132.452 429.27 136.719 434.625 141.231 439.776 145.977 444.706 150.938 449.404 156.101 453.87 161.466 458.093 167.025 462.064 172.765 465.774 178.677 469.218 184.748 472.387 190.967 475.277 197.32 477.882 203.796 480.198 210.38 482.486 218.022 484.171 224.796 485.731 232.62 486.774 239.522 487.514 246.464 487.99 254.428 488.08 261.409 487.812 269.384 487.252 276.344 486.24 284.26 484.835 292.117 483.284 298.927 481.147 306.618 478.96 313.254 476.482 319.787 473.297 327.112 470.208 333.382 466.337 340.373 462.114 347.159 458.137 352.915 453.905 358.49 449.428 363.872 444.023 369.776 438.367 375.422 433.206 380.127 427.835 384.589 422.267 388.801 415.673 393.295 408.854 397.439 402.657 400.8 352 400.8 336 399.4 327 399.9 310 399.2 294 399.2 275 398 264 399.3 254.245 398.898 248.791 395.803 242.859 392.095 237.91 388.708 232.304 384.518 226.889 380.08 222.408 376.085 218.08 371.92 213.253 366.875 209.296 362.387 204.898 356.965 201.325 352.167 197.39 346.401 193.717 340.465 190.782 335.252 187.613 329.033 185.119 323.596 182.118 316.204 179.495 308.671 177.002 300.05 175.198 292.279 173.636 283.442 172.666 275.523 172.048 266.568 171.92 258.591 172.188 250.616 172.964 241.673 174.24 232.786 175.793 224.956 178.006 216.253 180.385 208.632 183.146 201.139 186.284 193.795 190.256 185.734 194.686 177.911 199.559 170.353 204.86 163.084 211.231 155.375 217.374 148.791 223.862 142.582 230.688 136.753 237.833 131.325 245.279 126.314 252.998 121.739 260.788 117.7 280.095 117.7 281.107 117.701)\an5\pos(330,260)\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Banquet Hall\N\N3rd Floor\N\NInside the Castle
+Dialogue: 10,0:10:17.14,0:10:17.18,Captions-207+,,0,0,0,,{\clip(m 459.992 116.618 l 464.958 116.698 466.932 116.882 468.871 117.269 470.7 118 472.989 119.799 476.208 123.437 480.2 128.9 492.1 143 495.77 146.455 502.248 151.804 507.515 160.713 512.604 170.468 517.154 180.486 521.152 190.737 524.872 202.149 527.687 212.786 530.1 224.545 531.821 236.426 532.787 247.388 533.157 257.387 533.003 268.391 532.353 278.377 531.078 289.31 529.413 299.179 527.027 309.928 524.357 319.576 520.876 330.025 517.223 339.349 513.544 347.578 509.499 355.636 504.989 363.689 499.777 367.797 495.223 371.843 491.674 375.471 488.425 379.37 485.61 383.567 481.537 392.669 479.761 396.218 478.72 397.894 477.467 399.399 476.7 400 474.813 400.642 471.839 401.079 467.844 401.344 461.858 401.458 425 401.4 415 400.8 352 400.8 336 399.4 327 399.9 310 399.2 294 399.2 275 398 264 399.3 247 398.6 192.2 398.6 188.248 399.151 186.263 399.221 185.289 399.039 183.586 398.018 182.39 396.401 180 392 175.697 385.083 172.857 380.863 169.836 376.787 165.972 372.21 161.866 367.87 157.519 363.771 152.773 359.801 146.96 348.631 142.078 337.666 138.513 328.321 135.412 318.81 132.782 309.159 130.628 299.39 128.953 289.527 127.76 279.594 127.051 269.614 126.827 259.612 127.089 249.61 127.835 239.631 128.922 230.69 130.587 220.821 132.732 211.044 135.354 201.383 138.448 191.861 141.632 183.43 145.607 174.237 150.034 165.25 154.903 156.493 159.655 148.825 160.502 147.537 163.923 143.574 166.997 139.599 169.831 135.449 171.903 131.993 177.897 124.927 184.039 118.315 188.991 118.3 200 117.7 442 117.7 459 116.6 459.992 116.618)\an5\pos(330,260)\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Banquet Hall\N\N3rd Floor\N\NInside the Castle
+Dialogue: 10,0:10:17.18,0:10:18.51,Captions-207+,,0,0,0,,{\clip(m 459.992 116.618 l 464.958 116.698 467.908 117.043 469.808 117.579 471.508 118.538 472.989 119.799 474.98 121.931 480.2 128.9 492.1 143 495.77 146.455 501.2 150.97 507.554 155.922 515.587 161.88 520.479 165.276 524.764 167.799 534.748 172.43 538.115 174.327 539.594 175.557 540.2 176.3 540.517 177.234 540.769 179.196 540.725 183.15 540.2 189 541.4 210 541.4 337 541.685 341.956 541.4 343.9 540.441 345.564 539.765 346.253 538.176 347.347 535.514 348.488 530 350.2 526.29 351.752 519.063 355.284 511.157 359.581 506.181 362.801 502.143 365.878 498.229 369.112 495.223 371.843 492.362 374.725 489.683 377.776 487.229 381.011 485.16 384.458 481.537 392.669 479.761 396.218 478.129 398.679 476.7 400 474.813 400.642 472.836 400.967 465.846 401.409 425 401.4 415 400.8 352 400.8 336 399.4 327 399.9 310 399.2 294 399.2 275 398 264 399.3 247 398.6 192.2 398.6 188.248 399.151 186.263 399.221 185.289 399.039 184.4 398.6 183.586 398.018 182.942 397.244 180 392 175.697 385.083 171.675 379.21 168.569 375.229 162.568 368.577 158.994 365.11 155.258 361.818 150.57 358.116 146.499 355.249 142.286 352.596 137.939 350.168 133.467 347.98 128.878 346.047 124.185 344.382 119.4 343 119.4 288 120.1 279.8 119.3 269.4 119.3 252 119.9 244 119.9 210 119.2 185 119.583 180.17 119.941 178.28 120.3 177.4 120.913 176.576 122.5 175.268 143 163.8 151.386 156.596 158.592 149.591 161.978 145.878 165.179 142.005 168.161 137.961 170.889 133.739 171.9 132 178 117.7 181.977 118.201 185.984 118.351 200 117.7 442 117.7 459 116.6 459.992 116.618)\an5\pos(330,260)\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Banquet Hall\N\N3rd Floor\N\NInside the Castle
+Dialogue: 0,0:10:46.67,0:10:46.71,Captions-207+,,0,0,0,,{\an2\pos(547.54,810.1)\bord7.99\blur0.99\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx199.65\fscy199.65}Black Maria\N{\fscx159.72\fscy159.72\bord5.59}Soaring Six\N{\fscx119.79\fscy119.79\bord4.79\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.67,0:10:46.71,Captions-207+,,0,0,0,,{\an2\pos(547.54,810.1)\bord0\blur0.99\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx199.65\fscy199.65}Black Maria\N{\fscx159.72\fscy159.72}Soaring Six\N{\fscx119.79\fscy119.79\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.67,0:10:46.71,Captions-207+,,0,0,0,,{\an2\pos(547.54,810.1)\bord0\blur0.99\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx199.65\fscy199.65}Black Maria\N{\fscx159.72\fscy159.72}Soaring Six\N{\fscx119.79\fscy119.79\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:10:46.71,0:10:46.75,Captions-207+,,0,0,0,,{\an2\pos(544.45,738.12)\bord7.39\blur0.95\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx184.67\fscy184.67}Black Maria\N{\fscx147.74\fscy147.74\bord5.17}Soaring Six\N{\fscx110.8\fscy110.8\bord4.43\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.71,0:10:46.75,Captions-207+,,0,0,0,,{\an2\pos(544.45,738.12)\bord0\blur0.95\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx184.67\fscy184.67}Black Maria\N{\fscx147.74\fscy147.74}Soaring Six\N{\fscx110.8\fscy110.8\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.71,0:10:46.75,Captions-207+,,0,0,0,,{\an2\pos(544.45,738.12)\bord0\blur0.95\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx184.67\fscy184.67}Black Maria\N{\fscx147.74\fscy147.74}Soaring Six\N{\fscx110.8\fscy110.8\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:10:46.75,0:10:46.79,Captions-207+,,0,0,0,,{\an2\pos(541.36,666.14)\bord6.79\blur0.91\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx169.69\fscy169.69}Black Maria\N{\fscx135.76\fscy135.76\bord4.75}Soaring Six\N{\fscx101.82\fscy101.82\bord4.07\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.75,0:10:46.79,Captions-207+,,0,0,0,,{\an2\pos(541.36,666.14)\bord0\blur0.91\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx169.69\fscy169.69}Black Maria\N{\fscx135.76\fscy135.76}Soaring Six\N{\fscx101.82\fscy101.82\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.75,0:10:46.79,Captions-207+,,0,0,0,,{\an2\pos(541.36,666.14)\bord0\blur0.91\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx169.69\fscy169.69}Black Maria\N{\fscx135.76\fscy135.76}Soaring Six\N{\fscx101.82\fscy101.82\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:10:46.79,0:10:46.83,Captions-207+,,0,0,0,,{\an2\pos(538.27,594.14)\bord6.19\blur0.88\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx154.71\fscy154.71}Black Maria\N{\fscx123.76\fscy123.76\bord4.33}Soaring Six\N{\fscx92.82\fscy92.82\bord3.71\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.79,0:10:46.83,Captions-207+,,0,0,0,,{\an2\pos(538.27,594.14)\bord0\blur0.88\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx154.71\fscy154.71}Black Maria\N{\fscx123.76\fscy123.76}Soaring Six\N{\fscx92.82\fscy92.82\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.79,0:10:46.83,Captions-207+,,0,0,0,,{\an2\pos(538.27,594.14)\bord0\blur0.88\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx154.71\fscy154.71}Black Maria\N{\fscx123.76\fscy123.76}Soaring Six\N{\fscx92.82\fscy92.82\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:10:46.83,0:10:46.88,Captions-207+,,0,0,0,,{\an2\pos(535.16,522.04)\bord5.6\blur0.84\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx139.9\fscy139.9}Black Maria\N{\fscx111.92\fscy111.92\bord3.92}Soaring Six\N{\fscx83.94\fscy83.94\bord3.36\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.83,0:10:46.88,Captions-207+,,0,0,0,,{\an2\pos(535.16,522.04)\bord0\blur0.84\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx139.9\fscy139.9}Black Maria\N{\fscx111.92\fscy111.92}Soaring Six\N{\fscx83.94\fscy83.94\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.83,0:10:46.88,Captions-207+,,0,0,0,,{\an2\pos(535.16,522.04)\bord0\blur0.84\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx139.9\fscy139.9}Black Maria\N{\fscx111.92\fscy111.92}Soaring Six\N{\fscx83.94\fscy83.94\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:10:46.88,0:10:49.67,Captions-207+,,0,0,0,,{\an2\pos(532,450)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Black Maria\N{\fscx100\fscy100\bord3.5}Soaring Six\N{\fscx75\fscy75\bord3\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.88,0:10:49.67,Captions-207+,,0,0,0,,{\an2\pos(532,450)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Black Maria\N{\fscx100\fscy100}Soaring Six\N{\fscx75\fscy75\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 1,0:10:46.88,0:10:49.67,Captions-207+,,0,0,0,,{\an2\pos(532,450)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Black Maria\N{\fscx100\fscy100}Soaring Six\N{\fscx75\fscy75\fnRoboto\b1}Ancient Spider-Spider Fruit: Rosamygale Grauvogeli
+Dialogue: 0,0:11:26.37,0:11:29.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx75\fscy75\fad(481,0)\pos(1612,525)\3c&HF4F3F4&\1a&HFF&\t(440,481,\1a&H00&)}Big Cat Cafe\N\N4th Floor
+Dialogue: 1,0:11:26.37,0:11:29.46,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx75\fscy75\fad(481,0)\pos(1612,525)}Big Cat Cafe\N\N4th Floor
+Dialogue: 0,0:11:45.85,0:11:45.89,Captions-207+,,0,0,0,,{\an2\pos(1014.92,911.42)\bord7.2\blur0.94\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx180.09\fscy180.09}Who's-Who\N{\fscx144.07\fscy144.07\bord5.04}Soaring Six\N{\fscx108.06\fscy108.06\bord4.32\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.85,0:11:45.89,Captions-207+,,0,0,0,,{\an2\pos(1014.92,911.42)\bord0\blur0.94\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx180.09\fscy180.09}Who's-Who\N{\fscx144.07\fscy144.07}Soaring Six\N{\fscx108.06\fscy108.06\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.85,0:11:45.89,Captions-207+,,0,0,0,,{\an2\pos(1014.92,911.42)\bord0\blur0.94\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx180.09\fscy180.09}Who's-Who\N{\fscx144.07\fscy144.07}Soaring Six\N{\fscx108.06\fscy108.06\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:45.89,0:11:45.94,Captions-207+,,0,0,0,,{\an2\pos(1009.7,808.53)\bord6.65\blur0.91\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx166.34\fscy166.34}Who's-Who\N{\fscx133.07\fscy133.07\bord4.66}Soaring Six\N{\fscx99.8\fscy99.8\bord3.99\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.89,0:11:45.94,Captions-207+,,0,0,0,,{\an2\pos(1009.7,808.53)\bord0\blur0.91\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx166.34\fscy166.34}Who's-Who\N{\fscx133.07\fscy133.07}Soaring Six\N{\fscx99.8\fscy99.8\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.89,0:11:45.94,Captions-207+,,0,0,0,,{\an2\pos(1009.7,808.53)\bord0\blur0.91\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx166.34\fscy166.34}Who's-Who\N{\fscx133.07\fscy133.07}Soaring Six\N{\fscx99.8\fscy99.8\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:45.94,0:11:45.98,Captions-207+,,0,0,0,,{\an2\pos(1004.45,705.67)\bord6.1\blur0.87\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx152.6\fscy152.6}Who's-Who\N{\fscx122.08\fscy122.08\bord4.27}Soaring Six\N{\fscx91.56\fscy91.56\bord3.66\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.94,0:11:45.98,Captions-207+,,0,0,0,,{\an2\pos(1004.45,705.67)\bord0\blur0.87\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx152.6\fscy152.6}Who's-Who\N{\fscx122.08\fscy122.08}Soaring Six\N{\fscx91.56\fscy91.56\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.94,0:11:45.98,Captions-207+,,0,0,0,,{\an2\pos(1004.45,705.67)\bord0\blur0.87\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx152.6\fscy152.6}Who's-Who\N{\fscx122.08\fscy122.08}Soaring Six\N{\fscx91.56\fscy91.56\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:45.98,0:11:46.02,Captions-207+,,0,0,0,,{\an2\pos(999.18,602.83)\bord5.55\blur0.84\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx138.81\fscy138.81}Who's-Who\N{\fscx111.05\fscy111.05\bord3.89}Soaring Six\N{\fscx83.29\fscy83.29\bord3.33\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.98,0:11:46.02,Captions-207+,,0,0,0,,{\an2\pos(999.18,602.83)\bord0\blur0.84\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx138.81\fscy138.81}Who's-Who\N{\fscx111.05\fscy111.05}Soaring Six\N{\fscx83.29\fscy83.29\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:45.98,0:11:46.02,Captions-207+,,0,0,0,,{\an2\pos(999.18,602.83)\bord0\blur0.84\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx138.81\fscy138.81}Who's-Who\N{\fscx111.05\fscy111.05}Soaring Six\N{\fscx83.29\fscy83.29\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.02,0:11:46.06,Captions-207+,,0,0,0,,{\an2\pos(998.14,482.36)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03\bord3.5}Soaring Six\N{\fscx75.02\fscy75.02\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.02,0:11:46.06,Captions-207+,,0,0,0,,{\an2\pos(998.14,482.36)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.02,0:11:46.06,Captions-207+,,0,0,0,,{\an2\pos(998.14,482.36)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.06,0:11:46.10,Captions-207+,,0,0,0,,{\an2\pos(992.31,514.8)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03\bord3.5}Soaring Six\N{\fscx75.02\fscy75.02\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.06,0:11:46.10,Captions-207+,,0,0,0,,{\an2\pos(992.31,514.8)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.06,0:11:46.10,Captions-207+,,0,0,0,,{\an2\pos(992.31,514.8)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.10,0:11:46.14,Captions-207+,,0,0,0,,{\an2\pos(991.94,488.2)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03\bord3.5}Soaring Six\N{\fscx75.02\fscy75.02\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.10,0:11:46.14,Captions-207+,,0,0,0,,{\an2\pos(991.94,488.2)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.10,0:11:46.14,Captions-207+,,0,0,0,,{\an2\pos(991.94,488.2)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.14,0:11:46.19,Captions-207+,,0,0,0,,{\an2\pos(995.52,507.29)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03\bord3.5}Soaring Six\N{\fscx75.02\fscy75.02\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.14,0:11:46.19,Captions-207+,,0,0,0,,{\an2\pos(995.52,507.29)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.14,0:11:46.19,Captions-207+,,0,0,0,,{\an2\pos(995.52,507.29)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.19,0:11:46.23,Captions-207+,,0,0,0,,{\an2\pos(992.6,493.45)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.03\fscy125.03}Who's-Who\N{\fscx100.02\fscy100.02\bord3.5}Soaring Six\N{\fscx75.02\fscy75.02\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.19,0:11:46.23,Captions-207+,,0,0,0,,{\an2\pos(992.6,493.45)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.03\fscy125.03}Who's-Who\N{\fscx100.02\fscy100.02}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.19,0:11:46.23,Captions-207+,,0,0,0,,{\an2\pos(992.6,493.45)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.03\fscy125.03}Who's-Who\N{\fscx100.02\fscy100.02}Soaring Six\N{\fscx75.02\fscy75.02\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.23,0:11:46.27,Captions-207+,,0,0,0,,{\an2\pos(991.95,504.4)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03\bord3.5}Soaring Six\N{\fscx75.03\fscy75.03\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.23,0:11:46.27,Captions-207+,,0,0,0,,{\an2\pos(991.95,504.4)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.03\fscy75.03\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.23,0:11:46.27,Captions-207+,,0,0,0,,{\an2\pos(991.95,504.4)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.04\fscy125.04}Who's-Who\N{\fscx100.03\fscy100.03}Soaring Six\N{\fscx75.03\fscy75.03\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.27,0:11:46.31,Captions-207+,,0,0,0,,{\an2\pos(994.77,495.56)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125.06\fscy125.06}Who's-Who\N{\fscx100.05\fscy100.05\bord3.5}Soaring Six\N{\fscx75.03\fscy75.03\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.27,0:11:46.31,Captions-207+,,0,0,0,,{\an2\pos(994.77,495.56)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.06\fscy125.06}Who's-Who\N{\fscx100.05\fscy100.05}Soaring Six\N{\fscx75.03\fscy75.03\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.27,0:11:46.31,Captions-207+,,0,0,0,,{\an2\pos(994.77,495.56)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125.06\fscy125.06}Who's-Who\N{\fscx100.05\fscy100.05}Soaring Six\N{\fscx75.03\fscy75.03\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:11:46.31,0:11:48.31,Captions-207+,,0,0,0,,{\an2\pos(994,500)\bord5\blur0.8\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Who's-Who\N{\fscx100\fscy100\bord3.5}Soaring Six\N{\fscx75\fscy75\bord3\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.31,0:11:48.31,Captions-207+,,0,0,0,,{\an2\pos(994,500)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Who's-Who\N{\fscx100\fscy100}Soaring Six\N{\fscx75\fscy75\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 1,0:11:46.31,0:11:48.31,Captions-207+,,0,0,0,,{\an2\pos(994,500)\bord0\blur0.8\c&H060608&\fnIwata Mincho Old Pro H Strp\fscx125\fscy125}Who's-Who\N{\fscx100\fscy100}Soaring Six\N{\fscx75\fscy75\fnRoboto\b1}Ancient Cat-Cat Fruit: Saber-Toothed Tiger
+Dialogue: 0,0:12:31.11,0:12:33.65,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord4\c&HACCED9&\blur0.8\fscx75\fscy75\fad(191,0)\pos(1414,725)\3c&HB2D4DE&\1a&HFF&\t(149,191,\1a&H00&)}Forbidden Storehouse\N\NInside the Dome
+Dialogue: 1,0:12:31.11,0:12:33.65,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx75\fscy75\fad(191,0)\pos(1414,725)}Forbidden Storehouse\N\NInside the Dome
+Dialogue: 0,0:26:23.39,0:26:29.07,Captions-207+,,0,0,0,,{\an2\pos(372,625)\bord4\blur0.8\fad(483,0)\1a&HFF&\t(441,483,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Superstar Queen\N{\fscx75\fscy75\bord3.5\fnRoboto\b1}Ancient Saur-Saur Fruit: Brachiosaurus
+Dialogue: 1,0:26:23.39,0:26:29.07,Captions-207+,,0,0,0,,{\an2\pos(372,625)\bord0\blur0.8\fad(483,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Superstar Queen\N{\fscx75\fscy75\fnRoboto\b1}Ancient Saur-Saur Fruit: Brachiosaurus
+Dialogue: 1,0:26:23.39,0:26:29.07,Captions-207+,,0,0,0,,{\an2\pos(372,625)\bord0\blur0.8\fad(483,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Superstar Queen\N{\fscx75\fscy75\fnRoboto\b1}Ancient Saur-Saur Fruit: Brachiosaurus
+Dialogue: 0,0:26:34.28,0:26:39.70,Captions-207+,,0,0,0,,{\an2\pos(1540,710)\bord4\blur0.8\fad(478,0)\1a&HFF&\t(437,478,\1a&H00&)\c&HEEEFEC&\3c&HEEEFEC&\fnIwata Mincho Old Pro H Strp}Superstar King\N{\fscx75\fscy75\fnRoboto\b1}Ancient Saur-Saur Fruit: Pteranodon
+Dialogue: 1,0:26:34.28,0:26:39.70,Captions-207+,,0,0,0,,{\an2\pos(1540,710)\bord0\blur0.8\fad(478,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Superstar King\N{\fscx75\fscy75\fnRoboto\b1}Ancient Saur-Saur Fruit: Pteranodon
+Dialogue: 1,0:26:34.28,0:26:39.70,Captions-207+,,0,0,0,,{\an2\pos(1540,710)\bord0\blur0.8\fad(478,0)\c&H060608&\fnIwata Mincho Old Pro H Strp}Superstar King\N{\fscx75\fscy75\fnRoboto\b1}Ancient Saur-Saur Fruit: Pteranodon
+Dialogue: 9,0:28:25.81,0:28:27.81,Captions-207+,,0,0,0,,{\an5\fscx65\fscy65\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\pos(1618,755)}Forbidden\N\NStorehouse\N\N\N\NInside\N\Nthe Dome
+Dialogue: 0,0:30:31.02,0:30:34.19,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx70\fscy70\fad(475,0)\pos(290,565)\3c&HF4F3F4&\1a&HFF&\t(433,475,\1a&H00&)}5th Floor\N\NInside the Castle
+Dialogue: 1,0:30:31.02,0:30:34.19,Captions-207+,,0,0,0,,{\an8\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx70\fscy70\fad(475,0)\pos(290,565)}5th Floor\N\NInside the Castle
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\b600\c&H000000&}fedew
+Dialogue: 1,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 2,0:00:25.17,0:00:27.22,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(1293,615)}Karaoke
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(1293,615)}Karaoke
+Dialogue: 0,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.3\bord3.8\fscx95\fscy95\c&H000000&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 1,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 2,0:00:27.30,0:00:29.55,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(358,705)}Gab
+Dialogue: 1,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 2,0:00:30.93,0:00:32.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.19,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Graphics
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\b600\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.23,0:00:40.56,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\b600\pos(800,620)}Translation
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\b600\pos(800,620)}Translation
+Dialogue: 0,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\b600\pos(820,671)}Crunchyroll\Ndesolate leng\NNikki
+Dialogue: 1,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\Ndesolate leng\NNikki
+Dialogue: 2,0:00:40.60,0:00:43.15,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\Ndesolate leng\NNikki
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(806,660)}Closed Captioning
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(806,660)}Closed Captioning
+Dialogue: 0,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(830,708)}NateTheBird
+Dialogue: 1,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 2,0:00:43.19,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,389)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\an1\pos(811,389)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Gab\NGalaxy 9000
+Dialogue: 1,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000
+Dialogue: 2,0:00:47.24,0:00:48.53,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,315)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,315)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 2,0:00:48.65,0:00:50.20,Credits-207+,,0,0,0,,{\q2}{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(810,680)}Timing
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(810,680)}Timing
+Dialogue: 0,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(834,727)}NateTheBird
+Dialogue: 1,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Dialogue: 2,0:00:51.24,0:00:53.74,Credits-207+,,0,0,0,,{\q2}{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

@@ -1,0 +1,536 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Part A}
+Comment: 0,0:00:44.27,0:00:44.29,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:02:34.38,0:02:34.40,Default,chptr,0,0,0,,{Part B}
+Comment: 0,0:01:10.55,0:01:10.57,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:02:34.38,0:02:44.38,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:00:00.52,0:00:01.69,Thoughts-207+,Franky,0,0,0,,I'm beat.
+Dialogue: 50,0:00:02.56,0:00:04.40,Thoughts-207+,Man,0,0,0,,My body's burning up.
+Dialogue: 50,0:00:05.48,0:00:08.99,Thoughts-207+,Man,0,0,0,,I'm still alive, but at this rate,
+Dialogue: 50,0:00:09.61,0:00:11.24,Thoughts-207+,Station Employee 251B,0,0,0,,I won't be for long.
+Dialogue: 50,0:00:24.55,0:00:26.38,Thoughts-207+,Luffy,0,0,0,,Nobody's here.
+Dialogue: 50,0:00:26.38,0:00:32.55,Thoughts-207+,Luffy,0,0,0,,An abandoned ship,\Nfull of broken wood and scrap iron.
+Dialogue: 50,0:00:34.56,0:00:37.85,Thoughts-207+,Luffy,0,0,0,,Funny, huh? I fit right in.
+Dialogue: 50,0:00:37.85,0:00:41.94,Thoughts-207+,Usopp,0,0,0,,I gotta do something about\Nthis useless body of mine,
+Dialogue: 50,0:00:41.94,0:00:43.48,Thoughts-207+,Usopp,0,0,0,,or I'm not gonna make it.
+Dialogue: 50,0:00:45.17,0:00:46.67,Main-207+,Iceberg,0,0,0,,Mwell, maybe.
+Dialogue: 50,0:02:35.64,0:02:37.89,Main-207+,Spandam,0,0,0,,So did you hear the news?
+Dialogue: 50,0:02:38.22,0:02:40.26,Main-207+,Iceberg,0,0,0,,They're talking about it all over.
+Dialogue: 50,0:02:40.26,0:02:43.77,Main-207+,Iceberg,0,0,0,,"Tom's violent apprentice,\NCutty Flam, is dead."
+Dialogue: 50,0:02:46.10,0:02:48.77,Main-207+,Iceberg,0,0,0,,He was hit by the sea train.
+Dialogue: 50,0:02:49.82,0:02:51.48,Main-207+,Kokoro,0,0,0,,Iceburg, listen.
+Dialogue: 50,0:02:51.48,0:02:53.69,Main-207+,Kokoro,0,0,0,,I know you can do it.
+Dialogue: 50,0:02:53.69,0:02:55.82,Main-207+,Kokoro,0,0,0,,You're the first apprentice of Tom,
+Dialogue: 50,0:02:55.82,0:02:59.12,Main-207+,Man,0,0,0,,the greatest shipwright\Nthe world has ever known.
+Dialogue: 50,0:02:59.12,0:03:03.04,Main-207+,Judge,0,0,0,,If anybody can do it, you can.
+Dialogue: 50,0:03:03.04,0:03:04.37,Main-207+,Judge,0,0,0,,Hey, Kokoro.
+Dialogue: 50,0:03:04.37,0:03:06.79,Main-207+,Iceberg,0,0,0,,One of these days\Nlet's share a drink.
+Dialogue: 50,0:03:06.79,0:03:09.88,Main-207+,Iceberg,0,0,0,,You know, when we actually\Nhave something to drink to.
+Dialogue: 50,0:03:11.38,0:03:12.17,Main-207+,Kokoro,0,0,0,,Yeah.
+Dialogue: 50,0:03:13.63,0:03:17.01,Thoughts-207+,Iceberg,0,0,0,,Tom, I won't let you down.
+Dialogue: 50,0:03:17.80,0:03:19.64,Thoughts-207+,Franky,0,0,0,,I'll watch over your dreams.
+Dialogue: 50,0:03:20.26,0:03:23.47,Thoughts-207+,Franky,0,0,0,,I'll protect everything.
+Dialogue: 50,0:03:24.18,0:03:28.40,Thoughts-207+,Franky,0,0,0,,Not only this town but these\Nblueprints, as well!
+Dialogue: 50,0:03:30.86,0:03:32.86,Main-207+,Mozu,0,0,0,,There's a visitor, sir.
+Dialogue: 50,0:03:32.86,0:03:35.36,Main-207+,Kalifa,0,0,0,,He said he's a friend from years back.
+Dialogue: 50,0:03:35.36,0:03:38.28,Main-207+,Kalifa,0,0,0,,Do you know anyone\Nnamed "Cutty Flam"?
+Dialogue: 50,0:03:38.95,0:03:40.20,Thoughts-207+,Iceberg,0,0,0,,Franky?
+Dialogue: 50,0:03:42.03,0:03:43.99,Main-207+,Kalifa,0,0,0,,Shall I show him in, sir?
+Dialogue: 50,0:03:43.99,0:03:44.91,Main-207+,Franky,0,0,0,,No.
+Dialogue: 50,0:03:45.91,0:03:47.62,Main-207+,Franky,0,0,0,,Turn him away.
+Dialogue: 50,0:03:54.26,0:03:56.59,Main-207+,Franky,0,0,0,,You sure picked a roundabout\Nway of meeting me.
+Dialogue: 50,0:03:57.92,0:03:59.38,Main-207+,Iceberg,0,0,0,,Mwell, maybe, but anyway,
+Dialogue: 50,0:03:59.38,0:04:01.51,Main-207+,Iceberg,0,0,0,,what's up with that strange\Nlooking body of yours?
+Dialogue: 50,0:04:01.51,0:04:02.51,Main-207+,Franky,0,0,0,,Screw you!
+Dialogue: 50,0:04:02.51,0:04:05.60,Main-207+,Franky,0,0,0,,The sea train mangled my body,\Nso in order to stay alive
+Dialogue: 50,0:04:05.60,0:04:07.68,Main-207+,Franky,0,0,0,,I rebuilt it using some iron scraps.
+Dialogue: 50,0:04:07.68,0:04:08.94,Main-207+,Franky,0,0,0,,But that's not the issue!
+Dialogue: 50,0:04:08.94,0:04:10.81,Main-207+,Franky,0,0,0,,I've heard that your company\Nhas been contracted
+Dialogue: 50,0:04:10.81,0:04:12.61,Main-207+,Franky,0,0,0,,to build ships\Nfor the World Government!
+Dialogue: 50,0:04:12.61,0:04:14.86,Main-207+,Franky,0,0,0,,I won't tolerate you doing\Nanything to help them!
+Dialogue: 50,0:04:14.86,0:04:16.07,Main-207+,Franky,0,0,0,,How could you?
+Dialogue: 50,0:04:16.07,0:04:17.94,Main-207+,Franky,0,0,0,,They took Tom away!
+Dialogue: 50,0:04:19.66,0:04:22.28,Main-207+,Franky,0,0,0,,And the weapons that caused\Nthe whole incident.
+Dialogue: 50,0:04:22.28,0:04:24.79,Main-207+,Franky,0,0,0,,Have you forgotten\Nwho made those?!
+Dialogue: 50,0:04:24.79,0:04:27.50,Main-207+,Franky,0,0,0,,I'm sure you have plenty\Nof things you want to say to me,
+Dialogue: 50,0:04:27.50,0:04:28.96,Main-207+,Franky,0,0,0,,but I have a few as well.
+Dialogue: 50,0:04:28.96,0:04:30.79,Main-207+,Iceberg,0,0,0,,I still haven't forgiven you.
+Dialogue: 50,0:04:30.79,0:04:33.25,Main-207+,Iceberg,0,0,0,,Four years isn't nearly\Nenough time for that.
+Dialogue: 50,0:04:33.25,0:04:34.84,Main-207+,Iceberg,0,0,0,,I'm surprised you\Neven have the nerve
+Dialogue: 50,0:04:34.84,0:04:38.09,Main-207+,Iceberg,0,0,0,,to show your face around\Nhere after what happened!
+Dialogue: 50,0:04:38.09,0:04:38.84,Main-207+,Franky,0,0,0,,What'd you say?!
+Dialogue: 50,0:04:38.84,0:04:39.97,Main-207+,Franky,0,0,0,,The government told me
+Dialogue: 50,0:04:39.97,0:04:42.30,Main-207+,Iceberg,0,0,0,,that you died in an accident\Non the railway.
+Dialogue: 50,0:04:42.30,0:04:44.56,Main-207+,Iceberg,0,0,0,,You never came back so\NI believed it to be true.
+Dialogue: 50,0:04:44.97,0:04:47.72,Main-207+,Iceberg,0,0,0,,Even if Tom forgave you,\Nremember this:
+Dialogue: 50,0:04:47.72,0:04:50.81,Main-207+,Iceberg,0,0,0,,It doesn't mean for a second\Nthat I'm going to.
+Dialogue: 50,0:04:55.15,0:04:56.78,Main-207+,Iceberg,0,0,0,,What's with all the secrecy?
+Dialogue: 50,0:04:56.78,0:04:58.24,Main-207+,Franky,0,0,0,,Something going on?
+Dialogue: 50,0:04:59.74,0:05:01.78,Main-207+,Franky,0,0,0,,Hey, what're these?
+Dialogue: 50,0:05:01.78,0:05:04.53,Main-207+,Franky,0,0,0,,The blueprints for that old battleship?
+Dialogue: 50,0:05:04.53,0:05:07.20,Main-207+,Iceberg,0,0,0,,Don't call yourself Cutty Flam anymore.
+Dialogue: 50,0:05:07.83,0:05:09.04,Main-207+,Iceberg,0,0,0,,It's only a matter of time
+Dialogue: 50,0:05:09.04,0:05:11.42,Main-207+,Iceberg,0,0,0,,before the government targets me.
+Dialogue: 50,0:05:11.42,0:05:13.42,Main-207+,Iceberg,0,0,0,,Now listen carefully.
+Dialogue: 50,0:05:13.42,0:05:16.50,Main-207+,Iceberg,0,0,0,,I want you to take these\Nand leave this island, Franky.
+Dialogue: 50,0:05:16.50,0:05:17.84,Main-207+,Iceberg,0,0,0,,Why should I?
+Dialogue: 50,0:05:17.84,0:05:20.67,Main-207+,Iceberg,0,0,0,,The "Cutty Flam" from\NTom's Workers is dead.
+Dialogue: 50,0:05:20.67,0:05:23.09,Main-207+,Iceberg,0,0,0,,As long as you don't\Nuse that name anymore,
+Dialogue: 50,0:05:23.09,0:05:25.35,Main-207+,Iceberg,0,0,0,,then there'll be no\Nconnection between us.
+Dialogue: 50,0:05:25.35,0:05:27.47,Main-207+,Iceberg,0,0,0,,Additionally, if you leave the island,
+Dialogue: 50,0:05:27.47,0:05:29.93,Main-207+,Franky,0,0,0,,the whereabouts\Nof the blueprints will vanish.
+Dialogue: 50,0:05:29.93,0:05:31.14,Main-207+,Franky,0,0,0,,Hey, hold on a second!
+Dialogue: 50,0:05:31.14,0:05:33.06,Main-207+,Franky,0,0,0,,What happens if the government\Ncomes after you
+Dialogue: 50,0:05:33.06,0:05:34.36,Main-207+,Iceberg,0,0,0,,and you don't have them?!
+Dialogue: 50,0:05:34.36,0:05:36.19,Main-207+,Iceberg,0,0,0,,I've said what I came to say.
+Dialogue: 50,0:05:36.19,0:05:37.27,Main-207+,Iceberg,0,0,0,,What the...?
+Dialogue: 50,0:05:37.27,0:05:38.44,Main-207+,Franky,0,0,0,,Hey, Iceburg!
+Dialogue: 50,0:05:38.44,0:05:40.07,Main-207+,Franky,0,0,0,,We shouldn't see each other again.
+Dialogue: 50,0:05:40.07,0:05:41.70,Main-207+,Franky,0,0,0,,Wait! Hold on!
+Dialogue: 50,0:05:42.28,0:05:43.36,Main-207+,Franky,0,0,0,,Listen to me.
+Dialogue: 50,0:05:43.36,0:05:45.95,Main-207+,Franky,0,0,0,,Do you want to end up\Nthe same way that Tom did?
+Dialogue: 50,0:05:45.95,0:05:47.54,Main-207+,Iceberg,0,0,0,,Hang on to the blueprints.
+Dialogue: 50,0:05:47.54,0:05:49.41,Main-207+,Iceberg,0,0,0,,If you're threatened\Nand your life is in danger,
+Dialogue: 50,0:05:49.41,0:05:50.62,Main-207+,Iceberg,0,0,0,,just hand them over!
+Dialogue: 50,0:05:50.62,0:05:52.41,Main-207+,Iceberg,0,0,0,,And if you don't wanna do that,
+Dialogue: 50,0:05:52.41,0:05:54.21,Main-207+,Iceberg,0,0,0,,you can burn them\Nright before their eyes!
+Dialogue: 50,0:05:54.96,0:05:57.42,Main-207+,Iceberg,0,0,0,,If you were me, would you do that?
+Dialogue: 50,0:05:58.21,0:06:01.09,Main-207+,Iceberg,0,0,0,,Tom had achieved so many wonderful things.
+Dialogue: 50,0:06:01.09,0:06:02.47,Main-207+,Iceberg,0,0,0,,But he gave up everything
+Dialogue: 50,0:06:02.47,0:06:05.14,Main-207+,Iceberg,0,0,0,,to keep these blueprints\Nhidden from the world.
+Dialogue: 50,0:06:05.14,0:06:08.18,Main-207+,Iceberg,0,0,0,,As long as the risk remains\Nthat a woman named Nico Robin
+Dialogue: 50,0:06:08.18,0:06:11.10,Main-207+,Franky,0,0,0,,can figure out how to restore\Nthe weapon then the world
+Dialogue: 50,0:06:11.10,0:06:14.44,Main-207+,Franky,0,0,0,,needs these blueprints\Nto be able to fight back!
+Dialogue: 50,0:06:14.44,0:06:17.44,Main-207+,Franky,0,0,0,,If I continue to keep them\Nwith me even if they
+Dialogue: 50,0:06:17.44,0:06:21.03,Main-207+,Franky,0,0,0,,threaten my life, I won't hand\Nthem over to the government!
+Dialogue: 50,0:06:21.03,0:06:22.28,Main-207+,Franky,0,0,0,,Are you sure?
+Dialogue: 50,0:06:22.28,0:06:24.99,Main-207+,Franky,0,0,0,,You know me... what\Nif I decide to build it?
+Dialogue: 50,0:06:24.99,0:06:27.41,Main-207+,Franky,0,0,0,,Do you really think that you can trust me?
+Dialogue: 50,0:06:27.41,0:06:29.08,Main-207+,Iceberg,0,0,0,,I'm giving them to you.
+Dialogue: 50,0:06:29.08,0:06:31.33,Main-207+,Iceberg,0,0,0,,Doesn't that answer your question?
+Dialogue: 50,0:06:31.33,0:06:33.41,Main-207+,Iceberg,0,0,0,,We never change, do we?
+Dialogue: 50,0:06:33.41,0:06:34.87,Main-207+,Iceberg,0,0,0,,Every time we meet face to face,
+Dialogue: 50,0:06:34.87,0:06:37.21,Main-207+,Iceberg,0,0,0,,we yell and argue with each other.
+Dialogue: 50,0:06:37.21,0:06:41.30,Main-207+,Iceberg,0,0,0,,I won't forgive you, and you may\Nfeel the same way about me, too.
+Dialogue: 50,0:06:42.38,0:06:47.01,Main-207+,Iceberg,0,0,0,,Franky, I'm, I'm really...
+Dialogue: 50,0:06:48.97,0:06:52.43,Main-207+,Iceberg,0,0,0,,I'm so glad that you're still alive.
+Dialogue: 50,0:06:59.98,0:07:02.07,Main-207+,Franky,0,0,0,,You listen to me!
+Dialogue: 50,0:07:02.07,0:07:03.74,Main-207+,Franky,0,0,0,,I'm not gonna leave this island!
+Dialogue: 50,0:07:03.74,0:07:05.78,Main-207+,Franky,0,0,0,,You got that, Ice-for-brains?!
+Dialogue: 50,0:07:05.78,0:07:07.78,Main-207+,Franky,0,0,0,,I'm gonna do whatever the hell I wanna do!
+Dialogue: 50,0:07:07.78,0:07:09.49,Main-207+,Franky,0,0,0,,You think I'm gonna do what you tell me?
+Dialogue: 50,0:07:09.49,0:07:10.53,Main-207+,Franky,0,0,0,,I'd rather die!
+Dialogue: 50,0:07:10.53,0:07:11.95,Main-207+,Franky,0,0,0,,Understand?!
+Dialogue: 50,0:07:15.46,0:07:16.62,Main-207+,Usopp,0,0,0,,Dammit, Flunky!
+Dialogue: 50,0:07:23.21,0:07:25.63,Main-207+,Lucci,0,0,0,,We've heard that Tom\Nwas an excellent craftsman
+Dialogue: 50,0:07:25.63,0:07:27.97,Main-207+,Lucci,0,0,0,,and a creative\Ngenius but he was also
+Dialogue: 50,0:07:27.97,0:07:31.35,Main-207+,Lucci,0,0,0,,an uncontrollable fishman\Nwith superhuman strength.
+Dialogue: 50,0:07:31.35,0:07:33.02,Main-207+,Lucci,0,0,0,,When we ask the citizens\Nhere about him,
+Dialogue: 50,0:07:33.02,0:07:34.98,Main-207+,Lucci,0,0,0,,they don't really have much to say.
+Dialogue: 50,0:07:35.35,0:07:36.77,Main-207+,Lucci,0,0,0,,It must be difficult to
+Dialogue: 50,0:07:36.77,0:07:39.06,Main-207+,Lucci,0,0,0,,apprentice under a man like that.
+Dialogue: 50,0:07:39.06,0:07:40.44,Main-207+,Lucci,0,0,0,,Right, Cutty Flam?
+Dialogue: 50,0:07:40.73,0:07:44.48,Main-207+,Franky,0,0,0,,That ridiculous question\Ndoesn't even deserve a reply.
+Dialogue: 50,0:07:44.48,0:07:46.70,Main-207+,Franky,0,0,0,,You Government goons\Nare all piles of crap!
+Dialogue: 50,0:07:46.70,0:07:47.82,Main-207+,Usopp,0,0,0,,Easy, easy!
+Dialogue: 50,0:07:47.82,0:07:50.12,Main-207+,Usopp,0,0,0,,During that incident,\Nmore than 100 people,
+Dialogue: 50,0:07:50.12,0:07:51.91,Main-207+,Usopp,0,0,0,,including Marines and Navy officers,
+Dialogue: 50,0:07:51.91,0:07:54.29,Main-207+,Usopp,0,0,0,,were severely injured\Nhere in Water Seven.
+Dialogue: 50,0:07:54.91,0:07:57.29,Main-207+,Usopp,0,0,0,,And the culprit behind it was you.
+Dialogue: 50,0:07:57.29,0:07:58.79,Main-207+,Usopp,0,0,0,,Causing the World Government
+Dialogue: 50,0:07:58.79,0:08:01.25,Main-207+,Usopp,0,0,0,,that much trouble\Nis a serious crime.
+Dialogue: 50,0:08:01.25,0:08:03.13,Main-207+,Usopp,0,0,0,,But because you\Nwere confirmed dead
+Dialogue: 50,0:08:03.13,0:08:05.46,Main-207+,Usopp,0,0,0,,in a sea train accident\Nlater that same day,
+Dialogue: 50,0:08:05.46,0:08:08.55,Main-207+,Usopp,0,0,0,,all of the charges against\Nyou were annulled.
+Dialogue: 50,0:08:08.55,0:08:10.47,Main-207+,Usopp,0,0,0,,Since you're actually still alive,
+Dialogue: 50,0:08:10.47,0:08:13.06,Main-207+,Usopp,0,0,0,,you'll be taken to Enies\NLobby as a criminal.
+Dialogue: 50,0:08:13.06,0:08:14.72,Main-207+,Usopp,0,0,0,,There, you can take your time
+Dialogue: 50,0:08:14.72,0:08:17.23,Main-207+,Usopp,0,0,0,,answering this one simple question.
+Dialogue: 50,0:08:17.23,0:08:19.19,Main-207+,Usopp,0,0,0,,Where are the secret blueprints
+Dialogue: 50,0:08:19.19,0:08:22.23,Main-207+,Usopp,0,0,0,,for the ancient weapon\Nknown as Pluton?
+Dialogue: 50,0:08:22.23,0:08:23.52,Main-207+,Usopp,0,0,0,,Now, Blueno.
+Dialogue: 50,0:08:23.52,0:08:26.53,Main-207+,Blueno,0,0,0,,Right, I was just able\Nto get a connection.
+Dialogue: 50,0:08:28.99,0:08:30.86,Main-207+,Lucci,0,0,0,,When I reported our latest findings
+Dialogue: 50,0:08:30.86,0:08:33.53,Main-207+,Lucci,0,0,0,,on this case to our superior,\Nhe said that he wanted to
+Dialogue: 50,0:08:33.53,0:08:35.83,Main-207+,Lucci,0,0,0,,speak with you directly\Nand immediately.
+Dialogue: 50,0:08:35.83,0:08:37.62,Main-207+,Lucci,0,0,0,,Superior, huh?
+Dialogue: 50,0:08:39.12,0:08:40.75,Main-207+,Chokan,0,0,0,,All right, Chief. Go ahead.
+Dialogue: 50,0:08:40.75,0:08:43.42,Main-207+,Chokan,0,0,0,,{\i1}Hot! Hot! Ouch, ouch, ouch!
+Dialogue: 50,0:08:43.42,0:08:45.38,Main-207+,Chokan,0,0,0,,{\i1}I spilled coffee all over myself!
+Dialogue: 50,0:08:46.63,0:08:48.34,Main-207+,Chokan,0,0,0,,{\i1}Dammit! Stupid coffee!
+Dialogue: 50,0:08:49.26,0:08:50.22,Main-207+,Chokan,0,0,0,,What the heck?
+Dialogue: 50,0:08:50.59,0:08:54.56,Main-207+,Chokan,0,0,0,,{\i1}So, you're still alive.\NGreetings Cutty Flam.
+Dialogue: 50,0:08:55.81,0:08:58.27,Main-207+,Man,0,0,0,,Long time no see.
+Dialogue: 50,0:08:58.27,0:08:59.52,Main-207+,Man,0,0,0,,It's hard to believe you
+Dialogue: 50,0:08:59.52,0:09:02.73,Main-207+,Man,0,0,0,,somehow managed\Nto survive the "accident."
+Dialogue: 50,0:09:02.73,0:09:07.23,Main-207+,Chokan,0,0,0,,Hard to believe.\NBut good news, nonetheless.
+Dialogue: 50,0:09:07.23,0:09:10.28,Main-207+,Chokan,0,0,0,,For the past eight years,\Nevery time my scars hurt,
+Dialogue: 50,0:09:10.28,0:09:12.78,Main-207+,Chokan,0,0,0,,I was tormented\Nby an unquenchable anger
+Dialogue: 50,0:09:12.78,0:09:15.78,Main-207+,Chokan,0,0,0,,that I couldn't take the proper\Nvengeance I deserved.
+Dialogue: 50,0:09:16.54,0:09:18.33,Main-207+,Chokan,0,0,0,,Because the criminal responsible
+Dialogue: 50,0:09:18.33,0:09:21.00,Main-207+,Chokan,0,0,0,,for those scars was dead, you see.
+Dialogue: 50,0:09:22.25,0:09:24.67,Main-207+,Chokan,0,0,0,,I said who in the hell are you?
+Dialogue: 50,0:09:25.13,0:09:27.59,Main-207+,Spandam,0,0,0,,Don't you remember me?
+Dialogue: 50,0:09:29.38,0:09:32.09,Main-207+,Spandam,0,0,0,,I'm the man from\NCipher Pol Number 5
+Dialogue: 50,0:09:32.09,0:09:35.35,Main-207+,Spandam,0,0,0,,that arrested Tom's Workers\Nwhen I caught them red-handed
+Dialogue: 50,0:09:35.35,0:09:38.77,Main-207+,Spandam,0,0,0,,for savagely attacking\Nthe Judicial Ship 8 years ago!
+Dialogue: 50,0:09:41.35,0:09:43.19,Main-207+,Spandam,0,0,0,,You're that Spanda\Nguy, aren't you?!
+Dialogue: 50,0:09:43.19,0:09:44.27,Main-207+,Spandam,0,0,0,,{\i1}Spandam!
+Dialogue: 50,0:09:44.27,0:09:46.06,Main-207+,Spandam,0,0,0,,{\i1}You're missing the M!
+Dialogue: 50,0:09:47.15,0:09:49.11,Main-207+,Spandam,0,0,0,,But I'll have plenty\Nof time to drill that
+Dialogue: 50,0:09:49.11,0:09:51.82,Main-207+,Spandam,0,0,0,,into your head once\Nyou arrive at Enies Lobby!
+Dialogue: 50,0:09:51.82,0:09:53.28,Main-207+,Spandam,0,0,0,,Make it quick, men.
+Dialogue: 50,0:09:53.28,0:09:56.32,Main-207+,Spandam,0,0,0,,I'm simply dying to teach\Nthat criminal a lesson!
+Dialogue: 50,0:10:03.00,0:10:04.50,Main-207+,Spandam,0,0,0,,{\i1}Damned stupid lamp!
+Dialogue: 50,0:10:05.29,0:10:06.46,Main-207+,Kaku,0,0,0,,Tie him up.
+Dialogue: 50,0:10:10.51,0:10:13.09,Main-207+,Kaku,0,0,0,,Hey punk!\NWatch those hands!
+Dialogue: 50,0:10:13.09,0:10:14.05,Main-207+,Lucci,0,0,0,,Come on.
+Dialogue: 50,0:10:24.69,0:10:26.56,Main-207+,Lucci,0,0,0,,Let him go!
+Dialogue: 50,0:10:26.94,0:10:29.27,Main-207+,Lucci,0,0,0,,Come back here, you bastards!
+Dialogue: 50,0:10:33.07,0:10:35.74,Main-207+,Lucci,0,0,0,,Uh. I'm sorry.
+Dialogue: 50,0:10:35.74,0:10:36.49,Main-207+,Spandam,0,0,0,,Hey!
+Dialogue: 50,0:10:36.49,0:10:39.45,Main-207+,Kaku,0,0,0,,If you're not gonna help,\Nthen don't get my hopes up!
+Dialogue: 50,0:10:40.79,0:10:42.54,Main-207+,Kaku,0,0,0,,Wait, I know you, don't I?
+Dialogue: 50,0:10:42.54,0:10:44.37,Main-207+,Kaku,0,0,0,,You're part of the Straw Hat crew.
+Dialogue: 50,0:10:51.88,0:10:53.30,Main-207+,Craftsman,0,0,0,,{\an8}No good!\NThe wind is too strong!
+Dialogue: 50,0:10:53.30,0:10:54.97,Main-207+,Craftsman,0,0,0,,{\an8}It's getting worse!
+Dialogue: 50,0:10:54.97,0:10:58.14,Main-207+,Craftsman,0,0,0,,If Iceburg's in there,\Nwe gotta get him out now!
+Dialogue: 50,0:11:15.07,0:11:16.20,Main-207+,Craftsman,0,0,0,,Iceburg!
+Dialogue: 50,0:11:16.20,0:11:17.16,Main-207+,Craftsman,0,0,0,,Paulie!
+Dialogue: 50,0:11:24.54,0:11:30.08,Thoughts-207+,Chopper,0,0,0,,Nami! Oh no, I have\Nto treat her right away.
+Dialogue: 50,0:11:30.08,0:11:31.80,Thoughts-207+,Chopper,0,0,0,,If can just...
+Dialogue: 50,0:11:43.26,0:11:44.72,Main-207+,Craftsman 2,0,0,0,,Hurry!\NThey need first aid!
+Dialogue: 50,0:11:44.72,0:11:45.77,Main-207+,Craftsman 2,0,0,0,,They're burned all over!
+Dialogue: 50,0:11:45.77,0:11:46.06,Main-207+,Craftsman 2,0,0,0,,Hey!
+Dialogue: 50,0:11:46.06,0:11:47.73,Main-207+,Craftsman 3,0,0,0,,What're we gonna do\Nwith this reindeer?!
+Dialogue: 50,0:11:47.73,0:11:48.40,Main-207+,Craftsman 3,0,0,0,,Help him!
+Dialogue: 50,0:11:48.40,0:11:49.86,Main-207+,Craftsman 3,0,0,0,,He saved their lives!
+Dialogue: 50,0:11:49.86,0:11:51.06,Main-207+,Craftsman 3,0,0,0,,Y-You're right.
+Dialogue: 50,0:11:51.06,0:11:52.86,Main-207+,Craftsman 3,0,0,0,,{\fad(0,1939)}Hey! Someone gimme a hand!
+Dialogue: 50,0:11:57.40,0:11:59.45,Main-207+,Craftsman 3,0,0,0,,Oh boy.
+Dialogue: 50,0:12:02.12,0:12:03.79,Main-207+,Kaku,0,0,0,,That's just sad.
+Dialogue: 50,0:12:07.75,0:12:10.71,Main-207+,Kaku,0,0,0,,So what you're saying\Nis that you left the Straw Hats,
+Dialogue: 50,0:12:10.71,0:12:13.30,Main-207+,Kaku,0,0,0,,but you haven't given\Nup your life of crime.
+Dialogue: 50,0:12:13.30,0:12:15.05,Main-207+,Kaku,0,0,0,,What a shame.
+Dialogue: 50,0:12:15.05,0:12:17.63,Main-207+,Kaku,0,0,0,,If you're a pirate, you're coming with us.
+Dialogue: 50,0:12:17.63,0:12:18.59,Main-207+,Kaku,0,0,0,,Kalifa.
+Dialogue: 50,0:12:18.59,0:12:19.64,Main-207+,Kaku,0,0,0,,Got it.
+Dialogue: 50,0:12:23.30,0:12:24.72,Main-207+,Kaku,0,0,0,,And as for this ship.
+Dialogue: 50,0:12:26.31,0:12:28.35,Main-207+,Kaku,0,0,0,,You still haven't disposed of it?
+Dialogue: 50,0:12:28.35,0:12:29.56,Main-207+,Kaku,0,0,0,,Stay away!
+Dialogue: 50,0:12:29.56,0:12:31.36,Main-207+,Kaku,0,0,0,,Don't you dare touch her!
+Dialogue: 50,0:12:41.91,0:12:44.53,Main-207+,Kaku,0,0,0,,Are you listening to me?!\NWhat're you doing?!
+Dialogue: 50,0:12:46.16,0:12:48.54,Main-207+,Kaku,0,0,0,,Even if it was only\Na temporary disguise,
+Dialogue: 50,0:12:48.54,0:12:51.12,Main-207+,Kaku,0,0,0,,we are still respected\Nas shipwrights.
+Dialogue: 50,0:12:56.38,0:12:58.22,Main-207+,Kaku,0,0,0,,When we say your ship's done for
+Dialogue: 50,0:12:58.22,0:13:00.63,Main-207+,Kaku,0,0,0,,then you would do\Nwell to listen to us.
+Dialogue: 50,0:13:01.84,0:13:04.26,Main-207+,Kaku,0,0,0,,What do you care?!\NIt's not even your ship!
+Dialogue: 50,0:13:04.26,0:13:06.26,Main-207+,Kaku,0,0,0,,I can do whatever I want with it!
+Dialogue: 50,0:13:06.26,0:13:08.93,Main-207+,Kaku,0,0,0,,This lever releases the water, right?
+Dialogue: 50,0:13:08.93,0:13:12.40,Main-207+,Usopp,0,0,0,,Cut it out! That's not\Nfunny, damn it! Hey!
+Dialogue: 50,0:13:24.12,0:13:27.12,Main-207+,Usopp,0,0,0,,No, stop it!\NDon't let her fall!
+Dialogue: 50,0:13:40.63,0:13:41.92,Flashbacks-207+,Voice,0,0,0,,Don't worry.
+Dialogue: 50,0:13:42.55,0:13:45.80,Flashbacks-207+,Voice,0,0,0,,I'll carry everyone\Nfor a little bit longer.
+Dialogue: 50,0:14:02.15,0:14:03.91,Main-207+,Usopp,0,0,0,,Merry!
+Dialogue: 50,0:14:14.75,0:14:15.92,Main-207+,All,0,0,0,,Get back!
+Dialogue: 50,0:14:15.92,0:14:17.25,Main-207+,All,0,0,0,,Run away!
+Dialogue: 50,0:14:19.00,0:14:20.67,Main-207+,All,0,0,0,,Come on!
+Dialogue: 50,0:14:20.67,0:14:22.30,Main-207+,All,0,0,0,,You idiot! Run!
+Dialogue: 50,0:14:27.89,0:14:30.85,Main-207+,All,0,0,0,,Dammit! Isn't there\Nanything we can do?!
+Dialogue: 50,0:14:38.69,0:14:41.19,Main-207+,All,0,0,0,,Look! Mr. Iceburg's awake!
+Dialogue: 50,0:14:42.86,0:14:44.32,Main-207+,All,0,0,0,,All right! He's safe!
+Dialogue: 50,0:14:44.32,0:14:45.95,Main-207+,Craftsman 1,0,0,0,,I knew he'd make it!
+Dialogue: 50,0:14:46.78,0:14:48.95,Main-207+,Craftsman 1,0,0,0,,That reindeer saved his life!
+Dialogue: 50,0:14:50.58,0:14:51.70,Main-207+,Craftsman 1,0,0,0,,Are you sure?
+Dialogue: 50,0:14:51.70,0:14:54.46,Main-207+,Craftsman 3,0,0,0,,I thought it belonged\Nto the Straw Hats.
+Dialogue: 50,0:14:58.46,0:14:59.88,Main-207+,Craftsman 3,0,0,0,,Hey! Look!
+Dialogue: 50,0:14:59.88,0:15:02.42,Main-207+,Craftsman 3,0,0,0,,This woman's from\Nthe Straw Hats, too!
+Dialogue: 50,0:15:04.59,0:15:06.55,Main-207+,Craftsman 3,0,0,0,,So what now?
+Dialogue: 50,0:15:06.55,0:15:09.01,Main-207+,Craftsman 1,0,0,0,,Do you think maybe we should\Ntie her up and question her?
+Dialogue: 50,0:15:09.72,0:15:11.89,Main-207+,Craftsman 1,0,0,0,,I dunno, she's just a girl\Nand she's hurt, too.
+Dialogue: 50,0:15:11.89,0:15:13.27,Main-207+,Craftsman 1,0,0,0,,I know, but...
+Dialogue: 50,0:15:14.56,0:15:15.06,Main-207+,Craftsman 1,0,0,0,,Whoa!
+Dialogue: 50,0:15:15.06,0:15:16.64,Main-207+,Craftsman 1,0,0,0,,You shouldn't be moving\Nyet, Mr. Iceburg!
+Dialogue: 50,0:15:20.44,0:15:24.28,Main-207+,Craftsman 1,0,0,0,,Sorry men but I need\Na little space, right now.
+Dialogue: 50,0:15:24.28,0:15:27.28,Main-207+,Craftsman 1,0,0,0,,That is to say, I want to speak\Nto this woman in private.
+Dialogue: 50,0:15:39.08,0:15:40.75,Main-207+,Craftsman 1,0,0,0,,Wonder what those two are talking about.
+Dialogue: 50,0:15:40.75,0:15:41.96,Main-207+,Craftsman 1,0,0,0,,Beats me.
+Dialogue: 50,0:15:43.71,0:15:44.63,Main-207+,Craftsman 1,0,0,0,,What was that for?!
+Dialogue: 50,0:15:44.63,0:15:47.09,Main-207+,Craftsman 1,0,0,0,,Stop standing there\Nand gimme a hand!
+Dialogue: 50,0:15:47.09,0:15:48.84,Main-207+,Craftsman 1,0,0,0,,I know Iceburg and Paulie are safe,
+Dialogue: 50,0:15:48.84,0:15:52.01,Main-207+,Craftsman 1,0,0,0,,but the rest of the foremen\Nmight still be trapped inside!
+Dialogue: 50,0:15:52.01,0:15:53.06,Main-207+,Craftsman 1,0,0,0,,Yeah, he's right!
+Dialogue: 50,0:15:53.06,0:15:53.81,Main-207+,Craftsman 1,0,0,0,,Let's go.
+Dialogue: 50,0:15:53.81,0:15:56.14,Main-207+,Craftsman 1,0,0,0,,Oh, uh. Yeah, sorry!
+Dialogue: 50,0:16:00.19,0:16:03.40,Main-207+,Iceberg,0,0,0,,Mmwell, first off I must apologize.
+Dialogue: 50,0:16:03.40,0:16:06.44,Main-207+,Iceberg,0,0,0,,I falsely accused your entire crew.
+Dialogue: 50,0:16:06.44,0:16:07.99,Main-207+,Iceberg,0,0,0,,I'll try to clear that up soon.
+Dialogue: 50,0:16:09.24,0:16:12.87,Main-207+,Iceberg,0,0,0,,But for now, I want\Nto talk about Nico Robin.
+Dialogue: 50,0:16:13.62,0:16:15.20,Main-207+,Iceberg,0,0,0,,What do you know?
+Dialogue: 50,0:16:15.91,0:16:19.46,Main-207+,Iceberg,0,0,0,,When you first came to Water Seven,\Ndid she start acting strangely?
+Dialogue: 50,0:16:19.46,0:16:21.63,Main-207+,Nami,0,0,0,,Yeah, she did.
+Dialogue: 50,0:16:21.63,0:16:24.25,Main-207+,Robin,0,0,0,,She went into town that day\Nand then never came back.
+Dialogue: 50,0:16:24.25,0:16:27.92,Main-207+,Robin,0,0,0,,By the next morning she\Nwas the prime suspect
+Dialogue: 50,0:16:27.92,0:16:29.93,Main-207+,Robin,0,0,0,,in your attempted murder.
+Dialogue: 50,0:16:29.93,0:16:33.26,Main-207+,Robin,0,0,0,,When Sanji and Chopper\Nfinally saw her again,
+Dialogue: 50,0:16:33.26,0:16:34.60,Main-207+,Robin,0,0,0,,she said this was goodbye
+Dialogue: 50,0:16:34.60,0:16:36.89,Main-207+,Robin,0,0,0,,and wouldn't be a part\Nof the crew anymore.
+Dialogue: 50,0:16:36.89,0:16:39.31,Main-207+,Robin,0,0,0,,Of course,\Nnone of that made any sense to us
+Dialogue: 50,0:16:39.31,0:16:41.60,Main-207+,Robin,0,0,0,,so we decided to break\Ninto your mansion,
+Dialogue: 50,0:16:41.60,0:16:43.15,Main-207+,Robin,0,0,0,,in hopes that we'd\Nbe able to see her
+Dialogue: 50,0:16:43.15,0:16:45.32,Main-207+,Robin,0,0,0,,one more time\Nand find out the truth.
+Dialogue: 50,0:16:46.44,0:16:48.82,Flashbacks-207+,Robin,0,0,0,,I did it to make my wish come true.
+Dialogue: 50,0:16:49.45,0:16:51.57,Flashbacks-207+,Robin,0,0,0,,One that can't happen\Nas long as we're together,
+Dialogue: 50,0:16:51.57,0:16:53.41,Flashbacks-207+,Robin,0,0,0,,if you can't accept that, I'm sorry.
+Dialogue: 50,0:16:55.54,0:16:56.95,Main-207+,Robin,0,0,0,,What kind of wish would force her
+Dialogue: 50,0:16:56.95,0:16:58.41,Main-207+,Robin,0,0,0,,to give up all of her friends?
+Dialogue: 50,0:16:59.46,0:17:01.46,Main-207+,Iceberg,0,0,0,,I think I know the answer, actually.
+Dialogue: 50,0:17:05.71,0:17:08.09,Main-207+,Iceberg,0,0,0,,This probably started\Nshortly after you lost sight
+Dialogue: 50,0:17:08.09,0:17:09.76,Main-207+,Iceberg,0,0,0,,of her for the first time.
+Dialogue: 50,0:17:12.76,0:17:14.39,Main-207+,Iceberg,0,0,0,,The government had\Nbegun its operation
+Dialogue: 50,0:17:14.39,0:17:16.47,Main-207+,Iceberg,0,0,0,,the moment she arrived.
+Dialogue: 50,0:17:18.39,0:17:19.85,Main-207+,Iceberg,0,0,0,,In other words,\Nthere's a good reason
+Dialogue: 50,0:17:19.85,0:17:22.56,Main-207+,Iceberg,0,0,0,,why your friend did what she did.
+Dialogue: 50,0:17:22.56,0:17:24.23,Main-207+,Iceberg,0,0,0,,But before I go into the details,
+Dialogue: 50,0:17:24.23,0:17:26.48,Main-207+,Iceberg,0,0,0,,I want you to understand\Nthat both Nico Robin
+Dialogue: 50,0:17:26.48,0:17:28.82,Main-207+,Iceberg,0,0,0,,and I have the means\Nto revive an ancient weapon
+Dialogue: 50,0:17:28.82,0:17:31.70,Main-207+,Iceberg,0,0,0,,that is capable of destroying\Nthe entire world.
+Dialogue: 50,0:17:32.07,0:17:33.82,Main-207+,Iceberg,0,0,0,,Huh? A weapon?
+Dialogue: 50,0:17:33.82,0:17:35.32,Main-207+,Iceberg,0,0,0,,That's right.
+Dialogue: 50,0:17:35.32,0:17:38.87,Main-207+,Lucci,0,0,0,,Puru-puru. Puru-puru. Click.
+Dialogue: 50,0:17:38.87,0:17:39.91,Main-207+,Lucci,0,0,0,,{\i1}It's me.
+Dialogue: 50,0:17:39.91,0:17:41.92,Main-207+,Lucci,0,0,0,,{\i1}We've hit a snag in the plan.
+Dialogue: 50,0:17:42.58,0:17:45.04,Main-207+,Lucci,0,0,0,,{\i1}Everyone head to the bedroom immediately.
+Dialogue: 50,0:17:45.71,0:17:47.84,Main-207+,Lucci,0,0,0,,{\i1}Don't shoot Iceburg yet.
+Dialogue: 50,0:17:49.17,0:17:51.55,Main-207+,Lucci,0,0,0,,Do you understand now?
+Dialogue: 50,0:17:51.55,0:17:55.51,Main-207+,Lucci,0,0,0,,The blueprints that they\Nfound are fake!
+Dialogue: 50,0:17:57.31,0:17:58.60,Main-207+,Lucci,0,0,0,,I don't care.
+Dialogue: 50,0:17:58.60,0:18:00.31,Main-207+,Lucci,0,0,0,,I would rather die than hand over
+Dialogue: 50,0:18:00.31,0:18:02.44,Main-207+,Lucci,0,0,0,,that information to the government.
+Dialogue: 50,0:18:02.44,0:18:04.15,Main-207+,Lucci,0,0,0,,But now it's not that simple.
+Dialogue: 50,0:18:04.15,0:18:06.31,Main-207+,Lucci,0,0,0,,If you've decided that you're\Ngoing to help them
+Dialogue: 50,0:18:06.31,0:18:08.82,Main-207+,Lucci,0,0,0,,and you're searching\Nfor the Poneglyphs yourself.
+Dialogue: 50,0:18:08.82,0:18:11.90,Main-207+,Lucci,0,0,0,,Then I have to do\Neverything I can to stop you!
+Dialogue: 50,0:18:12.90,0:18:14.74,Main-207+,Robin,0,0,0,,I understand your concern,
+Dialogue: 50,0:18:14.74,0:18:16.41,Main-207+,Robin,0,0,0,,but I'm only studying\Nthe poneglyphs
+Dialogue: 50,0:18:16.41,0:18:19.24,Main-207+,Robin,0,0,0,,to learn more about\Nthe history of the world.
+Dialogue: 50,0:18:19.24,0:18:21.50,Main-207+,Robin,0,0,0,,I don't care about the weapon.
+Dialogue: 50,0:18:21.79,0:18:24.37,Main-207+,Lucci,0,0,0,,You have to take responsibility!
+Dialogue: 50,0:18:26.50,0:18:28.71,Flashbacks-207+,Lucci,0,0,0,,I told you this would happen.
+Dialogue: 50,0:18:28.71,0:18:31.21,Flashbacks-207+,Lucci,0,0,0,,But you don't listen.
+Dialogue: 50,0:18:31.21,0:18:35.18,Flashbacks-207+,Lucci,0,0,0,,Franky, even if you\Nweren't trying to.
+Dialogue: 50,0:18:35.18,0:18:37.93,Flashbacks-207+,Lucci,0,0,0,,Weapons are made to hurt people.
+Dialogue: 50,0:18:37.93,0:18:42.48,Flashbacks-207+,Lucci,0,0,0,,Whether you want them to or not,\Nthey can hurt your friends.
+Dialogue: 50,0:18:43.39,0:18:45.77,Main-207+,Lucci,0,0,0,,Even if you don't have\Nmalicious intent,
+Dialogue: 50,0:18:45.77,0:18:48.02,Main-207+,Lucci,0,0,0,,your actions can still hurt people!
+Dialogue: 50,0:18:48.02,0:18:50.82,Main-207+,Lucci,0,0,0,,If your curiosity for history\Nleads to the destruction
+Dialogue: 50,0:18:50.82,0:18:53.28,Main-207+,Lucci,0,0,0,,of the world then you're\Nbetter off dying
+Dialogue: 50,0:18:53.28,0:18:55.99,Main-207+,Robin,0,0,0,,right here and right\Nnow, Nico Robin!
+Dialogue: 50,0:18:57.49,0:19:00.45,Main-207+,Robin,0,0,0,,Even after seeing what\Nhappened to the devils of Ohara,
+Dialogue: 50,0:19:00.45,0:19:02.79,Main-207+,Robin,0,0,0,,you still want to walk this path?!
+Dialogue: 50,0:19:03.46,0:19:06.79,Main-207+,Robin,0,0,0,,You don't know a damned\Nthing about Ohara!
+Dialogue: 50,0:19:06.79,0:19:09.38,Main-207+,Robin,0,0,0,,You have no idea how\Nmuch the World Government
+Dialogue: 50,0:19:09.38,0:19:12.13,Main-207+,Robin,0,0,0,,has warped my life,\Ndo you hear me?
+Dialogue: 50,0:19:12.67,0:19:16.34,Main-207+,Robin,0,0,0,,If you hate the government\Nso much then why help them?!
+Dialogue: 50,0:19:19.64,0:19:22.93,Main-207+,Robin,0,0,0,,Because I have a wish that I would\Nsacrifice anything for.
+Dialogue: 50,0:19:29.48,0:19:31.44,Main-207+,Robin,0,0,0,,When I came to this town,
+Dialogue: 50,0:19:32.15,0:19:34.40,Main-207+,Robin,0,0,0,,CP9 presented me\Nwith two conditions.
+Dialogue: 50,0:19:34.40,0:19:36.40,Main-207+,Robin,0,0,0,,The first was to pin\Nyour assassination
+Dialogue: 50,0:19:36.40,0:19:39.24,Main-207+,Robin,0,0,0,,on the Straw Hats\Nand leave their crew.
+Dialogue: 50,0:19:40.16,0:19:43.45,Main-207+,Robin,0,0,0,,The second was to turn\Nmyself over to the government
+Dialogue: 50,0:19:43.45,0:19:46.54,Main-207+,Robin,0,0,0,,and follow their every\Norder without question.
+Dialogue: 50,0:19:46.54,0:19:48.83,Main-207+,Robin,0,0,0,,You realize, they won't let you live.
+Dialogue: 50,0:19:48.83,0:19:51.13,Main-207+,Robin,0,0,0,,You escaped them for 20 years.
+Dialogue: 50,0:19:51.13,0:19:53.84,Main-207+,Robin,0,0,0,,Why would you agree\Nto something like that now?
+Dialogue: 50,0:19:55.05,0:19:58.72,Main-207+,Robin,0,0,0,,In this particular instance,\NCP9 has been given
+Dialogue: 50,0:19:58.72,0:20:02.51,Main-207+,Robin,0,0,0,,permission to activate a Buster\NCall against the Straw Hats.
+Dialogue: 50,0:20:02.51,0:20:04.81,Main-207+,Robin,0,0,0,,A Buster Call?
+Dialogue: 50,0:20:04.81,0:20:08.10,Main-207+,Robin,0,0,0,,It's an emergency order\Nthat summons five vice admirals
+Dialogue: 50,0:20:08.10,0:20:10.77,Main-207+,Robin,0,0,0,,and ten battleships\Nto the same location.
+Dialogue: 50,0:20:12.44,0:20:14.44,Main-207+,Robin,0,0,0,,No matter how strong you are,
+Dialogue: 50,0:20:14.44,0:20:18.57,Main-207+,Robin,0,0,0,,no one can survive a full-scale\Nmilitary attack of that caliber.
+Dialogue: 50,0:20:19.53,0:20:22.45,Main-207+,Robin,0,0,0,,Under normal circumstances,\Nonly the three admirals
+Dialogue: 50,0:20:22.45,0:20:24.54,Main-207+,Robin,0,0,0,,and the head of the navy,\Nthe fleet admiral,
+Dialogue: 50,0:20:24.54,0:20:27.04,Main-207+,Robin,0,0,0,,are allowed to exercise\Nthat kind of authority.
+Dialogue: 50,0:20:27.75,0:20:30.75,Main-207+,Robin,0,0,0,,However, this is a special case.
+Dialogue: 50,0:20:30.75,0:20:32.34,Main-207+,Robin,0,0,0,,Just this once,
+Dialogue: 50,0:20:32.34,0:20:36.51,Main-207+,Robin,0,0,0,,{\fad(0, 2000)}Admiral Aokiji has given CP9\Nthe right to make the call.
+Dialogue: 50,0:20:36.51,0:20:39.01,Main-207+,Robin,0,0,0,,When I heard his name, I surrendered.
+Dialogue: 50,0:20:39.01,0:20:41.14,Main-207+,Robin,0,0,0,,If I hadn't agreed to their\Nconditions, then me
+Dialogue: 50,0:20:41.14,0:20:44.26,Main-207+,Robin,0,0,0,,and the rest of the Straw Hats\Nwould've been annihilated.
+Dialogue: 50,0:20:44.26,0:20:47.89,Main-207+,Robin,0,0,0,,For the past 20 years I've been\Nable to run away and survive,
+Dialogue: 50,0:20:47.89,0:20:50.48,Main-207+,Robin,0,0,0,,no matter what\Nthe circumstance but that's only
+Dialogue: 50,0:20:50.48,0:20:53.90,Main-207+,Robin,0,0,0,,because I had nothing\Nto protect because I was willing
+Dialogue: 50,0:20:53.90,0:20:56.48,Main-207+,Robin,0,0,0,,to betray others and use\Nthem as a shield.
+Dialogue: 50,0:20:56.48,0:20:58.11,Main-207+,Robin,0,0,0,,But not now.
+Dialogue: 50,0:20:58.11,0:21:01.91,Main-207+,Robin,0,0,0,,For the first time in all\Nthese years I can't do that.
+Dialogue: 50,0:21:03.99,0:21:07.33,Main-207+,Robin,0,0,0,,They picked up\Nthe life I gave up on,
+Dialogue: 50,0:21:07.33,0:21:11.12,Main-207+,Robin,0,0,0,,returned the heart I lost\Nand continued the dreams
+Dialogue: 50,0:21:11.12,0:21:13.21,Main-207+,Robin,0,0,0,,that I no longer believed in.
+Dialogue: 50,0:21:13.92,0:21:16.13,Main-207+,Robin,0,0,0,,Even after all I've done,
+Dialogue: 50,0:21:16.71,0:21:19.80,Main-207+,Robin,0,0,0,,I've found friends who\Nwill still believe in me.
+Dialogue: 50,0:21:20.59,0:21:23.64,Main-207+,Iceberg,0,0,0,,I see but then what is your wish?
+Dialogue: 50,0:21:26.43,0:21:29.48,Main-207+,Robin,0,0,0,,That excluding me all\Nof the other Straw Hat pirates
+Dialogue: 50,0:21:29.48,0:21:32.02,Main-207+,Robin,0,0,0,,will be allowed to leave\Nthis island safely!
+Dialogue: 50,0:21:34.31,0:21:36.57,Main-207+,Iceberg,0,0,0,,And as long as you have that,
+Dialogue: 50,0:21:36.57,0:21:39.15,Main-207+,Iceberg,0,0,0,,you don't care what happens\Nto you of the rest of the world?!
+Dialogue: 50,0:21:40.03,0:21:41.11,Main-207+,Robin,0,0,0,,I don't.
+Dialogue: 50,0:21:42.40,0:21:44.41,Main-207+,Robin,0,0,0,,I've heard all I can take.
+Dialogue: 50,0:21:51.54,0:21:54.71,Main-207+,Iceberg,0,0,0,,In the end, I couldn't pull the trigger.
+Dialogue: 50,0:22:01.63,0:22:03.43,Main-207+,Iceberg,0,0,0,,She was willing to sacrifice the lives
+Dialogue: 50,0:22:03.43,0:22:06.68,Main-207+,Iceberg,0,0,0,,of everyone in this\Nworld, even her own.
+Dialogue: 50,0:22:06.68,0:22:09.52,Main-207+,Iceberg,0,0,0,,As long as she could\Nsave the six of you.
+Dialogue: 50,0:22:10.68,0:22:12.81,Thoughts-207+,Nami,0,0,0,,She was protecting us.
+Dialogue: 50,0:22:12.81,0:22:14.52,Main-207+,Nami,0,0,0,,As much as I hate to admit it,
+Dialogue: 50,0:22:14.52,0:22:16.73,Main-207+,Nami,0,0,0,,I have no right to criticize her.
+Dialogue: 50,0:22:16.73,0:22:20.11,Main-207+,Nami,0,0,0,,If they find the blueprints now,\Nit's all my fault.
+Dialogue: 50,0:22:26.70,0:22:28.66,Main-207+,Nami,0,0,0,,Hey! What's wrong?
+Dialogue: 50,0:22:31.29,0:22:33.62,Main-207+,Nami,0,0,0,,I'm happy, that's all.
+Dialogue: 50,0:22:33.62,0:22:35.25,Main-207+,Nami,0,0,0,,I was so worried.
+Dialogue: 50,0:22:35.25,0:22:37.46,Main-207+,Nami,0,0,0,,I didn't want to believe\Nshe betrayed us.
+Dialogue: 50,0:22:40.30,0:22:42.97,Main-207+,Nami,0,0,0,,I gotta find everyone\Nelse and let them know!
+Dialogue: 50,0:22:42.97,0:22:44.01,Main-207+,Nami,0,0,0,,Thank you, Iceburg!
+Dialogue: 50,0:22:44.01,0:22:45.84,Main-207+,Nami,0,0,0,,Hold on! What are you\Ngoing to do now?
+Dialogue: 50,0:22:45.84,0:22:47.64,Main-207+,Nami,0,0,0,,The Straw Hats have already lost to CP9!
+Dialogue: 50,0:22:48.93,0:22:50.56,Main-207+,Nami,0,0,0,,What do you mean we lost?
+Dialogue: 50,0:22:50.97,0:22:53.02,Main-207+,Nami,0,0,0,,We haven't even started fighting yet!
+Dialogue: 50,0:22:53.02,0:22:56.02,Main-207+,Nami,0,0,0,,We wouldn't be here right\Nnow if we gave up that easy.
+Dialogue: 50,0:22:56.02,0:22:59.02,Main-207+,Nami,0,0,0,,Luffy will get Robin back, you'll see.
+Dialogue: 50,0:22:59.02,0:23:01.28,Main-207+,Nami,0,0,0,,We just needed motivation, that's all.
+Dialogue: 50,0:23:03.36,0:23:05.74,Main-207+,Nami,0,0,0,,Now that we know\NRobin needs saving.
+Dialogue: 50,0:23:05.74,0:23:08.41,Main-207+,Nami,0,0,0,,There's no limit to what\Nwe can accomplish!
+Dialogue: 50,0:23:12.33,0:23:14.79,Main-207+,Nami,0,0,0,,Chopper! Great news!
+Dialogue: 50,0:23:15.29,0:23:18.58,Main-207+,Nami,0,0,0,,C'mon Chopper, wake up!\NWe have to find everyone!
+Dialogue: 50,0:23:19.17,0:23:20.84,Main-207+,Nami,0,0,0,,You can sleep when you're dead.
+Dialogue: 50,0:23:22.21,0:23:24.84,Main-207+,Nami,0,0,0,,Wake up! Wake up!
+Dialogue: 50,0:23:24.84,0:23:25.84,Main-207+,Nami,0,0,0,,Wake up!
+Dialogue: 50,0:23:26.88,0:23:28.18,Flashbacks-207+,Sanji,0,0,0,,Hey, Chopper.
+Dialogue: 50,0:23:28.18,0:23:30.01,Flashbacks-207+,Sanji,0,0,0,,Go meet up with Luffy\Nand the others
+Dialogue: 50,0:23:30.01,0:23:32.81,Flashbacks-207+,Sanji,0,0,0,,and tell them everything\Nthat happened between us and Robin.
+Dialogue: 50,0:23:32.81,0:23:35.02,Flashbacks-207+,Sanji,0,0,0,,I don't want you to leave\Nout a single word.
+Dialogue: 50,0:23:35.02,0:23:35.81,Flashbacks-207+,Chopper,0,0,0,,Sure.
+Dialogue: 50,0:23:36.56,0:23:39.40,Flashbacks-207+,Sanji,0,0,0,,As for me, let's just say I have a plan.
+Dialogue: 50,0:23:39.40,0:23:42.65,Flashbacks-207+,Sanji,0,0,0,,I'll try to be careful.\NWe'll meet up later.
+Dialogue: 50,0:23:47.24,0:23:48.36,Flashbacks-207+,Sanji,0,0,0,,Something wrong?
+Dialogue: 50,0:23:48.82,0:23:53.41,Flashbacks-207+,Chopper,0,0,0,,Do you think Robin\Ndoesn't like us anymore?
+Dialogue: 50,0:23:55.54,0:23:58.88,Flashbacks-207+,Sanji,0,0,0,,Chopper.
+Dialogue: 50,0:23:58.88,0:24:01.46,Flashbacks-207+,Sanji,0,0,0,,Let me share a secret with you.
+Dialogue: 50,0:24:03.67,0:24:05.63,Flashbacks-207+,Sanji,0,0,0,,When a woman tells a lie...
+Dialogue: 50,0:24:07.51,0:24:10.14,Flashbacks-207+,Sanji,0,0,0,,...a real man forgives her.
+Dialogue: 50,0:24:12.26,0:24:13.97,Main-207+,Station Employee 251A,0,0,22,,{\q2\i1}Attention all passengers boarding
+Dialogue: 50,0:24:13.97,0:24:16.39,Main-207+,Station Employee 251A,0,0,22,,{\q2\i1}today's final service to Enies Lobby.
+Dialogue: 50,0:24:16.39,0:24:18.69,Main-207+,Station Employee 251A,0,0,0,,{\i1}Due to the current water level,\Nwe will be departing
+Dialogue: 50,0:24:18.69,0:24:20.56,Main-207+,Station Employee 251A,0,0,0,,{\i1}from the platform\Non the second floor.
+Dialogue: 50,0:24:20.56,0:24:22.77,Main-207+,Station Employee 251A,0,0,0,,{\i1}Boarding time is 11:00 PM.
+Dialogue: 50,0:24:24.19,0:24:25.36,Main-207+,Station Employee 251A,0,0,0,,Let's go see who they are!
+Dialogue: 50,0:24:25.36,0:24:26.11,Main-207+,Station Employee 251A,0,0,0,,Yeah!
+Dialogue: 50,0:24:29.53,0:24:32.66,Main-207+,Station Employee 251A,0,0,0,,This is a top-secret\Noperation we're running here.
+Dialogue: 50,0:24:32.66,0:24:34.45,Main-207+,Station Employee 251A,0,0,0,,The agents must board in private.
+Dialogue: 50,0:24:34.45,0:24:35.58,Main-207+,Station Attendants,0,0,0,,{\q2}– No fair.\N– No fair.
+Dialogue: 50,0:24:42.92,0:24:45.96,Main-207+,Sanji,0,0,0,,How considerate of you\Nto finally turn yourself in.
+Dialogue: 50,0:24:45.96,0:24:48.38,Main-207+,Sanji,0,0,0,,20 years is a long time to run.
+Dialogue: 50,0:25:01.77,0:25:02.81,Main-207+,Sanji,0,0,0,,Bingo.
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:03:31.15,0:03:33.78,Captions-207+,,0,0,0,,{\an2\fad(478,942)\bord0\pos(958,810)\fs60\blur0.8\c&HFCFDFC&\fscx150\fscy150}Four Years Later
+Dialogue: 0,0:03:31.15,0:03:33.78,Captions-207+,,0,0,0,,{\an2\fad(478,942)\bord0\pos(958,810)\fs60\blur0.8\c&HFCFDFC&\fscx150\fscy150}Four Years Later
+Dialogue: 0,0:07:17.46,0:07:23.21,Episode-Title-207+,,0,0,0,,{\blur0.8\fad(478,0)\3c&H211E1C&\c&H211E1C&\bord2.5\1a&HFF&\fscx125\fscy125\t(436,478,\1a&H00&)\pos(960,740)}Bingo
+Dialogue: 1,0:07:17.46,0:07:23.21,Episode-Title-207+,,0,0,0,,{\blur0.8\fad(478,0)\c&HE6E6E5&\bord0\fscx125\fscy125\pos(960,740)}Bingo
+Dialogue: 0,0:08:55.85,0:09:02.73,Captions-207+,,0,0,0,,{\an2\fad(477,0)\fs90\pos(960,670)\1a&HFF&\blur0.8\bord2.5\3c&H0E0E11&}Command Center\NEnies Lobby
+Dialogue: 1,0:08:55.85,0:09:02.73,Captions-207+,,0,0,0,,{\an2\fad(477,0)\fs90\bord0\blur0.8\pos(960,670)}Command Center\NEnies Lobby
+Dialogue: 1,0:08:55.85,0:09:02.73,Captions-207+,,0,0,0,,{\an2\fad(477,0)\fs90\bord0\blur0.8\pos(960,670)}Command Center\NEnies Lobby
+Dialogue: 0,0:09:35.26,0:09:38.77,Captions-207+,,0,0,0,,{\an2\fad(482,0)\fs100\pos(960,650)\bord3.2\1a&HFF&\blur0.8}{Chiper Pol No. 9\NDirector Spandam-OG\3c&H252425&}Chief Spandam\NCipher Pol No. 9
+Dialogue: 1,0:09:35.26,0:09:38.77,Captions-207+,,0,0,0,,{\an2\fad(482,0)\fs100\bord0\blur0.8\pos(960,650)}Chief Spandam\NCipher Pol No. 9
+Dialogue: 1,0:09:35.26,0:09:38.77,Captions-207+,,0,0,0,,{\an2\fad(482,0)\fs100\bord0\blur0.8\pos(960,650)}Chief Spandam\NCipher Pol No. 9
+Dialogue: 0,0:10:48.38,0:10:54.47,Captions-207+,,0,0,0,,{\an2\fad(1936,0)\fs90\pos(960,750)\1a&HFF&\blur0.8\bord3.2\3c&H17171F&}Headquarters\NGalley-La Company
+Dialogue: 1,0:10:48.38,0:10:54.47,Captions-207+,,0,0,0,,{\an2\fad(1936,0)\fs90\bord0\blur0.8\pos(960,750)\c&HE6E6E6&}Headquarters\NGalley-La Company
+Dialogue: 1,0:10:48.38,0:10:54.47,Captions-207+,,0,0,0,,{\an2\fad(1936,0)\fs90\bord0\blur0.8\pos(960,750)\c&HE6E6E6&}Headquarters\NGalley-La Company
+Dialogue: 0,0:14:06.70,0:14:11.54,Captions-207+,,0,0,0,,{\an2\fad(480,0)\fs90\pos(960,750)\1a&HFF&\blur0.8\bord3.5\3c&H17171F&}Headquarters\NGalley-La Company
+Dialogue: 1,0:14:06.70,0:14:11.54,Captions-207+,,0,0,0,,{\an2\fad(480,0)\fs90\bord0\blur0.8\pos(960,750)\c&HECECEC&}Headquarters\NGalley-La Company
+Dialogue: 1,0:14:06.70,0:14:11.54,Captions-207+,,0,0,0,,{\an2\fad(480,0)\fs90\bord0\blur0.8\pos(960,750)\c&HECECEC&}Headquarters\NGalley-La Company
+Dialogue: 0,0:24:11.14,0:24:16.60,Captions-207+,,0,0,0,,{\an2\fad(477,479)\fs90\pos(960,670)\1a&HFF&\blur0.8\bord3\3c&H161313&}Blue Station\NWater Seven
+Dialogue: 1,0:24:11.14,0:24:16.60,Captions-207+,,0,0,0,,{\an2\fad(477,479)\fs90\bord0\blur0.8\pos(960,670)}Blue Station\NWater Seven
+Dialogue: 1,0:24:11.14,0:24:16.60,Captions-207+,,0,0,0,,{\an2\fad(477,479)\fs90\bord0\blur0.8\pos(960,670)}Blue Station\NWater Seven
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:01:10.55,0:01:16.11,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord4\c&H000000&}Video Editing
+Dialogue: 1,0:01:10.55,0:01:16.11,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord0\4a&HFF&}Video Editing
+Dialogue: 2,0:01:10.55,0:01:16.11,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 0,0:01:10.55,0:01:16.11,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Galaxy 9000
+Dialogue: 1,0:01:10.55,0:01:16.11,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Galaxy 9000
+Dialogue: 0,0:01:16.82,0:01:21.27,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord4\c&H000000&}Graphics
+Dialogue: 1,0:01:16.82,0:01:21.27,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord0\4a&HFF&}Graphics
+Dialogue: 2,0:01:16.82,0:01:21.27,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 0,0:01:16.82,0:01:21.27,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Datenshi
+Dialogue: 1,0:01:16.82,0:01:21.27,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Datenshi
+Dialogue: 0,0:01:21.39,0:01:25.27,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord4\c&H000000&}Karaoke
+Dialogue: 1,0:01:21.39,0:01:25.27,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord0\4a&HFF&}Karaoke
+Dialogue: 2,0:01:21.39,0:01:25.27,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 0,0:01:21.39,0:01:25.27,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord4\fscx130\fscy130\c&H000000&}KaitouYahiko
+Dialogue: 1,0:01:21.39,0:01:25.27,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:01:26.77,0:01:31.40,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord4\c&H000000&}Quality Control
+Dialogue: 1,0:01:26.77,0:01:31.40,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord0\4a&HFF&}Quality Control
+Dialogue: 2,0:01:26.77,0:01:31.40,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 0,0:01:26.77,0:01:31.40,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Pepperjack        PhosCity\NZenef\NNateTheBird
+Dialogue: 1,0:01:26.77,0:01:31.40,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Pepperjack        PhosCity\NZenef\NNateTheBird
+Dialogue: 0,0:01:39.37,0:01:46.71,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord3.7\c&H000000&}Soundtracking                    Halee
+Dialogue: 1,0:01:39.37,0:01:46.71,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord0\4a&HFF&}Soundtracking                    Halee
+Dialogue: 0,0:01:46.71,0:01:50.73,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord3.9\fscx95\fscy95\c&H000000&}Timing
+Dialogue: 1,0:01:46.71,0:01:50.73,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 2,0:01:46.71,0:01:50.73,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.6\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 0,0:01:46.71,0:01:50.73,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord3.9\fscx130\fscy130\c&H000000&}NateTheBird
+Dialogue: 1,0:01:46.71,0:01:50.73,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}NateTheBird
+Dialogue: 0,0:02:19.41,0:02:23.08,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.5\bord4\c&H000000&}Dubtitles
+Dialogue: 1,0:02:19.41,0:02:23.08,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.5\bord0\4a&HFF&}Dubtitles
+Dialogue: 2,0:02:19.41,0:02:23.08,Credits-207+,,0,0,0,,{\pos(788,699)\blur0.6\bord0\4a&HFF&}Dubtitles
+Dialogue: 0,0:02:19.41,0:02:23.08,Credits-207+,,0,0,0,,{\pos(843,757)\blur0.5\bord4\fscx130\fscy130\c&H000000&}NateTheBird
+Dialogue: 1,0:02:19.41,0:02:23.08,Credits-207+,,0,0,0,,{\pos(843,757)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}NateTheBird
+Dialogue: 0,0:02:23.22,0:02:27.39,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord4\fscx95\c&H000000&}Translation
+Dialogue: 1,0:02:23.22,0:02:27.39,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 2,0:02:23.22,0:02:27.39,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.6\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 0,0:02:23.22,0:02:27.39,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Chloelyy   Crunchyroll\NGaijin   PamkinPinguin
+Dialogue: 1,0:02:23.22,0:02:27.39,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Chloelyy   Crunchyroll\NGaijin   PamkinPinguin
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

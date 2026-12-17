@@ -1,0 +1,926 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1440
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,180,180,27,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Luffy Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: KaraokeED,JusticeSystem,65,&H00FFFFFF,&H000000FF,&H00DB7A3A,&H00000000,0,0,0,0,100,100,2,0,1,3,0,7,30,8,15,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:50.05,0:01:50.07,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:28:13.71,0:28:13.73,Default,chptr,0,0,0,,{Ending}
+Comment: 0,0:00:03.07,0:00:03.09,Default,Merged OP,0,0,0,,
+Comment: 0,0:29:10.35,0:29:10.37,Default,Merged ED,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:50.05,0:02:00.04,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:53.88,0:01:56.26,Narrator-207-,Narrator,0,0,0,,{\an8}He was from a kingdom\Nin the Northern seas.
+Dialogue: 100,0:01:57.55,0:01:59.84,Narrator-207-,Narrator,0,0,0,,{\an8}Noland, or "Noland the Explorer,"
+Dialogue: 100,0:01:59.84,0:02:04.18,Narrator-207-,Narrator,0,0,0,,{\an8}always told stories about\Nhis incredible adventures.
+Dialogue: 100,0:02:04.18,0:02:06.41,Narrator-207-,Narrator,0,0,0,,They were so incredible\Nthat the villagers
+Dialogue: 100,0:02:06.41,0:02:09.11,Narrator-207-,Narrator,0,0,0,,could never tell if they\Nwere true or not.
+Dialogue: 100,0:02:11.32,0:02:16.28,Narrator-207-,Narrator,0,0,0,,One day, Noland returned from a long\Njourney to report to the king.
+Dialogue: 100,0:02:16.28,0:02:19.24,Flashbacks-207-,Noland,0,0,0,,[NOLAND] It stands proud\Nand beautiful in ruin!
+Dialogue: 100,0:02:19.24,0:02:22.04,Flashbacks-207-,Noland,0,0,0,,The city is named Shandora!
+Dialogue: 100,0:02:22.04,0:02:24.12,Flashbacks-207-,Noland,0,0,0,,But they call it "The City of Gold,"
+Dialogue: 100,0:02:24.12,0:02:26.46,Flashbacks-207-,Noland,0,0,0,,which describes it perfectly.
+Dialogue: 100,0:02:26.46,0:02:27.46,Main-207-,King & Counselor,0,0,0,,[KING, counselor laugh]
+Dialogue: 100,0:02:29.09,0:02:33.47,Main-207-,King,0,0,0,,{\an8}[KING] Marie Jois has finally granted\Nus permission to enter the Grand Line.
+Dialogue: 100,0:02:33.92,0:02:37.09,Main-207-,King,0,0,0,,So I would like to send\Nyou on another mission.
+Dialogue: 100,0:02:37.09,0:02:38.80,Main-207-,King,0,0,0,,It would be my pleasure.
+Dialogue: 100,0:02:38.80,0:02:41.18,Main-207-,King,0,0,0,,[KING] There will be a slight change,\Nhowever.
+Dialogue: 100,0:02:41.18,0:02:44.14,Main-207-,King,0,0,0,,This time, my soldiers\Nand I will accompany you.
+Dialogue: 100,0:02:45.06,0:02:46.73,Main-207-,King,0,0,0,,Is that understood?
+Dialogue: 100,0:02:46.73,0:02:47.90,Main-207-,Noland,0,0,0,,Yes.
+Dialogue: 100,0:02:51.36,0:02:52.53,Main-207-,Seto,0,0,0,,[SETO] Kalgara!
+Dialogue: 100,0:02:52.53,0:02:53.61,Main-207-,Kalgara,0,0,0,,[KALGARA] Seto.
+Dialogue: 100,0:02:53.61,0:02:55.11,Main-207-,Seto,0,0,0,,[SETO] You're off to ring the bell,\Nright?
+Dialogue: 100,0:02:55.11,0:02:56.11,Main-207-,Seto,0,0,0,,I'll help you.
+Dialogue: 100,0:02:58.03,0:02:58.74,Main-207-,Nola,0,0,0,,[NOLA hisses]
+Dialogue: 100,0:02:59.66,0:03:01.33,Main-207-,Seto,0,0,0,,[SETO chuckles] It's good\Nto see you too, Nola!
+Dialogue: 100,0:03:01.33,0:03:04.20,Main-207-,Seto,0,0,0,,You sure have made yourself\Nat home in these ruins, haven't you?
+Dialogue: 100,0:03:06.16,0:03:09.96,Main-207-,Seto,0,0,0,,{\q2}Hey, when do you think Noland\Nand the rest of his crew are coming back?
+Dialogue: 100,0:03:09.96,0:03:11.71,Main-207-,Kalgara,0,0,0,,[KALGARA chuckles]
+Dialogue: 100,0:03:11.71,0:03:13.96,Main-207-,Kalgara,0,0,0,,That's all you ever ask\Nabout when we come here.
+Dialogue: 100,0:03:13.96,0:03:16.93,Main-207-,Kalgara,0,0,0,,It's not exactly easy\Nfor him to return.
+Dialogue: 100,0:03:16.93,0:03:20.26,Main-207-,Kalgara,0,0,0,,He was born all the way\Nin the far northern seas.
+Dialogue: 100,0:03:20.26,0:03:22.35,Main-207-,Kalgara,0,0,0,,He also has a family back home.
+Dialogue: 100,0:03:22.35,0:03:24.18,Main-207-,Kalgara,0,0,0,,But... he promised.
+Dialogue: 100,0:03:24.18,0:03:27.14,Main-207-,Kalgara,0,0,0,,As long as we keep ringing\Nthis bell the way we have been,
+Dialogue: 100,0:03:27.14,0:03:29.36,Main-207-,Kalgara,0,0,0,,he'll show up again someday.
+Dialogue: 100,0:03:29.69,0:03:32.44,Main-207-,Kalgara,0,0,0,,[SOUTHBIRD calls]
+Dialogue: 100,0:03:33.73,0:03:35.44,Main-207-,Kalgara,0,0,0,,[KALGARA] What's\Nhappened to the sky?
+Dialogue: 100,0:03:35.44,0:03:36.20,Main-207-,Kalgara,0,0,0,,Come on, Seto!
+Dialogue: 100,0:03:36.65,0:03:38.66,Main-207-,Kalgara,0,0,0,,We have to protect the village!
+Dialogue: 100,0:04:02.43,0:04:03.64,Thoughts-207-,Noland,0,0,0,,[NOLAND] Why?
+Dialogue: 100,0:04:04.77,0:04:07.64,Thoughts-207-,Noland,0,0,0,,Why does the island\Nsuddenly end here?
+Dialogue: 100,0:04:08.23,0:04:09.40,Main-207-,Noland,0,0,0,,[NOLAND grunts]
+Dialogue: 100,0:04:11.15,0:04:12.27,Main-207-,Noland,0,0,0,,Damn you, Noland!
+Dialogue: 100,0:04:12.27,0:04:14.78,Main-207-,Noland,0,0,0,,I cannot believe I ever\Ntrusted you. You liar!
+Dialogue: 100,0:04:14.78,0:04:18.24,Main-207-,Noland,0,0,0,,Where is the city of gold you\Npromised I would find here?
+Dialogue: 100,0:04:18.24,0:04:20.61,Thoughts-207-,Noland,0,0,0,,[NOLAND] Where did the village go?
+Dialogue: 100,0:04:21.20,0:04:23.83,Thoughts-207-,Noland,0,0,0,,What happened to the island?
+Dialogue: 100,0:04:24.87,0:04:28.87,Thoughts-207-,Noland,0,0,0,,Kalgara, if you're alive,\Nplease ring the golden bell!
+Dialogue: 100,0:04:28.87,0:04:31.88,Thoughts-207-,Noland,0,0,0,,{\fad(0,942)}Answer me, fire of Shandora!
+Dialogue: 100,0:04:36.51,0:04:39.01,Main-207-,Citizen A,0,0,0,,[CITIZEN A] Noland's public\Nexecution is about to start!
+Dialogue: 100,0:04:39.59,0:04:42.22,Main-207-,Noland,0,0,0,,Hey! It's this way, guys!
+Dialogue: 100,0:04:42.22,0:04:43.55,Main-207-,Noland,0,0,0,,[NOLAND] It's true.
+Dialogue: 100,0:04:43.55,0:04:48.27,Main-207-,Noland,0,0,0,,I saw a giant city of gold on\Nthe Grand Line island of Jaya.
+Dialogue: 100,0:04:49.18,0:04:52.31,Main-207-,Noland,0,0,0,,The City of Gold\Ndoes exist, I assure you.
+Dialogue: 100,0:04:52.31,0:04:54.82,Main-207-,Judge,0,0,0,,[JUDGE] Let us hear\Nfrom one of your crew.
+Dialogue: 100,0:04:54.82,0:04:57.15,Main-207-,Official,0,0,0,,Is this man telling the truth?
+Dialogue: 100,0:04:58.74,0:05:01.53,Main-207-,Official,0,0,0,,He's not. It's an absolute lie.
+Dialogue: 100,0:05:01.91,0:05:03.16,Main-207-,Official,0,0,0,,No! Please.
+Dialogue: 100,0:05:03.16,0:05:05.03,Main-207-,Official,0,0,0,,You can't trust anything\Nthat man says!
+Dialogue: 100,0:05:05.03,0:05:06.33,Main-207-,Official,0,0,0,,He's a liar!
+Dialogue: 100,0:05:06.33,0:05:08.04,Main-207-,Girl Citizen A,0,0,0,,[GIRL CITIZEN A] Were\Nall his stories fake?
+Dialogue: 100,0:05:08.04,0:05:09.33,Main-207-,Woman,0,0,0,,Hey, that's not fair!
+Dialogue: 100,0:05:09.33,0:05:12.04,Main-207-,Woman,0,0,0,,He's been lying to the whole\Nkingdom and acting like a hero!
+Dialogue: 100,0:05:12.04,0:05:14.13,Main-207-,Woman,0,0,0,,Wait, hold on!\NWhere'd you get that witness?
+Dialogue: 100,0:05:14.13,0:05:15.84,Main-207-,Woman,0,0,0,,He's not even part of our crew!
+Dialogue: 100,0:05:15.84,0:05:18.21,Main-207-,Woman,0,0,0,,Did you happen to see\NKalgara and the others?
+Dialogue: 100,0:05:18.21,0:05:21.05,Main-207-,Sailor EE,0,0,0,,[SAILOR EE] Commodore!\NWhat happened?
+Dialogue: 100,0:05:21.05,0:05:23.43,Main-207-,Sailors,0,0,0,,Seize all of them!
+Dialogue: 100,0:05:23.43,0:05:24.26,Main-207-,Sailors,0,0,0,,[SAILORS gasp]
+Dialogue: 100,0:05:24.60,0:05:25.76,Main-207-,Sailor EE,0,0,0,,[SAILOR EE] Damn it!
+Dialogue: 100,0:05:25.76,0:05:27.81,Main-207-,Judge,0,0,0,,Leave my men alone.
+Dialogue: 100,0:05:29.89,0:05:31.18,Main-207-,Judge,0,0,0,,[JUDGE clears throat]
+Dialogue: 100,0:05:31.18,0:05:36.90,Main-207-,Judge,0,0,0,,{\q2}For his heinous lies, Mont Blanc Noland\Nis hereby sentenced to death by beheading!
+Dialogue: 100,0:05:38.23,0:05:40.03,Main-207-,Citizens,0,0,0,,Liar!
+Dialogue: 100,0:05:40.03,0:05:43.45,Main-207-,Citizens,0,0,0,,[CITIZENS yelling]
+Dialogue: 100,0:05:46.28,0:05:47.41,Main-207-,Sailor XX,0,0,0,,[SAILOR XX] Noland!
+Dialogue: 100,0:05:47.78,0:05:49.74,Main-207-,Citizens,0,0,0,,[CITIZENS yelling]
+Dialogue: 100,0:05:51.58,0:05:56.84,Main-207-,Citizens,0,0,0,,{\q2}[CITIZENS]\N– Liar! Liar!\N– Liar! Liar!
+Dialogue: 100,0:05:56.54,0:05:59.92,Main-207-,SDH,0,0,0,,{\an8}[chanting continues]
+Dialogue: 100,0:05:56.84,0:05:59.00,Main-207-,Citizens,0,0,0,,Liar! Liar!
+Dialogue: 100,0:06:43.09,0:06:46.76,Main-207-,God,0,0,0,,Look at that! A giant island of Vearth!
+Dialogue: 100,0:06:46.76,0:06:47.84,Main-207-,God,0,0,0,,[GOD] Can you hear that?
+Dialogue: 100,0:06:48.18,0:06:51.31,Main-207-,Kami,0,0,0,,The singing voice\Nof this beautiful Vearth.
+Dialogue: 100,0:06:51.31,0:06:54.14,Main-207-,Kami,0,0,0,,It is truly the birth of holy land.
+Dialogue: 100,0:06:55.23,0:06:58.02,Main-207-,Kami,0,0,0,,This is definitely where I must live.
+Dialogue: 100,0:07:00.69,0:07:02.78,Thoughts-207-,Kalgara,0,0,0,,[KALGARA] What's going on here?
+Dialogue: 100,0:07:03.69,0:07:05.24,Thoughts-207-,Kalgara,0,0,0,,What happened?
+Dialogue: 100,0:07:05.24,0:07:06.91,Thoughts-207-,Kalgara,0,0,0,,Why can't I breathe?
+Dialogue: 100,0:07:07.70,0:07:08.41,Main-207-,Warrior B,0,0,0,,[WARRIOR B] Is everybody all right?
+Dialogue: 100,0:07:08.41,0:07:09.99,Main-207-,Warrior F,0,0,0,,[WARRIOR F] Pull\Nyourselves together!
+Dialogue: 100,0:07:09.99,0:07:11.24,Main-207-,Warrior G,0,0,0,,[WARRIOR G] Come on,\Neveryone! Get up!
+Dialogue: 100,0:07:11.24,0:07:13.24,Main-207-,Warrior E,0,0,0,,[WARRIOR E] Tend to the wounded!\NHurry!
+Dialogue: 100,0:07:14.41,0:07:15.41,Main-207-,Warrior H,0,0,0,,[WARRIOR H] Kalgara!
+Dialogue: 100,0:07:16.42,0:07:19.67,Main-207-,Kalgara,0,0,0,,I hereby claim this Vearth as mine!
+Dialogue: 100,0:07:19.67,0:07:21.63,Main-207-,Kalgara,0,0,0,,You will call me God!
+Dialogue: 100,0:07:22.63,0:07:24.38,Main-207-,Kalgara,0,0,0,,[KALGARA] You are not God!
+Dialogue: 100,0:07:24.92,0:07:27.47,Main-207-,Kalgara,0,0,0,,Shandorians, we fight!
+Dialogue: 100,0:07:27.80,0:07:28.55,Main-207-,Warriors,0,0,0,,{\an8}[WARRIORS yell]
+Dialogue: 100,0:07:28.43,0:07:30.85,Main-207-,Warriors,0,0,0,,We cannot let them take our land!
+Dialogue: 100,0:07:30.85,0:07:32.26,Main-207-,Warriors,0,0,0,,[WARRIORS yelling]
+Dialogue: 100,0:07:32.81,0:07:34.68,Thoughts-207-,Kalgara,0,0,0,,[KALGARA] We made a promise,\NNoland.
+Dialogue: 100,0:07:35.14,0:07:37.94,Thoughts-207-,Kalgara,0,0,0,,We promised we would\Nmeet again someday.
+Dialogue: 100,0:07:39.10,0:07:42.61,Thoughts-207-,Noland,0,0,0,,[NOLAND] Kalgara... where are you?
+Dialogue: 100,0:07:43.32,0:07:47.70,Thoughts-207-,Kalgara,0,0,0,,[KALGARA]\NWhen you finally return, what will\Nyou think when you see we're gone?
+Dialogue: 100,0:07:50.57,0:07:52.62,Thoughts-207-,Kalgara,0,0,0,,Hold on a little longer!
+Dialogue: 100,0:07:52.62,0:07:54.91,Thoughts-207-,Kalgara,0,0,0,,I'll let you know\Nthat we're still here!
+Dialogue: 100,0:07:56.29,0:07:58.12,Thoughts-207-,Noland,0,0,0,,[NOLAND] Are you alive?
+Dialogue: 100,0:07:58.79,0:08:01.00,Thoughts-207-,Kalgara,0,0,0,,[KALGARA] I have\Nso much to tell you!
+Dialogue: 100,0:08:02.50,0:08:03.63,Thoughts-207-,Noland,0,0,0,,[NOLAND] Kalgara!
+Dialogue: 100,0:08:03.63,0:08:06.13,Thoughts-207-,Noland,0,0,0,,I have to know if you're all right!
+Dialogue: 100,0:08:09.01,0:08:12.05,Thoughts-207-,Kalgara,0,0,0,,[KALGARA] Let's meet again\Non the same land one day!
+Dialogue: 100,0:08:14.68,0:08:16.02,Flashbacks-207-,Kalgara,0,0,0,,Noland!
+Dialogue: 100,0:08:16.02,0:08:19.02,Flashbacks-207-,Kalgara,0,0,0,,Light the fire of Shandora!
+Dialogue: 100,0:08:19.02,0:08:22.23,Main-207-,Chieftain,0,0,0,,[CHIEFTAIN] And the great Warrior\NKalgara continued to shout.
+Dialogue: 100,0:08:22.56,0:08:25.19,Main-207-,Chieftain,0,0,0,,Just once would've been enough.
+Dialogue: 100,0:08:25.19,0:08:28.28,Main-207-,Chieftain,0,0,0,,But he believed\Nthat the Fire of Shandora
+Dialogue: 100,0:08:28.28,0:08:32.07,Main-207-,Chieftain,0,0,0,,would echo and tell\Nthe world that we are here.
+Dialogue: 100,0:08:32.07,0:08:34.54,Main-207-,Chieftain,0,0,0,,But the bell never rang once.
+Dialogue: 100,0:08:34.54,0:08:38.04,Main-207-,Chieftain,0,0,0,,And then, everything\Nwas explained to our villagers.
+Dialogue: 100,0:08:38.71,0:08:44.67,Main-207-,Chieftain,0,0,0,,{\q2}Sailors from the Blue Sea told us\Nthat Noland, to whom we owe so much,
+Dialogue: 100,0:08:44.67,0:08:48.92,Main-207-,Chieftain,0,0,0,,had such pride for our city\Nthat he refused to deny
+Dialogue: 100,0:08:48.92,0:08:54.26,Main-207-,Chieftain,0,0,0,,Shandora's existence\Nand died known as a liar.
+Dialogue: 100,0:08:55.76,0:08:58.56,Main-207-,Chieftain,0,0,0,,But it was too late.
+Dialogue: 100,0:08:58.56,0:09:03.52,Main-207-,Chieftain,0,0,0,,The great warrior Kalgara had died\Nhonorably in battle here in the sky.
+Dialogue: 100,0:09:04.06,0:09:07.28,Main-207-,Chieftain,0,0,0,,He was never able\Nto convey his message.
+Dialogue: 100,0:09:07.28,0:09:11.61,Main-207-,Chieftain,0,0,0,,And that was the Great\NWarrior's biggest regret.
+Dialogue: 100,0:09:11.61,0:09:13.66,Main-207-,Wyper,0,0,0,,[WYPER] Do you think we'd\Nstill be able to reach him?
+Dialogue: 100,0:09:13.66,0:09:17.66,Main-207-,Wyper,0,0,0,,If we rang the bell now, do you think\Nwe'd be able to still reach Noland?
+Dialogue: 100,0:09:17.66,0:09:18.66,Main-207-,Wyper,0,0,0,,Tell me the truth!
+Dialogue: 100,0:09:21.04,0:09:22.46,Main-207-,Wyper,0,0,0,,That's a good question.
+Dialogue: 100,0:09:23.46,0:09:26.25,Main-207-,Wyper,0,0,0,,{\fad(0,978)}Well, we are close to Heaven.
+Dialogue: 100,0:09:28.92,0:09:29.72,Main-207-,Aisa,0,0,0,,[AISA] Wyper! Come on!
+Dialogue: 100,0:09:29.72,0:09:31.88,Main-207-,Aisa,0,0,0,,We'll die if we don't leave now!
+Dialogue: 100,0:09:34.09,0:09:36.39,Main-207-,Aisa,0,0,0,,Please, Wyper!
+Dialogue: 100,0:09:36.39,0:09:37.35,Main-207-,Wyper,0,0,0,,[WYPER] Eneru!
+Dialogue: 100,0:09:37.93,0:09:41.52,Main-207-,Wyper,0,0,0,,What gives you the right to take\Naway everything we know?
+Dialogue: 100,0:09:43.31,0:09:45.56,Main-207-,Eneru,0,0,0,,[ENERU laughing]
+Dialogue: 100,0:09:45.56,0:09:48.69,Main-207-,Eneru,0,0,0,,This is the sky! It is God's domain!
+Dialogue: 100,0:09:49.28,0:09:51.11,Main-207-,Eneru,0,0,0,,Everything is an eyesore!
+Dialogue: 100,0:09:51.11,0:09:55.66,Main-207-,Eneru,0,0,0,,The people, the trees, the land!\NReturn to where you belong!
+Dialogue: 100,0:09:55.66,0:09:59.24,Main-207-,Eneru,0,0,0,,Let everything rain into the Blue Sea!
+Dialogue: 100,0:10:02.79,0:10:04.04,Main-207-,McKinley,0,0,0,,Get to the boats!
+Dialogue: 100,0:10:04.04,0:10:07.04,Main-207-,McKinley,0,0,0,,Angel Island won't last much longer!
+Dialogue: 100,0:10:07.04,0:10:09.88,Main-207-,McKinley,0,0,0,,Sir, what do we do with the\Npeople who've been injured?
+Dialogue: 100,0:10:09.88,0:10:12.67,Main-207-,McKinley,0,0,0,,Hurry! We'll treat them\Nonce they're in the boats.
+Dialogue: 100,0:10:12.67,0:10:14.34,Main-207-,Crowd,0,0,0,,[CROWD yelling]
+Dialogue: 100,0:10:19.35,0:10:22.39,Thoughts-207-,McKinley,0,0,0,,[MCKINLEY]\NWhat would've happened if that\Ngirl had approached me any later?
+Dialogue: 100,0:10:22.39,0:10:24.06,Thoughts-207-,McKinley,0,0,0,,I hope she's all right.
+Dialogue: 100,0:10:34.86,0:10:37.57,Main-207-,Eneru,0,0,0,,[ENERU laughing]
+Dialogue: 100,0:10:37.57,0:10:41.33,Main-207-,Eneru,0,0,0,,The little angels will\Nscurry like the ants they are!
+Dialogue: 100,0:10:43.79,0:10:47.29,Main-207-,Eneru,0,0,0,,Return to where you belong, Skypiea!
+Dialogue: 100,0:10:47.29,0:10:49.21,Main-207-,Crowd,0,0,0,,[CROWD screaming]
+Dialogue: 100,0:10:49.67,0:10:51.05,Main-207-,Sky Person A,0,0,0,,[SKY PERSON A] What is that?
+Dialogue: 100,0:10:51.55,0:10:54.01,Main-207-,Sky Person B,0,0,0,,[SKY PERSON B] A hole\Nin the White White Sea?
+Dialogue: 100,0:10:54.01,0:10:58.55,Main-207-,Eneru,0,0,0,,[ENERU] I have no need for\NGod's Shrine anymore, either!
+Dialogue: 100,0:10:58.55,0:10:59.56,Main-207-,Eneru,0,0,0,,[laughing]
+Dialogue: 100,0:11:02.72,0:11:06.35,Main-207-,Eneru,0,0,0,,The city of Shandora\Nis useless to me as well!
+Dialogue: 100,0:11:16.40,0:11:20.49,Main-207-,Eneru,0,0,0,,There is only one thing\Nin this land that I want.
+Dialogue: 100,0:11:21.08,0:11:23.87,Main-207-,Eneru,0,0,0,,The gold belfry!
+Dialogue: 100,0:11:25.33,0:11:28.21,Main-207-,Eneru,0,0,0,,Suddenly I hear two voices.
+Dialogue: 100,0:11:28.21,0:11:30.67,Main-207-,Nami,0,0,0,,[NAMI] How can he run so fast?
+Dialogue: 100,0:11:31.71,0:11:32.84,Main-207-,Luffy,0,0,0,,[LUFFY] Hang in there, Nami.
+Dialogue: 100,0:11:32.84,0:11:34.67,Main-207-,Luffy,0,0,0,,I'll take care of this I promise!
+Dialogue: 100,0:11:34.67,0:11:38.64,Main-207-,Luffy,0,0,0,,Eneru! I'll never let you\Nhave the golden bell!
+Dialogue: 100,0:11:50.15,0:11:51.11,Main-207-,Usopp,0,0,0,,{\an8}[USOPP yelps]
+Dialogue: 100,0:11:50.61,0:11:51.69,Main-207-,Gan Fall,0,0,0,,I don't get it.
+Dialogue: 100,0:11:51.69,0:11:53.73,Main-207-,Gan Fall,0,0,0,,What is it that Eneru wants there?
+Dialogue: 100,0:11:53.73,0:11:56.28,Main-207-,Robin,0,0,0,,I believe he's trying\Nto get to the golden bell.
+Dialogue: 100,0:11:56.28,0:11:57.24,Main-207-,Robin,0,0,0,,A bell?
+Dialogue: 100,0:11:57.74,0:11:59.41,Main-207-,Wyper,0,0,0,,[WYPER] A golden bell.
+Dialogue: 100,0:11:59.41,0:12:00.41,Main-207-,Usopp,0,0,0,,[USOPP gasps]
+Dialogue: 100,0:12:00.91,0:12:01.99,Main-207-,Wyper,0,0,0,,[WYPER] Tell me.
+Dialogue: 100,0:12:01.99,0:12:03.49,Main-207-,Wyper,0,0,0,,That's what you said, isn't it.
+Dialogue: 100,0:12:03.49,0:12:04.70,Main-207-,Aisa,0,0,0,,[AISA] Wyper!
+Dialogue: 100,0:12:04.70,0:12:05.58,Main-207-,Robin,0,0,0,,[ROBIN] Yes.
+Dialogue: 100,0:12:05.58,0:12:07.04,Main-207-,Usopp,0,0,0,,[USOPP] Uh... uh...
+Dialogue: 100,0:12:07.04,0:12:08.83,Main-207-,Usopp,0,0,0,,Who was talking about a golden bell?
+Dialogue: 100,0:12:08.83,0:12:11.34,Main-207-,Wyper,0,0,0,,Just before you were struck\Nby that lightning bolt,
+Dialogue: 100,0:12:11.34,0:12:14.88,Main-207-,Wyper,0,0,0,,you were speaking of a golden\Nbell which Eneru desires.
+Dialogue: 100,0:12:14.88,0:12:19.59,Main-207-,Wyper,0,0,0,,{\q2}Now that we know what Eneru's going for,\Nyou have to tell me where it is.
+Dialogue: 100,0:12:19.59,0:12:23.85,Main-207-,Usopp,0,0,0,,[USOPP]\NMmm... Hold on, could we just think\Nabout this for one second, guys?!
+Dialogue: 100,0:12:23.85,0:12:25.68,Main-207-,Usopp,0,0,0,,You saw that thunderbolt!
+Dialogue: 100,0:12:25.68,0:12:28.52,Main-207-,Usopp,0,0,0,,We're as good as dead\Nif we don't get out of here!
+Dialogue: 100,0:12:31.06,0:12:32.56,Main-207-,Robin,0,0,0,,It's up this beanstalk.
+Dialogue: 100,0:12:32.56,0:12:34.07,Main-207-,Robin,0,0,0,,Somewhere close to the top.
+Dialogue: 100,0:12:34.44,0:12:36.44,Main-207-,Robin,0,0,0,,You're sure? How do you know this?
+Dialogue: 100,0:12:36.44,0:12:37.19,Main-207-,Usopp,0,0,0,,[USOPP] Wait!
+Dialogue: 100,0:12:38.78,0:12:41.91,Main-207-,Usopp,0,0,0,,We promised Nami that we'd\Nwait back on the ship!
+Dialogue: 100,0:12:42.20,0:12:44.78,Main-207-,Usopp,0,0,0,,She's gonna be back\Nwith Luffy any time now!
+Dialogue: 100,0:12:44.78,0:12:46.29,Main-207-,Usopp,0,0,0,,I'm sure!
+Dialogue: 100,0:12:46.29,0:12:48.46,Main-207-,Aisa,0,0,0,,The coward's right this time!
+Dialogue: 100,0:12:48.46,0:12:52.04,Main-207-,Aisa,0,0,0,,The ruins of Shandora are in\Nthe layer directly beneath us.
+Dialogue: 100,0:12:52.04,0:12:55.25,Main-207-,Aisa,0,0,0,,The giant beanstalk pierces\Nthe very center of the city.
+Dialogue: 100,0:12:59.47,0:13:00.18,Main-207-,Usopp,0,0,0,,[USOPP] Oh, man!
+Dialogue: 100,0:13:00.18,0:13:03.14,Main-207-,Usopp,0,0,0,,These ruins or whatever\Nthey are got blasted to dust!
+Dialogue: 100,0:13:04.64,0:13:08.06,Main-207-,Usopp,0,0,0,,And if we don't get outta here\Nright now, we're gonna be next!
+Dialogue: 100,0:13:08.06,0:13:10.31,Main-207-,Robin,0,0,0,,[ROBIN] In the ruins, I\Ndiscovered a map that revealed
+Dialogue: 100,0:13:10.31,0:13:13.52,Main-207-,Robin,0,0,0,,the location of the grand belfry\Nthat holds the golden bell.
+Dialogue: 100,0:13:12.85,0:13:13.90,Main-207-,Robin,0,0,0,,{\an8}[USOPP whines]
+Dialogue: 100,0:13:13.52,0:13:16.52,Main-207-,Robin,0,0,0,,It indicated that it could be found\Nin the heart of the ancient city.
+Dialogue: 100,0:13:16.52,0:13:19.03,Main-207-,Robin,0,0,0,,[ROBIN] To put it simply,\Nthe force of the impact
+Dialogue: 100,0:13:19.03,0:13:23.41,Main-207-,Robin,0,0,0,,{\q2}with the vine must have sent the bell\Nhurling skyward to its present location.
+Dialogue: 100,0:13:38.50,0:13:39.46,Flashbacks-207-,Luffy,0,0,0,,[LUFFY] Hey!
+Dialogue: 100,0:13:44.30,0:13:47.72,Flashbacks-207-,Luffy,0,0,0,,The City of Gold's got\Na really big bell in it, right?
+Dialogue: 100,0:13:47.72,0:13:48.68,Main-207-,Luffy,0,0,0,,[chuckles]
+Dialogue: 100,0:13:54.69,0:13:57.61,Main-207-,Eneru,0,0,0,,Finally. I'm above Giant Jack.
+Dialogue: 100,0:13:58.23,0:13:59.44,Main-207-,Eneru,0,0,0,,Virgin sky.
+Dialogue: 100,0:13:59.44,0:14:01.61,Main-207-,Eneru,0,0,0,,I certainly never had\Nreason to come up here
+Dialogue: 100,0:14:01.61,0:14:04.99,Main-207-,Eneru,0,0,0,,and I doubt anyone else\Nhas either... now where is it?
+Dialogue: 100,0:14:05.95,0:14:08.24,Main-207-,Eneru,0,0,0,,After 400 years...
+Dialogue: 100,0:14:08.83,0:14:10.75,Main-207-,Eneru,0,0,0,,...it will be found.
+Dialogue: 100,0:14:12.00,0:14:13.96,Main-207-,Eneru,0,0,0,,The golden bell.
+Dialogue: 100,0:14:17.09,0:14:20.46,Main-207-,Luffy,0,0,0,,[LUFFY panting]
+Dialogue: 100,0:14:23.59,0:14:24.59,Main-207-,Luffy,0,0,0,,[yelling]
+Dialogue: 100,0:14:34.77,0:14:35.81,Main-207-,Eneru,0,0,0,,[ENERU] Him.
+Dialogue: 100,0:14:37.06,0:14:40.28,Main-207-,Eneru,0,0,0,,It would appear that I\Nunderestimated the little rat.
+Dialogue: 100,0:14:40.98,0:14:43.65,Main-207-,Eneru,0,0,0,,Ha! Gotcha!
+Dialogue: 100,0:14:44.90,0:14:46.57,Main-207-,Eneru,0,0,0,,Stay right there!
+Dialogue: 100,0:14:46.57,0:14:47.20,Main-207-,Eneru,0,0,0,,Eneru!
+Dialogue: 100,0:14:50.54,0:14:51.79,Main-207-,Eneru,0,0,0,,Absurd.
+Dialogue: 100,0:14:52.12,0:14:54.58,Main-207-,Luffy,0,0,0,,[LUFFY grunts, yells]
+Dialogue: 100,0:15:01.30,0:15:02.84,Main-207-,Luffy,0,0,0,,[yelling]
+Dialogue: 100,0:15:08.26,0:15:09.97,Main-207-,Eneru,0,0,0,,[ENERU laughs]
+Dialogue: 100,0:15:09.97,0:15:11.14,Main-207-,Luffy,0,0,0,,[LUFFY yelling]
+Dialogue: 100,0:15:15.56,0:15:17.06,Main-207-,Aisa,0,0,0,,Uh, Wyper?
+Dialogue: 100,0:15:17.06,0:15:18.65,Main-207-,Aisa,0,0,0,,What're you planning to do?
+Dialogue: 100,0:15:18.65,0:15:20.77,Main-207-,Aisa,0,0,0,,Don't tell me you're gonna\Nclimb the beanstalk!
+Dialogue: 100,0:15:25.36,0:15:28.41,Main-207-,Usopp,0,0,0,,Everyone! Get away\Nfrom the beanstalk!
+Dialogue: 100,0:15:28.41,0:15:29.91,Main-207-,Usopp,0,0,0,,Something's falling!
+Dialogue: 100,0:15:31.74,0:15:32.58,Main-207-,Usopp,0,0,0,,[USOPP yells]
+Dialogue: 100,0:15:34.54,0:15:35.29,Main-207-,Aisa,0,0,0,,[AISA yells]
+Dialogue: 100,0:15:37.67,0:15:39.33,Main-207-,Aisa,0,0,0,,The top of the stalk!
+Dialogue: 100,0:15:39.33,0:15:41.13,Main-207-,Aisa,0,0,0,,What's happening up there?
+Dialogue: 100,0:15:41.13,0:15:43.17,Main-207-,Usopp,0,0,0,,Oh, no! Don't tell me\NLuffy and Nami fell with it!
+Dialogue: 100,0:15:43.17,0:15:44.76,Main-207-,Usopp,0,0,0,,I just don't think I could take it!
+Dialogue: 100,0:15:44.76,0:15:45.84,Main-207-,Aisa,0,0,0,,[AISA] Wyper!
+Dialogue: 100,0:15:45.84,0:15:47.18,Main-207-,Wyper,0,0,0,,[WYPER groans]
+Dialogue: 100,0:15:47.18,0:15:49.14,Main-207-,Aisa,0,0,0,,[AISA] No! You can't go!
+Dialogue: 100,0:15:49.14,0:15:50.51,Main-207-,Aisa,0,0,0,,Not in this condition!
+Dialogue: 100,0:15:50.51,0:15:52.22,Main-207-,Aisa,0,0,0,,Look at yourself, you're a wreck!
+Dialogue: 100,0:15:52.22,0:15:53.56,Main-207-,Aisa,0,0,0,,You'd never make it!
+Dialogue: 100,0:15:53.56,0:15:57.73,Main-207-,Aisa,0,0,0,,{\q2}And even if you did, there's no way to\Nreach Eneru while he's flying on that ship!
+Dialogue: 100,0:15:58.31,0:16:01.44,Main-207-,Wyper,0,0,0,,The bell. It's directly above us.
+Dialogue: 100,0:16:03.44,0:16:07.70,Main-207-,Wyper,0,0,0,,Great Warrior Kalgara\Nlonged to hear its sound.
+Dialogue: 100,0:16:12.03,0:16:13.66,Main-207-,Luffy,0,0,0,,[LUFFY grunting]
+Dialogue: 100,0:16:15.79,0:16:17.16,Main-207-,Eneru,0,0,0,,[ENERU chuckles]
+Dialogue: 100,0:16:17.16,0:16:19.46,Main-207-,Eneru,0,0,0,,This little predicament\Nwill make it very difficult
+Dialogue: 100,0:16:19.46,0:16:21.63,Main-207-,Eneru,0,0,0,,indeed for you to reach me, won't it?
+Dialogue: 100,0:16:21.63,0:16:22.88,Main-207-,Luffy,0,0,0,,[LUFFY grunts]
+Dialogue: 100,0:16:22.88,0:16:24.50,Main-207-,Luffy,0,0,0,,You just wait!
+Dialogue: 100,0:16:24.50,0:16:26.38,Main-207-,Luffy,0,0,0,,[grunting]
+Dialogue: 100,0:16:25.21,0:16:27.47,Main-207-,Eneru,0,0,0,,{\an8}[laughing]
+Dialogue: 100,0:16:27.30,0:16:29.68,Main-207-,Eneru,0,0,0,,Hang around a little bit longer...
+Dialogue: 100,0:16:30.80,0:16:33.26,Main-207-,Eneru,0,0,0,,...and I'll show you\Nsomething miraculous.
+Dialogue: 100,0:16:34.68,0:16:36.81,Main-207-,Eneru,0,0,0,,Show you... something...?
+Dialogue: 100,0:16:42.19,0:16:43.52,Main-207-,Luffy,0,0,0,,What is all that?
+Dialogue: 100,0:16:46.69,0:16:47.61,Main-207-,Luffy,0,0,0,,Oh, yeah.
+Dialogue: 100,0:16:47.61,0:16:50.24,Main-207-,Luffy,0,0,0,,I guess I should get out\Nof this while he's not around.
+Dialogue: 100,0:16:52.07,0:16:52.62,Main-207-,Luffy,0,0,0,,[grunting]
+Dialogue: 100,0:16:58.46,0:17:01.46,Main-207-,Luffy,0,0,0,,[LUFFY grunting]
+Dialogue: 100,0:17:09.72,0:17:12.01,Main-207-,Luffy,0,0,0,,[grunting]
+Dialogue: 100,0:17:14.72,0:17:15.22,Main-207-,Luffy,0,0,0,,[LUFFY yelling]
+Dialogue: 100,0:17:21.02,0:17:23.15,Main-207-,Nami,0,0,0,,[NAMI] What is he doing?!
+Dialogue: 100,0:17:24.77,0:17:26.44,Main-207-,Luffy,0,0,0,,[LUFFY grunting]
+Dialogue: 100,0:17:29.24,0:17:32.16,Main-207-,Luffy,0,0,0,,Wow. My plan totally worked!
+Dialogue: 100,0:17:32.16,0:17:34.99,Main-207-,Luffy,0,0,0,,All right, now's my chance\Nto get on board that ark!
+Dialogue: 100,0:17:34.99,0:17:36.20,Main-207-,Luffy,0,0,0,,[grunts]
+Dialogue: 100,0:17:39.00,0:17:39.75,Main-207-,Nami,0,0,0,,Luffy!
+Dialogue: 100,0:17:41.00,0:17:43.58,Main-207-,Nami,0,0,0,,What are you doing here, Nami?\NI haven't rescued you yet.
+Dialogue: 100,0:17:43.92,0:17:45.67,Main-207-,Nami,0,0,0,,I came to rescue you, you dolt!
+Dialogue: 100,0:17:45.67,0:17:49.63,Main-207-,Nami,0,0,0,,Sanji and Usopp saved me so I\Nwas safe down below this whole time.
+Dialogue: 100,0:17:51.09,0:17:53.51,Main-207-,Nami,0,0,0,,Really? You were? That's great.
+Dialogue: 100,0:17:53.51,0:17:54.47,Main-207-,Nami,0,0,0,,I was worried.
+Dialogue: 100,0:17:54.47,0:17:56.47,Main-207-,Nami,0,0,0,,More importantly...
+Dialogue: 100,0:17:57.06,0:17:57.97,Main-207-,Nami,0,0,0,,Wait.
+Dialogue: 100,0:17:59.22,0:18:00.48,Main-207-,Nami,0,0,0,,What's that?
+Dialogue: 100,0:18:00.48,0:18:01.85,Main-207-,SDH,0,0,0,,[rumbling continues]
+Dialogue: 100,0:18:04.77,0:18:06.27,Main-207-,Luffy,0,0,0,,The thunderclouds.
+Dialogue: 100,0:18:06.27,0:18:08.28,Main-207-,Luffy,0,0,0,,They're changing shape.
+Dialogue: 100,0:18:12.99,0:18:15.36,Main-207-,Sky Person A & B,0,0,0,,{\q2}[SKY PERSON A, B]\N– The sky! Save us!\N– The sky! Save us!
+Dialogue: 100,0:18:15.36,0:18:17.66,Main-207-,Sky Person C,0,0,0,,[SKY PERSON C] Oh, no!\NSomebody please help us!
+Dialogue: 100,0:18:17.66,0:18:19.54,Main-207-,Sky Person D,0,0,0,,[SKY PERSON D] The sky!\NIt's pitch black!
+Dialogue: 100,0:18:19.83,0:18:20.87,Main-207-,Woman,0,0,0,,[WOMAN] What's happening?
+Dialogue: 100,0:18:20.87,0:18:21.45,Main-207-,Daughter,0,0,0,,[DAUGHTER] Mama!
+Dialogue: 100,0:18:21.45,0:18:24.79,Main-207-,Daughter,0,0,0,,Move it! Everyone to the sea!
+Dialogue: 100,0:18:24.79,0:18:25.46,Main-207-,Sky Person A,0,0,0,,[sky people yelling]
+Dialogue: 100,0:18:26.50,0:18:29.50,Main-207-,Sky Person A,0,0,0,,[SKY PERSON E] There's a giant\Nball floating in the sky!
+Dialogue: 100,0:18:29.50,0:18:31.76,Main-207-,Sky Person A,0,0,0,,[sky people yelling]
+Dialogue: 100,0:18:33.88,0:18:35.80,Main-207-,Robin,0,0,0,,I have a bad feeling about this.
+Dialogue: 100,0:18:36.22,0:18:39.97,Main-207-,Robin,0,0,0,,That ball coming through the clouds\Nover there is a massive thunderhead.
+Dialogue: 100,0:18:40.77,0:18:45.19,Main-207-,Robin,0,0,0,,{\q2}And it's bursting at the seams with\Nhurricane winds and deadly lightning bolts.
+Dialogue: 100,0:18:57.32,0:19:01.33,Main-207-,Robin,0,0,0,,It's right above... Angel Island!
+Dialogue: 100,0:19:01.33,0:19:03.66,Main-207-,Robin,0,0,0,,A thundercloud shaped like a sphere.
+Dialogue: 100,0:19:05.67,0:19:06.96,Main-207-,Robin,0,0,0,,Unreal...
+Dialogue: 100,0:19:06.96,0:19:09.59,Main-207-,Robin,0,0,0,,This has got to be a nightmare.
+Dialogue: 100,0:19:10.54,0:19:12.21,Main-207-,Gan Fall,0,0,0,,[GAN FALL] What is this?
+Dialogue: 100,0:19:12.21,0:19:15.18,Main-207-,Gan Fall,0,0,0,,What new horrors\Ncould he unleash next?
+Dialogue: 100,0:19:19.64,0:19:22.64,Main-207-,Sky Person F,0,0,0,,[SKY PERSON F] Hurry!\NGet to the ocean!
+Dialogue: 100,0:19:22.64,0:19:24.02,Main-207-,Sky Person G,0,0,0,,[SKY PERSON G] Wait for me!
+Dialogue: 100,0:19:30.23,0:19:32.61,Main-207-,Eneru,0,0,0,,[ENERU laughs]
+Dialogue: 100,0:19:32.61,0:19:35.86,Main-207-,Eneru,0,0,0,,Now everyone will know\Nthat the skies are mine!
+Dialogue: 100,0:19:38.07,0:19:42.54,Main-207-,Eneru,0,0,0,,With the powers of the ark, Maxim,\Nand myself, I am unstoppable!
+Dialogue: 100,0:19:42.54,0:19:45.20,Main-207-,Eneru,0,0,0,,I have become truly omnipotent!
+Dialogue: 100,0:19:45.83,0:19:46.87,Main-207-,Sky Person A,0,0,0,,[SKY PERSON H] Look!
+Dialogue: 100,0:19:46.87,0:19:49.42,Main-207-,Sky Person A,0,0,0,,[SKY PERSON I] It's\Nfalling onto Angel Island!
+Dialogue: 100,0:19:49.42,0:19:50.79,Main-207-,SDH,0,0,0,,[sky people chattering]
+Dialogue: 100,0:19:50.79,0:19:52.38,Main-207-,Sky Person J,0,0,0,,[SKY PERSON J] It's too late!
+Dialogue: 100,0:19:52.38,0:19:53.84,Main-207-,Sky Person C,0,0,0,,[SKY PERSON K] We're\Nnot gonna make it!
+Dialogue: 100,0:19:53.84,0:19:56.30,Main-207-,Sky Person L,0,0,0,,[SKY PERSON L] Hurry!\NEverybody run!
+Dialogue: 100,0:19:57.38,0:19:58.72,Main-207-,Sky Person A,0,0,0,,[sky people yelling]
+Dialogue: 100,0:20:34.75,0:20:37.47,Main-207-,Sky Person A,0,0,0,,I don't believe it. That's impossible!
+Dialogue: 100,0:20:37.47,0:20:39.47,Main-207-,Sky Person A,0,0,0,,[SKY PERSON N] Did the\NWhite Berets escape?
+Dialogue: 100,0:20:39.47,0:20:41.55,Main-207-,Sky Person A,0,0,0,,[SKY PERSON O] The\NWhite Berets saved us all.
+Dialogue: 100,0:20:42.55,0:20:45.01,Main-207-,Sky Person A,0,0,0,,The entire island has been destroyed.
+Dialogue: 100,0:20:45.85,0:20:48.27,Main-207-,Sky Person A,0,0,0,,Our precious homeland\Nis gone forever!
+Dialogue: 100,0:20:51.60,0:20:54.11,Main-207-,Sky Person M,0,0,0,,[SKY PERSON M] Even the\Nsea clouds were obliterated.
+Dialogue: 100,0:20:57.24,0:21:00.99,Main-207-,Eneru,0,0,0,,[ENERU laughing]
+Dialogue: 100,0:21:00.99,0:21:03.12,Main-207-,Eneru,0,0,0,,What a glorious sight to behold!
+Dialogue: 100,0:21:03.45,0:21:06.87,Main-207-,Eneru,0,0,0,,Now this is what\Nthe sky should look like.
+Dialogue: 100,0:21:12.00,0:21:14.63,Main-207-,Usopp,0,0,0,,[USOPP] Wh-What kind\Nof explosion was that?
+Dialogue: 100,0:21:14.63,0:21:19.47,Main-207-,Usopp,0,0,0,,Not to mention, that terrible lightning\Nis still falling down like rain!
+Dialogue: 100,0:21:19.47,0:21:23.09,Main-207-,Usopp,0,0,0,,I don't think any of us stand\Na chance of getting out of here alive!
+Dialogue: 100,0:21:23.09,0:21:24.93,Main-207-,Usopp,0,0,0,,Angel Island's gone.
+Dialogue: 100,0:21:25.68,0:21:26.89,Main-207-,Usopp,0,0,0,,How could you?
+Dialogue: 100,0:21:27.56,0:21:28.60,Main-207-,Usopp,0,0,0,,Eneru...
+Dialogue: 100,0:21:31.10,0:21:32.60,Main-207-,Usopp,0,0,0,,What cruelty.
+Dialogue: 100,0:21:32.60,0:21:35.32,Main-207-,Usopp,0,0,0,,What monstrous cruelty!
+Dialogue: 100,0:21:37.69,0:21:40.36,Main-207-,SDH,0,0,0,,[rumbling]
+Dialogue: 100,0:21:40.36,0:21:42.11,Main-207-,Suu,0,0,0,,What is that rumbling?
+Dialogue: 100,0:21:42.11,0:21:43.62,Main-207-,Suu,0,0,0,,[SUU] Suu! Suu...
+Dialogue: 100,0:21:44.66,0:21:45.99,Main-207-,Suu,0,0,0,,We'll wait.
+Dialogue: 100,0:21:46.58,0:21:49.70,Main-207-,Suu,0,0,0,,We have to take them back\Nsafely to the Blue Sea.
+Dialogue: 100,0:21:51.00,0:21:51.96,Main-207-,Nami,0,0,0,,[NAMI] Luffy!
+Dialogue: 100,0:21:51.96,0:21:54.29,Main-207-,Nami,0,0,0,,Get on so we can\Nget back down there!
+Dialogue: 100,0:21:54.29,0:21:57.71,Main-207-,Nami,0,0,0,,Everyone else is headed for\Nthe ship and we should be too!
+Dialogue: 100,0:21:58.84,0:21:59.71,Main-207-,Nami,0,0,0,,I can't.
+Dialogue: 100,0:21:59.71,0:22:01.01,Main-207-,Nami,0,0,0,,Can't? Why not?
+Dialogue: 100,0:22:01.01,0:22:02.13,Main-207-,Nami,0,0,0,,What are you saying?
+Dialogue: 100,0:22:02.13,0:22:03.55,Main-207-,Nami,0,0,0,,Yeah, you can.
+Dialogue: 100,0:22:03.55,0:22:06.14,Main-207-,Nami,0,0,0,,I don't have to save\Nyou anymore, but...
+Dialogue: 100,0:22:06.14,0:22:08.72,Main-207-,Nami,0,0,0,,I still have some unfinished business!
+Dialogue: 100,0:22:08.72,0:22:11.68,Main-207-,Nami,0,0,0,,Unfinished business?\NWhat's left to do here?
+Dialogue: 100,0:22:11.68,0:22:13.94,Main-207-,Nami,0,0,0,,Are you trying to get back at Eneru?
+Dialogue: 100,0:22:13.94,0:22:16.98,Main-207-,Nami,0,0,0,,That golden bell is somewhere\Nup there in the sky!
+Dialogue: 100,0:22:17.32,0:22:20.07,Main-207-,Nami,0,0,0,,You're after the bell? Luffy!
+Dialogue: 100,0:22:20.07,0:22:22.57,Main-207-,Nami,0,0,0,,Your life is more important than gold.
+Dialogue: 100,0:22:22.57,0:22:24.03,Main-207-,Nami,0,0,0,,Look at that!
+Dialogue: 100,0:22:24.03,0:22:26.16,Main-207-,Nami,0,0,0,,Even if the lightning doesn't hurt you,
+Dialogue: 100,0:22:26.16,0:22:29.49,Main-207-,Nami,0,0,0,,he can still destroy you\Na thousand other ways!
+Dialogue: 100,0:22:30.79,0:22:33.79,Main-207-,Nami,0,0,0,,If it's gold you want, you have\Na load of it on your arm!
+Dialogue: 100,0:22:33.79,0:22:37.25,Main-207-,Nami,0,0,0,,So give up the bell, Luffy,\Nfor your own sake!
+Dialogue: 100,0:22:38.29,0:22:40.17,Main-207-,Luffy,0,0,0,,I won't die.
+Dialogue: 100,0:22:40.17,0:22:43.26,Main-207-,Luffy,0,0,0,,Will you quit it, already?\NYou know that he... You saw it, right?
+Dialogue: 100,0:22:44.80,0:22:46.14,Main-207-,Luffy,0,0,0,,Saw what?
+Dialogue: 100,0:22:50.97,0:22:52.22,Main-207-,Luffy,0,0,0,,The City of Gold.
+Dialogue: 100,0:22:52.22,0:22:54.64,Main-207-,Luffy,0,0,0,,You know for a fact it exists, right?
+Dialogue: 100,0:22:59.27,0:23:01.44,Main-207-,Luffy,0,0,0,,Then it wasn't a lie!
+Dialogue: 100,0:23:03.15,0:23:05.20,Main-207-,Luffy,0,0,0,,[LUFFY] Old Timer's ancestor.
+Dialogue: 100,0:23:08.20,0:23:10.87,Flashbacks-207-,Cricket,0,0,0,,[CRICKET] I don't care\Nif I find the city or not.
+Dialogue: 100,0:23:10.87,0:23:13.54,Flashbacks-207-,Cricket,0,0,0,,I'm not here to prove\NNoland right or wrong.
+Dialogue: 100,0:23:13.54,0:23:16.42,Flashbacks-207-,Cricket,0,0,0,,I have no interest\Nin rewriting history.
+Dialogue: 100,0:23:16.75,0:23:20.21,Flashbacks-207-,Cricket,0,0,0,,All I'm doing is following\Nwhat I believe is my destiny.
+Dialogue: 100,0:23:20.21,0:23:22.09,Flashbacks-207-,Cricket,0,0,0,,This is between me and Noland.
+Dialogue: 100,0:23:22.46,0:23:24.34,Main-207-,Luffy,0,0,0,,[LUFFY] He wasn't a liar.
+Dialogue: 100,0:23:26.51,0:23:29.93,Main-207-,Luffy,0,0,0,,I have to let Old Timer and the\Nothers down below know...
+Dialogue: 100,0:23:32.52,0:23:35.60,Main-207-,Luffy,0,0,0,,...that the City of Gold\Nis up in the sky!
+Dialogue: 100,0:23:38.90,0:23:40.48,Main-207-,Luffy,0,0,0,,If I ring the bell...
+Dialogue: 100,0:23:41.98,0:23:44.44,Main-207-,Luffy,0,0,0,,...then they should be able to hear it.
+Dialogue: 100,0:23:44.44,0:23:46.57,Main-207-,Luffy,0,0,0,,Otherwise, Old Timer\Nand his monkey pals
+Dialogue: 100,0:23:46.57,0:23:49.95,Main-207-,Luffy,0,0,0,,will keep searching the ocean\Nfloor until the day they die!
+Dialogue: 100,0:23:54.41,0:23:55.58,Main-207-,Nami,0,0,0,,[NAMI] Luffy...
+Dialogue: 100,0:23:57.25,0:23:59.04,Main-207-,Nami,0,0,0,,Eneru won't take the golden bell.
+Dialogue: 100,0:23:59.33,0:24:04.55,Main-207-,Nami,0,0,0,,{\q2}The sound from a bell that huge will be\Nheard far and wide by people everywhere.
+Dialogue: 100,0:24:05.67,0:24:10.30,Main-207-,Nami,0,0,0,,So I'm not stopping until I hear\Nthe sounds of the golden bell!
+Dialogue: 100,0:24:13.43,0:24:16.52,Flashbacks-207-,Luffy,0,0,0,,[LUFFY] The City of Gold's got\Na really big bell in it, right?
+Dialogue: 100,0:24:19.40,0:24:21.73,Flashbacks-207-,Robin,0,0,0,,Noland did mention\Nthat in his logbook, yes.
+Dialogue: 100,0:24:21.73,0:24:24.40,Flashbacks-207-,Robin,0,0,0,,A great bell in the City of Gold.
+Dialogue: 100,0:24:24.40,0:24:26.11,Flashbacks-207-,Zoro,0,0,0,,Why do you ask, Luffy?
+Dialogue: 100,0:24:26.11,0:24:28.03,Flashbacks-207-,Zoro,0,0,0,,Yeah, why do you ask, Luffy?
+Dialogue: 100,0:24:28.03,0:24:28.86,Main-207-,Luffy,0,0,0,,[LUFFY chuckling]
+Dialogue: 100,0:24:29.74,0:24:31.82,Flashbacks-207-,Luffy,0,0,0,,I got a really good idea.
+Dialogue: 100,0:24:32.91,0:24:35.20,Flashbacks-207-,Luffy,0,0,0,,Well, tell me!
+Dialogue: 100,0:24:35.20,0:24:38.16,Flashbacks-207-,Luffy,0,0,0,,If we give that ginormous\Nbell a good ringing,
+Dialogue: 100,0:24:38.16,0:24:42.54,Flashbacks-207-,Luffy,0,0,0,,{\q2}I bet that Old Timer and those monkeys\Ndown below would hear it. Don'tcha think?
+Dialogue: 100,0:24:42.54,0:24:43.50,Main-207-,Luffy,0,0,0,,[chuckles]
+Dialogue: 100,0:24:45.55,0:24:48.13,Flashbacks-207-,Luffy,0,0,0,,Yeah, I bet they would.
+Dialogue: 100,0:24:50.38,0:24:53.30,Main-207-,Wyper,0,0,0,,When he says that he's\Ngonna do something, he does it.
+Dialogue: 100,0:24:53.85,0:24:56.02,Main-207-,Wyper,0,0,0,,Wait. He's gonna...
+Dialogue: 100,0:24:56.02,0:24:58.27,Main-207-,Robin,0,0,0,,Yes, he did say that.
+Dialogue: 100,0:24:58.27,0:25:00.31,Main-207-,Robin,0,0,0,,But given the situation...
+Dialogue: 100,0:25:03.90,0:25:04.86,Main-207-,Wyper,0,0,0,,[WYPER] Ring?
+Dialogue: 100,0:25:05.65,0:25:07.78,Main-207-,Wyper,0,0,0,,He's going to ring the bell?
+Dialogue: 100,0:25:08.24,0:25:09.11,Main-207-,Wyper,0,0,0,,That's right.
+Dialogue: 100,0:25:09.11,0:25:14.12,Main-207-,Wyper,0,0,0,,No matter how hard Nami tries, Luffy\Nwon't leave until he rings that bell.
+Dialogue: 100,0:25:14.12,0:25:17.20,Main-207-,Wyper,0,0,0,,You see, Luffy is after\Nthe same thing as Eneru.
+Dialogue: 100,0:25:21.75,0:25:22.88,Main-207-,Luffy,0,0,0,,[LUFFY yells]
+Dialogue: 100,0:25:27.55,0:25:28.38,Main-207-,Luffy,0,0,0,,Got it!
+Dialogue: 100,0:25:31.22,0:25:32.59,Main-207-,Eneru,0,0,0,,[ENERU laughs]
+Dialogue: 100,0:25:32.59,0:25:36.47,Main-207-,Eneru,0,0,0,,As captain of this ship, I do\Nnot give you permission to board.
+Dialogue: 100,0:25:36.47,0:25:37.60,Main-207-,Luffy,0,0,0,,Eneru!
+Dialogue: 100,0:25:39.89,0:25:42.10,Main-207-,Luffy,0,0,0,,[LUFFY yelling]
+Dialogue: 100,0:25:46.98,0:25:47.90,Main-207-,Nami,0,0,0,,[NAMI] Luffy!
+Dialogue: 100,0:25:47.90,0:25:50.99,Main-207-,Luffy,0,0,0,,See, I told you that was a bad idea!
+Dialogue: 100,0:25:50.99,0:25:51.82,Main-207-,Luffy,0,0,0,,Damn him!
+Dialogue: 100,0:25:52.20,0:25:53.41,Main-207-,Eneru,0,0,0,,[ENERU laughs]
+Dialogue: 100,0:25:53.41,0:25:54.87,Main-207-,Eneru,0,0,0,,Wasn't it beautiful?
+Dialogue: 100,0:25:54.87,0:25:58.54,Main-207-,Eneru,0,0,0,,Did you get to see that pathetic\Nlittle island vanish from the sky?
+Dialogue: 100,0:25:59.29,0:26:01.25,Main-207-,Eneru,0,0,0,,I can only assume\Nthat you are acquainted
+Dialogue: 100,0:26:01.25,0:26:04.63,Main-207-,Eneru,0,0,0,,with how forgiving I am, especially\Nto those who would deceive me.
+Dialogue: 100,0:26:04.63,0:26:07.25,Main-207-,Eneru,0,0,0,,Girl, would you still\Nlike a trip to Endless Vearth?
+Dialogue: 100,0:26:07.67,0:26:08.46,Main-207-,Eneru,0,0,0,,Not a chance!
+Dialogue: 100,0:26:08.46,0:26:12.30,Main-207-,Eneru,0,0,0,,{\q2}Once I have finally found the treasured\Nrelic I've been searching for,
+Dialogue: 100,0:26:12.30,0:26:15.14,Main-207-,Eneru,0,0,0,,I will use another\Ndevastating Raigo to annihilate
+Dialogue: 100,0:26:15.14,0:26:17.72,Main-207-,Eneru,0,0,0,,the rest of this abominable\Nisland in the sky!
+Dialogue: 100,0:26:17.72,0:26:22.23,Main-207-,Eneru,0,0,0,,Then every inhabitant of Skypiea\Nwill suffer my terrible wrath!
+Dialogue: 100,0:26:26.02,0:26:30.65,Main-207-,Eneru,0,0,0,,[ENERU] All will perish, including\Nthe voices directly beneath you.
+Dialogue: 100,0:26:30.65,0:26:31.94,Main-207-,Eneru,0,0,0,,Beneath us?
+Dialogue: 100,0:26:31.94,0:26:37.28,Main-207-,Eneru,0,0,0,,I will eradicate this unnatural\Nland in the sky once and for all!
+Dialogue: 100,0:26:37.28,0:26:41.25,Main-207-,Eneru,0,0,0,,I will change everything back\Nto the way it was intended!
+Dialogue: 100,0:26:41.87,0:26:45.50,Main-207-,Eneru,0,0,0,,That... is my sacred\Nduty as Eneru Almighty!
+Dialogue: 100,0:26:52.76,0:26:55.68,Main-207-,Luffy,0,0,0,,I'm not gonna let that happen!
+Dialogue: 100,0:26:55.68,0:27:00.26,Main-207-,Luffy,0,0,0,,You won't get away with this!
+Dialogue: 100,0:27:03.23,0:27:04.06,Main-207-,Luffy,0,0,0,,[LUFFY yelling]
+Dialogue: 100,0:27:06.27,0:27:07.36,Main-207-,Eneru,0,0,0,,[ENERU laughs]
+Dialogue: 100,0:27:07.65,0:27:10.73,Main-207-,Eneru,0,0,0,,Your time ends now, rubber boy!
+Dialogue: 100,0:27:10.73,0:27:13.07,Main-207-,Eneru,0,0,0,,Die with dignity!
+Dialogue: 100,0:27:15.90,0:27:17.24,Main-207-,Nami,0,0,0,,[NAMI] Luffy!
+Dialogue: 100,0:27:17.82,0:27:18.57,Main-207-,Luffy,0,0,0,,[LUFFY growls]
+Dialogue: 100,0:27:19.28,0:27:20.54,Main-207-,Luffy,0,0,0,,[LUFFY yells]
+Dialogue: 100,0:27:23.96,0:27:25.33,Main-207-,Luffy,0,0,0,,Luffy!
+Dialogue: 100,0:27:28.75,0:27:30.46,Main-207-,Luffy,0,0,0,,Face it.
+Dialogue: 100,0:27:30.46,0:27:33.26,Main-207-,Luffy,0,0,0,,It's beyond anyone's\Npower to stop me now.
+Dialogue: 100,0:27:36.01,0:27:37.43,Main-207-,Luffy,0,0,0,,[LUFFY growls]
+Dialogue: 100,0:27:37.43,0:27:40.05,Main-207-,Luffy,0,0,0,,Eneru...!
+Dialogue: 100,0:27:40.05,0:27:42.89,Flashbacks-207-,Cricket,0,0,0,,[CRICKET] Listen,\Neverything will be all right.
+Dialogue: 100,0:27:42.89,0:27:45.56,Flashbacks-207-,Cricket,0,0,0,,I promise. We will\Nsend you to the sky.
+Dialogue: 100,0:27:51.82,0:27:52.94,Main-207-,Luffy,0,0,0,,Luffy...
+Dialogue: 100,0:27:55.82,0:27:58.45,Main-207-,Luffy,0,0,0,,[LUFFY] I'm gonna...
+Dialogue: 100,0:28:02.24,0:28:04.91,Main-207-,Luffy,0,0,0,,...ring that bell!
+Dialogue: 150,0:00:30.08,0:00:34.08,Main-207-,Music,0,0,0,,{\an8}[♪ "Bon Voyage!"]
+Dialogue: 150,0:28:13.73,0:28:17.73,Main-207-,SDH,0,0,0,,{\an8\pos(720,100)}[♪ "Tsuki to Taiyou"]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 1,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx65\fscy65\c&HF1F3F7&\blur1.3\pos(400,825)\fad(1062,0)}North Blue
+Dialogue: 1,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx65\fscy65\c&HF1F3F7&\blur1.3\pos(400,825)\fad(1062,0)}North Blue
+Dialogue: 0,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx65\fscy65\c&H121010&\1a&HFF&\blur1.3\pos(400,825)\3c&H121010&\fad(1062,0)\t(1020,1062,\1a&H00&)}North Blue
+Dialogue: 1,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx65\fscy65\c&HF1F3F7&\blur1.3\pos(934,825)\fad(1062,0)}The Kingdom of Lvneel
+Dialogue: 1,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx65\fscy65\c&HF1F3F7&\blur1.3\pos(934,825)\fad(1062,0)}The Kingdom of Lvneel
+Dialogue: 0,0:01:51.05,0:01:56.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx65\fscy65\c&H121010&\1a&HFF&\blur1.3\pos(934,825)\3c&H121010&\fad(1062,0)\t(1020,1062,\1a&H00&)}The Kingdom of Lvneel
+Dialogue: 0,0:01:56.05,0:02:04.27,Episode-Title-207-,,0,0,0,,{\bord2\c&H181818&\3c&H181818&\1a&HFF&\blur0.6\fad(733,730)\t(692,733,\1a&H00&)\t(7490,7532,\1a&HFF&)}Raigo
+Dialogue: 1,0:01:56.05,0:02:04.27,Episode-Title-207-,,0,0,0,,{\bord0\c&HE5E6E6&\4a&HFF&\blur0.6\fad(733,730)}Raigo
+Dialogue: 1,0:02:27.46,0:02:30.46,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx75\fscy75\c&HF8F8F7&\blur1.3\pos(720,800)}Five Years Later
+Dialogue: 1,0:02:27.46,0:02:30.46,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx75\fscy75\c&HF8F8F7&\blur1.3\pos(720,800)}Five Years Later
+Dialogue: 0,0:02:27.46,0:02:30.46,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord5\fsp2\fscx75\fscy75\c&H080C0E&\1a&HFF&\blur1.3\pos(720,800)\3c&H080C0E&}Five Years Later
+Dialogue: 1,0:02:47.90,0:02:50.94,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx75\fscy75\c&HF8F8F7&\blur1.3\pos(720,815)}One Year Before Noland's Arrival
+Dialogue: 1,0:02:47.90,0:02:50.94,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx75\fscy75\c&HF8F8F7&\blur1.3\pos(720,815)}One Year Before Noland's Arrival
+Dialogue: 0,0:02:47.90,0:02:50.94,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord4.8\fsp2\fscx75\fscy75\c&H080C0E&\1a&HFF&\blur1.3\pos(720,815)\3c&H080C0E&}One Year Before Noland's Arrival
+Dialogue: 1,0:03:57.01,0:04:02.43,Captions-207-,,0,0,0,,{\an8\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFF&\blur1.3\pos(720,165)\fad(477,0)}November 16, 1127\NThe Pelagic Calendar
+Dialogue: 1,0:03:57.01,0:04:02.43,Captions-207-,,0,0,0,,{\an8\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFF&\blur1.3\pos(720,165)\fad(477,0)}November 16, 1127\NThe Pelagic Calendar
+Dialogue: 0,0:03:57.01,0:04:02.43,Captions-207-,,0,0,0,,{\an8\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx90\fscy90\c&H252321&\1a&HFF&\blur1.3\pos(720,165)\3c&H252321&\fad(477,0)\t(436,477,\1a&H00&)}November 16, 1127\NThe Pelagic Calendar
+Dialogue: 1,0:04:35.51,0:04:39.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFF&\blur1.3\pos(720,564)\fad(975,0)}The Kingdom of Lvneel
+Dialogue: 1,0:04:35.51,0:04:39.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFF&\blur1.3\pos(720,564)\fad(975,0)}The Kingdom of Lvneel
+Dialogue: 0,0:04:35.51,0:04:39.01,Captions-207-,,0,0,0,,{\an2\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx90\fscy90\c&H252321&\1a&HFF&\blur1.3\pos(720,564)\3c&H252321&\fad(975,0)\t(724,975,\1a&H00&)}The Kingdom of Lvneel
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:46.23,0:00:50.41,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Video Editing
+Dialogue: 0,0:00:46.23,0:00:50.41,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}fedew\NZenef
+Dialogue: 0,0:00:51.78,0:00:55.70,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Graphics
+Dialogue: 0,0:00:51.78,0:00:55.70,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}Datenshi
+Dialogue: 0,0:00:56.79,0:01:01.04,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Quality Control
+Dialogue: 0,0:00:56.79,0:01:01.04,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}Gab\NGalaxy 9000\NPepperjack\NWestfal\NNateTheBird
+Dialogue: 0,0:01:01.04,0:01:07.80,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Karaoke
+Dialogue: 0,0:01:01.04,0:01:07.80,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}KaitouYahiko
+Dialogue: 0,0:01:07.80,0:01:11.80,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Soundtracking
+Dialogue: 0,0:01:07.80,0:01:11.80,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}Halee
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Timing
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}NateTheBird
+Dialogue: 0,0:01:27.44,0:01:31.49,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord3\pos(24,113)}Closed Captioning
+Dialogue: 0,0:01:27.44,0:01:31.49,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(67.02,153.65)}NateTheBird
+Dialogue: 0,0:01:33.57,0:01:37.04,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord3\pos(964,111.4)}Translation
+Dialogue: 0,0:01:33.57,0:01:37.04,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(1007.02,152.05)}Funimation\NDemonRin\NMatteblack
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,269)\bord3}Typesetting
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,309.65)}Gab\NVillager
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING NARRATION ==============================
+Dialogue: 100,0:01:50.04,0:01:53.05,Narrator-207-,Narrator,0,0,0,,{\an8}[NARRATOR] There once was\Na man named Mont Blanc Noland.
+Dialogue: 0,0:00:16.29,0:00:17.83,Luffy Monologue,Luffy,0,0,0,karaoke,[LUFFY]\NDid you know there's an awesome
+Dialogue: 0,0:00:17.83,0:00:19.71,Luffy Monologue,Luffy,0,0,0,karaoke,treasure hidden at\Nthe end of this sea?
+Dialogue: 0,0:00:19.71,0:00:22.38,Luffy Monologue,Luffy,0,0,0,karaoke,And anyone who finds it\Nwill be King of the Pirates!
+Dialogue: 0,0:00:22.38,0:00:24.05,Luffy Monologue,Luffy,0,0,0,karaoke,Is that exciting or what?
+Dialogue: 0,0:00:24.05,0:00:27.51,Luffy Monologue,Luffy,0,0,0,karaoke,{\fad(0,400)}There are incredible adventures\Nout there just waiting for us!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================== ENDING KARAOKE ==============================
+Dialogue: 0,0:28:13.93,0:28:14.13,KaraokeED,,0,0,0,,{\an5\pos(97.950,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}When
+Dialogue: 0,0:28:13.93,0:28:14.43,KaraokeED,,0,0,0,,{\an5\pos(255.712,47.500)\fad(200,0)\blur5\t(380,500,\c&H45D7F7&)}you're
+Dialogue: 0,0:28:13.93,0:28:14.83,KaraokeED,,0,0,0,,{\an5\pos(387.654,47.500)\fad(200,0)\blur5\t(780,900,\c&H45D7F7&)}lost
+Dialogue: 0,0:28:13.93,0:28:15.59,KaraokeED,,0,0,0,,{\an5\pos(490.251,47.500)\fad(200,0)\blur5\t(1540,1660,\c&H45D7F7&)}and
+Dialogue: 0,0:28:13.93,0:28:15.85,KaraokeED,,0,0,0,,{\an5\pos(619.267,47.500)\fad(200,0)\blur5\t(1800,1920,\c&H45D7F7&)}alone,
+Dialogue: 0,0:28:13.93,0:28:17.27,KaraokeED,,0,0,0,,{\an5\pos(711.781,47.500)\fad(200,0)\blur5\t(3220,3340,\c&H45D7F7&)}I
+Dialogue: 0,0:28:13.93,0:28:17.41,KaraokeED,,0,0,0,,{\an5\pos(775.801,47.500)\fad(200,0)\blur5\t(3360,3480,\c&H45D7F7&)}can
+Dialogue: 0,0:28:13.93,0:28:17.69,KaraokeED,,0,0,0,,{\an5\pos(853.455,47.500)\fad(200,0)\blur5\t(3640,3760,\c&H45D7F7&)}al
+Dialogue: 0,0:28:13.93,0:28:17.91,KaraokeED,,0,0,0,,{\an5\pos(935.664,47.500)\fad(200,0)\blur5\t(3860,3980,\c&H45D7F7&)}ways
+Dialogue: 0,0:28:13.93,0:28:18.11,KaraokeED,,0,0,0,,{\an5\pos(1064.055,47.500)\fad(200,0)\blur5\t(4060,4180,\c&H45D7F7&)}hear
+Dialogue: 0,0:28:13.93,0:28:18.45,KaraokeED,,0,0,0,,{\an5\pos(1185.441,47.500)\fad(200,0)\blur5\t(4400,4520,\c&H45D7F7&)}your
+Dialogue: 0,0:28:13.93,0:28:18.65,KaraokeED,,0,0,0,,{\an5\pos(1314.932,47.500)\fad(200,0)\blur5\t(4600,4720,\c&H45D7F7&)}voice
+Dialogue: 0,0:28:14.13,0:28:14.43,KaraokeED,,0,0,0,,{\an5\pos(97.950,47.500)\blur5\c&H45D7F7&}When
+Dialogue: 0,0:28:14.43,0:28:14.83,KaraokeED,,0,0,0,,{\an5\pos(255.712,47.500)\blur5\c&H45D7F7&}you're
+Dialogue: 0,0:28:14.43,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(97.950,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}When
+Dialogue: 0,0:28:14.83,0:28:15.59,KaraokeED,,0,0,0,,{\an5\pos(387.654,47.500)\blur5\c&H45D7F7&}lost
+Dialogue: 0,0:28:14.83,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(255.712,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you're
+Dialogue: 0,0:28:15.59,0:28:15.85,KaraokeED,,0,0,0,,{\an5\pos(490.251,47.500)\blur5\c&H45D7F7&}and
+Dialogue: 0,0:28:15.59,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(387.654,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}lost
+Dialogue: 0,0:28:15.85,0:28:17.27,KaraokeED,,0,0,0,,{\an5\pos(619.267,47.500)\blur5\c&H45D7F7&}alone,
+Dialogue: 0,0:28:15.85,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(490.251,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}and
+Dialogue: 0,0:28:17.27,0:28:17.41,KaraokeED,,0,0,0,,{\an5\pos(711.781,47.500)\blur5\c&H45D7F7&}I
+Dialogue: 0,0:28:17.27,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(619.267,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}alone,
+Dialogue: 0,0:28:17.41,0:28:17.69,KaraokeED,,0,0,0,,{\an5\pos(775.801,47.500)\blur5\c&H45D7F7&}can
+Dialogue: 0,0:28:17.41,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(711.781,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}I
+Dialogue: 0,0:28:17.69,0:28:17.91,KaraokeED,,0,0,0,,{\an5\pos(853.455,47.500)\blur5\c&H45D7F7&}al
+Dialogue: 0,0:28:17.69,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(775.801,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}can
+Dialogue: 0,0:28:17.91,0:28:18.11,KaraokeED,,0,0,0,,{\an5\pos(935.664,47.500)\blur5\c&H45D7F7&}ways
+Dialogue: 0,0:28:17.91,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(853.455,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}al
+Dialogue: 0,0:28:18.11,0:28:18.45,KaraokeED,,0,0,0,,{\an5\pos(1064.055,47.500)\blur5\c&H45D7F7&}hear
+Dialogue: 0,0:28:18.11,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(935.664,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ways
+Dialogue: 0,0:28:18.45,0:28:18.65,KaraokeED,,0,0,0,,{\an5\pos(1185.441,47.500)\blur5\c&H45D7F7&}your
+Dialogue: 0,0:28:18.45,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1064.055,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}hear
+Dialogue: 0,0:28:18.65,0:28:19.11,KaraokeED,,0,0,0,,{\an5\pos(1314.932,47.500)\blur5\c&H45D7F7&}voice
+Dialogue: 0,0:28:18.65,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1185.441,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}your
+Dialogue: 0,0:28:19.11,0:28:19.31,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1314.932,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}voice
+Dialogue: 0,0:28:19.47,0:28:19.67,KaraokeED,,0,0,0,,{\an5\pos(96.798,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}While
+Dialogue: 0,0:28:19.47,0:28:20.03,KaraokeED,,0,0,0,,{\an5\pos(224.439,47.500)\fad(200,0)\blur5\t(440,560,\c&H45D7F7&)}you
+Dialogue: 0,0:28:19.47,0:28:20.35,KaraokeED,,0,0,0,,{\an5\pos(333.642,47.500)\fad(200,0)\blur5\t(760,880,\c&H45D7F7&)}wan
+Dialogue: 0,0:28:19.47,0:28:20.61,KaraokeED,,0,0,0,,{\an5\pos(421.154,47.500)\fad(200,0)\blur5\t(1020,1140,\c&H45D7F7&)}der
+Dialogue: 0,0:28:19.47,0:28:20.89,KaraokeED,,0,0,0,,{\an5\pos(508.666,47.500)\fad(200,0)\blur5\t(1300,1420,\c&H45D7F7&)}far
+Dialogue: 0,0:28:19.47,0:28:21.17,KaraokeED,,0,0,0,,{\an5\pos(614.390,47.500)\fad(200,0)\blur5\t(1580,1700,\c&H45D7F7&)}from
+Dialogue: 0,0:28:19.47,0:28:21.39,KaraokeED,,0,0,0,,{\an5\pos(757.066,47.500)\fad(200,0)\blur5\t(1800,1920,\c&H45D7F7&)}home,
+Dialogue: 0,0:28:19.47,0:28:22.41,KaraokeED,,0,0,0,,{\an5\pos(884.782,47.500)\fad(200,0)\blur5\t(2820,2940,\c&H45D7F7&)}gaz
+Dialogue: 0,0:28:19.47,0:28:22.83,KaraokeED,,0,0,0,,{\an5\pos(961.411,47.500)\fad(200,0)\blur5\t(3240,3360,\c&H45D7F7&)}ing
+Dialogue: 0,0:28:19.47,0:28:23.21,KaraokeED,,0,0,0,,{\an5\pos(1042.443,47.500)\fad(200,0)\blur5\t(3620,3740,\c&H45D7F7&)}up
+Dialogue: 0,0:28:19.47,0:28:23.65,KaraokeED,,0,0,0,,{\an5\pos(1111.016,47.500)\fad(200,0)\blur5\t(4060,4180,\c&H45D7F7&)}at
+Dialogue: 0,0:28:19.47,0:28:23.85,KaraokeED,,0,0,0,,{\an5\pos(1185.868,47.500)\fad(200,0)\blur5\t(4260,4380,\c&H45D7F7&)}the
+Dialogue: 0,0:28:19.47,0:28:24.07,KaraokeED,,0,0,0,,{\an5\pos(1278.984,47.500)\fad(200,0)\blur5\t(4480,4600,\c&H45D7F7&)}sky
+Dialogue: 0,0:28:19.67,0:28:20.03,KaraokeED,,0,0,0,,{\an5\pos(96.798,47.500)\blur5\c&H45D7F7&}While
+Dialogue: 0,0:28:20.03,0:28:20.35,KaraokeED,,0,0,0,,{\an5\pos(224.439,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:28:20.03,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(96.798,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}While
+Dialogue: 0,0:28:20.35,0:28:20.61,KaraokeED,,0,0,0,,{\an5\pos(333.642,47.500)\blur5\c&H45D7F7&}wan
+Dialogue: 0,0:28:20.35,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(224.439,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:28:20.61,0:28:20.89,KaraokeED,,0,0,0,,{\an5\pos(421.154,47.500)\blur5\c&H45D7F7&}der
+Dialogue: 0,0:28:20.61,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(333.642,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}wan
+Dialogue: 0,0:28:20.89,0:28:21.17,KaraokeED,,0,0,0,,{\an5\pos(508.666,47.500)\blur5\c&H45D7F7&}far
+Dialogue: 0,0:28:20.89,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(421.154,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}der
+Dialogue: 0,0:28:21.17,0:28:21.39,KaraokeED,,0,0,0,,{\an5\pos(614.390,47.500)\blur5\c&H45D7F7&}from
+Dialogue: 0,0:28:21.17,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(508.666,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}far
+Dialogue: 0,0:28:21.39,0:28:22.41,KaraokeED,,0,0,0,,{\an5\pos(757.066,47.500)\blur5\c&H45D7F7&}home,
+Dialogue: 0,0:28:21.39,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(614.390,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}from
+Dialogue: 0,0:28:22.41,0:28:22.83,KaraokeED,,0,0,0,,{\an5\pos(884.782,47.500)\blur5\c&H45D7F7&}gaz
+Dialogue: 0,0:28:22.41,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(757.066,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}home,
+Dialogue: 0,0:28:22.83,0:28:23.21,KaraokeED,,0,0,0,,{\an5\pos(961.411,47.500)\blur5\c&H45D7F7&}ing
+Dialogue: 0,0:28:22.83,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(884.782,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}gaz
+Dialogue: 0,0:28:23.21,0:28:23.65,KaraokeED,,0,0,0,,{\an5\pos(1042.443,47.500)\blur5\c&H45D7F7&}up
+Dialogue: 0,0:28:23.21,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(961.411,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ing
+Dialogue: 0,0:28:23.65,0:28:23.85,KaraokeED,,0,0,0,,{\an5\pos(1111.016,47.500)\blur5\c&H45D7F7&}at
+Dialogue: 0,0:28:23.65,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1042.443,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}up
+Dialogue: 0,0:28:23.85,0:28:24.07,KaraokeED,,0,0,0,,{\an5\pos(1185.868,47.500)\blur5\c&H45D7F7&}the
+Dialogue: 0,0:28:23.85,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1111.016,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}at
+Dialogue: 0,0:28:24.07,0:28:24.37,KaraokeED,,0,0,0,,{\an5\pos(1278.984,47.500)\blur5\c&H45D7F7&}sky
+Dialogue: 0,0:28:24.07,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1185.868,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}the
+Dialogue: 0,0:28:24.37,0:28:24.57,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1278.984,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}sky
+Dialogue: 0,0:28:24.63,0:28:24.83,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}You
+Dialogue: 0,0:28:24.63,0:28:25.23,KaraokeED,,0,0,0,,{\an5\pos(175.179,47.500)\fad(200,0)\blur5\t(480,600,\c&H45D7F7&)}are
+Dialogue: 0,0:28:24.63,0:28:25.51,KaraokeED,,0,0,0,,{\an5\pos(270.796,47.500)\fad(200,0)\blur5\t(760,880,\c&H45D7F7&)}just
+Dialogue: 0,0:28:24.63,0:28:25.85,KaraokeED,,0,0,0,,{\an5\pos(370.365,47.500)\fad(200,0)\blur5\t(1100,1220,\c&H45D7F7&)}like
+Dialogue: 0,0:28:24.63,0:28:26.35,KaraokeED,,0,0,0,,{\an5\pos(463.054,47.500)\fad(200,0)\blur5\t(1600,1720,\c&H45D7F7&)}the
+Dialogue: 0,0:28:24.63,0:28:26.53,KaraokeED,,0,0,0,,{\an5\pos(580.913,47.500)\fad(200,0)\blur5\t(1780,1900,\c&H45D7F7&)}moon
+Dialogue: 0,0:28:24.83,0:28:25.23,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\blur5\c&H45D7F7&}You
+Dialogue: 0,0:28:25.23,0:28:25.51,KaraokeED,,0,0,0,,{\an5\pos(175.179,47.500)\blur5\c&H45D7F7&}are
+Dialogue: 0,0:28:25.23,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(75.909,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}You
+Dialogue: 0,0:28:25.51,0:28:25.85,KaraokeED,,0,0,0,,{\an5\pos(270.796,47.500)\blur5\c&H45D7F7&}just
+Dialogue: 0,0:28:25.51,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(175.179,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}are
+Dialogue: 0,0:28:25.85,0:28:26.35,KaraokeED,,0,0,0,,{\an5\pos(370.365,47.500)\blur5\c&H45D7F7&}like
+Dialogue: 0,0:28:25.85,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(270.796,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}just
+Dialogue: 0,0:28:26.35,0:28:26.53,KaraokeED,,0,0,0,,{\an5\pos(463.054,47.500)\blur5\c&H45D7F7&}the
+Dialogue: 0,0:28:26.35,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(370.365,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}like
+Dialogue: 0,0:28:26.53,0:28:27.17,KaraokeED,,0,0,0,,{\an5\pos(580.913,47.500)\blur5\c&H45D7F7&}moon
+Dialogue: 0,0:28:26.53,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(463.054,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}the
+Dialogue: 0,0:28:27.17,0:28:27.37,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(580.913,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}moon
+Dialogue: 0,0:28:27.39,0:28:27.59,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}You
+Dialogue: 0,0:28:27.39,0:28:27.93,KaraokeED,,0,0,0,,{\an5\pos(179.082,47.500)\fad(200,0)\blur5\t(420,540,\c&H45D7F7&)}nev
+Dialogue: 0,0:28:27.39,0:28:28.31,KaraokeED,,0,0,0,,{\an5\pos(242.502,47.500)\fad(200,0)\blur5\t(800,920,\c&H45D7F7&)}er
+Dialogue: 0,0:28:27.39,0:28:28.57,KaraokeED,,0,0,0,,{\an5\pos(363.637,47.500)\fad(200,0)\blur5\t(1060,1180,\c&H45D7F7&)}change
+Dialogue: 0,0:28:27.39,0:28:29.37,KaraokeED,,0,0,0,,{\an5\pos(488.151,47.500)\fad(200,0)\blur5\t(1860,1980,\c&H45D7F7&)}as
+Dialogue: 0,0:28:27.39,0:28:29.61,KaraokeED,,0,0,0,,{\an5\pos(574.236,47.500)\fad(200,0)\blur5\t(2100,2220,\c&H45D7F7&)}you
+Dialogue: 0,0:28:27.39,0:28:29.93,KaraokeED,,0,0,0,,{\an5\pos(696.047,47.500)\fad(200,0)\blur5\t(2420,2540,\c&H45D7F7&)}climb
+Dialogue: 0,0:28:27.39,0:28:30.37,KaraokeED,,0,0,0,,{\an5\pos(794.841,47.500)\fad(200,0)\blur5\t(2860,2980,\c&H45D7F7&)}in
+Dialogue: 0,0:28:27.39,0:28:30.61,KaraokeED,,0,0,0,,{\an5\pos(839.523,47.500)\fad(200,0)\blur5\t(3100,3220,\c&H45D7F7&)}to
+Dialogue: 0,0:28:27.39,0:28:30.97,KaraokeED,,0,0,0,,{\an5\pos(915.176,47.500)\fad(200,0)\blur5\t(3460,3580,\c&H45D7F7&)}the
+Dialogue: 0,0:28:27.39,0:28:31.19,KaraokeED,,0,0,0,,{\an5\pos(1026.178,47.500)\fad(200,0)\blur5\t(3680,3800,\c&H45D7F7&)}night
+Dialogue: 0,0:28:27.59,0:28:27.93,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\blur5\c&H45D7F7&}You
+Dialogue: 0,0:28:27.93,0:28:28.31,KaraokeED,,0,0,0,,{\an5\pos(179.082,47.500)\blur5\c&H45D7F7&}nev
+Dialogue: 0,0:28:27.93,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(75.909,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}You
+Dialogue: 0,0:28:28.31,0:28:28.57,KaraokeED,,0,0,0,,{\an5\pos(242.502,47.500)\blur5\c&H45D7F7&}er
+Dialogue: 0,0:28:28.31,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(179.082,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}nev
+Dialogue: 0,0:28:28.57,0:28:29.37,KaraokeED,,0,0,0,,{\an5\pos(363.637,47.500)\blur5\c&H45D7F7&}change
+Dialogue: 0,0:28:28.57,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(242.502,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}er
+Dialogue: 0,0:28:29.37,0:28:29.61,KaraokeED,,0,0,0,,{\an5\pos(488.151,47.500)\blur5\c&H45D7F7&}as
+Dialogue: 0,0:28:29.37,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(363.637,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}change
+Dialogue: 0,0:28:29.61,0:28:29.93,KaraokeED,,0,0,0,,{\an5\pos(574.236,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:28:29.61,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(488.151,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}as
+Dialogue: 0,0:28:29.93,0:28:30.37,KaraokeED,,0,0,0,,{\an5\pos(696.047,47.500)\blur5\c&H45D7F7&}climb
+Dialogue: 0,0:28:29.93,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(574.236,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:28:30.37,0:28:30.61,KaraokeED,,0,0,0,,{\an5\pos(794.841,47.500)\blur5\c&H45D7F7&}in
+Dialogue: 0,0:28:30.37,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(696.047,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}climb
+Dialogue: 0,0:28:30.61,0:28:30.97,KaraokeED,,0,0,0,,{\an5\pos(839.523,47.500)\blur5\c&H45D7F7&}to
+Dialogue: 0,0:28:30.61,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(794.841,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}in
+Dialogue: 0,0:28:30.97,0:28:31.19,KaraokeED,,0,0,0,,{\an5\pos(915.176,47.500)\blur5\c&H45D7F7&}the
+Dialogue: 0,0:28:30.97,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(839.523,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}to
+Dialogue: 0,0:28:31.19,0:28:31.77,KaraokeED,,0,0,0,,{\an5\pos(1026.178,47.500)\blur5\c&H45D7F7&}night
+Dialogue: 0,0:28:31.19,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(915.176,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}the
+Dialogue: 0,0:28:31.77,0:28:31.97,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1026.178,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}night
+Dialogue: 0,0:28:35.67,0:28:35.87,KaraokeED,,0,0,0,,{\an5\pos(68.753,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}But
+Dialogue: 0,0:28:35.67,0:28:36.17,KaraokeED,,0,0,0,,{\an5\pos(178.531,47.500)\fad(200,0)\blur5\t(380,500,\c&H45D7F7&)}your
+Dialogue: 0,0:28:35.67,0:28:36.53,KaraokeED,,0,0,0,,{\an5\pos(271.421,47.500)\fad(200,0)\blur5\t(740,860,\c&H45D7F7&)}re
+Dialogue: 0,0:28:35.67,0:28:36.85,KaraokeED,,0,0,0,,{\an5\pos(336.341,47.500)\fad(200,0)\blur5\t(1060,1180,\c&H45D7F7&)}flec
+Dialogue: 0,0:28:35.67,0:28:37.53,KaraokeED,,0,0,0,,{\an5\pos(423.077,47.500)\fad(200,0)\blur5\t(1740,1860,\c&H45D7F7&)}tion
+Dialogue: 0,0:28:35.67,0:28:37.93,KaraokeED,,0,0,0,,{\an5\pos(564.677,47.500)\fad(200,0)\blur5\t(2140,2260,\c&H45D7F7&)}wanes,
+Dialogue: 0,0:28:35.67,0:28:38.93,KaraokeED,,0,0,0,,{\an5\pos(712.656,47.500)\fad(200,0)\blur5\t(3140,3260,\c&H45D7F7&)}then
+Dialogue: 0,0:28:35.67,0:28:39.27,KaraokeED,,0,0,0,,{\an5\pos(823.560,47.500)\fad(200,0)\blur5\t(3480,3600,\c&H45D7F7&)}you
+Dialogue: 0,0:28:35.67,0:28:39.61,KaraokeED,,0,0,0,,{\an5\pos(917.576,47.500)\fad(200,0)\blur5\t(3820,3940,\c&H45D7F7&)}dis
+Dialogue: 0,0:28:35.67,0:28:40.25,KaraokeED,,0,0,0,,{\an5\pos(980.270,47.500)\fad(200,0)\blur5\t(4460,4580,\c&H45D7F7&)}ap
+Dialogue: 0,0:28:35.67,0:28:40.57,KaraokeED,,0,0,0,,{\an5\pos(1066.881,47.500)\fad(200,0)\blur5\t(4780,4900,\c&H45D7F7&)}pear,
+Dialogue: 0,0:28:35.87,0:28:36.17,KaraokeED,,0,0,0,,{\an5\pos(68.753,47.500)\blur5\c&H45D7F7&}But
+Dialogue: 0,0:28:36.17,0:28:36.53,KaraokeED,,0,0,0,,{\an5\pos(178.531,47.500)\blur5\c&H45D7F7&}your
+Dialogue: 0,0:28:36.17,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(68.753,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}But
+Dialogue: 0,0:28:36.53,0:28:36.85,KaraokeED,,0,0,0,,{\an5\pos(271.421,47.500)\blur5\c&H45D7F7&}re
+Dialogue: 0,0:28:36.53,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(178.531,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}your
+Dialogue: 0,0:28:36.85,0:28:37.53,KaraokeED,,0,0,0,,{\an5\pos(336.341,47.500)\blur5\c&H45D7F7&}flec
+Dialogue: 0,0:28:36.85,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(271.421,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}re
+Dialogue: 0,0:28:37.53,0:28:37.93,KaraokeED,,0,0,0,,{\an5\pos(423.077,47.500)\blur5\c&H45D7F7&}tion
+Dialogue: 0,0:28:37.53,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(336.341,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}flec
+Dialogue: 0,0:28:37.93,0:28:38.93,KaraokeED,,0,0,0,,{\an5\pos(564.677,47.500)\blur5\c&H45D7F7&}wanes,
+Dialogue: 0,0:28:37.93,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(423.077,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}tion
+Dialogue: 0,0:28:38.93,0:28:39.27,KaraokeED,,0,0,0,,{\an5\pos(712.656,47.500)\blur5\c&H45D7F7&}then
+Dialogue: 0,0:28:38.93,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(564.677,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}wanes,
+Dialogue: 0,0:28:39.27,0:28:39.61,KaraokeED,,0,0,0,,{\an5\pos(823.560,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:28:39.27,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(712.656,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}then
+Dialogue: 0,0:28:39.61,0:28:40.25,KaraokeED,,0,0,0,,{\an5\pos(917.576,47.500)\blur5\c&H45D7F7&}dis
+Dialogue: 0,0:28:39.61,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(823.560,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:28:40.25,0:28:40.57,KaraokeED,,0,0,0,,{\an5\pos(980.270,47.500)\blur5\c&H45D7F7&}ap
+Dialogue: 0,0:28:40.25,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(917.576,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}dis
+Dialogue: 0,0:28:40.57,0:28:40.83,KaraokeED,,0,0,0,,{\an5\pos(1066.881,47.500)\blur5\c&H45D7F7&}pear,
+Dialogue: 0,0:28:40.57,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(980.270,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ap
+Dialogue: 0,0:28:40.83,0:28:40.89,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1066.881,47.500)\c&H45D7F7&\blur5\t(0,30,\c&HFFFFFF&)}pear,
+Dialogue: 0,0:28:40.89,0:28:40.95,KaraokeED,,0,0,0,,{\an5\pos(67.753,47.500)\fad(200,0)\blur5\t(30,60,\c&H45D7F7&)}fad
+Dialogue: 0,0:28:40.89,0:28:41.53,KaraokeED,,0,0,0,,{\an5\pos(141.730,47.500)\fad(200,0)\blur5\t(520,640,\c&H45D7F7&)}ing
+Dialogue: 0,0:28:40.89,0:28:41.97,KaraokeED,,0,0,0,,{\an5\pos(219.709,47.500)\fad(200,0)\blur5\t(960,1080,\c&H45D7F7&)}so
+Dialogue: 0,0:28:40.89,0:28:42.35,KaraokeED,,0,0,0,,{\an5\pos(305.570,47.500)\fad(200,0)\blur5\t(1340,1460,\c&H45D7F7&)}sud
+Dialogue: 0,0:28:40.89,0:28:42.75,KaraokeED,,0,0,0,,{\an5\pos(391.331,47.500)\fad(200,0)\blur5\t(1740,1860,\c&H45D7F7&)}den
+Dialogue: 0,0:28:40.89,0:28:42.97,KaraokeED,,0,0,0,,{\an5\pos(476.366,47.500)\fad(200,0)\blur5\t(1960,2080,\c&H45D7F7&)}ly...
+Dialogue: 0,0:28:40.95,0:28:41.53,KaraokeED,,0,0,0,,{\an5\pos(67.753,47.500)\blur5\c&H45D7F7&}fad
+Dialogue: 0,0:28:41.53,0:28:41.97,KaraokeED,,0,0,0,,{\an5\pos(141.730,47.500)\blur5\c&H45D7F7&}ing
+Dialogue: 0,0:28:41.53,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(67.753,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}fad
+Dialogue: 0,0:28:41.97,0:28:42.35,KaraokeED,,0,0,0,,{\an5\pos(219.709,47.500)\blur5\c&H45D7F7&}so
+Dialogue: 0,0:28:41.97,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(141.730,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ing
+Dialogue: 0,0:28:42.35,0:28:42.75,KaraokeED,,0,0,0,,{\an5\pos(305.570,47.500)\blur5\c&H45D7F7&}sud
+Dialogue: 0,0:28:42.35,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(219.709,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}so
+Dialogue: 0,0:28:42.75,0:28:42.97,KaraokeED,,0,0,0,,{\an5\pos(391.331,47.500)\blur5\c&H45D7F7&}den
+Dialogue: 0,0:28:42.75,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(305.570,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}sud
+Dialogue: 0,0:28:42.97,0:28:44.29,KaraokeED,,0,0,0,,{\an5\pos(476.366,47.500)\blur5\c&H45D7F7&}ly...
+Dialogue: 0,0:28:42.97,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(391.331,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}den
+Dialogue: 0,0:28:44.29,0:28:44.49,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(476.366,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}ly...
+Dialogue: 0,0:28:44.59,0:28:44.79,KaraokeED,,0,0,0,,{\an5\pos(79.761,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}Stay
+Dialogue: 0,0:28:44.59,0:28:45.33,KaraokeED,,0,0,0,,{\an5\pos(172.476,47.500)\fad(200,0)\blur5\t(620,740,\c&H45D7F7&)}as
+Dialogue: 0,0:28:44.59,0:28:46.25,KaraokeED,,0,0,0,,{\an5\pos(258.562,47.500)\fad(200,0)\blur5\t(1540,1660,\c&H45D7F7&)}you
+Dialogue: 0,0:28:44.59,0:28:46.55,KaraokeED,,0,0,0,,{\an5\pos(361.759,47.500)\fad(200,0)\blur5\t(1840,1960,\c&H45D7F7&)}are,
+Dialogue: 0,0:28:44.59,0:28:47.59,KaraokeED,,0,0,0,,{\an5\pos(480.467,47.500)\fad(200,0)\blur5\t(2880,3000,\c&H45D7F7&)}don't
+Dialogue: 0,0:28:44.59,0:28:47.97,KaraokeED,,0,0,0,,{\an5\pos(602.653,47.500)\fad(200,0)\blur5\t(3260,3380,\c&H45D7F7&)}lose
+Dialogue: 0,0:28:44.59,0:28:49.01,KaraokeED,,0,0,0,,{\an5\pos(719.510,47.500)\fad(200,0)\blur5\t(4300,4420,\c&H45D7F7&)}your
+Dialogue: 0,0:28:44.59,0:28:49.21,KaraokeED,,0,0,0,,{\an5\pos(838.395,47.500)\fad(200,0)\blur5\t(4500,4620,\c&H45D7F7&)}way
+Dialogue: 0,0:28:44.79,0:28:45.33,KaraokeED,,0,0,0,,{\an5\pos(79.761,47.500)\blur5\c&H45D7F7&}Stay
+Dialogue: 0,0:28:45.33,0:28:46.25,KaraokeED,,0,0,0,,{\an5\pos(172.476,47.500)\blur5\c&H45D7F7&}as
+Dialogue: 0,0:28:45.33,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(79.761,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}Stay
+Dialogue: 0,0:28:46.25,0:28:46.55,KaraokeED,,0,0,0,,{\an5\pos(258.562,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:28:46.25,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(172.476,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}as
+Dialogue: 0,0:28:46.55,0:28:47.59,KaraokeED,,0,0,0,,{\an5\pos(361.759,47.500)\blur5\c&H45D7F7&}are,
+Dialogue: 0,0:28:46.55,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(258.562,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:28:47.59,0:28:47.97,KaraokeED,,0,0,0,,{\an5\pos(480.467,47.500)\blur5\c&H45D7F7&}don't
+Dialogue: 0,0:28:47.59,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(361.759,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}are,
+Dialogue: 0,0:28:47.97,0:28:49.01,KaraokeED,,0,0,0,,{\an5\pos(602.653,47.500)\blur5\c&H45D7F7&}lose
+Dialogue: 0,0:28:47.97,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(480.467,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}don't
+Dialogue: 0,0:28:49.01,0:28:49.21,KaraokeED,,0,0,0,,{\an5\pos(719.510,47.500)\blur5\c&H45D7F7&}your
+Dialogue: 0,0:28:49.01,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(602.653,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}lose
+Dialogue: 0,0:28:49.21,0:28:49.57,KaraokeED,,0,0,0,,{\an5\pos(838.395,47.500)\blur5\c&H45D7F7&}way
+Dialogue: 0,0:28:49.21,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(719.510,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}your
+Dialogue: 0,0:28:49.57,0:28:49.77,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(838.395,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}way
+Dialogue: 0,0:28:49.81,0:28:50.01,KaraokeED,,0,0,0,,{\an5\pos(63.649,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}Let
+Dialogue: 0,0:28:49.81,0:28:50.33,KaraokeED,,0,0,0,,{\an5\pos(175.528,47.500)\fad(200,0)\blur5\t(400,520,\c&H45D7F7&)}these
+Dialogue: 0,0:28:49.81,0:28:50.71,KaraokeED,,0,0,0,,{\an5\pos(326.159,47.500)\fad(200,0)\blur5\t(780,900,\c&H45D7F7&)}words
+Dialogue: 0,0:28:49.81,0:28:51.63,KaraokeED,,0,0,0,,{\an5\pos(479.143,47.500)\fad(200,0)\blur5\t(1700,1820,\c&H45D7F7&)}guide
+Dialogue: 0,0:28:49.81,0:28:52.39,KaraokeED,,0,0,0,,{\an5\pos(609.560,47.500)\fad(200,0)\blur5\t(2460,2580,\c&H45D7F7&)}you,
+Dialogue: 0,0:28:49.81,0:28:53.09,KaraokeED,,0,0,0,,{\an5\pos(735.748,47.500)\fad(200,0)\blur5\t(3160,3280,\c&H45D7F7&)}don't
+Dialogue: 0,0:28:49.81,0:28:53.57,KaraokeED,,0,0,0,,{\an5\pos(836.969,47.500)\fad(200,0)\blur5\t(3640,3760,\c&H45D7F7&)}ev
+Dialogue: 0,0:28:49.81,0:28:55.27,KaraokeED,,0,0,0,,{\an5\pos(885.704,47.500)\fad(200,0)\blur5\t(5340,5460,\c&H45D7F7&)}er
+Dialogue: 0,0:28:49.81,0:28:55.51,KaraokeED,,0,0,0,,{\an5\pos(974.941,47.500)\fad(200,0)\blur5\t(5580,5700,\c&H45D7F7&)}look
+Dialogue: 0,0:28:49.81,0:28:56.09,KaraokeED,,0,0,0,,{\an5\pos(1103.256,47.500)\fad(200,0)\blur5\t(6160,6280,\c&H45D7F7&)}back!
+Dialogue: 0,0:28:50.01,0:28:50.33,KaraokeED,,0,0,0,,{\an5\pos(63.649,47.500)\blur5\c&H45D7F7&}Let
+Dialogue: 0,0:28:50.33,0:28:50.71,KaraokeED,,0,0,0,,{\an5\pos(175.528,47.500)\blur5\c&H45D7F7&}these
+Dialogue: 0,0:28:50.33,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(63.649,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}Let
+Dialogue: 0,0:28:50.71,0:28:51.63,KaraokeED,,0,0,0,,{\an5\pos(326.159,47.500)\blur5\c&H45D7F7&}words
+Dialogue: 0,0:28:50.71,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(175.528,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}these
+Dialogue: 0,0:28:51.63,0:28:52.39,KaraokeED,,0,0,0,,{\an5\pos(479.143,47.500)\blur5\c&H45D7F7&}guide
+Dialogue: 0,0:28:51.63,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(326.159,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}words
+Dialogue: 0,0:28:52.39,0:28:53.09,KaraokeED,,0,0,0,,{\an5\pos(609.560,47.500)\blur5\c&H45D7F7&}you,
+Dialogue: 0,0:28:52.39,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(479.143,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}guide
+Dialogue: 0,0:28:53.09,0:28:53.57,KaraokeED,,0,0,0,,{\an5\pos(735.748,47.500)\blur5\c&H45D7F7&}don't
+Dialogue: 0,0:28:53.09,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(609.560,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you,
+Dialogue: 0,0:28:53.57,0:28:55.27,KaraokeED,,0,0,0,,{\an5\pos(836.969,47.500)\blur5\c&H45D7F7&}ev
+Dialogue: 0,0:28:53.57,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(735.748,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}don't
+Dialogue: 0,0:28:55.27,0:28:55.51,KaraokeED,,0,0,0,,{\an5\pos(885.704,47.500)\blur5\c&H45D7F7&}er
+Dialogue: 0,0:28:55.27,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(836.969,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ev
+Dialogue: 0,0:28:55.51,0:28:56.09,KaraokeED,,0,0,0,,{\an5\pos(974.941,47.500)\blur5\c&H45D7F7&}look
+Dialogue: 0,0:28:55.51,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(885.704,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}er
+Dialogue: 0,0:28:56.09,0:28:58.23,KaraokeED,,0,0,0,,{\an5\pos(1103.256,47.500)\blur5\c&H45D7F7&}back!
+Dialogue: 0,0:28:56.09,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(974.941,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}look
+Dialogue: 0,0:28:58.23,0:28:58.43,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1103.256,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}back!
+Dialogue: 0,0:28:58.79,0:28:58.99,KaraokeED,,0,0,0,,{\an5\pos(92.620,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}Don't
+Dialogue: 0,0:28:58.79,0:28:59.73,KaraokeED,,0,0,0,,{\an5\pos(218.358,47.500)\fad(200,0)\blur5\t(820,940,\c&H45D7F7&)}give
+Dialogue: 0,0:28:58.79,0:29:00.37,KaraokeED,,0,0,0,,{\an5\pos(310.573,47.500)\fad(200,0)\blur5\t(1460,1580,\c&H45D7F7&)}up
+Dialogue: 0,0:28:58.79,0:29:01.17,KaraokeED,,0,0,0,,{\an5\pos(385.651,47.500)\fad(200,0)\blur5\t(2260,2380,\c&H45D7F7&)}on
+Dialogue: 0,0:28:58.79,0:29:01.37,KaraokeED,,0,0,0,,{\an5\pos(484.946,47.500)\fad(200,0)\blur5\t(2460,2580,\c&H45D7F7&)}your
+Dialogue: 0,0:28:58.79,0:29:01.55,KaraokeED,,0,0,0,,{\an5\pos(647.987,47.500)\fad(200,0)\blur5\t(2640,2760,\c&H45D7F7&)}dreams,
+Dialogue: 0,0:28:58.79,0:29:02.07,KaraokeED,,0,0,0,,{\an5\pos(849.355,47.500)\fad(200,0)\blur5\t(3160,3280,\c&H45D7F7&)}through
+Dialogue: 0,0:28:58.79,0:29:02.53,KaraokeED,,0,0,0,,{\an5\pos(1000.361,47.500)\fad(200,0)\blur5\t(3620,3740,\c&H45D7F7&)}end
+Dialogue: 0,0:28:58.79,0:29:02.73,KaraokeED,,0,0,0,,{\an5\pos(1087.723,47.500)\fad(200,0)\blur5\t(3820,3940,\c&H45D7F7&)}less
+Dialogue: 0,0:28:58.79,0:29:03.07,KaraokeED,,0,0,0,,{\an5\pos(1219.515,47.500)\fad(200,0)\blur5\t(4160,4280,\c&H45D7F7&)}nights
+Dialogue: 0,0:28:58.99,0:28:59.73,KaraokeED,,0,0,0,,{\an5\pos(92.620,47.500)\blur5\c&H45D7F7&}Don't
+Dialogue: 0,0:28:59.73,0:29:00.37,KaraokeED,,0,0,0,,{\an5\pos(218.358,47.500)\blur5\c&H45D7F7&}give
+Dialogue: 0,0:28:59.73,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(92.620,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}Don't
+Dialogue: 0,0:29:00.37,0:29:01.17,KaraokeED,,0,0,0,,{\an5\pos(310.573,47.500)\blur5\c&H45D7F7&}up
+Dialogue: 0,0:29:00.37,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(218.358,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}give
+Dialogue: 0,0:29:01.17,0:29:01.37,KaraokeED,,0,0,0,,{\an5\pos(385.651,47.500)\blur5\c&H45D7F7&}on
+Dialogue: 0,0:29:01.17,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(310.573,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}up
+Dialogue: 0,0:29:01.37,0:29:01.55,KaraokeED,,0,0,0,,{\an5\pos(484.946,47.500)\blur5\c&H45D7F7&}your
+Dialogue: 0,0:29:01.37,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(385.651,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}on
+Dialogue: 0,0:29:01.55,0:29:02.07,KaraokeED,,0,0,0,,{\an5\pos(647.987,47.500)\blur5\c&H45D7F7&}dreams,
+Dialogue: 0,0:29:01.55,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(484.946,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}your
+Dialogue: 0,0:29:02.07,0:29:02.53,KaraokeED,,0,0,0,,{\an5\pos(849.355,47.500)\blur5\c&H45D7F7&}through
+Dialogue: 0,0:29:02.07,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(647.987,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}dreams,
+Dialogue: 0,0:29:02.53,0:29:02.73,KaraokeED,,0,0,0,,{\an5\pos(1000.361,47.500)\blur5\c&H45D7F7&}end
+Dialogue: 0,0:29:02.53,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(849.355,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}through
+Dialogue: 0,0:29:02.73,0:29:03.07,KaraokeED,,0,0,0,,{\an5\pos(1087.723,47.500)\blur5\c&H45D7F7&}less
+Dialogue: 0,0:29:02.73,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1000.361,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}end
+Dialogue: 0,0:29:03.07,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1087.723,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}less
+Dialogue: 0,0:29:03.07,0:29:03.35,KaraokeED,,0,0,0,,{\an5\pos(1219.515,47.500)\blur5\c&H45D7F7&}nights
+Dialogue: 0,0:29:03.35,0:29:03.35,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1219.515,47.500)\c&H45D7F7&\blur5\t(0,0,\c&HFFFFFF&)}nights
+Dialogue: 0,0:29:03.35,0:29:03.45,KaraokeED,,0,0,0,,{\an5\pos(79.561,47.500)\fad(200,0)\blur5\t(50,100,\c&H45D7F7&)}they
+Dialogue: 0,0:29:03.35,0:29:03.73,KaraokeED,,0,0,0,,{\an5\pos(207.602,47.500)\fad(200,0)\blur5\t(260,380,\c&H45D7F7&)}come
+Dialogue: 0,0:29:03.35,0:29:04.15,KaraokeED,,0,0,0,,{\an5\pos(308.648,47.500)\fad(200,0)\blur5\t(680,800,\c&H45D7F7&)}to
+Dialogue: 0,0:29:03.35,0:29:04.35,KaraokeED,,0,0,0,,{\an5\pos(392.057,47.500)\fad(200,0)\blur5\t(880,1000,\c&H45D7F7&)}you
+Dialogue: 0,0:29:03.45,0:29:03.73,KaraokeED,,0,0,0,,{\an5\pos(79.561,47.500)\blur5\c&H45D7F7&}they
+Dialogue: 0,0:29:03.73,0:29:04.15,KaraokeED,,0,0,0,,{\an5\pos(207.602,47.500)\blur5\c&H45D7F7&}come
+Dialogue: 0,0:29:03.73,0:29:04.87,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(79.561,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}they
+Dialogue: 0,0:29:04.15,0:29:04.35,KaraokeED,,0,0,0,,{\an5\pos(308.648,47.500)\blur5\c&H45D7F7&}to
+Dialogue: 0,0:29:04.15,0:29:04.87,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(207.602,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}come
+Dialogue: 0,0:29:04.35,0:29:04.67,KaraokeED,,0,0,0,,{\an5\pos(392.057,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:29:04.35,0:29:04.87,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(308.648,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}to
+Dialogue: 0,0:29:04.67,0:29:04.87,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(392.057,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}you
+Dialogue: 0,0:29:05.05,0:29:05.25,KaraokeED,,0,0,0,,{\an5\pos(95.973,47.500)\fad(200,0)\blur5\t(100,200,\c&H45D7F7&)}Again
+Dialogue: 0,0:29:05.05,0:29:06.63,KaraokeED,,0,0,0,,{\an5\pos(222.412,47.500)\fad(200,0)\blur5\t(1460,1580,\c&H45D7F7&)}and
+Dialogue: 0,0:29:05.05,0:29:06.93,KaraokeED,,0,0,0,,{\an5\pos(351.378,47.500)\fad(200,0)\blur5\t(1760,1880,\c&H45D7F7&)}again,
+Dialogue: 0,0:29:05.05,0:29:07.65,KaraokeED,,0,0,0,,{\an5\pos(466.634,47.500)\fad(200,0)\blur5\t(2480,2600,\c&H45D7F7&)}un
+Dialogue: 0,0:29:05.05,0:29:07.87,KaraokeED,,0,0,0,,{\an5\pos(519.196,47.500)\fad(200,0)\blur5\t(2700,2820,\c&H45D7F7&)}til
+Dialogue: 0,0:29:05.05,0:29:08.25,KaraokeED,,0,0,0,,{\an5\pos(601.553,47.500)\fad(200,0)\blur5\t(3080,3200,\c&H45D7F7&)}you
+Dialogue: 0,0:29:05.05,0:29:08.57,KaraokeED,,0,0,0,,{\an5\pos(699.222,47.500)\fad(200,0)\blur5\t(3400,3520,\c&H45D7F7&)}see
+Dialogue: 0,0:29:05.05,0:29:09.13,KaraokeED,,0,0,0,,{\an5\pos(811.051,47.500)\fad(200,0)\blur5\t(3960,4080,\c&H45D7F7&)}them
+Dialogue: 0,0:29:05.05,0:29:09.31,KaraokeED,,0,0,0,,{\an5\pos(933.337,47.500)\fad(200,0)\blur5\t(4140,4260,\c&H45D7F7&)}shin
+Dialogue: 0,0:29:05.05,0:29:09.73,KaraokeED,,0,0,0,,{\an5\pos(1016.846,47.500)\fad(200,0)\blur5\t(4560,4680,\c&H45D7F7&)}ing
+Dialogue: 0,0:29:05.05,0:29:09.85,KaraokeED,,0,0,0,,{\an5\pos(1167.677,47.500)\fad(200,0)\blur5\t(4680,4800,\c&H45D7F7&)}through!
+Dialogue: 0,0:29:05.25,0:29:06.63,KaraokeED,,0,0,0,,{\an5\pos(95.973,47.500)\blur5\c&H45D7F7&}Again
+Dialogue: 0,0:29:06.63,0:29:06.93,KaraokeED,,0,0,0,,{\an5\pos(222.412,47.500)\blur5\c&H45D7F7&}and
+Dialogue: 0,0:29:06.63,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(95.973,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}Again
+Dialogue: 0,0:29:06.93,0:29:07.65,KaraokeED,,0,0,0,,{\an5\pos(351.378,47.500)\blur5\c&H45D7F7&}again,
+Dialogue: 0,0:29:06.93,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(222.412,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}and
+Dialogue: 0,0:29:07.65,0:29:07.87,KaraokeED,,0,0,0,,{\an5\pos(466.634,47.500)\blur5\c&H45D7F7&}un
+Dialogue: 0,0:29:07.65,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(351.378,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}again,
+Dialogue: 0,0:29:07.87,0:29:08.25,KaraokeED,,0,0,0,,{\an5\pos(519.196,47.500)\blur5\c&H45D7F7&}til
+Dialogue: 0,0:29:07.87,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(466.634,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}un
+Dialogue: 0,0:29:08.25,0:29:08.57,KaraokeED,,0,0,0,,{\an5\pos(601.553,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:29:08.25,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(519.196,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}til
+Dialogue: 0,0:29:08.57,0:29:09.13,KaraokeED,,0,0,0,,{\an5\pos(699.222,47.500)\blur5\c&H45D7F7&}see
+Dialogue: 0,0:29:08.57,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(601.553,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:29:09.13,0:29:09.31,KaraokeED,,0,0,0,,{\an5\pos(811.051,47.500)\blur5\c&H45D7F7&}them
+Dialogue: 0,0:29:09.13,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(699.222,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}see
+Dialogue: 0,0:29:09.31,0:29:09.73,KaraokeED,,0,0,0,,{\an5\pos(933.337,47.500)\blur5\c&H45D7F7&}shin
+Dialogue: 0,0:29:09.31,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(811.051,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}them
+Dialogue: 0,0:29:09.73,0:29:09.85,KaraokeED,,0,0,0,,{\an5\pos(1016.846,47.500)\blur5\c&H45D7F7&}ing
+Dialogue: 0,0:29:09.73,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(933.337,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}shin
+Dialogue: 0,0:29:09.85,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1016.846,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ing
+Dialogue: 0,0:29:09.85,0:29:10.59,KaraokeED,,0,0,0,,{\an5\pos(1167.677,47.500)\blur5\c&H45D7F7&}through!
+Dialogue: 0,0:29:10.59,0:29:10.59,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1167.677,47.500)\c&H45D7F7&\blur5\t(0,0,\c&HFFFFFF&)}through!
+Dialogue: 0,0:29:10.59,0:29:10.69,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\fad(200,0)\blur5\t(50,100,\c&H45D7F7&)}You
+Dialogue: 0,0:29:10.59,0:29:11.37,KaraokeED,,0,0,0,,{\an5\pos(188.414,47.500)\fad(200,0)\blur5\t(660,780,\c&H45D7F7&)}may
+Dialogue: 0,0:29:10.59,0:29:11.87,KaraokeED,,0,0,0,,{\an5\pos(292.263,47.500)\fad(200,0)\blur5\t(1160,1280,\c&H45D7F7&)}not
+Dialogue: 0,0:29:10.59,0:29:12.05,KaraokeED,,0,0,0,,{\an5\pos(369.092,47.500)\fad(200,0)\blur5\t(1340,1460,\c&H45D7F7&)}re
+Dialogue: 0,0:29:10.59,0:29:12.25,KaraokeED,,0,0,0,,{\an5\pos(447.872,47.500)\fad(200,0)\blur5\t(1540,1660,\c&H45D7F7&)}turn,
+Dialogue: 0,0:29:10.59,0:29:13.61,KaraokeED,,0,0,0,,{\an5\pos(526.751,47.500)\fad(200,0)\blur5\t(2900,3020,\c&H45D7F7&)}I
+Dialogue: 0,0:29:10.59,0:29:13.81,KaraokeED,,0,0,0,,{\an5\pos(606.432,47.500)\fad(200,0)\blur5\t(3100,3220,\c&H45D7F7&)}hope
+Dialogue: 0,0:29:10.59,0:29:14.83,KaraokeED,,0,0,0,,{\an5\pos(725.316,47.500)\fad(200,0)\blur5\t(4120,4240,\c&H45D7F7&)}that
+Dialogue: 0,0:29:10.59,0:29:15.17,KaraokeED,,0,0,0,,{\an5\pos(831.616,47.500)\fad(200,0)\blur5\t(4460,4580,\c&H45D7F7&)}you
+Dialogue: 0,0:29:10.59,0:29:15.37,KaraokeED,,0,0,0,,{\an5\pos(949.899,47.500)\fad(200,0)\blur5\t(4660,4780,\c&H45D7F7&)}learn
+Dialogue: 0,0:29:10.69,0:29:11.37,KaraokeED,,0,0,0,,{\an5\pos(75.909,47.500)\blur5\c&H45D7F7&}You
+Dialogue: 0,0:29:11.37,0:29:11.87,KaraokeED,,0,0,0,,{\an5\pos(188.414,47.500)\blur5\c&H45D7F7&}may
+Dialogue: 0,0:29:11.37,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(75.909,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}You
+Dialogue: 0,0:29:11.87,0:29:12.05,KaraokeED,,0,0,0,,{\an5\pos(292.263,47.500)\blur5\c&H45D7F7&}not
+Dialogue: 0,0:29:11.87,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(188.414,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}may
+Dialogue: 0,0:29:12.05,0:29:12.25,KaraokeED,,0,0,0,,{\an5\pos(369.092,47.500)\blur5\c&H45D7F7&}re
+Dialogue: 0,0:29:12.05,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(292.263,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}not
+Dialogue: 0,0:29:12.25,0:29:13.61,KaraokeED,,0,0,0,,{\an5\pos(447.872,47.500)\blur5\c&H45D7F7&}turn,
+Dialogue: 0,0:29:12.25,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(369.092,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}re
+Dialogue: 0,0:29:13.61,0:29:13.81,KaraokeED,,0,0,0,,{\an5\pos(526.751,47.500)\blur5\c&H45D7F7&}I
+Dialogue: 0,0:29:13.61,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(447.872,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}turn,
+Dialogue: 0,0:29:13.81,0:29:14.83,KaraokeED,,0,0,0,,{\an5\pos(606.432,47.500)\blur5\c&H45D7F7&}hope
+Dialogue: 0,0:29:13.81,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(526.751,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}I
+Dialogue: 0,0:29:14.83,0:29:15.17,KaraokeED,,0,0,0,,{\an5\pos(725.316,47.500)\blur5\c&H45D7F7&}that
+Dialogue: 0,0:29:14.83,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(606.432,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}hope
+Dialogue: 0,0:29:15.17,0:29:15.37,KaraokeED,,0,0,0,,{\an5\pos(831.616,47.500)\blur5\c&H45D7F7&}you
+Dialogue: 0,0:29:15.17,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(725.316,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}that
+Dialogue: 0,0:29:15.37,0:29:16.19,KaraokeED,,0,0,0,,{\an5\pos(949.899,47.500)\blur5\c&H45D7F7&}learn
+Dialogue: 0,0:29:15.37,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(831.616,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}you
+Dialogue: 0,0:29:16.19,0:29:16.38,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(949.899,47.500)\c&H45D7F7&\blur5\t(0,95,\c&HFFFFFF&)}learn
+Dialogue: 0,0:29:16.38,0:29:16.57,KaraokeED,,0,0,0,,{\an5\pos(52.567,47.500)\fad(200,0)\blur5\t(95,190,\c&H45D7F7&)}to
+Dialogue: 0,0:29:16.38,0:29:16.91,KaraokeED,,0,0,0,,{\an5\pos(130.921,47.500)\fad(200,0)\blur5\t(410,530,\c&H45D7F7&)}put
+Dialogue: 0,0:29:16.38,0:29:17.21,KaraokeED,,0,0,0,,{\an5\pos(240.023,47.500)\fad(200,0)\blur5\t(710,830,\c&H45D7F7&)}your
+Dialogue: 0,0:29:16.38,0:29:17.57,KaraokeED,,0,0,0,,{\an5\pos(360.008,47.500)\fad(200,0)\blur5\t(1070,1190,\c&H45D7F7&)}past
+Dialogue: 0,0:29:16.38,0:29:17.91,KaraokeED,,0,0,0,,{\an5\pos(452.298,47.500)\fad(200,0)\blur5\t(1410,1530,\c&H45D7F7&)}be
+Dialogue: 0,0:29:16.38,0:29:17.95,KaraokeED,,0,0,0,,{\an5\pos(536.732,47.500)\fad(200,0)\blur5\t(1450,1570,\c&H45D7F7&)}hind,
+Dialogue: 0,0:29:16.38,0:29:19.35,KaraokeED,,0,0,0,,{\an5\pos(654.015,47.500)\fad(200,0)\blur5\t(2850,2970,\c&H45D7F7&)}and
+Dialogue: 0,0:29:16.38,0:29:19.61,KaraokeED,,0,0,0,,{\an5\pos(756.737,47.500)\fad(200,0)\blur5\t(3110,3230,\c&H45D7F7&)}just
+Dialogue: 0,0:29:16.38,0:29:19.97,KaraokeED,,0,0,0,,{\an5\pos(870.192,47.500)\fad(200,0)\blur5\t(3470,3590,\c&H45D7F7&)}keep
+Dialogue: 0,0:29:16.38,0:29:20.27,KaraokeED,,0,0,0,,{\an5\pos(990.077,47.500)\fad(200,0)\blur5\t(3770,3890,\c&H45D7F7&)}mov
+Dialogue: 0,0:29:16.38,0:29:20.69,KaraokeED,,0,0,0,,{\an5\pos(1074.988,47.500)\fad(200,0)\blur5\t(4190,4310,\c&H45D7F7&)}ing
+Dialogue: 0,0:29:16.38,0:29:20.89,KaraokeED,,0,0,0,,{\an5\pos(1155.194,47.500)\fad(200,0)\blur5\t(4390,4510,\c&H45D7F7&)}on
+Dialogue: 0,0:29:16.57,0:29:16.91,KaraokeED,,0,0,0,,{\an5\pos(52.567,47.500)\blur5\c&H45D7F7&}to
+Dialogue: 0,0:29:16.91,0:29:17.21,KaraokeED,,0,0,0,,{\an5\pos(130.921,47.500)\blur5\c&H45D7F7&}put
+Dialogue: 0,0:29:16.91,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(52.567,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}to
+Dialogue: 0,0:29:17.21,0:29:17.57,KaraokeED,,0,0,0,,{\an5\pos(240.023,47.500)\blur5\c&H45D7F7&}your
+Dialogue: 0,0:29:17.21,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(130.921,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}put
+Dialogue: 0,0:29:17.57,0:29:17.91,KaraokeED,,0,0,0,,{\an5\pos(360.008,47.500)\blur5\c&H45D7F7&}past
+Dialogue: 0,0:29:17.57,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(240.023,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}your
+Dialogue: 0,0:29:17.91,0:29:17.95,KaraokeED,,0,0,0,,{\an5\pos(452.298,47.500)\blur5\c&H45D7F7&}be
+Dialogue: 0,0:29:17.91,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(360.008,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}past
+Dialogue: 0,0:29:17.95,0:29:19.35,KaraokeED,,0,0,0,,{\an5\pos(536.732,47.500)\blur5\c&H45D7F7&}hind,
+Dialogue: 0,0:29:17.95,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(452.298,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}be
+Dialogue: 0,0:29:19.35,0:29:19.61,KaraokeED,,0,0,0,,{\an5\pos(654.015,47.500)\blur5\c&H45D7F7&}and
+Dialogue: 0,0:29:19.35,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(536.732,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}hind,
+Dialogue: 0,0:29:19.61,0:29:19.97,KaraokeED,,0,0,0,,{\an5\pos(756.737,47.500)\blur5\c&H45D7F7&}just
+Dialogue: 0,0:29:19.61,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(654.015,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}and
+Dialogue: 0,0:29:19.97,0:29:20.27,KaraokeED,,0,0,0,,{\an5\pos(870.192,47.500)\blur5\c&H45D7F7&}keep
+Dialogue: 0,0:29:19.97,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(756.737,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}just
+Dialogue: 0,0:29:20.27,0:29:20.69,KaraokeED,,0,0,0,,{\an5\pos(990.077,47.500)\blur5\c&H45D7F7&}mov
+Dialogue: 0,0:29:20.27,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(870.192,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}keep
+Dialogue: 0,0:29:20.69,0:29:20.89,KaraokeED,,0,0,0,,{\an5\pos(1074.988,47.500)\blur5\c&H45D7F7&}ing
+Dialogue: 0,0:29:20.69,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(990.077,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}mov
+Dialogue: 0,0:29:20.89,0:29:21.83,KaraokeED,,0,0,0,,{\an5\pos(1155.194,47.500)\blur5\c&H45D7F7&}on
+Dialogue: 0,0:29:20.89,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1074.988,47.500)\c&H45D7F7&\blur5\t(0,120,\c&HFFFFFF&)}ing
+Dialogue: 0,0:29:21.83,0:29:22.03,KaraokeED,,0,0,0,,{\an5\fad(0,200)\pos(1155.194,47.500)\c&H45D7F7&\blur5\t(0,100,\c&HFFFFFF&)}on
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}============================== ENDING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;9
+Data: 9,_aegi_folddata,e0;1;10
+Data: 10,_aegi_folddata,e1;1;10
+Data: 11,_aegi_folddata,e1;1;9
+Data: 12,_aegi_folddata,e0;1;11
+Data: 13,_aegi_folddata,e1;1;11
+Data: 14,_aegi_folddata,e0;1;12
+Data: 15,_aegi_folddata,e1;1;12

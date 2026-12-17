@@ -1,0 +1,1156 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Note-207+,Impress BT Pace,57,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,0,0,1,3.75,3.75,8,300,300,27,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.88,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:18.96,0:00:18.98,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:31.86,0:01:41.85,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:47.17,0:01:48.46,Main-207+,Kaido,0,0,0,,[KAIDO] Black Maria?
+Dialogue: 100,0:01:49.59,0:01:53.22,Main-207+,Kaido,0,0,0,,Wait a minute,\Ndon't you have a job to do?
+Dialogue: 100,0:01:53.22,0:01:55.84,Main-207+,Black Maria,0,0,0,,A job? Why, whatever\Ncould you mean?
+Dialogue: 100,0:01:55.84,0:01:58.22,Main-207+,Black Maria,0,0,0,,You're supposed to be\Nlooking for my son!
+Dialogue: 100,0:01:58.22,0:02:00.60,Main-207+,Black Maria,0,0,0,,No, it wouldn't.
+Dialogue: 100,0:02:00.60,0:02:01.31,Main-207+,Black Maria,0,0,0,,[BLACK MARIA chuckles]\NBut wouldn't it be nicer
+Dialogue: 100,0:02:01.31,0:02:02.60,Main-207+,Black Maria,0,0,0,,if I stayed here with you?
+Dialogue: 100,0:02:03.19,0:02:06.10,Main-207+,Black Maria,0,0,0,,[BLACK MARIA] The other\NTobi Roppo may be insufferable,
+Dialogue: 100,0:02:06.10,0:02:08.73,Main-207+,Black Maria,0,0,0,,So I'll stay here and serve you.
+Dialogue: 100,0:02:10.57,0:02:12.36,Main-207+,Kaido,0,0,0,,[KAIDO laughs] Fair enough!
+Dialogue: 100,0:02:12.36,0:02:14.82,Main-207+,Kaido,0,0,0,,Let's not stand on ceremony today!
+Dialogue: 100,0:02:15.11,0:02:19.41,Main-207+,Kaido,0,0,0,,So what do you say?\NYa having fun, Orochi?
+Dialogue: 100,0:02:21.08,0:02:24.16,Main-207+,Orochi,0,0,0,,[laughs] Oh, you bet I am,\Nmy good man!
+Dialogue: 100,0:02:26.33,0:02:28.04,Main-207-,Orochi,0,0,0,,[OROCHI chuckles]
+Dialogue: 100,0:02:28.04,0:02:30.25,Main-207+,Orochi,0,0,0,,For 20 longs years,\Nwe've been haunted
+Dialogue: 100,0:02:30.25,0:02:32.42,Main-207+,Orochi,0,0,0,,by the ghosts of the Kozuki Clan,
+Dialogue: 100,0:02:32.42,0:02:34.26,Main-207+,Orochi,0,0,0,,but they've been vanquished at last!
+Dialogue: 100,0:02:34.26,0:02:36.05,Main-207+,Orochi,0,0,0,,We have much to celebrate!
+Dialogue: 100,0:02:36.05,0:02:39.56,Main-207+,Orochi,0,0,0,,Kanjuro deceived them\Nto the very last second!
+Dialogue: 100,0:02:39.56,0:02:41.72,Main-207+,Orochi,0,0,0,,His grand performance\Nhas come to an end,
+Dialogue: 100,0:02:41.72,0:02:44.98,Main-207+,Orochi,0,0,0,,so I imagine he'll be\Njoining us at any moment!
+Dialogue: 100,0:02:44.98,0:02:47.36,Main-207+,Orochi,0,0,0,,The same goes\Nfor the battleship captains
+Dialogue: 100,0:02:47.36,0:02:51.48,Main-207+,Orochi,0,0,0,,who sent those Akazaya samurai\Nto a watery grave!
+Dialogue: 100,0:02:53.36,0:02:54.95,Main-207+,Kaido,0,0,0,,Kanjuro's impressive!
+Dialogue: 100,0:02:57.62,0:02:59.66,Main-207+,Kaido,0,0,0,,To think I almost\Nkilled him by accident
+Dialogue: 100,0:02:59.66,0:03:02.16,Main-207+,Kaido,0,0,0,,in our battle all those years ago.
+Dialogue: 100,0:03:02.16,0:03:03.00,Main-207+,Kaido,0,0,0,,Maybe so, but that doesn't mean
+Dialogue: 100,0:03:03.00,0:03:05.08,Main-207+,Kaido,0,0,0,,Oden trusted him with everything.
+Dialogue: 100,0:03:05.08,0:03:06.87,Main-207+,Kaido,0,0,0,,Certainly not with the secrets\Nhe discovered
+Dialogue: 100,0:03:06.87,0:03:08.50,Main-207+,Kaido,0,0,0,,on his trip across the seas.
+Dialogue: 100,0:03:08.83,0:03:10.67,Main-207+,Kaido,0,0,0,,But if Kanjuro wasn't told,
+Dialogue: 100,0:03:10.67,0:03:12.76,Main-207+,Kaido,0,0,0,,then the other samurai\Nweren't told either.
+Dialogue: 100,0:03:13.96,0:03:15.47,Main-207+,Kaido,0,0,0,,Still thinking about that?
+Dialogue: 100,0:03:15.47,0:03:17.68,Main-207+,Kaido,0,0,0,,Of course.
+Dialogue: 100,0:03:17.68,0:03:20.30,Main-207+,Kaido,0,0,0,,Oden knew the exact\Nlocation of Laugh Tale,
+Dialogue: 100,0:03:20.30,0:03:23.18,Main-207+,Kaido,0,0,0,,the last island that Roger's\Ncrew reached.
+Dialogue: 100,0:03:27.23,0:03:28.98,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE A screams] Who is this guy?!
+Dialogue: 100,0:03:28.98,0:03:31.02,Main-207-,Beast Pirate A,0,0,0,,[chuckles]
+Dialogue: 100,0:03:35.28,0:03:37.36,Main-207+,Kanjuro,0,0,0,,Do pardon the intrusion.
+Dialogue: 100,0:03:37.36,0:03:39.32,Main-207+,Kanjuro,0,0,0,,I must converse with Lord Orochi.
+Dialogue: 100,0:03:40.28,0:03:42.78,Main-207+,Orochi,0,0,0,,[gasps] Kanjuro! You made it!
+Dialogue: 100,0:03:42.78,0:03:44.66,Main-207+,Beast Pirate C,0,0,0,,[BEAST PIRATE C] Is he one of us?
+Dialogue: 100,0:03:44.66,0:03:47.25,Main-207+,Beast Pirate D,0,0,0,,[BEAST PIRATE D] Either way,\Nhe's trying to start a fight!
+Dialogue: 100,0:03:48.12,0:03:49.29,Main-207-,Kaido,0,0,0,,[sighs]
+Dialogue: 100,0:03:49.29,0:03:52.04,Main-207+,Kaido,0,0,0,,The man works for Orochi,\Nyou morons!
+Dialogue: 100,0:03:52.04,0:03:53.67,Main-207+,Kaido,0,0,0,,Everyone stand down!
+Dialogue: 100,0:03:53.67,0:03:55.51,Main-207+,Kanjuro,0,0,0,,[KANJURO] Please forgive me, my lord.
+Dialogue: 100,0:03:55.51,0:03:59.14,Main-207+,Kanjuro,0,0,0,,I'm quite late. I lost my way.
+Dialogue: 100,0:03:59.14,0:04:01.47,Main-207+,Kanjuro,0,0,0,,This castle is much like a maze.
+Dialogue: 100,0:04:04.01,0:04:05.60,Main-207+,Kanjuro,0,0,0,,[KANJURO] Furthermore, I was mistaken
+Dialogue: 100,0:04:05.60,0:04:06.98,Main-207+,Kanjuro,0,0,0,,for an enemy more than once
+Dialogue: 100,0:04:06.98,0:04:09.81,Main-207+,Kanjuro,0,0,0,,and was forced to strike down\Na number of guards.
+Dialogue: 100,0:04:10.10,0:04:12.27,Main-207+,Kanjuro,0,0,0,,Again, my apologies.
+Dialogue: 100,0:04:12.27,0:04:15.40,Main-207+,Kanjuro,0,0,0,,Oh well! That is too\Nbad for them! [laughs]
+Dialogue: 100,0:04:16.40,0:04:18.74,Main-207+,Kanjuro,0,0,0,,I see that you've brought\Na gift for me!
+Dialogue: 100,0:04:19.40,0:04:23.41,Main-207+,Kanjuro,0,0,0,,As you requested,\Nthis is Kozuki Momonosuke.
+Dialogue: 100,0:04:24.20,0:04:27.41,Main-207+,Kanjuro,0,0,0,,Can you believe he's Oden's son?
+Dialogue: 100,0:04:29.62,0:04:30.79,Main-207+,Kanjuro,0,0,0,,The boy cut the ropes
+Dialogue: 100,0:04:30.79,0:04:33.04,Main-207+,Kanjuro,0,0,0,,and attempted to escape\Nalong the way.
+Dialogue: 100,0:04:33.04,0:04:35.55,Main-207+,Kanjuro,0,0,0,,Rest assured, he was disciplined.
+Dialogue: 100,0:04:35.55,0:04:38.09,Main-207+,Orochi,0,0,0,,But do not fret.\NHe still breathes.
+Dialogue: 100,0:04:38.09,0:04:40.13,Main-207+,Orochi,0,0,0,,[OROCHI] How could you\Ndo something so cruel
+Dialogue: 100,0:04:40.13,0:04:43.93,Main-207+,Orochi,0,0,0,,to your former lord and heir\Nof the Kozuki Clan? [chuckles]
+Dialogue: 100,0:04:43.93,0:04:46.81,Main-207+,Orochi,0,0,0,,Quite a heartless one\Nyou turned out to be!
+Dialogue: 100,0:04:46.81,0:04:47.31,Main-207+,Kanjuro,0,0,0,,Now that my role is over,
+Dialogue: 100,0:04:47.31,0:04:48.68,Main-207+,Kanjuro,0,0,0,,Now that my role is over,
+Dialogue: 100,0:04:48.68,0:04:50.69,Main-207+,Kanjuro,0,0,0,,he's naught but a lowly brat to me.
+Dialogue: 100,0:04:51.73,0:04:53.27,Main-207+,Kaido,0,0,0,,I'm still surprised.
+Dialogue: 100,0:04:53.27,0:04:55.15,Main-207+,Kaido,0,0,0,,I remember you from back then.
+Dialogue: 100,0:04:55.69,0:04:58.40,Main-207+,Kaido,0,0,0,,It's hard to believe you\Nwere one of the Akazaya Nine.
+Dialogue: 100,0:04:59.24,0:05:01.66,Main-207+,Kaido,0,0,0,,Twenty years ago,\Nwas it? Our battle.
+Dialogue: 100,0:05:05.33,0:05:08.87,Main-207+,Kaido,0,0,0,,And you. I remember\Nour encounter, as well.
+Dialogue: 100,0:05:09.75,0:05:13.25,Main-207+,Kaido,0,0,0,,Some son of the great Kozuki\NOden you turned out to be.
+Dialogue: 100,0:05:13.25,0:05:16.34,Main-207+,Kaido,0,0,0,,You haven't changed\None bit, have you?
+Dialogue: 100,0:05:19.17,0:05:21.72,Main-207+,Kanjuro,0,0,0,,Quite a disappointment, isn't he?
+Dialogue: 100,0:05:21.72,0:05:25.35,Main-207+,Kanjuro,0,0,0,,Seems that the only thing\Nof value that he has is his name.
+Dialogue: 100,0:05:26.76,0:05:27.76,Main-207+,Orochi,0,0,0,,child.
+Dialogue: 100,0:05:28.72,0:05:30.43,Main-207+,Orochi,0,0,0,,Oh, how could you dare
+Dialogue: 100,0:05:30.43,0:05:32.90,Main-207+,Orochi,0,0,0,,beat this little boy black and blue?
+Dialogue: 100,0:05:32.90,0:05:34.15,Main-207-,Orochi,0,0,0,,[gasps]
+Dialogue: 100,0:05:36.02,0:05:38.90,Main-207+,Orochi,0,0,0,,[OROCHI] I'll toast to that,\Nmy good man!
+Dialogue: 100,0:05:38.90,0:05:40.49,Main-207+,Orochi,0,0,0,,This one's for you!
+Dialogue: 100,0:05:40.49,0:05:42.95,Main-207+,Orochi,0,0,0,,To Kanjuro, our sinister spy!
+Dialogue: 100,0:05:42.95,0:05:44.87,Main-207+,Kanjuro,0,0,0,,You do excellent work!
+Dialogue: 100,0:05:44.87,0:05:46.74,Main-207+,Kanjuro,0,0,0,,[KANJURO] Please, Lord Orochi!
+Dialogue: 100,0:05:46.74,0:05:48.58,Main-207+,Kanjuro,0,0,0,,I do not deserve such praise,
+Dialogue: 100,0:05:48.58,0:05:50.75,Main-207+,Kanjuro,0,0,0,,for I bring you unfortunate news.
+Dialogue: 100,0:05:50.75,0:05:52.71,Main-207+,Kanjuro,0,0,0,,The Straw Hats'\Nappearance prevented me
+Dialogue: 100,0:05:52.71,0:05:54.79,Main-207+,Kanjuro,0,0,0,,from halting the Akazaya samurai.
+Dialogue: 100,0:05:54.79,0:05:56.46,Main-207+,Kanjuro,0,0,0,,I have failed you.
+Dialogue: 100,0:05:56.46,0:05:58.34,Main-207+,Kanjuro,0,0,0,,You should have told me sooner!
+Dialogue: 100,0:05:58.34,0:05:58.84,Main-207+,Kanjuro,0,0,0,,[KANJURO] That's not all.
+Dialogue: 100,0:05:58.84,0:05:59.34,Main-207+,Kanjuro,0,0,0,,[KANJURO] That's not all.
+Dialogue: 100,0:05:59.34,0:06:01.84,Main-207+,Kanjuro,0,0,0,,The rebel forces are advancing\Ntowards Onigashima
+Dialogue: 100,0:06:01.84,0:06:02.34,Main-207+,Kanjuro,0,0,0,,with the aid of 5,400 troops!
+Dialogue: 100,0:06:02.34,0:06:05.68,Main-207+,Kanjuro,0,0,0,,with the aid of 5,400 troops!
+Dialogue: 100,0:06:10.43,0:06:10.93,Main-207+,Orochi,0,0,0,,[OROCHI] You
+Dialogue: 100,0:06:08.60,0:06:10.43,Main-207+,Orochi,0,0,0,,You blasted fool!
+Dialogue: 100,0:06:10.93,0:06:13.64,Main-207+,Orochi,0,0,0,,Your absolute incompetence\Nwill be the death of me!
+Dialogue: 100,0:06:13.64,0:06:16.27,Main-207+,Orochi,0,0,0,,I sincerely apologize.
+Dialogue: 100,0:06:16.27,0:06:20.07,Main-207+,Orochi,0,0,0,,But you informed me of the\Nrendezvous point at Tokage Port!
+Dialogue: 100,0:06:20.07,0:06:22.07,Main-207+,Orochi,0,0,0,,Why didn't you slay them all?
+Dialogue: 100,0:06:22.07,0:06:23.99,Main-207+,Orochi,0,0,0,,Your excuse better be damn good!
+Dialogue: 100,0:06:23.99,0:06:28.12,Main-207+,Orochi,0,0,0,,I'm loathe to admit it,\Nbut Kin'emon outsmarted me!
+Dialogue: 100,0:06:28.12,0:06:31.37,Main-207+,Orochi,0,0,0,,This is a shock, since I have\Nknown him for many years!
+Dialogue: 100,0:06:31.37,0:06:34.37,Main-207+,Orochi,0,0,0,,Cunning is not a word I'd use\Nto describe his character.
+Dialogue: 100,0:06:34.37,0:06:36.83,Main-207+,Orochi,0,0,0,,That sounds like a weak excuse!
+Dialogue: 100,0:06:36.83,0:06:39.34,Main-207+,Orochi,0,0,0,,Now, Kanjuro! What do you know?
+Dialogue: 100,0:06:39.34,0:06:41.17,Main-207+,Orochi,0,0,0,,Are the samurai on their way here?
+Dialogue: 100,0:06:41.17,0:06:43.30,Main-207+,Orochi,0,0,0,,Is there something else\Nyou're not telling me?
+Dialogue: 100,0:06:43.30,0:06:46.43,Main-207+,Orochi,0,0,0,,[FUKUROKUJU] No reason to lose\Nyour head yet, Shogun Orochi.
+Dialogue: 100,0:06:48.85,0:06:50.85,Main-207+,Orochi,0,0,0,,We haven't seen\Na single suspicious ship
+Dialogue: 100,0:06:50.85,0:06:52.89,Main-207+,Kaido,0,0,0,,at the dock thus far.
+Dialogue: 100,0:06:52.89,0:06:55.35,Main-207+,Fukurokuju,0,0,0,,Our only concern\Nis that the trio of battleships
+Dialogue: 100,0:06:55.35,0:06:58.06,Main-207+,Fukurokuju,0,0,0,,that we sent out earlier\Nhave yet to come back.
+Dialogue: 100,0:06:59.15,0:07:01.82,Main-207+,Fukurokuju,0,0,0,,Not to alarm you,\Nbut there's a report that
+Dialogue: 100,0:07:01.82,0:07:04.57,Main-207+,Fukurokuju,0,0,0,,four pirates have been sighted\Non the Performance Floor.
+Dialogue: 100,0:07:07.45,0:07:09.41,Main-207+,Fukurokuju,0,0,0,,[FUKUROKUJU] Straw Hat Luffy.
+Dialogue: 100,0:07:12.45,0:07:14.29,Main-207+,Fukurokuju,0,0,0,,[FUKUROKUJU] Pirate Hunter Zoro.
+Dialogue: 100,0:07:16.96,0:07:19.08,Main-207+,Fukurokuju,0,0,0,,[FUKUROKUJU] Eustass "Captain" Kid.
+Dialogue: 100,0:07:21.84,0:07:23.92,Main-207+,Fukurokuju,0,0,0,,[FUKUROKUJU] "Murder Machine" Killer.
+Dialogue: 100,0:07:23.92,0:07:27.13,Main-207+,Fukurokuju,0,0,0,,It's quite likely that their\Npirate crews are also in tow
+Dialogue: 100,0:07:27.13,0:07:29.55,Main-207+,Fukurokuju,0,0,0,,and have infiltrated\Nthe island somehow.
+Dialogue: 100,0:07:29.55,0:07:32.06,Main-207+,Orochi,0,0,0,,If you knew all that,\Nwhy didn't you tell me?
+Dialogue: 100,0:07:32.60,0:07:34.02,Main-207+,Fukurokuju,0,0,0,,[FUKUROKUJU] Master\NQueen was supposed to be
+Dialogue: 100,0:07:34.02,0:07:35.31,Main-207+,Fukurokuju,0,0,0,,handling the situation,
+Dialogue: 100,0:07:35.31,0:07:37.81,Main-207+,Fukurokuju,0,0,0,,so I thought it'd better\Nnot to interrupt the banquet
+Dialogue: 100,0:07:37.81,0:07:39.77,Main-207+,Fukurokuju,0,0,0,,with this nonsense, sir.
+Dialogue: 100,0:07:39.77,0:07:43.11,Main-207+,Fukurokuju,0,0,0,,Whether they're here or not,\Nwe're more than prepared.
+Dialogue: 100,0:07:43.11,0:07:46.44,Main-207+,Fukurokuju,0,0,0,,Our entire force\Nis here on Onigashima.
+Dialogue: 100,0:07:46.44,0:07:48.28,Main-207+,Fukurokuju,0,0,0,,Whatever challenge is presented,
+Dialogue: 100,0:07:48.28,0:07:51.58,Main-207+,Fukurokuju,0,0,0,,this is the safest place\Nin the country at this moment!
+Dialogue: 100,0:07:54.04,0:07:57.62,Main-207+,Kaido,0,0,0,,[laughs] That's a good point.\NHave a drink, Orochi.
+Dialogue: 100,0:07:57.62,0:08:00.90,Main-207+,Kaido,0,0,0,,{\t(2860,0,1,\c&H000000&)}Just relax.\NLet me pour you a cup.
+Dialogue: 100,0:08:04.25,0:08:05.92,Thoughts-207+,Orochi,0,0,0,,[OROCHI] No. I don't want to hear
+Dialogue: 100,0:08:05.92,0:08:08.30,Thoughts-207+,Orochi,0,0,0,,reassurances and platitudes.
+Dialogue: 100,0:08:08.30,0:08:11.89,Thoughts-207+,Orochi,0,0,0,,I won't be at ease until I know\Nall the samurai are dead!
+Dialogue: 100,0:08:11.89,0:08:13.85,Thoughts-207+,Orochi,0,0,0,,They will locate me!
+Dialogue: 100,0:08:13.85,0:08:15.56,Thoughts-207+,Orochi,0,0,0,,I must have faith!
+Dialogue: 100,0:08:15.56,0:08:17.81,Flashbacks-207+,Orochi,0,0,0,,[LUFFY] You gotta find\Na way to survive, okay?
+Dialogue: 100,0:08:17.81,0:08:21.52,Flashbacks-207+,Orochi,0,0,0,,Just hang on and we'll\Ncome and rescue you!
+Dialogue: 100,0:08:24.15,0:08:26.19,Thoughts-207+,Orochi,0,0,0,,I will persevere.
+Dialogue: 100,0:08:26.19,0:08:27.24,Main-207-,Orochi,0,0,0,,[OROCHI grunts]
+Dialogue: 100,0:08:27.53,0:08:30.20,Main-207+,Orochi,0,0,0,,Black Maria! Give him to me!
+Dialogue: 100,0:08:30.57,0:08:32.87,Main-207+,Orochi,0,0,0,,There's one thing\Nwe must not forget!
+Dialogue: 100,0:08:32.87,0:08:36.89,Main-207+,Orochi,0,0,0,,This pathetic little brat is still\Nthe enemy's leader! Ah!
+Dialogue: 100,0:08:37.79,0:08:40.92,Main-207+,Orochi,0,0,0,,Go prepare the stage\Nfor an execution!
+Dialogue: 100,0:08:40.92,0:08:43.17,Main-207+,Orochi,0,0,0,,I'll bring an end to the Kozuki\Nbloodline in front of everyone!
+Dialogue: 100,0:08:43.17,0:08:44.67,Main-207+,Orochi,0,0,0,,in front of everyone!
+Dialogue: 100,0:08:44.67,0:08:47.72,Main-207+,Orochi,0,0,0,,Then the samurai's loyalty\Nwill crumble right before my eyes!
+Dialogue: 100,0:08:47.72,0:08:48.22,Main-207+,Orochi,0,0,0,,Then this will all be over!
+Dialogue: 100,0:08:48.22,0:08:49.88,Main-207+,Orochi,0,0,0,,Then all this will all be over!
+Dialogue: 100,0:08:49.88,0:08:52.39,Main-207-,Orochi,0,0,0,,[OROCHI cackles]
+Dialogue: 100,0:08:54.05,0:08:57.31,Thoughts-207+,Momonosuke,0,0,0,,[MOMONOSUKE] Luffy. Everyone.
+Dialogue: 100,0:08:58.43,0:08:59.77,Thoughts-207+,Momonosuke,0,0,0,,[MOMONOSUKE] Father.
+Dialogue: 100,0:09:04.82,0:09:08.19,Main-207+,Inuarashi,0,0,0,,You're late! Stupid cat!\NAre you-gara here?
+Dialogue: 100,0:09:08.53,0:09:09.57,Main-207+,Nekomamushi,0,0,0,,[CAT VIPER] Of course!
+Dialogue: 100,0:09:09.57,0:09:11.70,Main-207+,Nekomamushi,0,0,0,,We just climbed up the waterfall!
+Dialogue: 100,0:09:12.07,0:09:14.20,Main-207-,Nekomamushi,0,0,0,,[CAT VIPER laughs]
+Dialogue: 100,0:09:16.91,0:09:19.62,Main-207+,Nekomamushi,0,0,0,,Do you-gara even know\Nwhat day it is?
+Dialogue: 100,0:09:19.62,0:09:23.71,Main-207+,Nekomamushi,0,0,0,,Huh? Why, it's the night\Nof the Fire Festival, obviously!
+Dialogue: 100,0:09:23.71,0:09:25.84,Main-207+,Nekomamushi,0,0,0,,So we made it just in time!
+Dialogue: 100,0:09:25.84,0:09:29.09,Main-207+,Inuarashi,0,0,0,,I'm afraid the verdict\Nis still out on that.
+Dialogue: 100,0:09:29.09,0:09:30.55,Main-207+,Inuarashi,0,0,0,,We're almost there.
+Dialogue: 100,0:09:30.55,0:09:33.43,Main-207+,Inuarashi,0,0,0,,We're on our way to the northwest\Nend of Onigashima.
+Dialogue: 100,0:09:33.43,0:09:36.01,Main-207+,Nekomamushi,0,0,0,,[CAT VIPER] Sounds great!\NI'll see you-gara there!
+Dialogue: 100,0:09:36.01,0:09:39.39,Main-207+,Transponder Snail A,0,0,0,,No, Cat! We can't wait!\NListen up!
+Dialogue: 100,0:09:39.39,0:09:40.77,Main-207+,Transponder Snail A,0,0,0,,[TRANSPONDER SNAIL A ringing] Cu-lick.
+Dialogue: 100,0:09:40.77,0:09:43.69,Main-207+,Kawamatsu,0,0,0,,I see our old friend\Nis as flippant as ever!
+Dialogue: 100,0:09:43.69,0:09:46.86,Main-207+,Kawamatsu,0,0,0,,Shall we place bets on if he\Nmakes it there in time?
+Dialogue: 100,0:09:46.86,0:09:48.44,Main-207-,Kikunojo,0,0,0,,[laughs]
+Dialogue: 100,0:09:48.44,0:09:51.74,Main-207+,Kikunojo,0,0,0,,I haven't seen Kitty since\Nwe were separated years ago.
+Dialogue: 100,0:09:51.74,0:09:54.36,Main-207+,Kikunojo,0,0,0,,I imagine he got big like Doggy did.
+Dialogue: 100,0:09:54.36,0:09:55.45,Main-207+,Kikunojo,0,0,0,,I can't wait.
+Dialogue: 100,0:09:55.45,0:09:57.37,Main-207+,Shutenmaru,0,0,0,,This is a damn mess!
+Dialogue: 100,0:09:57.37,0:09:59.12,Main-207+,Shutenmaru,0,0,0,,Did he leave late or what?
+Dialogue: 100,0:09:59.12,0:10:00.16,Main-207+,Shutenmaru,0,0,0,,The raid is starting,
+Dialogue: 100,0:10:00.16,0:10:02.12,Main-207+,Shutenmaru,0,0,0,,so how the hell's he\Ngonna make it in time?
+Dialogue: 100,0:10:02.12,0:10:04.21,Main-207+,Law,0,0,0,,He's in a normal ship.
+Dialogue: 100,0:10:04.21,0:10:07.84,Main-207+,Law,0,0,0,,The sea currents are far\Ntoo strong, except in the front.
+Dialogue: 100,0:10:07.84,0:10:11.22,Main-207+,Raizo,0,0,0,,In that case, I hope Kin'emon\Nand Denjiro have reached
+Dialogue: 100,0:10:11.22,0:10:12.80,Main-207+,Raizo,0,0,0,,the back entrance without incident.
+Dialogue: 100,0:10:12.80,0:10:14.22,Main-207+,Inuarashi,0,0,0,,Indeed.
+Dialogue: 100,0:10:14.22,0:10:16.22,Main-207+,Inuarashi,0,0,0,,We're Lord Oden's retainers!
+Dialogue: 100,0:10:16.22,0:10:18.51,Main-207+,Inuarashi,0,0,0,,We should avenge\Nour lord's death together!
+Dialogue: 100,0:10:18.51,0:10:22.43,Main-207+,Inuarashi,0,0,0,,Lord Momonosuke,\Nwe shall be there soon.
+Dialogue: 100,0:10:28.77,0:10:29.44,Main-207+,Nekomamushi,0,0,0,,[CAT VIPER] Yep.
+Dialogue: 100,0:10:32.15,0:10:33.49,Main-207+,Izo,0,0,0,,[IZO] Are they all right?
+Dialogue: 100,0:10:33.49,0:10:36.66,Main-207+,Nekomamushi,0,0,0,,[CAT VIPER] Hm?\NYou-gara expected otherwise?
+Dialogue: 100,0:10:36.66,0:10:39.12,Main-207+,Nekomamushi,0,0,0,,[CAT VIPER] We were told that\Neveryone made it to the island,
+Dialogue: 100,0:10:39.12,0:10:42.20,Main-207+,Nekomamushi,0,0,0,,so it's safe to assume\Nthat the raid is well in progress!
+Dialogue: 100,0:10:43.00,0:10:46.25,Main-207+,Izo,0,0,0,,[IZO] They call that lonely\Nlittle isle Onigashima now, huh?
+Dialogue: 100,0:10:46.83,0:10:49.13,Main-207+,Marco,0,0,0,,Funny how you guys left\Nlong before I did,
+Dialogue: 100,0:10:49.13,0:10:51.46,Main-207+,Marco,0,0,0,,but we made it at the same time!
+Dialogue: 100,0:10:51.46,0:10:53.26,Main-207+,Marco,0,0,0,,I asked you to send\Nthat message to Luffy,
+Dialogue: 100,0:10:53.26,0:10:55.38,Main-207+,Marco,0,0,0,,but I guess there was no need\Nfor that in the end.
+Dialogue: 100,0:10:57.64,0:10:59.14,Main-207+,Nekomamushi,0,0,0,,[laughs] I almost forgot!
+Dialogue: 100,0:10:59.14,0:11:00.64,Main-207+,Nekomamushi,0,0,0,,No reason to hang on to this, then!
+Dialogue: 100,0:11:07.06,0:11:10.23,Main-207+,Izo,0,0,0,,[IZO] I still find it hard to\Nbelieve you got involved, Marco.
+Dialogue: 100,0:11:10.57,0:11:13.24,Main-207+,Marco,0,0,0,,Really? I always did\Nlike Oden, though.
+Dialogue: 100,0:11:17.32,0:11:20.28,Main-207+,Marco,0,0,0,,This whole time I was ignorant\Nto how bad things had gotten
+Dialogue: 100,0:11:20.28,0:11:22.24,Main-207+,Marco,0,0,0,,around the Land of Wano.
+Dialogue: 100,0:11:22.95,0:11:25.71,Main-207+,Marco,0,0,0,,Word rarely makes it\Npast the borders, if ever,
+Dialogue: 100,0:11:25.71,0:11:27.62,Main-207+,Marco,0,0,0,,so there's no way\NI would have known.
+Dialogue: 100,0:11:27.62,0:11:29.79,Main-207+,Marco,0,0,0,,It deserves much better than this.
+Dialogue: 100,0:11:30.42,0:11:32.96,Main-207+,Izo,0,0,0,,That damn Kaido\Nis to blame for its suffering.
+Dialogue: 100,0:11:33.63,0:11:36.63,Main-207+,Izo,0,0,0,,Hold onto those feelings and use\Nthem when we get to the isle.
+Dialogue: 100,0:11:36.63,0:11:39.26,Main-207+,Izo,0,0,0,,Let's not delay our\Nvengeance any further!
+Dialogue: 100,0:11:39.26,0:11:40.93,Main-207+,Marco,0,0,0,,We should discuss the plan.
+Dialogue: 100,0:11:40.93,0:11:42.89,Main-207+,Marco,0,0,0,,The raid's already underway.
+Dialogue: 100,0:11:42.89,0:11:45.39,Main-207+,Marco,0,0,0,,How do we join them\Nbut keep it on the down low?
+Dialogue: 100,0:11:45.39,0:11:47.52,Main-207+,Nekomamushi,0,0,0,,I got something up my sleeve.
+Dialogue: 100,0:11:47.52,0:11:49.65,Main-207+,Nekomamushi,0,0,0,,You-gara just follow my lead.
+Dialogue: 100,0:11:49.94,0:11:56.07,Narrator-207+,Narrator,0,0,1,,[NARRATOR] As planned,\NDenjiro leads his samurai,
+Dialogue: 100,0:11:56.07,0:11:59.66,Narrator-207+,Narrator,0,0,1,,the Southern Forces,\Ntowards the rear of the castle.
+Dialogue: 100,0:11:59.66,0:12:00.37,Main-207-,Narrator,0,0,0,,[gasps]
+Dialogue: 100,0:12:00.37,0:12:02.37,Main-207+,Hyogoro,0,0,0,,[HYOGORO] This was not in the blueprints.
+Dialogue: 100,0:12:03.87,0:12:05.04,Main-207+,Hyogoro,0,0,0,,Take cover!
+Dialogue: 100,0:12:09.42,0:12:10.46,Main-207+,Hyogoro,0,0,0,,Tobi Roppo? This means trouble.
+Dialogue: 100,0:12:10.46,0:12:13.13,Main-207+,Sasaki,0,0,0,,Don't you dare come back here\Nuntil you find him!
+Dialogue: 100,0:12:13.13,0:12:13.71,Main-207+,Beast Pirates,0,0,0,,[BEAST PIRATES] Sir!
+Dialogue: 100,0:12:13.71,0:12:16.26,Main-207+,Denjiro,0,0,0,,Perfect, now this I can work with.
+Dialogue: 100,0:12:16.26,0:12:18.18,Main-207+,Denjiro,0,0,0,,I know this idiot.
+Dialogue: 100,0:12:19.38,0:12:20.59,Main-207+,Denjiro,0,0,0,,Let me handle this.
+Dialogue: 100,0:12:20.93,0:12:21.80,Main-207+,Sasaki,0,0,0,,[SASAKI] Who's there?
+Dialogue: 100,0:12:21.80,0:12:24.10,Main-207+,Denjiro,0,0,0,,[DENJIRO] Do not be alarmed!
+Dialogue: 100,0:12:24.93,0:12:28.39,Main-207+,Denjiro,0,0,0,,Been a while, hasn't it?\NHey, Sasaki!
+Dialogue: 100,0:12:28.39,0:12:29.81,Main-207+,Denjiro,0,0,0,,Hey, it is you!
+Dialogue: 100,0:12:29.81,0:12:31.94,Main-207+,Denjiro,0,0,0,,I was told you weren't\Ncoming this year!
+Dialogue: 100,0:12:31.94,0:12:34.07,Main-207+,Denjiro,0,0,0,,It's a surprise, so don't tell anyone.
+Dialogue: 100,0:12:34.07,0:12:35.65,Main-207+,Denjiro,0,0,0,,What's with the get up?
+Dialogue: 100,0:12:35.65,0:12:37.94,Main-207+,Denjiro,0,0,0,,You look weird\Nwithout your pompadour!
+Dialogue: 100,0:12:37.94,0:12:40.74,Main-207+,Denjiro,0,0,0,,I find it much stranger\Nthat you're not at the feast.
+Dialogue: 100,0:12:40.74,0:12:41.70,Main-207+,Sasaki,0,0,0,,[SASAKI] Yeah, yeah.
+Dialogue: 100,0:12:41.70,0:12:45.91,Main-207+,Sasaki,0,0,0,,Well, I can't enjoy myself till\Nthe Commander's son turns up.
+Dialogue: 100,0:12:45.91,0:12:47.66,Main-207+,Sasaki,0,0,0,,Y'wanna throw one back with me?
+Dialogue: 100,0:12:47.66,0:12:48.71,Main-207+,Sasaki,0,0,0,,I'd love to!
+Dialogue: 100,0:12:49.04,0:12:51.67,Main-207+,Sasaki,0,0,0,,Listen up! I'll catch up\Nwith you guys later!
+Dialogue: 100,0:12:51.67,0:12:53.92,Main-207+,Sasaki,0,0,0,,Head to the Skull Dome without me.
+Dialogue: 100,0:12:54.84,0:12:56.92,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Despite an unexpected obstacle
+Dialogue: 100,0:12:56.92,0:12:59.55,Narrator-207+,Narrator,0,0,0,,and an encounter with Sasaki\Nof the Tobi Roppo
+Dialogue: 100,0:13:00.76,0:13:02.38,Narrator-207+,Narrator,0,0,0,,Kyoshiro quickly turns\Nthe situation around
+Dialogue: 100,0:13:02.38,0:13:04.60,Narrator-207+,Narrator,0,0,0,,thanks to the trust he built\Namong the Beast Pirates
+Dialogue: 100,0:13:04.60,0:13:05.80,Narrator-207+,Narrator,0,0,0,,over many years.
+Dialogue: 100,0:13:05.80,0:13:09.02,Narrator-207+,Narrator,0,0,0,,He quietly leads his foe into a trap.
+Dialogue: 100,0:13:09.77,0:13:10.69,Main-207+,Sasaki,0,0,0,,Sea Prism Stone?
+Dialogue: 100,0:13:10.69,0:13:12.65,Main-207+,Sasaki,0,0,0,,The hell're you doing? Get off!
+Dialogue: 100,0:13:12.98,0:13:14.02,Main-207+,Denjiro,0,0,0,,[DENJIRO] Fetch the restraints!
+Dialogue: 100,0:13:14.03,0:13:15.44,Main-207+,Samurai,0,0,0,,{\t(1098,1490,1,\c&H000000&)}[SAMURAI] Sir!
+Dialogue: 100,0:13:16.48,0:13:19.07,Main-207+,Samurai,0,0,0,,This some kinda joke?\NRelease me!
+Dialogue: 100,0:13:19.44,0:13:21.15,Main-207+,Denjiro,0,0,0,,[DENJIRO] Bind his mouth, too!
+Dialogue: 100,0:13:21.15,0:13:21.86,Main-207+,Samurai,0,0,0,,[SAMURAI] Yes, sir!
+Dialogue: 100,0:13:23.20,0:13:24.24,Main-207+,Samurai,0,0,0,,Kyoshiro. Answer me!
+Dialogue: 100,0:13:24.24,0:13:26.08,Main-207+,Denjiro,0,0,0,,Calm down, Sasaki.
+Dialogue: 100,0:13:26.08,0:13:30.41,Main-207+,Denjiro,0,0,0,,Tell me. What do you know about\Nthe Land of Wano's history?
+Dialogue: 100,0:13:31.29,0:13:32.71,Main-207+,Denjiro,0,0,0,,Huh? That tattoo!
+Dialogue: 100,0:13:37.88,0:13:39.63,Narrator-207+,Narrator,0,0,0,,[NARRATOR] After effortlessly besting
+Dialogue: 100,0:13:39.63,0:13:41.30,Narrator-207+,Narrator,0,0,0,,one of the fearsome Tobi Roppo
+Dialogue: 100,0:13:41.30,0:13:43.47,Narrator-207+,Narrator,0,0,0,,Denjiro splits his group into two
+Dialogue: 100,0:13:43.47,0:13:45.76,Narrator-207+,Narrator,0,0,0,,just as the Eastern Forces did.
+Dialogue: 100,0:13:45.76,0:13:47.68,Main-207+,Denjiro,0,0,0,,You can enter the dome from there!
+Dialogue: 100,0:13:47.68,0:13:49.27,Main-207+,Denjiro,0,0,0,,Best of luck to you!
+Dialogue: 100,0:13:50.60,0:13:53.52,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The ambush\Non Kaido draws ever closer
+Dialogue: 100,0:13:53.52,0:13:56.69,Narrator-207+,Narrator,0,0,0,,as the Southern Forces\Nsteadily close in.
+Dialogue: 100,0:14:14.67,0:14:16.88,Main-207+,Chopper,0,0,0,,We're not through! C'mere!
+Dialogue: 100,0:14:16.88,0:14:18.71,Main-207+,Chopper,0,0,0,,I knew that it wouldn't work!
+Dialogue: 100,0:14:18.71,0:14:20.21,Main-207+,Chopper,0,0,0,,We're gonna die!
+Dialogue: 100,0:14:20.21,0:14:24.05,Main-207+,Chopper,0,0,0,,Oh, raccoon! Time to die!
+Dialogue: 100,0:14:26.26,0:14:27.64,Main-207+,Chopper,0,0,0,,They distracted her!
+Dialogue: 100,0:14:27.64,0:14:29.14,Main-207+,Usopp,0,0,0,,I hope they're safe!
+Dialogue: 100,0:14:29.14,0:14:30.81,Main-207+,Big Mom,0,0,0,,[SHINOBU] Fierce and mature!
+Dialogue: 100,0:14:34.27,0:14:35.98,Main-207+,Kin'emon,0,0,0,,How admirable of them both.
+Dialogue: 100,0:14:35.98,0:14:38.69,Main-207+,Kin'emon,0,0,0,,Even fleeing in terror,\Nthey lured her away.
+Dialogue: 100,0:14:38.69,0:14:39.69,Main-207+,Kin'emon,0,0,0,,We're in your debt!
+Dialogue: 100,0:14:39.69,0:14:41.11,Main-207+,Kin'emon,0,0,0,,Thank you, Commander Chopper.
+Dialogue: 100,0:14:41.11,0:14:43.15,Main-207+,Kin'emon,0,0,0,,And you, Driver Usopp!
+Dialogue: 100,0:14:43.15,0:14:44.65,Main-207+,Kin'emon,0,0,0,,Let us march forth!
+Dialogue: 100,0:14:44.65,0:14:45.95,Main-207+,Samurai,0,0,0,,[SAMURAI] Sir!
+Dialogue: 100,0:14:45.95,0:14:47.03,Main-207+,Samurai,0,0,0,,Onward, men!
+Dialogue: 100,0:14:47.03,0:14:49.78,Main-207+,Shinobu,0,0,0,,We must not let their honorable\Nsacrifice go to waste!
+Dialogue: 100,0:14:49.78,0:14:51.83,Main-207+,Shinobu,0,0,0,,[SHINOBU] Maybe we should\Nstop and assist them.
+Dialogue: 100,0:14:51.83,0:14:54.12,Main-207+,Shinobu,0,0,0,,They surely need our help\Nwith that monster!
+Dialogue: 100,0:14:54.12,0:14:57.17,Main-207+,Shinobu,0,0,0,,What if she's too much woman\Nfor those boys to handle?
+Dialogue: 100,0:14:57.17,0:14:59.29,Main-207+,Carrot,0,0,0,,She has a point! It is Big Mom!
+Dialogue: 100,0:14:59.29,0:15:00.67,Main-207+,Nami,0,0,0,,And help how exactly?
+Dialogue: 100,0:15:00.67,0:15:02.80,Main-207+,Nami,0,0,0,,I don't think there's\Nanything we can do!
+Dialogue: 100,0:15:02.80,0:15:05.93,Main-207+,Nami,0,0,0,,We'll have to thank them\Nfor the diversion when they get back!
+Dialogue: 100,0:15:06.68,0:15:08.34,Main-207+,Nami,0,0,0,,Jeez, why's it so hot in here?
+Dialogue: 100,0:15:09.43,0:15:11.93,Main-207+,Zeus,0,0,0,,[ZEUS] Nami! Above you!\NWe've got trouble!
+Dialogue: 100,0:15:11.93,0:15:12.68,Main-207+,Zeus,0,0,0,,Huh?
+Dialogue: 100,0:15:12.68,0:15:13.89,Main-207-,Ulti,0,0,0,,[ALL gasp]
+Dialogue: 100,0:15:14.31,0:15:16.35,Main-207+,Prometheus,0,0,0,,Finally found you!
+Dialogue: 100,0:15:17.02,0:15:19.69,Main-207+,Prometheus,0,0,0,,Hey Mama, the lady who kidnapped\NZeus is right over here!
+Dialogue: 100,0:15:19.69,0:15:21.69,Main-207+,Ulti,0,0,0,,[ULTI] Pay-Pay! That's the way!
+Dialogue: 100,0:15:23.69,0:15:24.86,Main-207+,Ulti,0,0,0,,Pay-Pay! That's the way!
+Dialogue: 100,0:15:24.86,0:15:26.07,Main-207+,Ulti,0,0,0,,Pay-Pay! That's the way!
+Dialogue: 100,0:15:27.70,0:15:29.12,Main-207+,Page One,0,0,0,,[PAGE ONE] Can't you do that\Ndown a different hallway,
+Dialogue: 100,0:15:29.12,0:15:29.91,Main-207+,Page One,0,0,0,,you idiot?
+Dialogue: 100,0:15:29.91,0:15:31.66,Main-207+,Ulti,0,0,0,,[ULTI] What was that, Pay-Pay?
+Dialogue: 100,0:15:31.66,0:15:35.08,Main-207+,Ulti,0,0,0,,How about you say\Nthat to my cute little face!
+Dialogue: 100,0:15:37.21,0:15:39.00,Main-207+,Ulti,0,0,0,,[ULTI whines] I'm ever so tired.
+Dialogue: 100,0:15:39.00,0:15:40.84,Main-207+,Ulti,0,0,0,,How heartless!
+Dialogue: 100,0:15:40.84,0:15:43.84,Main-207+,Ulti,0,0,0,,Would you treat me\Nlike this if I was dying?
+Dialogue: 100,0:15:43.84,0:15:45.92,Main-207+,Ulti,0,0,0,,Poor widdle Ulti! [cries]
+Dialogue: 100,0:15:46.30,0:15:47.76,Main-207+,Page One,0,0,0,,[PAGE ONE] Don't be like that.
+Dialogue: 100,0:15:47.76,0:15:49.97,Main-207+,Page One,0,0,0,,If you're so tired, just sit there!
+Dialogue: 100,0:15:49.97,0:15:50.47,Main-207+,Ulti,0,0,0,,[ULTI] That's not what\Nyou're s'posed to say!
+Dialogue: 100,0:15:50.47,0:15:53.10,Main-207+,Ulti,0,0,0,,[ULTI] That's not what\Nyou're supposed to say!
+Dialogue: 100,0:15:53.93,0:15:55.85,Main-207+,Page One,0,0,0,,[PAGE ONE] Ah, crap!
+Dialogue: 100,0:15:55.85,0:15:56.35,Main-207+,Ulti,0,0,0,,[ULTI] This is the part where you offer
+Dialogue: 100,0:15:56.35,0:15:57.19,Main-207+,Ulti,0,0,0,,[ULTI] This is the part you offer
+Dialogue: 100,0:15:57.19,0:15:59.71,Main-207+,Ulti,0,0,0,,to give me a piggyback ride!
+Dialogue: 100,0:16:01.94,0:16:03.75,Main-207+,Page One,0,0,0,,Stop! Ease your grip!
+Dialogue: 100,0:16:03.75,0:16:05.55,Main-207+,Page One,0,0,0,,{\an1\q2\pos(597.5,1053)}– Sis! Please!\N– [ULTI] Say you're sorry!
+Dialogue: 100,0:16:05.55,0:16:06.88,Main-207+,Ulti & Page One,0,0,0,,{\an1\q2\pos(597.5,1053)}– [ULTI] Say you're sorry!\N– [PAGE ONE] Come on!
+Dialogue: 100,0:16:06.86,0:16:07.53,Main-207+,Page One,0,0,0,,[PAGE ONE] Come on! Stop messing around!
+Dialogue: 100,0:16:07.53,0:16:09.70,Main-207+,Page One,0,0,0,,[PAGE ONE] Stop messing around!
+Dialogue: 100,0:16:09.86,0:16:11.58,Main-207-,Ulti,0,0,0,,[PAGE ONE gasps]
+Dialogue: 100,0:16:11.58,0:16:12.91,Main-207+,Ulti,0,0,0,,[ULTI] Pay-Pay?
+Dialogue: 100,0:16:15.95,0:16:19.00,Main-207+,Ulti,0,0,0,,You gotta stay with me, dammit!
+Dialogue: 100,0:16:19.00,0:16:19.66,Main-207+,Ulti,0,0,0,,Oh, my poor, sweet\Nlittle Pay-Pay! Oh no!
+Dialogue: 100,0:16:19.66,0:16:22.50,Main-207+,Ulti,0,0,0,,My poor, sweet little baby brother!
+Dialogue: 100,0:16:25.80,0:16:26.96,Main-207+,Ulti,0,0,0,,What was that?
+Dialogue: 100,0:16:31.39,0:16:32.72,Main-207+,Ulti,0,0,0,,[ULTI] Here lies
+Dialogue: 100,0:16:33.30,0:16:37.73,Main-207+,Ulti,0,0,0,,He sacrificed his life for his\Nfavorite person in the world!
+Dialogue: 100,0:16:39.44,0:16:42.52,Main-207+,Ulti,0,0,0,,[ULTI] Huh? Can't you see\NI'm grieving here?
+Dialogue: 100,0:16:42.52,0:16:44.32,Main-207+,Ulti,0,0,0,,Who the heck are you?
+Dialogue: 100,0:16:56.87,0:16:58.91,Main-207+,Perospero,0,0,0,,[sighs] That has\Nto be Onigashima.
+Dialogue: 100,0:16:58.91,0:16:59.46,Main-207+,Perospero,0,0,0,,Hm?
+Dialogue: 100,0:17:02.29,0:17:02.79,Main-207+,Perospero,0,0,0,,[USOPP] You
+Dialogue: 100,0:17:01.54,0:17:02.29,Main-207+,Perospero,0,0,0,,[PEROSPERO] Curse you, King.
+Dialogue: 100,0:17:06.34,0:17:08.05,Main-207+,Perospero,0,0,0,,And that damn Straw Hat.
+Dialogue: 100,0:17:08.67,0:17:10.76,Main-207+,Perospero,0,0,0,,Mama's alliance, be damned.
+Dialogue: 100,0:17:10.76,0:17:14.18,Main-207+,Perospero,0,0,0,,I'm going to wreak havoc\Nas soon as I get there!
+Dialogue: 100,0:17:14.18,0:17:16.10,Main-207+,Perospero,0,0,0,,Anyone who dares to cross us
+Dialogue: 100,0:17:16.10,0:17:19.31,Main-207+,Perospero,0,0,0,,will get the worst\Nlicking of their lives!
+Dialogue: 100,0:17:20.98,0:17:21.98,Main-207+,Chopper,0,0,0,,[CHOPPER] Actually, wait a second.
+Dialogue: 100,0:17:22.85,0:17:24.06,Main-207+,Chopper,0,0,0,,There's a problem.
+Dialogue: 100,0:17:24.06,0:17:27.40,Main-207+,Chopper,0,0,0,,I'm pretty sure Big Mom\Nwas headed towards Nami's group!
+Dialogue: 100,0:17:27.40,0:17:30.24,Main-207+,Usopp,0,0,0,,[USOPP] She's probably gonna\Ntry to take back Zeus.
+Dialogue: 100,0:17:30.24,0:17:32.16,Main-207+,Chopper,0,0,0,,[CHOPPER] So that means they're in danger.
+Dialogue: 100,0:17:32.16,0:17:33.53,Main-207+,Usopp,0,0,0,,The damage we just took,
+Dialogue: 100,0:17:33.53,0:17:35.08,Main-207+,Chopper,0,0,0,,I think it accidentally activated
+Dialogue: 100,0:17:35.08,0:17:36.74,Main-207+,Chopper,0,0,0,,the transformation switch.
+Dialogue: 100,0:17:36.74,0:17:38.70,Main-207+,Usopp,0,0,0,,[USOPP] Don't worry,\Nthey're gonna be fine.
+Dialogue: 100,0:17:38.70,0:17:40.29,Main-207+,Usopp,0,0,0,,Sanji's with them, remember?
+Dialogue: 100,0:17:40.29,0:17:41.40,Main-207+,Chopper,0,0,0,,[PAGE ONE] Hey, you're choking me!
+Dialogue: 100,0:17:41.40,0:17:41.96,Main-207+,Chopper,0,0,0,,I guess you're right.
+Dialogue: 100,0:17:42.75,0:17:44.46,Main-207+,Chopper,0,0,0,,[CHOPPER] Although, I hope\Nhe doesn't get distracted
+Dialogue: 100,0:17:44.46,0:17:47.75,Main-207+,Chopper,0,0,0,,by the pleasure hall and can\Nfocus on saving Momonosuke!
+Dialogue: 100,0:17:47.75,0:17:50.42,Main-207+,Usopp,0,0,0,,That is the risk\Nwith him, unfortunately.
+Dialogue: 100,0:17:51.17,0:17:52.88,Main-207+,Usopp,0,0,0,,[USOPP] Well. Let's just\Nhope for the best.
+Dialogue: 100,0:17:53.18,0:17:55.93,Main-207+,Chopper,0,0,0,,[CHOPPER] All right!\NAt least Kin'emon's group
+Dialogue: 100,0:17:55.93,0:17:57.93,Main-207+,Chopper,0,0,0,,can keep moving forward\Nthanks to us.
+Dialogue: 100,0:17:57.93,0:17:59.35,Main-207+,Chopper,0,0,0,,So that's something!
+Dialogue: 100,0:18:00.68,0:18:02.77,Main-207+,Chopper,0,0,0,,Glad we showed them\Nthe Brachio Tank!
+Dialogue: 100,0:18:02.77,0:18:04.60,Main-207+,Chopper,0,0,0,,Bet they thought it was real cool!
+Dialogue: 100,0:18:04.60,0:18:05.56,Main-207+,Usopp,0,0,0,,[USOPP] Heck yeah!
+Dialogue: 100,0:18:05.56,0:18:08.94,Main-207+,Usopp,0,0,0,,Between Commander Chopper,\NSniper-slash-Driver Usopp,
+Dialogue: 100,0:18:08.94,0:18:12.45,Main-207+,Usopp,0,0,0,,and our tank, those\Nsamurai must be in awe!
+Dialogue: 100,0:18:12.45,0:18:14.20,Main-207+,Usopp,0,0,0,,Nothing can stop us now!
+Dialogue: 100,0:18:15.87,0:18:18.54,Main-207-,Big Mom,0,0,0,,[BIG MOM laughing]
+Dialogue: 100,0:18:20.66,0:18:23.79,Main-207-,Big Mom,0,0,0,,[BIG MOM laughs]
+Dialogue: 100,0:18:23.79,0:18:26.38,Main-207+,Big Mom,0,0,0,,[BIG MOM] Follow me, everyone!
+Dialogue: 100,0:18:30.00,0:18:32.76,Main-207+,Big Mom,0,0,0,,[BIG MOM] Come here, little umbrella.
+Dialogue: 100,0:18:32.76,0:18:33.76,Main-207-,Big Mom,0,0,0,,[cackles]
+Dialogue: 100,0:18:34.13,0:18:38.14,Main-207+,Big Mom,0,0,0,,You too, old shoe.\NHurry along now.
+Dialogue: 100,0:18:41.56,0:18:43.89,Main-207+,Big Mom,0,0,0,,I want you, too, dirt wall!
+Dialogue: 100,0:18:43.89,0:18:47.81,Main-207+,Big Mom,0,0,0,,Yes, and you, candle!
+Dialogue: 100,0:18:55.07,0:18:55.74,Main-207+,Big Mom,0,0,0,,[BIG MOM] Oh, lantern!
+Dialogue: 100,0:18:57.28,0:19:00.87,Main-207+,Big Mom,0,0,0,,[BIG MOM] Join me and\NI'll give you all life!
+Dialogue: 100,0:19:02.83,0:19:05.16,Main-207+,Big Mom,0,0,0,,Come along now, little homies.
+Dialogue: 100,0:19:06.71,0:19:09.34,Main-207+,Carrot,0,0,0,,Mama! Look! Right here!
+Dialogue: 100,0:19:09.34,0:19:10.75,Main-207+,Carrot,0,0,0,,Knock it off!
+Dialogue: 100,0:19:10.75,0:19:12.92,Main-207+,Carrot,0,0,0,,Stop drawing attention\Nto us, stupid sun!
+Dialogue: 100,0:19:14.72,0:19:16.30,Main-207+,Zeus,0,0,0,,We gotta do something.
+Dialogue: 100,0:19:16.30,0:19:17.51,Main-207+,Zeus,0,0,0,,If Mama steals me back,
+Dialogue: 100,0:19:17.51,0:19:19.72,Main-207+,Zeus,0,0,0,,then I'll be as good\Nas dead for sure!
+Dialogue: 100,0:19:21.47,0:19:24.98,Main-207+,Zeus,0,0,0,,Is that overripe mature woman\Nreally as dangerous as they say?
+Dialogue: 100,0:19:24.98,0:19:27.85,Main-207+,Nami,0,0,0,,She's all that and then\Nsome, I promise you.
+Dialogue: 100,0:19:28.44,0:19:32.19,Main-207+,Nami,0,0,0,,Hold on. Wasn't Sanji\Nsupposed to be here with us?
+Dialogue: 100,0:19:33.69,0:19:35.44,Main-207+,Carrot,0,0,0,,[CARROT gasps] Yeah. I think?
+Dialogue: 100,0:19:36.15,0:19:38.11,Flashbacks-207+,Sanji,0,0,0,,[SANJI] Sorry for making you worry.
+Dialogue: 100,0:19:38.11,0:19:41.70,Flashbacks-207+,Sanji,0,0,0,,I'll find those lovely\Nladies no matter what!
+Dialogue: 100,0:19:43.20,0:19:45.20,Main-207+,Sanji,0,0,0,,[gasps] Dependable\Nas ever, I guess!
+Dialogue: 100,0:19:46.21,0:19:46.87,Main-207+,Shinobu,0,0,0,,[gasps] We'll just have to run.
+Dialogue: 100,0:19:46.87,0:19:47.46,Main-207+,Shinobu,0,0,0,,[BEAST PIRATE N] Run
+Dialogue: 100,0:19:47.46,0:19:50.29,Main-207+,Shinobu,0,0,0,,We still have a mission\Nto rescue Lord Momonosuke!
+Dialogue: 100,0:19:53.21,0:19:53.96,Main-207+,Sanji,0,0,0,,[gasps] 'Kay!
+Dialogue: 100,0:19:57.26,0:20:00.85,Main-207+,Big Mom,0,0,0,,Hey! Mama! Over this way!
+Dialogue: 100,0:20:04.14,0:20:05.68,Main-207+,Big Mom,0,0,0,,[laughs] There's no\Nneed to rush.
+Dialogue: 100,0:20:05.68,0:20:08.69,Main-207+,Big Mom,0,0,0,,The Performance Floor\Nis up ahead, correct?
+Dialogue: 100,0:20:08.69,0:20:10.69,Main-207+,Big Mom,0,0,0,,They'll be right where we want 'em.
+Dialogue: 100,0:20:11.23,0:20:12.65,Main-207-,Big Mom,0,0,0,,[chuckles]
+Dialogue: 100,0:20:20.32,0:20:23.62,Main-207+,Jinbe,0,0,0,,I'm seeing people with weird\Nabilities everywhere I go.
+Dialogue: 100,0:20:25.08,0:20:27.46,Main-207+,Ulti,0,0,0,,[chuckles] Just call us Gifters.
+Dialogue: 100,0:20:30.08,0:20:33.50,Main-207+,Kid,0,0,0,,We all, at one time,\Nshared that same desire.
+Dialogue: 100,0:20:33.50,0:20:35.00,Main-207+,Kid,0,0,0,,Every one of us.
+Dialogue: 100,0:20:35.34,0:20:37.47,Main-207+,Jinbe,0,0,0,,[MANTIS GIFTER A] Things\Nwill be so much easier
+Dialogue: 100,0:20:37.47,0:20:39.05,Main-207+,Jinbe,0,0,0,,for you if you defect.
+Dialogue: 100,0:20:39.59,0:20:42.34,Main-207+,Beast Pirate A,0,0,0,,[GIFTER A] There's nearly 500 of us!
+Dialogue: 100,0:20:42.34,0:20:44.10,Main-207+,Beast Pirate A,0,0,0,,[GIFTER A] It ain't so bad.
+Dialogue: 100,0:20:44.10,0:20:46.35,Main-207+,Beast Pirate A,0,0,0,,Have a fresh start with us!
+Dialogue: 100,0:20:48.31,0:20:51.06,Main-207+,Ulti,0,0,0,,[KILLER] Kid! You sure you still\Nwanna take them head-on?
+Dialogue: 100,0:20:51.06,0:20:53.27,Main-207+,Ulti,0,0,0,,Sneaking in would be easier.
+Dialogue: 100,0:20:53.98,0:20:55.40,Main-207+,Beast Pirate A,0,0,0,,[KID] Besides, we've already lost
+Dialogue: 100,0:20:55.40,0:20:56.94,Main-207+,Beast Pirate A,0,0,0,,a buncha crewmates in the chaos.
+Dialogue: 100,0:20:56.94,0:20:58.74,Main-207+,Beast Pirate A,0,0,0,,{\an8}I'm sure they can make it\Nthrough on their own,
+Dialogue: 100,0:20:58.74,0:21:01.61,Main-207+,Beast Pirate A,0,0,0,,{\an8}but we gotta stick together\Ntill we meet up again.
+Dialogue: 100,0:21:01.61,0:21:02.70,Main-207+,Ulti,0,0,0,,If I kill you,\NI'll get promoted for sure!
+Dialogue: 100,0:21:02.70,0:21:04.78,Main-207+,Ulti,0,0,0,,I'll get promoted for sure.
+Dialogue: 100,0:21:04.78,0:21:06.79,Main-207+,Ulti,0,0,0,,Nothing personal, of course!
+Dialogue: 100,0:21:10.71,0:21:12.00,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE W] Please stop!
+Dialogue: 100,0:21:12.00,0:21:13.58,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE X] The commander\Nis looking for you!
+Dialogue: 100,0:21:14.75,0:21:15.34,Main-207+,Yamato,0,0,0,,[YAMATO] Leave me alone, all right?
+Dialogue: 100,0:21:13.58,0:21:14.75,Main-207+,Yamato,0,0,0,,choking me!
+Dialogue: 100,0:21:15.59,0:21:17.38,Main-207+,Yamato,0,0,0,,I've got places to be!
+Dialogue: 100,0:21:17.38,0:21:20.13,Main-207+,Yamato,0,0,0,,[BEAST PIRATES] Young Master! Please wait!
+Dialogue: 100,0:21:20.13,0:21:21.93,Main-207+,Kid,0,0,0,,[KID] If you let your guard down,
+Dialogue: 100,0:21:21.93,0:21:23.84,Main-207+,Kid,0,0,0,,you might get yourself killed!
+Dialogue: 100,0:21:23.84,0:21:25.30,Main-207-,Beast Pirates,0,0,0,,[BEAST PIRATES groan]
+Dialogue: 100,0:21:29.85,0:21:31.06,Main-207+,Ulti,0,0,0,,[ULTI whines] Pay-Pay!
+Dialogue: 100,0:21:35.19,0:21:36.82,Main-207+,Ulti,0,0,0,,Did you get a boo-boo?
+Dialogue: 100,0:21:36.82,0:21:40.03,Main-207+,Ulti,0,0,0,,I'm ever-ever so happy\Nthat you're okay!
+Dialogue: 100,0:21:40.03,0:21:40.53,Main-207+,Ulti,0,0,0,,that?
+Dialogue: 100,0:21:43.32,0:21:44.12,Main-207+,Ulti,0,0,0,,What're you looking at?
+Dialogue: 100,0:21:45.24,0:21:46.83,Main-207+,Ulti,0,0,0,,[ULTI] How dare you!
+Dialogue: 100,0:21:42.82,0:21:43.32,Main-207+,Ulti,0,0,0,,[ULTI gasps] What?
+Dialogue: 100,0:21:44.12,0:21:45.24,Main-207-,Ulti,0,0,0,,[PAGE ONE groans]
+Dialogue: 100,0:21:47.28,0:21:49.60,Main-207+,Ulti,0,0,0,,Whomst do you think you are,\Nhurting him like that?
+Dialogue: 100,0:21:51.71,0:21:53.79,Main-207+,Ulti,0,0,0,,Only I'm allowed to bully Pay-Pay!
+Dialogue: 100,0:21:50.75,0:21:51.71,Main-207+,Ulti,0,0,0,,You're outta line, pal!
+Dialogue: 100,0:21:56.34,0:22:01.01,Main-207+,Ulti,0,0,0,,Huh? You were the one\Nsurfing on him down the stairs,
+Dialogue: 100,0:22:01.01,0:22:02.01,Main-207+,Ulti,0,0,0,,I didn't touch him.
+Dialogue: 100,0:22:03.76,0:22:05.14,Main-207+,Ulti,0,0,0,,[ULTI] Who are you?
+Dialogue: 100,0:22:05.14,0:22:06.64,Main-207+,Ulti,0,0,0,,What unit are you with?
+Dialogue: 100,0:22:06.64,0:22:08.43,Main-207+,Ulti,0,0,0,,Who's your commanding officer?
+Dialogue: 100,0:22:08.43,0:22:09.39,Main-207+,Page One,0,0,0,,[PAGE ONE] I don't think he's one of ours.
+Dialogue: 100,0:22:09.39,0:22:10.22,Main-207+,Ulti,0,0,0,,[ULTI] I was what?
+Dialogue: 100,0:22:10.22,0:22:10.72,Main-207+,Ulti,0,0,0,,[ULTI] Huh? What?
+Dialogue: 100,0:22:10.72,0:22:11.48,Main-207+,Page One,0,0,0,,[PAGE ONE] Huh?
+Dialogue: 100,0:22:11.48,0:22:13.31,Main-207+,Ulti,0,0,0,,[PAGE ONE] He's an intruder.
+Dialogue: 100,0:22:13.64,0:22:15.10,Main-207+,Ulti,0,0,0,,[ULTI] The nerve!
+Dialogue: 100,0:22:15.52,0:22:17.61,Main-207+,Luffy,0,0,0,,The name's Luffy.
+Dialogue: 100,0:22:17.61,0:22:20.28,Main-207+,Luffy,0,0,0,,The man who's gonna\Nbe King of the Pirates!
+Dialogue: 100,0:22:20.65,0:22:21.78,Main-207-,Ulti,0,0,0,,[ULTI gasps]
+Dialogue: 100,0:22:29.37,0:22:32.25,Main-207+,Narrator,0,0,0,,[ULTI] Excuse you? Oh, boy.
+Dialogue: 100,0:22:32.25,0:22:34.12,Main-207+,Narrator,0,0,0,,Do you have the teeniest clue
+Dialogue: 100,0:22:34.12,0:22:36.29,Main-207+,Narrator,0,0,0,,whose mansion you\Nstepped foot in?
+Dialogue: 100,0:22:37.54,0:22:39.80,Main-207+,Ulti,0,0,0,,News flash! It belongs\Nto Commander Kaido,
+Dialogue: 100,0:22:39.80,0:22:42.72,Main-207+,Ulti,0,0,0,,who's gonna be the real\NKing of the Pirates!
+Dialogue: 100,0:22:44.47,0:22:46.80,Main-207+,Ulti,0,0,0,,[ULTI] You're the dumbest\Ndummy in the world!
+Dialogue: 100,0:22:48.05,0:22:51.47,Main-207+,Luffy,0,0,0,,[ULTI] I'm going to\Nsplit your skull in two!
+Dialogue: 100,0:22:53.10,0:22:54.14,Thoughts-207+,Luffy,0,0,0,,[LUFFY] A head-butt?
+Dialogue: 100,0:23:28.64,0:23:31.47,Main-207+,Page One,0,0,0,,[PAGE ONE] Hey, Sis.\NBe careful of him, all right?
+Dialogue: 100,0:23:31.47,0:23:33.31,Main-207+,Ulti,0,0,0,,[ULTI] Yeah, got it.
+Dialogue: 100,0:23:39.15,0:23:41.44,Main-207+,Ulti,0,0,0,,[ULTI] Wanna help, Pay-Pay?
+Dialogue: 100,0:23:41.44,0:23:42.78,Main-207+,Page One,0,0,0,,[PAGE ONE] Sure.
+Dialogue: 100,0:23:50.49,0:23:53.87,Main-207-,Both,0,0,0,,[BOTH grunting]
+Dialogue: 100,0:24:05.72,0:24:09.09,Main-207-,Ulti,0,0,0,,[ULTI growls]
+Dialogue: 100,0:24:11.47,0:24:14.64,Main-207+,Luffy,0,0,0,,[BEAST PIRATE AB] Excuse me.\NIs all this really necessary?
+Dialogue: 100,0:24:15.02,0:24:17.89,Main-207+,Luffy,0,0,0,,Why would you resort\Nto transforming when he's down?
+Dialogue: 100,0:24:19.90,0:24:20.27,Main-207+,Beast Pirate A,0,0,0,,Now Gum-Gum...
+Dialogue: 100,0:24:20.27,0:24:24.57,Main-207+,Narrator,0,0,0,,[BEAST PIRATE AB] Lady Ulti?
+Dialogue: 100,0:24:24.57,0:24:26.15,Main-207+,Narrator,0,0,0,,[BEAST PIRATE AB] Page One, sir?
+Dialogue: 100,0:24:28.95,0:24:30.28,Main-207+,Ulti,0,0,0,,[BEAST PIRATE AB] Maybe I'm out of line,
+Dialogue: 100,0:24:30.28,0:24:31.57,Main-207+,Ulti,0,0,0,,but this seems excessive.
+Dialogue: 100,0:24:31.57,0:24:32.95,Main-207+,Ulti,0,0,0,,[ULTI] Shut your damn mouth!
+Dialogue: 100,0:24:34.12,0:24:36.87,Main-207+,Ulti,0,0,0,,I can make up my own mind.
+Dialogue: 100,0:24:36.87,0:24:40.79,Main-207+,Ulti,0,0,0,,And we already decided that this\Nguy's a dangerous enemy!
+Dialogue: 100,0:24:40.79,0:24:41.58,Main-207+,Beast Pirate C,0,0,0,,[BEAST PIRATE AC] I dunno, ma'am!
+Dialogue: 100,0:24:41.58,0:24:43.25,Main-207+,Usopp,0,0,0,,He looks pretty dead to me.
+Dialogue: 100,0:24:43.25,0:24:44.92,Main-207+,Usopp,0,0,0,,You cracked his head open!
+Dialogue: 100,0:24:48.63,0:24:49.22,Main-207-,Ulti,0,0,0,,[ULTI gasps]
+Dialogue: 100,0:24:50.51,0:24:53.39,Main-207+,Ulti,0,0,0,,[ULTI] Then where the hell is\Nall that Haki coming from, huh?
+Dialogue: 100,0:24:53.39,0:24:57.31,Main-207+,Luffy,0,0,0,,That hurt! Hey!
+Dialogue: 100,0:24:57.31,0:24:57.77,Main-207+,Luffy,0,0,0,,[LUFFY] Gum-Gum...
+Dialogue: 100,0:24:57.77,0:25:02.19,Main-207+,Beast Pirate A,0,0,0,,...Elephant Gun!
+Dialogue: 100,0:25:03.69,0:25:06.15,Main-207+,Luffy,0,0,0,,You guys are tougher\Nthan you look.
+Dialogue: 100,0:25:06.15,0:25:07.82,Main-207+,Luffy,0,0,0,,Didn't see that coming.
+Dialogue: 100,0:25:09.32,0:25:11.57,Main-207+,Chopper,0,0,0,,Guess I underestimated you.
+Dialogue: 100,0:25:12.74,0:25:14.49,Main-207+,Chopper,0,0,0,,It won't happen again.
+Dialogue: 100,0:25:16.58,0:25:18.91,Main-207+,Queen,0,0,0,,This is an Emperor's\Nhome turf after all.
+Dialogue: 100,0:25:22.21,0:25:25.17,Main-207+,Queen,0,0,0,,[QUEEN] Listen up, shitheads!
+Dialogue: 100,0:25:25.50,0:25:28.13,Main-207+,Queen,0,0,0,,Sorry to interrupt your\Nscheduled drinking,
+Dialogue: 100,0:25:28.13,0:25:31.72,Main-207+,Queen,0,0,0,,but Shogun Orochi has\Na special event for you!
+Dialogue: 100,0:25:31.72,0:25:33.64,Main-207-,Narrator,0,0,0,,[BEAST PIRATES cheer]
+Dialogue: 100,0:25:34.10,0:25:37.39,Main-207+,Orochi,0,0,0,,Hello? Testing.\NIs this thing on?
+Dialogue: 100,0:25:37.89,0:25:39.81,Main-207+,Orochi,0,0,0,,Good. Welcome, all!
+Dialogue: 100,0:25:37.39,0:25:37.89,Main-207+,Ulti,0,0,0,,Good. Welcome, all!
+Dialogue: 100,0:25:39.81,0:25:43.65,Main-207+,Orochi,0,0,0,,I come to you this evening\Nwith a real treat!
+Dialogue: 100,0:25:45.65,0:25:49.07,Main-207+,Orochi,0,0,0,,Does anyone recognize this boy?
+Dialogue: 100,0:25:49.07,0:25:51.70,Main-207+,Orochi,0,0,0,,You're looking at Kozuki Oden's son!
+Dialogue: 100,0:25:53.78,0:25:54.28,Main-207+,Orochi,0,0,0,,He was thought to be\Ndead 20 years ago!
+Dialogue: 100,0:25:51.70,0:25:53.78,Main-207+,Orochi,0,0,0,,He was thought to be\Ndead 20 years ago!
+Dialogue: 100,0:26:12.22,0:26:14.18,Main-207-,Luffy,0,0,0,,[LUFFY grunts]
+Dialogue: 100,0:26:16.85,0:26:18.18,Main-207+,Ulti,0,0,0,,[ULTI] Now you've done it!
+Dialogue: 100,0:26:27.02,0:26:27.98,Main-207+,Ulti,0,0,0,,[ULTI] Ulti-Meteor!
+Dialogue: 100,0:26:41.58,0:26:42.91,Main-207-,Page One,0,0,0,,[PAGE ONE groans]
+Dialogue: 100,0:26:44.58,0:26:45.29,Main-207-,Page One,0,0,0,,[grunts]
+Dialogue: 100,0:26:45.29,0:26:46.96,Main-207-,Narrator,0,0,0,,[PAGE ONE groans]
+Dialogue: 100,0:26:46.96,0:26:49.17,Main-207+,Page One,0,0,0,,[BEAST PIRATE AD] Are you okay?\NThat looked bad!
+Dialogue: 100,0:26:49.17,0:26:50.71,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE AE] Page One, sir!
+Dialogue: 100,0:26:53.55,0:26:55.26,Main-207+,Narrator,0,0,0,,[ULTI] Listen here, you slimeball.
+Dialogue: 100,0:26:56.76,0:26:59.14,Main-207+,Narrator,0,0,0,,You've got some nerve\Nhurting Pay-Pay!
+Dialogue: 100,0:27:02.02,0:27:02.60,Main-207-,Luffy,0,0,0,,[gasps]
+Dialogue: 100,0:27:02.60,0:27:04.23,Main-207-,Luffy,0,0,0,,[ULTI yells]
+Dialogue: 100,0:27:06.60,0:27:08.86,Main-207+,Ulti,0,0,0,,[ULTI] I'm gonna crush you!
+Dialogue: 100,0:27:08.86,0:27:11.07,Main-207+,Luffy,0,0,0,,[BEAST PIRATE AF] Lady Ulti\Npulled out her dinosaur form!
+Dialogue: 100,0:27:11.07,0:27:12.57,Main-207+,Luffy,0,0,0,,[BEAST PIRATE AG] Please!\NThis place can't take
+Dialogue: 100,0:27:12.57,0:27:13.19,Main-207+,Yamato,0,0,0,,this kind of damage!
+Dialogue: 100,0:27:13.19,0:27:14.07,Main-207+,Yamato,0,0,0,,Ulti-Meteor!
+Dialogue: 100,0:27:14.65,0:27:16.16,Thoughts-207+,Orochi,0,0,0,,[LUFFY] That's a good grip.
+Dialogue: 100,0:27:16.57,0:27:18.20,Thoughts-207+,Orochi,0,0,0,,She's really strong!
+Dialogue: 100,0:28:51.50,0:28:53.38,Main-207+,Yamato,0,0,0,,[YAMATO] Straw Hat Luffy!
+Dialogue: 100,0:28:53.38,0:28:54.75,Main-207-,Yamato,0,0,0,,[gasps]
+Dialogue: 100,0:28:57.17,0:28:59.55,Main-207+,Yamato,0,0,0,,[YAMATO] It's really you, isn't it?
+Dialogue: 100,0:29:04.30,0:29:05.81,Main-207+,Yamato,0,0,0,,Uh, yeah?
+Dialogue: 100,0:29:07.89,0:29:08.43,Main-207+,Yamato,0,0,0,,[YAMATO squeals] I... I...
+Dialogue: 100,0:29:16.02,0:29:17.07,Main-207-,Luffy,0,0,0,,[gasps]
+Dialogue: 100,0:29:18.49,0:29:20.36,Main-207+,Luffy,0,0,0,,[LUFFY] What's going on?
+Dialogue: 100,0:29:20.36,0:29:21.32,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE AH] They're getting away!
+Dialogue: 100,0:29:21.32,0:29:22.11,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE AI] Master Yamato!
+Dialogue: 100,0:29:22.11,0:29:23.37,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE AJ] Seize them!
+Dialogue: 100,0:29:30.33,0:29:33.71,Main-207+,Yamato,0,0,0,,[YAMATO] Forgive me!\NI swear, I mean you no harm!
+Dialogue: 100,0:29:37.88,0:29:41.13,Main-207+,Luffy,0,0,0,,[LUFFY] All right.\NY'seem like a good person,
+Dialogue: 100,0:29:41.13,0:29:42.43,Main-207+,Luffy,0,0,0,,but put me down.
+Dialogue: 100,0:29:42.43,0:29:45.80,Main-207+,Luffy,0,0,0,,You hear me?\NThere's something I gotta do!
+Dialogue: 100,0:29:45.80,0:29:48.35,Main-207+,Yamato,0,0,0,,[YAMATO] The day has finally come!
+Dialogue: 100,0:29:49.89,0:29:50.39,Main-207+,Yamato,0,0,0,,[YAMATO] Now, I understand\Nthis may sound odd.
+Dialogue: 100,0:29:50.39,0:29:52.94,Main-207+,Yamato,0,0,0,,[YAMATO] Now, I understand\Nthis may sound odd.
+Dialogue: 100,0:29:53.56,0:29:56.82,Main-207+,Yamato,0,0,0,,But I've anticipated this\Nfor quite some time.
+Dialogue: 100,0:29:57.90,0:29:58.40,Main-207+,Yamato,0,0,0,,[YAMATO] I've been waiting for you!
+Dialogue: 100,0:29:58.40,0:30:00.86,Main-207+,Yamato,0,0,0,,I've been waiting for you!
+Dialogue: 100,0:30:12.58,0:30:13.08,Main-207+,Yamato,0,0,0,,[YAMATO] My name is Yamato!\NI'm Kaido's son!
+Dialogue: 100,0:30:08.12,0:30:12.58,Main-207+,Yamato,0,0,0,,[YAMATO] My name is Yamato!\NI'm Kaido's son!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 2,0:01:31.90,0:01:39.20,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.6\fad(734,727)}Thunder
+Dialogue: 1,0:01:31.90,0:01:39.20,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\fad(734,727)\t(693,734,\1a&H00&)\t(6573,6615,\1a&HFF&)}Thunder
+Dialogue: 0,0:04:01.05,0:04:01.10,Captions-207+,,0,0,0,,{\pos(-125,600)\fnFOT-Greco Std DB Strp\bord8\blur5\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.05,0:04:01.10,Captions-207+,,0,0,0,,{\pos(-125,600)\fnFOT-Greco Std DB Strp\bord0\blur5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.05,0:04:01.10,Captions-207+,,0,0,0,,{\pos(-125,600)\fnFOT-Greco Std DB Strp\bord0\blur5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.10,0:04:01.14,Captions-207+,,0,0,0,,{\pos(275,600)\fnFOT-Greco Std DB Strp\bord8\blur4\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.10,0:04:01.14,Captions-207+,,0,0,0,,{\pos(275,600)\fnFOT-Greco Std DB Strp\bord0\blur4\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.10,0:04:01.14,Captions-207+,,0,0,0,,{\pos(275,600)\fnFOT-Greco Std DB Strp\bord0\blur4\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.14,0:04:01.18,Captions-207+,,0,0,0,,{\pos(745,600)\fnFOT-Greco Std DB Strp\bord8\blur3\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.14,0:04:01.18,Captions-207+,,0,0,0,,{\pos(745,600)\fnFOT-Greco Std DB Strp\bord0\blur3\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.14,0:04:01.18,Captions-207+,,0,0,0,,{\pos(745,600)\fnFOT-Greco Std DB Strp\bord0\blur3\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.18,0:04:01.22,Captions-207+,,0,0,0,,{\pos(1130,600)\fnFOT-Greco Std DB Strp\bord8\blur2.5\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.18,0:04:01.22,Captions-207+,,0,0,0,,{\pos(1130,600)\fnFOT-Greco Std DB Strp\bord0\blur2.5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.18,0:04:01.22,Captions-207+,,0,0,0,,{\pos(1130,600)\fnFOT-Greco Std DB Strp\bord0\blur2.5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.22,0:04:01.26,Captions-207+,,0,0,0,,{\pos(1315,600)\fnFOT-Greco Std DB Strp\bord8\blur2\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.22,0:04:01.26,Captions-207+,,0,0,0,,{\pos(1315,600)\fnFOT-Greco Std DB Strp\bord0\blur2\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.22,0:04:01.26,Captions-207+,,0,0,0,,{\pos(1315,600)\fnFOT-Greco Std DB Strp\bord0\blur2\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.26,0:04:01.30,Captions-207+,,0,0,0,,{\pos(1380,600)\fnFOT-Greco Std DB Strp\bord8\blur1.5\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.26,0:04:01.30,Captions-207+,,0,0,0,,{\pos(1380,600)\fnFOT-Greco Std DB Strp\bord0\blur1.5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.26,0:04:01.30,Captions-207+,,0,0,0,,{\pos(1380,600)\fnFOT-Greco Std DB Strp\bord0\blur1.5\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.30,0:04:01.34,Captions-207+,,0,0,0,,{\pos(1416.8,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.34,0:04:01.38,Captions-207+,,0,0,0,,{\pos(1437.88,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.38,0:04:01.42,Captions-207+,,0,0,0,,{\pos(1451.03,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.42,0:04:01.47,Captions-207+,,0,0,0,,{\pos(1459.68,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.47,0:04:01.51,Captions-207+,,0,0,0,,{\pos(1465.44,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.51,0:04:01.55,Captions-207+,,0,0,0,,{\pos(1469.46,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.55,0:04:01.59,Captions-207+,,0,0,0,,{\pos(1472.24,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.59,0:04:01.63,Captions-207+,,0,0,0,,{\pos(1474.31,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.63,0:04:01.67,Captions-207+,,0,0,0,,{\pos(1475.66,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.67,0:04:01.72,Captions-207+,,0,0,0,,{\pos(1476.54,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.72,0:04:01.76,Captions-207+,,0,0,0,,{\pos(1477.17,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.76,0:04:01.80,Captions-207+,,0,0,0,,{\pos(1477.51,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.80,0:04:01.84,Captions-207+,,0,0,0,,{\pos(1477.75,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.84,0:04:01.88,Captions-207+,,0,0,0,,{\pos(1477.88,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 0,0:04:01.88,0:04:02.01,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.30,0:04:01.34,Captions-207+,,0,0,0,,{\pos(1416.8,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.34,0:04:01.38,Captions-207+,,0,0,0,,{\pos(1437.88,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.38,0:04:01.42,Captions-207+,,0,0,0,,{\pos(1451.03,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.42,0:04:01.47,Captions-207+,,0,0,0,,{\pos(1459.68,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.47,0:04:01.51,Captions-207+,,0,0,0,,{\pos(1465.44,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.51,0:04:01.55,Captions-207+,,0,0,0,,{\pos(1469.46,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.55,0:04:01.59,Captions-207+,,0,0,0,,{\pos(1472.24,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.59,0:04:01.63,Captions-207+,,0,0,0,,{\pos(1474.31,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.63,0:04:01.67,Captions-207+,,0,0,0,,{\pos(1475.66,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.67,0:04:01.72,Captions-207+,,0,0,0,,{\pos(1476.54,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.72,0:04:01.76,Captions-207+,,0,0,0,,{\pos(1477.17,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.76,0:04:01.80,Captions-207+,,0,0,0,,{\pos(1477.51,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.80,0:04:01.84,Captions-207+,,0,0,0,,{\pos(1477.75,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.84,0:04:01.88,Captions-207+,,0,0,0,,{\pos(1477.88,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.88,0:04:02.01,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.30,0:04:01.34,Captions-207+,,0,0,0,,{\pos(1416.8,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.34,0:04:01.38,Captions-207+,,0,0,0,,{\pos(1437.88,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.38,0:04:01.42,Captions-207+,,0,0,0,,{\pos(1451.03,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.42,0:04:01.47,Captions-207+,,0,0,0,,{\pos(1459.68,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.47,0:04:01.51,Captions-207+,,0,0,0,,{\pos(1465.44,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.51,0:04:01.55,Captions-207+,,0,0,0,,{\pos(1469.46,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.55,0:04:01.59,Captions-207+,,0,0,0,,{\pos(1472.24,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.59,0:04:01.63,Captions-207+,,0,0,0,,{\pos(1474.31,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.63,0:04:01.67,Captions-207+,,0,0,0,,{\pos(1475.66,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.67,0:04:01.72,Captions-207+,,0,0,0,,{\pos(1476.54,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.72,0:04:01.76,Captions-207+,,0,0,0,,{\pos(1477.17,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.76,0:04:01.80,Captions-207+,,0,0,0,,{\pos(1477.51,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.80,0:04:01.84,Captions-207+,,0,0,0,,{\pos(1477.75,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.84,0:04:01.88,Captions-207+,,0,0,0,,{\pos(1477.88,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:01.88,0:04:02.01,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 0,0:04:02.01,0:04:04.35,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord8\blur0.8\c&HF1EFF3&\3c&HF1EFF3&\fscx125\fscy125\fad(0,481)\t(1859,1900,\1a&HFF&)}Kurozumi Kanjuro\N{\fscx85\fscy85\bord6\c&H171616&\3c&H171616&}Shogun Orochi's Informant
+Dialogue: 1,0:04:02.01,0:04:04.35,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125\fad(0,481)}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 1,0:04:02.01,0:04:04.35,Captions-207+,,0,0,0,,{\pos(1478,600)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H1A181B&\fscx125\fscy125\fad(0,481)}Kurozumi Kanjuro\N{\fscx85\fscy85\c&HEEEEED&}Shogun Orochi's Informant
+Dialogue: 100,0:09:08.19,0:09:09.57,Note-207+,,0,0,0,,Sail: "Cat"
+Dialogue: 0,0:09:14.99,0:09:16.91,Captions-207+,,0,0,0,,{\pos(1500,710)\fnFOT-Greco Std DB Strp\bord7\blur0.8\c&H18536D&\3c&H18536D&\fscx110\fscy110\1a&HFF&\fad(190,0)\t(148,190,\1a&H00&)}Guardians\N{\fscx75\fscy75}Nekomamushi's Subordinates
+Dialogue: 1,0:09:14.99,0:09:16.91,Captions-207+,,0,0,0,,{\pos(1500,710)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H292DF0&\fscx110\fscy110\fad(190,0)}Guardians\N{\fscx75\fscy75\c&H0CE3E7&}Nekomamushi's Subordinates
+Dialogue: 1,0:09:14.99,0:09:16.91,Captions-207+,,0,0,0,,{\pos(1500,710)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H292DF0&\fscx110\fscy110\1a&HFF&\fad(190,0)\t(148,190,\1a&H00&)}Guardians\N{\fscx75\fscy75\c&H0CE3E7&}Nekomamushi's Subordinates
+Dialogue: 100,0:11:04.60,0:11:06.73,Note-207+,,0,0,0,,{\fad(314,0)}Note: "I'll be late but I'll be there. -Marco"
+Dialogue: 0,0:11:54.28,0:11:59.41,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord3.5\c&HF4F3F4&\blur0.8\fscx75\fscy75\fad(434,0)\pos(1480,625)\3c&HF4F3F4&\1a&HFF&\t(392,434,\1a&H00&)}Southern Forces\N\NDenjiro's Group
+Dialogue: 1,0:11:54.28,0:11:59.41,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord0\c&H2A2A2A&\blur0.8\fscx75\fscy75\fad(434,0)\pos(1480,625)}Southern Forces\N\NDenjiro's Group
+Dialogue: 0,0:12:26.89,0:12:30.69,Captions-207+,,0,0,0,,{\pos(1537,615)\fnDFGKanTeiRyu-XB-CP\bord6\blur0.8\c&HBCBEC3&\3c&HBCBEC3&\1a&HFF&\fad(190,274)\t(148,190,\1a&H00&)\t(3526,3568,\1a&HFF&)}Sasaki\N{\bord2.5\fscx85\fscy85\fnFOT-Greco Std DB Strp}Soaring Six\NBeast Pirates
+Dialogue: 1,0:12:26.89,0:12:30.69,Captions-207+,,0,0,0,,{\pos(1537,615)\fnDFGKanTeiRyu-XB-CP\bord0\blur0.8\c&H060608&\fad(190,274)}Sasaki\N{\fscx85\fscy85\fnFOT-Greco Std DB Strp}Soaring Six\NBeast Pirates
+Dialogue: 1,0:12:26.89,0:12:30.69,Captions-207+,,0,0,0,,{\pos(1537,615)\fnDFGKanTeiRyu-XB-CP\bord0\blur0.8\c&H060608&\1a&HFF&\fad(190,274)\t(148,190,\1a&H00&)\t(3526,3568,\1a&HFF&)}Sasaki\N{\fscx85\fscy85\fnFOT-Greco Std DB Strp}Soaring Six\NBeast Pirates
+Dialogue: 200,0:13:49.89,0:13:53.60,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord0\c&H2A2A2A&\blur0.8\fscx50\fscy50\pos(1360,886)}Dome\N\NInfiltration\N\NTeam
+Dialogue: 0,0:13:54.94,0:13:56.44,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150}Raid Team
+Dialogue: 1,0:13:54.94,0:13:56.44,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150}Raid Team
+Dialogue: 2,0:13:54.94,0:13:56.44,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150}Raid Team
+Dialogue: 2,0:13:54.94,0:13:56.44,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150}Raid Team
+Dialogue: 0,0:13:56.44,0:13:56.52,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150\clip(m 523.19 882.5 l 543.33 864.07 605.75 781.89 193.02 797.22 193.59 955.65 466.09 930.09)}Raid Team
+Dialogue: 1,0:13:56.44,0:13:56.52,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150\clip(m 523.19 882.5 l 543.33 864.07 605.75 781.89 193.02 797.22 193.59 955.65 466.09 930.09)}Raid Team
+Dialogue: 2,0:13:56.44,0:13:56.52,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 523.19 882.5 l 543.33 864.07 605.75 781.89 193.02 797.22 193.59 955.65 466.09 930.09)}Raid Team
+Dialogue: 2,0:13:56.44,0:13:56.52,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 523.19 882.5 l 543.33 864.07 605.75 781.89 193.02 797.22 193.59 955.65 466.09 930.09)}Raid Team
+Dialogue: 0,0:13:56.52,0:13:56.61,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150}Raid Team
+Dialogue: 1,0:13:56.52,0:13:56.61,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150}Raid Team
+Dialogue: 2,0:13:56.52,0:13:56.61,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150}Raid Team
+Dialogue: 2,0:13:56.52,0:13:56.61,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150}Raid Team
+Dialogue: 0,0:13:56.61,0:13:56.69,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150\clip(m 540.26 871.41 l 526.6 884.04 443.95 935.21 139.13 953.54 180.87 689.23 660.24 708.2)}Raid Team
+Dialogue: 1,0:13:56.61,0:13:56.69,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150\clip(m 540.26 871.41 l 526.6 884.04 443.95 935.21 139.13 953.54 180.87 689.23 660.24 708.2)}Raid Team
+Dialogue: 2,0:13:56.61,0:13:56.69,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 540.26 871.41 l 526.6 884.04 443.95 935.21 139.13 953.54 180.87 689.23 660.24 708.2)}Raid Team
+Dialogue: 2,0:13:56.61,0:13:56.69,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 540.26 871.41 l 526.6 884.04 443.95 935.21 139.13 953.54 180.87 689.23 660.24 708.2)}Raid Team
+Dialogue: 0,0:13:56.69,0:13:56.77,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150\clip(m 509.47 883.53 l 538.81 856.47 574.37 732.98 187.68 779.72 181.31 977.31 475.93 910.74)}Raid Team
+Dialogue: 1,0:13:56.69,0:13:56.77,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150\clip(m 509.47 883.53 l 538.81 856.47 574.37 732.98 187.68 779.72 181.31 977.31 475.93 910.74)}Raid Team
+Dialogue: 2,0:13:56.69,0:13:56.77,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 509.47 883.53 l 538.81 856.47 574.37 732.98 187.68 779.72 181.31 977.31 475.93 910.74)}Raid Team
+Dialogue: 2,0:13:56.69,0:13:56.77,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 509.47 883.53 l 538.81 856.47 574.37 732.98 187.68 779.72 181.31 977.31 475.93 910.74)}Raid Team
+Dialogue: 0,0:13:56.77,0:13:56.86,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150\clip(m 539.41 861.31 l 526.14 872.34 513.22 882.34 499.43 895.09 213.21 967.07 160.48 772.74 601.22 728.6)}Raid Team
+Dialogue: 1,0:13:56.77,0:13:56.86,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150\clip(m 539.41 861.31 l 526.14 872.34 513.22 882.34 499.43 895.09 213.21 967.07 160.48 772.74 601.22 728.6)}Raid Team
+Dialogue: 2,0:13:56.77,0:13:56.86,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 539.41 861.31 l 526.14 872.34 513.22 882.34 499.43 895.09 213.21 967.07 160.48 772.74 601.22 728.6)}Raid Team
+Dialogue: 2,0:13:56.77,0:13:56.86,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 539.41 861.31 l 526.14 872.34 513.22 882.34 499.43 895.09 213.21 967.07 160.48 772.74 601.22 728.6)}Raid Team
+Dialogue: 0,0:13:56.86,0:13:56.94,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord1\1a&HFE&\shad10\blur0.8\4c&H193B6E&\3c&HABD3E2&\3a&HFE&\fscx150\fscy150\clip(m 385.31 882.67 l 416.72 863.08 435.79 852.49 446.91 846.84 468.97 811.37 385.07 743.25 150.27 761.37 124.78 909.61 289.81 930.41)}Raid Team
+Dialogue: 1,0:13:56.86,0:13:56.94,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord4\c&HABD3E2&\blur0.8\3c&HABD3E2&\fscx150\fscy150\clip(m 385.31 882.67 l 416.72 863.08 435.79 852.49 446.91 846.84 468.97 811.37 385.07 743.25 150.27 761.37 124.78 909.61 289.81 930.41)}Raid Team
+Dialogue: 2,0:13:56.86,0:13:56.94,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 385.31 882.67 l 416.72 863.08 435.79 852.49 446.91 846.84 468.97 811.37 385.07 743.25 150.27 761.37 124.78 909.61 289.81 930.41)}Raid Team
+Dialogue: 2,0:13:56.86,0:13:56.94,Captions-207+,,0,0,0,,{\an5\pos(378,850)\fnT3\bord0\c&H050608&\blur0.8\fscx150\fscy150\clip(m 385.31 882.67 l 416.72 863.08 435.79 852.49 446.91 846.84 468.97 811.37 385.07 743.25 150.27 761.37 124.78 909.61 289.81 930.41)}Raid Team
+Dialogue: 100,0:13:59.11,0:14:01.45,Captions-207+,,0,0,0,,{\an5\pos(1651,281)\fscx75\fscy75\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Eastern\N\NForces\N\N\N\NKin'emon's\N\NGroup
+Dialogue: 0,0:15:58.94,0:16:01.94,Captions-207+,,0,0,0,,{\pos(1465,600)\fnDFGKanTeiRyu-XB-CP\bord4\blur0.8\c&HEBEAEB&\3c&HEBEAEB&\1a&HFF&\fad(143,0)\t(101,143,\1a&H00&)\fscx75\fscy75}Ulti and Page One\N{\bord2.5\fscx75\fscy75\fnFOT-Greco Std DB Strp\c&HBCBEC3&\3c&HBCBEC3&}Soaring Six\NBeast Pirates
+Dialogue: 1,0:15:58.94,0:16:01.94,Captions-207+,,0,0,0,,{\pos(1465,600)\fnDFGKanTeiRyu-XB-CP\bord0\blur0.8\c&H060608&\fad(143,0)\fscx75\fscy75}Ulti and Page One\N{\fscx75\fscy75\fnFOT-Greco Std DB Strp}Soaring Six\NBeast Pirates
+Dialogue: 1,0:15:58.94,0:16:01.94,Captions-207+,,0,0,0,,{\pos(1465,600)\fnDFGKanTeiRyu-XB-CP\bord0\blur0.8\c&H060608&\1a&HFF&\fad(143,0)\t(101,143,\1a&H00&)\fscx75\fscy75}Ulti and Page One\N{\fscx75\fscy75\fnFOT-Greco Std DB Strp}Soaring Six\NBeast Pirates
+Dialogue: 100,0:18:14.20,0:18:18.54,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8\fscx65\fscy65\pos(1643,302)}Inside\N\Nthe\N\NPleasure\N\NHall
+Dialogue: 0,0:20:57.03,0:20:59.70,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord4\c&HEFEFEF&\blur0.8\fad(435,442)\3c&HEFEFEF&\1a&HFF&\t(393,435,\1a&H00&)\pos(486.5,725)\fscx90\fscy90}Wire\N{\bord3\fnFOT-Greco Std DB Strp}Kid Pirates
+Dialogue: 1,0:20:57.03,0:20:59.70,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord0\c&H070807&\blur0.8\\fad(435,442)\pos(486.5,725)\fscx90\fscy90}Wire\N{\fnFOT-Greco Std DB Strp}Kid Pirates
+Dialogue: 0,0:20:57.03,0:20:59.70,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord4\c&HEFEFEF&\blur0.8\fad(435,442)\3c&HEFEFEF&\1a&HFF&\t(393,435,\1a&H00&)\pos(1245,725)\fscx90\fscy90}Heat\N{\bord3\fnFOT-Greco Std DB Strp}Kid Pirates
+Dialogue: 1,0:20:57.03,0:20:59.70,Captions-207+,,0,0,0,,{\an5\fnDFGKanTeiRyu-XB-CP\bord0\c&H070807&\blur0.8\\fad(435,442)\pos(1245,725)\fscx90\fscy90}Heat\N{\fnFOT-Greco Std DB Strp}Kid Pirates
+Dialogue: 0,0:24:19.06,0:24:22.90,Captions-207+,,0,0,0,,{\pos(405,625)\fnFOT-Greco Std DB Strp\bord2.5\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110\fscy110\1a&HFF&\fad(356,0)\t(315,356,\1a&H00&)\org(433.45,402.7)\frz350}Ulti\NAncient Saur-Saur Fruit\NPachycephalosaurus
+Dialogue: 1,0:24:19.06,0:24:22.90,Captions-207+,,0,0,0,,{\pos(405,625)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fad(356,0)\org(433.45,402.7)\frz350}Ulti\NAncient Saur-Saur Fruit\NPachycephalosaurus
+Dialogue: 1,0:24:19.06,0:24:22.90,Captions-207+,,0,0,0,,{\pos(405,625)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fad(356,0)\org(433.45,402.7)\frz350}Ulti\NAncient Saur-Saur Fruit\NPachycephalosaurus
+Dialogue: 1,0:24:19.06,0:24:22.90,Captions-207+,,0,0,0,,{\pos(405,625)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fad(356,0)\org(433.45,402.7)\frz350}Ulti\NAncient Saur-Saur Fruit\NPachycephalosaurus
+Dialogue: 0,0:24:23.81,0:24:23.85,Captions-207+,,0,0,0,,{\pos(1463.78,550.36)\frz10\org(1475.86,620.27)\fnFOT-Greco Std DB Strp\bord2.39\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.26\fscy114.26\fade(255,0,255,0,351,4080,4080)\t(309,351,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:23.85,0:24:23.90,Captions-207+,,0,0,0,,{\pos(1463.59,550.35)\frz10\org(1475.66,620.23)\fnFOT-Greco Std DB Strp\bord2.39\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.22\fscy114.22\fade(255,0,255,-40,311,4040,4040)\t(269,311,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:23.90,0:24:23.94,Captions-207+,,0,0,0,,{\pos(1463.4,550.35)\frz10\org(1475.47,620.2)\fnFOT-Greco Std DB Strp\bord2.39\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.18\fscy114.18\fade(255,0,255,-90,261,3990,3990)\t(219,261,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:23.94,0:24:23.98,Captions-207+,,0,0,0,,{\pos(1463.21,550.34)\frz10\org(1475.28,620.17)\fnFOT-Greco Std DB Strp\bord2.39\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.13\fscy114.13\fade(255,0,255,-130,221,3950,3950)\t(179,221,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:23.98,0:24:24.02,Captions-207+,,0,0,0,,{\pos(1462.99,550.35)\frz10\org(1475.05,620.14)\fnFOT-Greco Std DB Strp\bord2.39\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.08\fscy114.08\fade(255,0,255,-170,181,3910,3910)\t(139,181,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.02,0:24:24.06,Captions-207+,,0,0,0,,{\pos(1462.8,550.34)\frz10\org(1474.86,620.11)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.04\fscy114.04\fade(255,0,255,-210,141,3870,3870)\t(99,141,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.06,0:24:24.10,Captions-207+,,0,0,0,,{\pos(1462.66,550.31)\frz10\org(1474.71,620.07)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx114.02\fscy114.02\fade(255,0,255,-250,101,3830,3830)\t(59,101,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.10,0:24:24.15,Captions-207+,,0,0,0,,{\pos(1462.48,550.29)\frz10\org(1474.53,620.03)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.98\fscy113.98\fade(255,0,255,-290,61,3790,3790)\t(19,61,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.15,0:24:24.19,Captions-207+,,0,0,0,,{\pos(1462.24,550.31)\frz10\org(1474.29,620.01)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.92\fscy113.92\fade(255,0,255,-340,11,3740,3740)\t(-31,11,\1a&H00&)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.19,0:24:24.23,Captions-207+,,0,0,0,,{\pos(1462,550.34)\frz10\org(1474.04,620)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.86\fscy113.86\fade(255,0,255,-380,-29,3700,3700)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.23,0:24:24.27,Captions-207+,,0,0,0,,{\pos(1461.82,550.32)\frz10\org(1473.86,619.96)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.82\fscy113.82\fade(255,0,255,-420,-69,3660,3660)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.27,0:24:24.31,Captions-207+,,0,0,0,,{\pos(1461.61,550.32)\frz10\org(1473.64,619.93)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.77\fscy113.77\fade(255,0,255,-460,-109,3620,3620)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.31,0:24:24.35,Captions-207+,,0,0,0,,{\pos(1461.44,550.31)\frz10\org(1473.46,619.89)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.74\fscy113.74\fade(255,0,255,-500,-149,3580,3580)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.35,0:24:24.40,Captions-207+,,0,0,0,,{\pos(1461.31,550.26)\frz10\org(1473.33,619.83)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.72\fscy113.72\fade(255,0,255,-540,-189,3540,3540)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.40,0:24:24.44,Captions-207+,,0,0,0,,{\pos(1461.03,550.31)\frz10\org(1473.04,619.83)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.64\fscy113.64\fade(255,0,255,-590,-239,3490,3490)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.44,0:24:24.48,Captions-207+,,0,0,0,,{\pos(1460.9,550.26)\frz10\org(1472.91,619.77)\fnFOT-Greco Std DB Strp\bord2.38\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.62\fscy113.62\fade(255,0,255,-630,-279,3450,3450)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.48,0:24:24.52,Captions-207+,,0,0,0,,{\pos(1460.64,550.3)\frz10\org(1472.64,619.77)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.55\fscy113.55\fade(255,0,255,-670,-319,3410,3410)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.52,0:24:24.56,Captions-207+,,0,0,0,,{\pos(1460.42,550.32)\frz10\org(1472.42,619.75)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.49\fscy113.49\fade(255,0,255,-710,-359,3370,3370)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.56,0:24:24.60,Captions-207+,,0,0,0,,{\pos(1460.13,550.37)\frz10\org(1472.12,619.75)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.41\fscy113.41\fade(255,0,255,-750,-399,3330,3330)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.60,0:24:24.65,Captions-207+,,0,0,0,,{\pos(1459.93,550.37)\frz10\org(1471.92,619.72)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.36\fscy113.36\fade(255,0,255,-790,-439,3290,3290)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.65,0:24:24.69,Captions-207+,,0,0,0,,{\pos(1459.57,550.4)\frz10\org(1471.55,619.7)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.27\fscy113.27\fade(255,0,255,-840,-489,3240,3240)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.69,0:24:24.73,Captions-207+,,0,0,0,,{\pos(1459.42,550.46)\frz10\org(1471.39,619.73)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.22\fscy113.22\fade(255,0,255,-880,-529,3200,3200)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.73,0:24:24.77,Captions-207+,,0,0,0,,{\pos(1459.28,550.4)\frz10\org(1471.25,619.66)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.2\fscy113.2\fade(255,0,255,-920,-569,3160,3160)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.77,0:24:24.81,Captions-207+,,0,0,0,,{\pos(1459.19,550.33)\frz10\org(1471.16,619.59)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.21\fscy113.21\fade(255,0,255,-960,-609,3120,3120)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.81,0:24:24.85,Captions-207+,,0,0,0,,{\pos(1459.07,550.27)\frz10\org(1471.04,619.53)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.2\fscy113.2\fade(255,0,255,-1000,-649,3080,3080)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.85,0:24:24.90,Captions-207+,,0,0,0,,{\pos(1458.91,550.25)\frz10\org(1470.87,619.48)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.16\fscy113.16\fade(255,0,255,-1040,-689,3040,3040)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.90,0:24:24.94,Captions-207+,,0,0,0,,{\pos(1458.71,550.24)\frz10\org(1470.67,619.45)\fnFOT-Greco Std DB Strp\bord2.37\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.12\fscy113.12\fade(255,0,255,-1090,-739,2990,2990)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.94,0:24:24.98,Captions-207+,,0,0,0,,{\pos(1458.6,550.18)\frz10\org(1470.56,619.38)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.11\fscy113.11\fade(255,0,255,-1130,-779,2950,2950)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:24.98,0:24:25.02,Captions-207+,,0,0,0,,{\pos(1458.4,550.18)\frz10\org(1470.36,619.35)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx113.06\fscy113.06\fade(255,0,255,-1170,-819,2910,2910)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.02,0:24:25.06,Captions-207+,,0,0,0,,{\pos(1458.06,550.26)\frz10\org(1470.01,619.37)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.96\fscy112.96\fade(255,0,255,-1210,-859,2870,2870)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.06,0:24:25.11,Captions-207+,,0,0,0,,{\pos(1457.84,550.28)\frz10\org(1469.78,619.35)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.9\fscy112.9\fade(255,0,255,-1250,-899,2830,2830)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.11,0:24:25.15,Captions-207+,,0,0,0,,{\pos(1457.56,550.33)\frz10\org(1469.49,619.36)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.82\fscy112.82\fade(255,0,255,-1300,-949,2780,2780)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.15,0:24:25.19,Captions-207+,,0,0,0,,{\pos(1457.31,550.37)\frz10\org(1469.23,619.35)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.76\fscy112.76\fade(255,0,255,-1340,-989,2740,2740)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.19,0:24:25.23,Captions-207+,,0,0,0,,{\pos(1457.07,550.38)\frz10\org(1468.99,619.33)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.69\fscy112.69\fade(255,0,255,-1380,-1029,2700,2700)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.23,0:24:25.27,Captions-207+,,0,0,0,,{\pos(1456.9,550.37)\frz10\org(1468.81,619.3)\fnFOT-Greco Std DB Strp\bord2.36\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.66\fscy112.66\fade(255,0,255,-1420,-1069,2660,2660)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.27,0:24:25.31,Captions-207+,,0,0,0,,{\pos(1456.68,550.37)\frz10\org(1468.59,619.26)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.61\fscy112.61\fade(255,0,255,-1460,-1109,2620,2620)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.31,0:24:25.36,Captions-207+,,0,0,0,,{\pos(1456.51,550.36)\frz10\org(1468.41,619.24)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.57\fscy112.57\fade(255,0,255,-1500,-1149,2580,2580)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.36,0:24:25.40,Captions-207+,,0,0,0,,{\pos(1456.32,550.36)\frz10\org(1468.22,619.21)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.53\fscy112.53\fade(255,0,255,-1550,-1199,2530,2530)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.40,0:24:25.44,Captions-207+,,0,0,0,,{\pos(1456.22,550.3)\frz10\org(1468.12,619.14)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.52\fscy112.52\fade(255,0,255,-1590,-1239,2490,2490)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.44,0:24:25.48,Captions-207+,,0,0,0,,{\pos(1456.02,550.3)\frz10\org(1467.91,619.12)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.47\fscy112.47\fade(255,0,255,-1630,-1279,2450,2450)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.48,0:24:25.52,Captions-207+,,0,0,0,,{\pos(1455.92,550.24)\frz10\org(1467.82,619.05)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.47\fscy112.47\fade(255,0,255,-1670,-1319,2410,2410)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.52,0:24:25.56,Captions-207+,,0,0,0,,{\pos(1455.75,550.23)\frz10\org(1467.64,619.02)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.44\fscy112.44\fade(255,0,255,-1710,-1359,2370,2370)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.56,0:24:25.61,Captions-207+,,0,0,0,,{\pos(1455.59,550.19)\frz10\org(1467.48,618.97)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.41\fscy112.41\fade(255,0,255,-1750,-1399,2330,2330)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.61,0:24:25.65,Captions-207+,,0,0,0,,{\pos(1455.45,550.15)\frz10\org(1467.34,618.91)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.39\fscy112.39\fade(255,0,255,-1800,-1449,2280,2280)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.65,0:24:25.69,Captions-207+,,0,0,0,,{\pos(1455.28,550.13)\frz10\org(1467.16,618.87)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.35\fscy112.35\fade(255,0,255,-1840,-1489,2240,2240)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.69,0:24:25.73,Captions-207+,,0,0,0,,{\pos(1454.99,550.19)\frz10\org(1466.86,618.87)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.27\fscy112.27\fade(255,0,255,-1880,-1529,2200,2200)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.73,0:24:25.77,Captions-207+,,0,0,0,,{\pos(1454.77,550.19)\frz10\org(1466.64,618.84)\fnFOT-Greco Std DB Strp\bord2.35\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.22\fscy112.22\fade(255,0,255,-1920,-1569,2160,2160)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.77,0:24:25.81,Captions-207+,,0,0,0,,{\pos(1454.51,550.23)\frz10\org(1466.36,618.84)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.14\fscy112.14\fade(255,0,255,-1960,-1609,2120,2120)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.81,0:24:25.86,Captions-207+,,0,0,0,,{\pos(1454.32,550.23)\frz10\org(1466.17,618.81)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.1\fscy112.1\fade(255,0,255,-2000,-1649,2080,2080)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.86,0:24:25.90,Captions-207+,,0,0,0,,{\pos(1454.07,550.25)\frz10\org(1465.92,618.8)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.03\fscy112.03\fade(255,0,255,-2050,-1699,2030,2030)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.90,0:24:25.94,Captions-207+,,0,0,0,,{\pos(1453.93,550.22)\frz10\org(1465.77,618.75)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx112.01\fscy112.01\fade(255,0,255,-2090,-1739,1990,1990)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.94,0:24:25.98,Captions-207+,,0,0,0,,{\pos(1453.68,550.26)\frz10\org(1465.51,618.75)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.94\fscy111.94\fade(255,0,255,-2130,-1779,1950,1950)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:25.98,0:24:26.02,Captions-207+,,0,0,0,,{\pos(1453.54,550.23)\frz10\org(1465.37,618.7)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.92\fscy111.92\fade(255,0,255,-2170,-1819,1910,1910)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.02,0:24:26.06,Captions-207+,,0,0,0,,{\pos(1453.41,550.19)\frz10\org(1465.24,618.65)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.9\fscy111.9\fade(255,0,255,-2210,-1859,1870,1870)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.06,0:24:26.11,Captions-207+,,0,0,0,,{\pos(1453.24,550.16)\frz10\org(1465.07,618.6)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.87\fscy111.87\fade(255,0,255,-2250,-1899,1830,1830)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.11,0:24:26.15,Captions-207+,,0,0,0,,{\pos(1453.13,550.11)\frz10\org(1464.96,618.55)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.86\fscy111.86\fade(255,0,255,-2300,-1949,1780,1780)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.15,0:24:26.19,Captions-207+,,0,0,0,,{\pos(1452.94,550.11)\frz10\org(1464.77,618.52)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.82\fscy111.82\fade(255,0,255,-2340,-1989,1740,1740)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.19,0:24:26.23,Captions-207+,,0,0,0,,{\pos(1452.74,550.1)\frz10\org(1464.56,618.48)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.77\fscy111.77\fade(255,0,255,-2380,-2029,1700,1700)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.23,0:24:26.27,Captions-207+,,0,0,0,,{\pos(1452.57,550.09)\frz10\org(1464.38,618.45)\fnFOT-Greco Std DB Strp\bord2.34\blur0.81\c&HF3F3F3&\3c&HF3F3F3&\fscx111.74\fscy111.74\fade(255,0,255,-2420,-2069,1660,1660)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.27,0:24:26.31,Captions-207+,,0,0,0,,{\pos(1452.35,550.1)\frz10\org(1464.16,618.43)\fnFOT-Greco Std DB Strp\bord2.34\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.68\fscy111.68\fade(255,0,255,-2460,-2109,1620,1620)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.31,0:24:26.36,Captions-207+,,0,0,0,,{\pos(1452.15,550.09)\frz10\org(1463.96,618.39)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.64\fscy111.64\fade(255,0,255,-2500,-2149,1580,1580)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.36,0:24:26.40,Captions-207+,,0,0,0,,{\pos(1451.89,550.13)\frz10\org(1463.68,618.39)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.57\fscy111.57\fade(255,0,255,-2550,-2199,1530,1530)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.40,0:24:26.44,Captions-207+,,0,0,0,,{\pos(1451.72,550.11)\frz10\org(1463.51,618.35)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.53\fscy111.53\fade(255,0,255,-2590,-2239,1490,1490)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.44,0:24:26.48,Captions-207+,,0,0,0,,{\pos(1451.44,550.16)\frz10\org(1463.22,618.35)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.45\fscy111.45\fade(255,0,255,-2630,-2279,1450,1450)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.48,0:24:26.52,Captions-207+,,0,0,0,,{\pos(1451.16,550.22)\frz10\org(1462.93,618.36)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.37\fscy111.37\fade(255,0,255,-2670,-2319,1410,1410)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.52,0:24:26.56,Captions-207+,,0,0,0,,{\pos(1450.92,550.23)\frz10\org(1462.69,618.33)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.31\fscy111.31\fade(255,0,255,-2710,-2359,1370,1370)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.56,0:24:26.61,Captions-207+,,0,0,0,,{\pos(1450.78,550.21)\frz10\org(1462.54,618.3)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.28\fscy111.28\fade(255,0,255,-2750,-2399,1330,1330)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.61,0:24:26.65,Captions-207+,,0,0,0,,{\pos(1450.53,550.24)\frz10\org(1462.29,618.28)\fnFOT-Greco Std DB Strp\bord2.33\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.22\fscy111.22\fade(255,0,255,-2800,-2449,1280,1280)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.65,0:24:26.69,Captions-207+,,0,0,0,,{\pos(1450.39,550.22)\frz10\org(1462.14,618.25)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.19\fscy111.19\fade(255,0,255,-2840,-2489,1240,1240)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.69,0:24:26.73,Captions-207+,,0,0,0,,{\pos(1450.23,550.2)\frz10\org(1461.98,618.21)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.16\fscy111.16\fade(255,0,255,-2880,-2529,1200,1200)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.73,0:24:26.77,Captions-207+,,0,0,0,,{\pos(1450.15,550.12)\frz10\org(1461.9,618.13)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.16\fscy111.16\fade(255,0,255,-2920,-2569,1160,1160)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.77,0:24:26.82,Captions-207+,,0,0,0,,{\pos(1449.99,550.1)\frz10\org(1461.74,618.09)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.13\fscy111.13\fade(255,0,255,-2960,-2609,1120,1120)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.82,0:24:26.86,Captions-207+,,0,0,0,,{\pos(1449.88,550.03)\frz10\org(1461.63,618.02)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.12\fscy111.12\fade(255,0,255,-3010,-2659,1070,1070)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.86,0:24:26.90,Captions-207+,,0,0,0,,{\pos(1449.69,550.03)\frz10\org(1461.44,617.99)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.08\fscy111.08\fade(255,0,255,-3050,-2699,1030,1030)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.90,0:24:26.94,Captions-207+,,0,0,0,,{\pos(1449.41,550.07)\frz10\org(1461.15,617.99)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx111.01\fscy111.01\fade(255,0,255,-3090,-2739,990,990)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.94,0:24:26.98,Captions-207+,,0,0,0,,{\pos(1449.26,550.05)\frz10\org(1461,617.95)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.98\fscy110.98\fade(255,0,255,-3130,-2779,950,950)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:26.98,0:24:27.02,Captions-207+,,0,0,0,,{\pos(1449.05,550.06)\frz10\org(1460.77,617.93)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.93\fscy110.93\fade(255,0,255,-3170,-2819,910,910)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.02,0:24:27.07,Captions-207+,,0,0,0,,{\pos(1448.76,550.11)\frz10\org(1460.48,617.93)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.85\fscy110.85\fade(255,0,255,-3210,-2859,870,870)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.07,0:24:27.11,Captions-207+,,0,0,0,,{\pos(1448.54,550.12)\frz10\org(1460.25,617.91)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.79\fscy110.79\fade(255,0,255,-3260,-2909,820,820)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.11,0:24:27.15,Captions-207+,,0,0,0,,{\pos(1448.31,550.15)\frz10\org(1460.02,617.9)\fnFOT-Greco Std DB Strp\bord2.32\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.73\fscy110.73\fade(255,0,255,-3300,-2949,780,780)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.15,0:24:27.19,Captions-207+,,0,0,0,,{\pos(1448.15,550.13)\frz10\org(1459.85,617.86)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.7\fscy110.7\fade(255,0,255,-3340,-2989,740,740)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.19,0:24:27.23,Captions-207+,,0,0,0,,{\pos(1447.89,550.18)\frz10\org(1459.59,617.86)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.63\fscy110.63\fade(255,0,255,-3380,-3029,700,700)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.23,0:24:27.27,Captions-207+,,0,0,0,,{\pos(1447.69,550.19)\frz10\org(1459.39,617.84)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.58\fscy110.58\fade(255,0,255,-3420,-3069,660,660)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.27,0:24:27.32,Captions-207+,,0,0,0,,{\pos(1447.51,550.19)\frz10\org(1459.2,617.81)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.53\fscy110.53\fade(255,0,255,-3460,-3109,620,620)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.32,0:24:27.36,Captions-207+,,0,0,0,,{\pos(1447.43,550.12)\frz10\org(1459.11,617.74)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.53\fscy110.53\fade(255,0,255,-3510,-3159,570,570)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.36,0:24:27.40,Captions-207+,,0,0,0,,{\pos(1447.19,550.14)\frz10\org(1458.87,617.73)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.47\fscy110.47\fade(255,0,255,-3550,-3199,530,530)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.40,0:24:27.44,Captions-207+,,0,0,0,,{\pos(1447.02,550.12)\frz10\org(1458.7,617.69)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.43\fscy110.43\fade(255,0,255,-3590,-3239,490,490)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.44,0:24:27.48,Captions-207+,,0,0,0,,{\pos(1446.9,550.07)\frz10\org(1458.58,617.63)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.42\fscy110.42\fade(255,0,255,-3630,-3279,450,450)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.48,0:24:27.52,Captions-207+,,0,0,0,,{\pos(1446.71,550.05)\frz10\org(1458.38,617.58)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.38\fscy110.38\fade(255,0,255,-3670,-3319,410,410)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.52,0:24:27.57,Captions-207+,,0,0,0,,{\pos(1446.6,550)\frz10\org(1458.27,617.52)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.37\fscy110.37\fade(255,0,255,-3710,-3359,370,370)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.57,0:24:27.61,Captions-207+,,0,0,0,,{\pos(1446.43,549.97)\frz10\org(1458.1,617.48)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.34\fscy110.34\fade(255,0,255,-3760,-3409,320,320)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.61,0:24:27.65,Captions-207+,,0,0,0,,{\pos(1446.2,549.99)\frz10\org(1457.86,617.46)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.28\fscy110.28\fade(255,0,255,-3800,-3449,280,280)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.65,0:24:27.69,Captions-207+,,0,0,0,,{\pos(1446.06,549.94)\frz10\org(1457.72,617.4)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.26\fscy110.26\fade(255,0,255,-3840,-3489,240,240)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.69,0:24:27.73,Captions-207+,,0,0,0,,{\pos(1446.07,549.8)\frz10\org(1457.73,617.28)\fnFOT-Greco Std DB Strp\bord2.31\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.3\fscy110.3\fade(255,0,255,-3880,-3529,200,200)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.73,0:24:27.77,Captions-207+,,0,0,0,,{\pos(1445.48,550)\frz10\org(1457.12,617.37)\fnFOT-Greco Std DB Strp\bord2.3\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.11\fscy110.11\fade(255,0,255,-3920,-3569,160,160)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.77,0:24:27.82,Captions-207+,,0,0,0,,{\pos(1445.43,549.92)\frz10\org(1457.07,617.29)\fnFOT-Greco Std DB Strp\bord2.3\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.13\fscy110.13\fade(255,0,255,-3960,-3609,120,120)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.82,0:24:27.86,Captions-207+,,0,0,0,,{\pos(1445.25,549.93)\frz10\org(1456.89,617.28)\fnFOT-Greco Std DB Strp\bord2.3\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110.08\fscy110.08\fade(255,0,255,-4010,-3659,70,70)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 0,0:24:27.86,0:24:27.90,Captions-207+,,0,0,0,,{\pos(1445,550)\frz10\org(1456.63,617.3)\fnFOT-Greco Std DB Strp\bord2.3\blur0.8\c&HF3F3F3&\3c&HF3F3F3&\fscx110\fscy110\fade(255,0,255,-4050,-3699,30,30)\1a&H00&}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.81,0:24:23.85,Captions-207+,,0,0,0,,{\pos(1463.78,550.36)\frz10\org(1475.86,620.27)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.26\fscy114.26\fade(255,0,255,0,351,4080,4080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.85,0:24:23.90,Captions-207+,,0,0,0,,{\pos(1463.59,550.35)\frz10\org(1475.66,620.23)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.22\fscy114.22\fade(255,0,255,-40,311,4040,4040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.90,0:24:23.94,Captions-207+,,0,0,0,,{\pos(1463.4,550.35)\frz10\org(1475.47,620.2)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.18\fscy114.18\fade(255,0,255,-90,261,3990,3990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.94,0:24:23.98,Captions-207+,,0,0,0,,{\pos(1463.21,550.34)\frz10\org(1475.28,620.17)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.13\fscy114.13\fade(255,0,255,-130,221,3950,3950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.98,0:24:24.02,Captions-207+,,0,0,0,,{\pos(1462.99,550.35)\frz10\org(1475.05,620.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.08\fscy114.08\fade(255,0,255,-170,181,3910,3910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.02,0:24:24.06,Captions-207+,,0,0,0,,{\pos(1462.8,550.34)\frz10\org(1474.86,620.11)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.04\fscy114.04\fade(255,0,255,-210,141,3870,3870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.06,0:24:24.10,Captions-207+,,0,0,0,,{\pos(1462.66,550.31)\frz10\org(1474.71,620.07)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.02\fscy114.02\fade(255,0,255,-250,101,3830,3830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.10,0:24:24.15,Captions-207+,,0,0,0,,{\pos(1462.48,550.29)\frz10\org(1474.53,620.03)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.98\fscy113.98\fade(255,0,255,-290,61,3790,3790)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.15,0:24:24.19,Captions-207+,,0,0,0,,{\pos(1462.24,550.31)\frz10\org(1474.29,620.01)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.92\fscy113.92\fade(255,0,255,-340,11,3740,3740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.19,0:24:24.23,Captions-207+,,0,0,0,,{\pos(1462,550.34)\frz10\org(1474.04,620)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.86\fscy113.86\fade(255,0,255,-380,-29,3700,3700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.23,0:24:24.27,Captions-207+,,0,0,0,,{\pos(1461.82,550.32)\frz10\org(1473.86,619.96)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.82\fscy113.82\fade(255,0,255,-420,-69,3660,3660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.27,0:24:24.31,Captions-207+,,0,0,0,,{\pos(1461.61,550.32)\frz10\org(1473.64,619.93)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.77\fscy113.77\fade(255,0,255,-460,-109,3620,3620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.31,0:24:24.35,Captions-207+,,0,0,0,,{\pos(1461.44,550.31)\frz10\org(1473.46,619.89)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.74\fscy113.74\fade(255,0,255,-500,-149,3580,3580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.35,0:24:24.40,Captions-207+,,0,0,0,,{\pos(1461.31,550.26)\frz10\org(1473.33,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.72\fscy113.72\fade(255,0,255,-540,-189,3540,3540)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.40,0:24:24.44,Captions-207+,,0,0,0,,{\pos(1461.03,550.31)\frz10\org(1473.04,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.64\fscy113.64\fade(255,0,255,-590,-239,3490,3490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.44,0:24:24.48,Captions-207+,,0,0,0,,{\pos(1460.9,550.26)\frz10\org(1472.91,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.62\fscy113.62\fade(255,0,255,-630,-279,3450,3450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.48,0:24:24.52,Captions-207+,,0,0,0,,{\pos(1460.64,550.3)\frz10\org(1472.64,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.55\fscy113.55\fade(255,0,255,-670,-319,3410,3410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.52,0:24:24.56,Captions-207+,,0,0,0,,{\pos(1460.42,550.32)\frz10\org(1472.42,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.49\fscy113.49\fade(255,0,255,-710,-359,3370,3370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.56,0:24:24.60,Captions-207+,,0,0,0,,{\pos(1460.13,550.37)\frz10\org(1472.12,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.41\fscy113.41\fade(255,0,255,-750,-399,3330,3330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.60,0:24:24.65,Captions-207+,,0,0,0,,{\pos(1459.93,550.37)\frz10\org(1471.92,619.72)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.36\fscy113.36\fade(255,0,255,-790,-439,3290,3290)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.65,0:24:24.69,Captions-207+,,0,0,0,,{\pos(1459.57,550.4)\frz10\org(1471.55,619.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.27\fscy113.27\fade(255,0,255,-840,-489,3240,3240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.69,0:24:24.73,Captions-207+,,0,0,0,,{\pos(1459.42,550.46)\frz10\org(1471.39,619.73)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.22\fscy113.22\fade(255,0,255,-880,-529,3200,3200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.73,0:24:24.77,Captions-207+,,0,0,0,,{\pos(1459.28,550.4)\frz10\org(1471.25,619.66)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-920,-569,3160,3160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.77,0:24:24.81,Captions-207+,,0,0,0,,{\pos(1459.19,550.33)\frz10\org(1471.16,619.59)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.21\fscy113.21\fade(255,0,255,-960,-609,3120,3120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.81,0:24:24.85,Captions-207+,,0,0,0,,{\pos(1459.07,550.27)\frz10\org(1471.04,619.53)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-1000,-649,3080,3080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.85,0:24:24.90,Captions-207+,,0,0,0,,{\pos(1458.91,550.25)\frz10\org(1470.87,619.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.16\fscy113.16\fade(255,0,255,-1040,-689,3040,3040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.90,0:24:24.94,Captions-207+,,0,0,0,,{\pos(1458.71,550.24)\frz10\org(1470.67,619.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.12\fscy113.12\fade(255,0,255,-1090,-739,2990,2990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.94,0:24:24.98,Captions-207+,,0,0,0,,{\pos(1458.6,550.18)\frz10\org(1470.56,619.38)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.11\fscy113.11\fade(255,0,255,-1130,-779,2950,2950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.98,0:24:25.02,Captions-207+,,0,0,0,,{\pos(1458.4,550.18)\frz10\org(1470.36,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.06\fscy113.06\fade(255,0,255,-1170,-819,2910,2910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.02,0:24:25.06,Captions-207+,,0,0,0,,{\pos(1458.06,550.26)\frz10\org(1470.01,619.37)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.96\fscy112.96\fade(255,0,255,-1210,-859,2870,2870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.06,0:24:25.11,Captions-207+,,0,0,0,,{\pos(1457.84,550.28)\frz10\org(1469.78,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.9\fscy112.9\fade(255,0,255,-1250,-899,2830,2830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.11,0:24:25.15,Captions-207+,,0,0,0,,{\pos(1457.56,550.33)\frz10\org(1469.49,619.36)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.82\fscy112.82\fade(255,0,255,-1300,-949,2780,2780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.15,0:24:25.19,Captions-207+,,0,0,0,,{\pos(1457.31,550.37)\frz10\org(1469.23,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.76\fscy112.76\fade(255,0,255,-1340,-989,2740,2740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.19,0:24:25.23,Captions-207+,,0,0,0,,{\pos(1457.07,550.38)\frz10\org(1468.99,619.33)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.69\fscy112.69\fade(255,0,255,-1380,-1029,2700,2700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.23,0:24:25.27,Captions-207+,,0,0,0,,{\pos(1456.9,550.37)\frz10\org(1468.81,619.3)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.66\fscy112.66\fade(255,0,255,-1420,-1069,2660,2660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.27,0:24:25.31,Captions-207+,,0,0,0,,{\pos(1456.68,550.37)\frz10\org(1468.59,619.26)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.61\fscy112.61\fade(255,0,255,-1460,-1109,2620,2620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.31,0:24:25.36,Captions-207+,,0,0,0,,{\pos(1456.51,550.36)\frz10\org(1468.41,619.24)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.57\fscy112.57\fade(255,0,255,-1500,-1149,2580,2580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.36,0:24:25.40,Captions-207+,,0,0,0,,{\pos(1456.32,550.36)\frz10\org(1468.22,619.21)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.53\fscy112.53\fade(255,0,255,-1550,-1199,2530,2530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.40,0:24:25.44,Captions-207+,,0,0,0,,{\pos(1456.22,550.3)\frz10\org(1468.12,619.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.52\fscy112.52\fade(255,0,255,-1590,-1239,2490,2490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.44,0:24:25.48,Captions-207+,,0,0,0,,{\pos(1456.02,550.3)\frz10\org(1467.91,619.12)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1630,-1279,2450,2450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.48,0:24:25.52,Captions-207+,,0,0,0,,{\pos(1455.92,550.24)\frz10\org(1467.82,619.05)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1670,-1319,2410,2410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.52,0:24:25.56,Captions-207+,,0,0,0,,{\pos(1455.75,550.23)\frz10\org(1467.64,619.02)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.44\fscy112.44\fade(255,0,255,-1710,-1359,2370,2370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.56,0:24:25.61,Captions-207+,,0,0,0,,{\pos(1455.59,550.19)\frz10\org(1467.48,618.97)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.41\fscy112.41\fade(255,0,255,-1750,-1399,2330,2330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.61,0:24:25.65,Captions-207+,,0,0,0,,{\pos(1455.45,550.15)\frz10\org(1467.34,618.91)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.39\fscy112.39\fade(255,0,255,-1800,-1449,2280,2280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.65,0:24:25.69,Captions-207+,,0,0,0,,{\pos(1455.28,550.13)\frz10\org(1467.16,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.35\fscy112.35\fade(255,0,255,-1840,-1489,2240,2240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.69,0:24:25.73,Captions-207+,,0,0,0,,{\pos(1454.99,550.19)\frz10\org(1466.86,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.27\fscy112.27\fade(255,0,255,-1880,-1529,2200,2200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.73,0:24:25.77,Captions-207+,,0,0,0,,{\pos(1454.77,550.19)\frz10\org(1466.64,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.22\fscy112.22\fade(255,0,255,-1920,-1569,2160,2160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.77,0:24:25.81,Captions-207+,,0,0,0,,{\pos(1454.51,550.23)\frz10\org(1466.36,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.14\fscy112.14\fade(255,0,255,-1960,-1609,2120,2120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.81,0:24:25.86,Captions-207+,,0,0,0,,{\pos(1454.32,550.23)\frz10\org(1466.17,618.81)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.1\fscy112.1\fade(255,0,255,-2000,-1649,2080,2080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.86,0:24:25.90,Captions-207+,,0,0,0,,{\pos(1454.07,550.25)\frz10\org(1465.92,618.8)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.03\fscy112.03\fade(255,0,255,-2050,-1699,2030,2030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.90,0:24:25.94,Captions-207+,,0,0,0,,{\pos(1453.93,550.22)\frz10\org(1465.77,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.01\fscy112.01\fade(255,0,255,-2090,-1739,1990,1990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.94,0:24:25.98,Captions-207+,,0,0,0,,{\pos(1453.68,550.26)\frz10\org(1465.51,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.94\fscy111.94\fade(255,0,255,-2130,-1779,1950,1950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.98,0:24:26.02,Captions-207+,,0,0,0,,{\pos(1453.54,550.23)\frz10\org(1465.37,618.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.92\fscy111.92\fade(255,0,255,-2170,-1819,1910,1910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.02,0:24:26.06,Captions-207+,,0,0,0,,{\pos(1453.41,550.19)\frz10\org(1465.24,618.65)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.9\fscy111.9\fade(255,0,255,-2210,-1859,1870,1870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.06,0:24:26.11,Captions-207+,,0,0,0,,{\pos(1453.24,550.16)\frz10\org(1465.07,618.6)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.87\fscy111.87\fade(255,0,255,-2250,-1899,1830,1830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.11,0:24:26.15,Captions-207+,,0,0,0,,{\pos(1453.13,550.11)\frz10\org(1464.96,618.55)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.86\fscy111.86\fade(255,0,255,-2300,-1949,1780,1780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.15,0:24:26.19,Captions-207+,,0,0,0,,{\pos(1452.94,550.11)\frz10\org(1464.77,618.52)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.82\fscy111.82\fade(255,0,255,-2340,-1989,1740,1740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.19,0:24:26.23,Captions-207+,,0,0,0,,{\pos(1452.74,550.1)\frz10\org(1464.56,618.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.77\fscy111.77\fade(255,0,255,-2380,-2029,1700,1700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.23,0:24:26.27,Captions-207+,,0,0,0,,{\pos(1452.57,550.09)\frz10\org(1464.38,618.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.74\fscy111.74\fade(255,0,255,-2420,-2069,1660,1660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.27,0:24:26.31,Captions-207+,,0,0,0,,{\pos(1452.35,550.1)\frz10\org(1464.16,618.43)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.68\fscy111.68\fade(255,0,255,-2460,-2109,1620,1620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.31,0:24:26.36,Captions-207+,,0,0,0,,{\pos(1452.15,550.09)\frz10\org(1463.96,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.64\fscy111.64\fade(255,0,255,-2500,-2149,1580,1580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.36,0:24:26.40,Captions-207+,,0,0,0,,{\pos(1451.89,550.13)\frz10\org(1463.68,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.57\fscy111.57\fade(255,0,255,-2550,-2199,1530,1530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.40,0:24:26.44,Captions-207+,,0,0,0,,{\pos(1451.72,550.11)\frz10\org(1463.51,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.53\fscy111.53\fade(255,0,255,-2590,-2239,1490,1490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.44,0:24:26.48,Captions-207+,,0,0,0,,{\pos(1451.44,550.16)\frz10\org(1463.22,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.45\fscy111.45\fade(255,0,255,-2630,-2279,1450,1450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.48,0:24:26.52,Captions-207+,,0,0,0,,{\pos(1451.16,550.22)\frz10\org(1462.93,618.36)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.37\fscy111.37\fade(255,0,255,-2670,-2319,1410,1410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.52,0:24:26.56,Captions-207+,,0,0,0,,{\pos(1450.92,550.23)\frz10\org(1462.69,618.33)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.31\fscy111.31\fade(255,0,255,-2710,-2359,1370,1370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.56,0:24:26.61,Captions-207+,,0,0,0,,{\pos(1450.78,550.21)\frz10\org(1462.54,618.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.28\fscy111.28\fade(255,0,255,-2750,-2399,1330,1330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.61,0:24:26.65,Captions-207+,,0,0,0,,{\pos(1450.53,550.24)\frz10\org(1462.29,618.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.22\fscy111.22\fade(255,0,255,-2800,-2449,1280,1280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.65,0:24:26.69,Captions-207+,,0,0,0,,{\pos(1450.39,550.22)\frz10\org(1462.14,618.25)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.19\fscy111.19\fade(255,0,255,-2840,-2489,1240,1240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.69,0:24:26.73,Captions-207+,,0,0,0,,{\pos(1450.23,550.2)\frz10\org(1461.98,618.21)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2880,-2529,1200,1200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.73,0:24:26.77,Captions-207+,,0,0,0,,{\pos(1450.15,550.12)\frz10\org(1461.9,618.13)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2920,-2569,1160,1160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.77,0:24:26.82,Captions-207+,,0,0,0,,{\pos(1449.99,550.1)\frz10\org(1461.74,618.09)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.13\fscy111.13\fade(255,0,255,-2960,-2609,1120,1120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.82,0:24:26.86,Captions-207+,,0,0,0,,{\pos(1449.88,550.03)\frz10\org(1461.63,618.02)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.12\fscy111.12\fade(255,0,255,-3010,-2659,1070,1070)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.86,0:24:26.90,Captions-207+,,0,0,0,,{\pos(1449.69,550.03)\frz10\org(1461.44,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.08\fscy111.08\fade(255,0,255,-3050,-2699,1030,1030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.90,0:24:26.94,Captions-207+,,0,0,0,,{\pos(1449.41,550.07)\frz10\org(1461.15,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.01\fscy111.01\fade(255,0,255,-3090,-2739,990,990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.94,0:24:26.98,Captions-207+,,0,0,0,,{\pos(1449.26,550.05)\frz10\org(1461,617.95)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.98\fscy110.98\fade(255,0,255,-3130,-2779,950,950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.98,0:24:27.02,Captions-207+,,0,0,0,,{\pos(1449.05,550.06)\frz10\org(1460.77,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.93\fscy110.93\fade(255,0,255,-3170,-2819,910,910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.02,0:24:27.07,Captions-207+,,0,0,0,,{\pos(1448.76,550.11)\frz10\org(1460.48,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.85\fscy110.85\fade(255,0,255,-3210,-2859,870,870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.07,0:24:27.11,Captions-207+,,0,0,0,,{\pos(1448.54,550.12)\frz10\org(1460.25,617.91)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.79\fscy110.79\fade(255,0,255,-3260,-2909,820,820)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.11,0:24:27.15,Captions-207+,,0,0,0,,{\pos(1448.31,550.15)\frz10\org(1460.02,617.9)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.73\fscy110.73\fade(255,0,255,-3300,-2949,780,780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.15,0:24:27.19,Captions-207+,,0,0,0,,{\pos(1448.15,550.13)\frz10\org(1459.85,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.7\fscy110.7\fade(255,0,255,-3340,-2989,740,740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.19,0:24:27.23,Captions-207+,,0,0,0,,{\pos(1447.89,550.18)\frz10\org(1459.59,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.63\fscy110.63\fade(255,0,255,-3380,-3029,700,700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.23,0:24:27.27,Captions-207+,,0,0,0,,{\pos(1447.69,550.19)\frz10\org(1459.39,617.84)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.58\fscy110.58\fade(255,0,255,-3420,-3069,660,660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.27,0:24:27.32,Captions-207+,,0,0,0,,{\pos(1447.51,550.19)\frz10\org(1459.2,617.81)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3460,-3109,620,620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.32,0:24:27.36,Captions-207+,,0,0,0,,{\pos(1447.43,550.12)\frz10\org(1459.11,617.74)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3510,-3159,570,570)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.36,0:24:27.40,Captions-207+,,0,0,0,,{\pos(1447.19,550.14)\frz10\org(1458.87,617.73)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.47\fscy110.47\fade(255,0,255,-3550,-3199,530,530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.40,0:24:27.44,Captions-207+,,0,0,0,,{\pos(1447.02,550.12)\frz10\org(1458.7,617.69)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.43\fscy110.43\fade(255,0,255,-3590,-3239,490,490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.44,0:24:27.48,Captions-207+,,0,0,0,,{\pos(1446.9,550.07)\frz10\org(1458.58,617.63)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.42\fscy110.42\fade(255,0,255,-3630,-3279,450,450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.48,0:24:27.52,Captions-207+,,0,0,0,,{\pos(1446.71,550.05)\frz10\org(1458.38,617.58)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.38\fscy110.38\fade(255,0,255,-3670,-3319,410,410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.52,0:24:27.57,Captions-207+,,0,0,0,,{\pos(1446.6,550)\frz10\org(1458.27,617.52)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.37\fscy110.37\fade(255,0,255,-3710,-3359,370,370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.57,0:24:27.61,Captions-207+,,0,0,0,,{\pos(1446.43,549.97)\frz10\org(1458.1,617.48)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.34\fscy110.34\fade(255,0,255,-3760,-3409,320,320)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.61,0:24:27.65,Captions-207+,,0,0,0,,{\pos(1446.2,549.99)\frz10\org(1457.86,617.46)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.28\fscy110.28\fade(255,0,255,-3800,-3449,280,280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.65,0:24:27.69,Captions-207+,,0,0,0,,{\pos(1446.06,549.94)\frz10\org(1457.72,617.4)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.26\fscy110.26\fade(255,0,255,-3840,-3489,240,240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.69,0:24:27.73,Captions-207+,,0,0,0,,{\pos(1446.07,549.8)\frz10\org(1457.73,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.3\fscy110.3\fade(255,0,255,-3880,-3529,200,200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.73,0:24:27.77,Captions-207+,,0,0,0,,{\pos(1445.48,550)\frz10\org(1457.12,617.37)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.11\fscy110.11\fade(255,0,255,-3920,-3569,160,160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.77,0:24:27.82,Captions-207+,,0,0,0,,{\pos(1445.43,549.92)\frz10\org(1457.07,617.29)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.13\fscy110.13\fade(255,0,255,-3960,-3609,120,120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.82,0:24:27.86,Captions-207+,,0,0,0,,{\pos(1445.25,549.93)\frz10\org(1456.89,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.08\fscy110.08\fade(255,0,255,-4010,-3659,70,70)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.86,0:24:27.90,Captions-207+,,0,0,0,,{\pos(1445,550)\frz10\org(1456.63,617.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fade(255,0,255,-4050,-3699,30,30)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.81,0:24:23.85,Captions-207+,,0,0,0,,{\pos(1463.78,550.36)\frz10\org(1475.86,620.27)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.26\fscy114.26\fade(255,0,255,0,351,4080,4080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.85,0:24:23.90,Captions-207+,,0,0,0,,{\pos(1463.59,550.35)\frz10\org(1475.66,620.23)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.22\fscy114.22\fade(255,0,255,-40,311,4040,4040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.90,0:24:23.94,Captions-207+,,0,0,0,,{\pos(1463.4,550.35)\frz10\org(1475.47,620.2)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.18\fscy114.18\fade(255,0,255,-90,261,3990,3990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.94,0:24:23.98,Captions-207+,,0,0,0,,{\pos(1463.21,550.34)\frz10\org(1475.28,620.17)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.13\fscy114.13\fade(255,0,255,-130,221,3950,3950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.98,0:24:24.02,Captions-207+,,0,0,0,,{\pos(1462.99,550.35)\frz10\org(1475.05,620.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.08\fscy114.08\fade(255,0,255,-170,181,3910,3910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.02,0:24:24.06,Captions-207+,,0,0,0,,{\pos(1462.8,550.34)\frz10\org(1474.86,620.11)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.04\fscy114.04\fade(255,0,255,-210,141,3870,3870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.06,0:24:24.10,Captions-207+,,0,0,0,,{\pos(1462.66,550.31)\frz10\org(1474.71,620.07)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.02\fscy114.02\fade(255,0,255,-250,101,3830,3830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.10,0:24:24.15,Captions-207+,,0,0,0,,{\pos(1462.48,550.29)\frz10\org(1474.53,620.03)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.98\fscy113.98\fade(255,0,255,-290,61,3790,3790)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.15,0:24:24.19,Captions-207+,,0,0,0,,{\pos(1462.24,550.31)\frz10\org(1474.29,620.01)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.92\fscy113.92\fade(255,0,255,-340,11,3740,3740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.19,0:24:24.23,Captions-207+,,0,0,0,,{\pos(1462,550.34)\frz10\org(1474.04,620)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.86\fscy113.86\fade(255,0,255,-380,-29,3700,3700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.23,0:24:24.27,Captions-207+,,0,0,0,,{\pos(1461.82,550.32)\frz10\org(1473.86,619.96)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.82\fscy113.82\fade(255,0,255,-420,-69,3660,3660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.27,0:24:24.31,Captions-207+,,0,0,0,,{\pos(1461.61,550.32)\frz10\org(1473.64,619.93)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.77\fscy113.77\fade(255,0,255,-460,-109,3620,3620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.31,0:24:24.35,Captions-207+,,0,0,0,,{\pos(1461.44,550.31)\frz10\org(1473.46,619.89)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.74\fscy113.74\fade(255,0,255,-500,-149,3580,3580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.35,0:24:24.40,Captions-207+,,0,0,0,,{\pos(1461.31,550.26)\frz10\org(1473.33,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.72\fscy113.72\fade(255,0,255,-540,-189,3540,3540)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.40,0:24:24.44,Captions-207+,,0,0,0,,{\pos(1461.03,550.31)\frz10\org(1473.04,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.64\fscy113.64\fade(255,0,255,-590,-239,3490,3490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.44,0:24:24.48,Captions-207+,,0,0,0,,{\pos(1460.9,550.26)\frz10\org(1472.91,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.62\fscy113.62\fade(255,0,255,-630,-279,3450,3450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.48,0:24:24.52,Captions-207+,,0,0,0,,{\pos(1460.64,550.3)\frz10\org(1472.64,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.55\fscy113.55\fade(255,0,255,-670,-319,3410,3410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.52,0:24:24.56,Captions-207+,,0,0,0,,{\pos(1460.42,550.32)\frz10\org(1472.42,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.49\fscy113.49\fade(255,0,255,-710,-359,3370,3370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.56,0:24:24.60,Captions-207+,,0,0,0,,{\pos(1460.13,550.37)\frz10\org(1472.12,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.41\fscy113.41\fade(255,0,255,-750,-399,3330,3330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.60,0:24:24.65,Captions-207+,,0,0,0,,{\pos(1459.93,550.37)\frz10\org(1471.92,619.72)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.36\fscy113.36\fade(255,0,255,-790,-439,3290,3290)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.65,0:24:24.69,Captions-207+,,0,0,0,,{\pos(1459.57,550.4)\frz10\org(1471.55,619.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.27\fscy113.27\fade(255,0,255,-840,-489,3240,3240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.69,0:24:24.73,Captions-207+,,0,0,0,,{\pos(1459.42,550.46)\frz10\org(1471.39,619.73)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.22\fscy113.22\fade(255,0,255,-880,-529,3200,3200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.73,0:24:24.77,Captions-207+,,0,0,0,,{\pos(1459.28,550.4)\frz10\org(1471.25,619.66)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-920,-569,3160,3160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.77,0:24:24.81,Captions-207+,,0,0,0,,{\pos(1459.19,550.33)\frz10\org(1471.16,619.59)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.21\fscy113.21\fade(255,0,255,-960,-609,3120,3120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.81,0:24:24.85,Captions-207+,,0,0,0,,{\pos(1459.07,550.27)\frz10\org(1471.04,619.53)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-1000,-649,3080,3080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.85,0:24:24.90,Captions-207+,,0,0,0,,{\pos(1458.91,550.25)\frz10\org(1470.87,619.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.16\fscy113.16\fade(255,0,255,-1040,-689,3040,3040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.90,0:24:24.94,Captions-207+,,0,0,0,,{\pos(1458.71,550.24)\frz10\org(1470.67,619.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.12\fscy113.12\fade(255,0,255,-1090,-739,2990,2990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.94,0:24:24.98,Captions-207+,,0,0,0,,{\pos(1458.6,550.18)\frz10\org(1470.56,619.38)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.11\fscy113.11\fade(255,0,255,-1130,-779,2950,2950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.98,0:24:25.02,Captions-207+,,0,0,0,,{\pos(1458.4,550.18)\frz10\org(1470.36,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.06\fscy113.06\fade(255,0,255,-1170,-819,2910,2910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.02,0:24:25.06,Captions-207+,,0,0,0,,{\pos(1458.06,550.26)\frz10\org(1470.01,619.37)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.96\fscy112.96\fade(255,0,255,-1210,-859,2870,2870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.06,0:24:25.11,Captions-207+,,0,0,0,,{\pos(1457.84,550.28)\frz10\org(1469.78,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.9\fscy112.9\fade(255,0,255,-1250,-899,2830,2830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.11,0:24:25.15,Captions-207+,,0,0,0,,{\pos(1457.56,550.33)\frz10\org(1469.49,619.36)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.82\fscy112.82\fade(255,0,255,-1300,-949,2780,2780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.15,0:24:25.19,Captions-207+,,0,0,0,,{\pos(1457.31,550.37)\frz10\org(1469.23,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.76\fscy112.76\fade(255,0,255,-1340,-989,2740,2740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.19,0:24:25.23,Captions-207+,,0,0,0,,{\pos(1457.07,550.38)\frz10\org(1468.99,619.33)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.69\fscy112.69\fade(255,0,255,-1380,-1029,2700,2700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.23,0:24:25.27,Captions-207+,,0,0,0,,{\pos(1456.9,550.37)\frz10\org(1468.81,619.3)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.66\fscy112.66\fade(255,0,255,-1420,-1069,2660,2660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.27,0:24:25.31,Captions-207+,,0,0,0,,{\pos(1456.68,550.37)\frz10\org(1468.59,619.26)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.61\fscy112.61\fade(255,0,255,-1460,-1109,2620,2620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.31,0:24:25.36,Captions-207+,,0,0,0,,{\pos(1456.51,550.36)\frz10\org(1468.41,619.24)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.57\fscy112.57\fade(255,0,255,-1500,-1149,2580,2580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.36,0:24:25.40,Captions-207+,,0,0,0,,{\pos(1456.32,550.36)\frz10\org(1468.22,619.21)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.53\fscy112.53\fade(255,0,255,-1550,-1199,2530,2530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.40,0:24:25.44,Captions-207+,,0,0,0,,{\pos(1456.22,550.3)\frz10\org(1468.12,619.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.52\fscy112.52\fade(255,0,255,-1590,-1239,2490,2490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.44,0:24:25.48,Captions-207+,,0,0,0,,{\pos(1456.02,550.3)\frz10\org(1467.91,619.12)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1630,-1279,2450,2450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.48,0:24:25.52,Captions-207+,,0,0,0,,{\pos(1455.92,550.24)\frz10\org(1467.82,619.05)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1670,-1319,2410,2410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.52,0:24:25.56,Captions-207+,,0,0,0,,{\pos(1455.75,550.23)\frz10\org(1467.64,619.02)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.44\fscy112.44\fade(255,0,255,-1710,-1359,2370,2370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.56,0:24:25.61,Captions-207+,,0,0,0,,{\pos(1455.59,550.19)\frz10\org(1467.48,618.97)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.41\fscy112.41\fade(255,0,255,-1750,-1399,2330,2330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.61,0:24:25.65,Captions-207+,,0,0,0,,{\pos(1455.45,550.15)\frz10\org(1467.34,618.91)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.39\fscy112.39\fade(255,0,255,-1800,-1449,2280,2280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.65,0:24:25.69,Captions-207+,,0,0,0,,{\pos(1455.28,550.13)\frz10\org(1467.16,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.35\fscy112.35\fade(255,0,255,-1840,-1489,2240,2240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.69,0:24:25.73,Captions-207+,,0,0,0,,{\pos(1454.99,550.19)\frz10\org(1466.86,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.27\fscy112.27\fade(255,0,255,-1880,-1529,2200,2200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.73,0:24:25.77,Captions-207+,,0,0,0,,{\pos(1454.77,550.19)\frz10\org(1466.64,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.22\fscy112.22\fade(255,0,255,-1920,-1569,2160,2160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.77,0:24:25.81,Captions-207+,,0,0,0,,{\pos(1454.51,550.23)\frz10\org(1466.36,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.14\fscy112.14\fade(255,0,255,-1960,-1609,2120,2120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.81,0:24:25.86,Captions-207+,,0,0,0,,{\pos(1454.32,550.23)\frz10\org(1466.17,618.81)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.1\fscy112.1\fade(255,0,255,-2000,-1649,2080,2080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.86,0:24:25.90,Captions-207+,,0,0,0,,{\pos(1454.07,550.25)\frz10\org(1465.92,618.8)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.03\fscy112.03\fade(255,0,255,-2050,-1699,2030,2030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.90,0:24:25.94,Captions-207+,,0,0,0,,{\pos(1453.93,550.22)\frz10\org(1465.77,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.01\fscy112.01\fade(255,0,255,-2090,-1739,1990,1990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.94,0:24:25.98,Captions-207+,,0,0,0,,{\pos(1453.68,550.26)\frz10\org(1465.51,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.94\fscy111.94\fade(255,0,255,-2130,-1779,1950,1950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.98,0:24:26.02,Captions-207+,,0,0,0,,{\pos(1453.54,550.23)\frz10\org(1465.37,618.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.92\fscy111.92\fade(255,0,255,-2170,-1819,1910,1910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.02,0:24:26.06,Captions-207+,,0,0,0,,{\pos(1453.41,550.19)\frz10\org(1465.24,618.65)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.9\fscy111.9\fade(255,0,255,-2210,-1859,1870,1870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.06,0:24:26.11,Captions-207+,,0,0,0,,{\pos(1453.24,550.16)\frz10\org(1465.07,618.6)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.87\fscy111.87\fade(255,0,255,-2250,-1899,1830,1830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.11,0:24:26.15,Captions-207+,,0,0,0,,{\pos(1453.13,550.11)\frz10\org(1464.96,618.55)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.86\fscy111.86\fade(255,0,255,-2300,-1949,1780,1780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.15,0:24:26.19,Captions-207+,,0,0,0,,{\pos(1452.94,550.11)\frz10\org(1464.77,618.52)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.82\fscy111.82\fade(255,0,255,-2340,-1989,1740,1740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.19,0:24:26.23,Captions-207+,,0,0,0,,{\pos(1452.74,550.1)\frz10\org(1464.56,618.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.77\fscy111.77\fade(255,0,255,-2380,-2029,1700,1700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.23,0:24:26.27,Captions-207+,,0,0,0,,{\pos(1452.57,550.09)\frz10\org(1464.38,618.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.74\fscy111.74\fade(255,0,255,-2420,-2069,1660,1660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.27,0:24:26.31,Captions-207+,,0,0,0,,{\pos(1452.35,550.1)\frz10\org(1464.16,618.43)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.68\fscy111.68\fade(255,0,255,-2460,-2109,1620,1620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.31,0:24:26.36,Captions-207+,,0,0,0,,{\pos(1452.15,550.09)\frz10\org(1463.96,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.64\fscy111.64\fade(255,0,255,-2500,-2149,1580,1580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.36,0:24:26.40,Captions-207+,,0,0,0,,{\pos(1451.89,550.13)\frz10\org(1463.68,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.57\fscy111.57\fade(255,0,255,-2550,-2199,1530,1530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.40,0:24:26.44,Captions-207+,,0,0,0,,{\pos(1451.72,550.11)\frz10\org(1463.51,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.53\fscy111.53\fade(255,0,255,-2590,-2239,1490,1490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.44,0:24:26.48,Captions-207+,,0,0,0,,{\pos(1451.44,550.16)\frz10\org(1463.22,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.45\fscy111.45\fade(255,0,255,-2630,-2279,1450,1450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.48,0:24:26.52,Captions-207+,,0,0,0,,{\pos(1451.16,550.22)\frz10\org(1462.93,618.36)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.37\fscy111.37\fade(255,0,255,-2670,-2319,1410,1410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.52,0:24:26.56,Captions-207+,,0,0,0,,{\pos(1450.92,550.23)\frz10\org(1462.69,618.33)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.31\fscy111.31\fade(255,0,255,-2710,-2359,1370,1370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.56,0:24:26.61,Captions-207+,,0,0,0,,{\pos(1450.78,550.21)\frz10\org(1462.54,618.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.28\fscy111.28\fade(255,0,255,-2750,-2399,1330,1330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.61,0:24:26.65,Captions-207+,,0,0,0,,{\pos(1450.53,550.24)\frz10\org(1462.29,618.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.22\fscy111.22\fade(255,0,255,-2800,-2449,1280,1280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.65,0:24:26.69,Captions-207+,,0,0,0,,{\pos(1450.39,550.22)\frz10\org(1462.14,618.25)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.19\fscy111.19\fade(255,0,255,-2840,-2489,1240,1240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.69,0:24:26.73,Captions-207+,,0,0,0,,{\pos(1450.23,550.2)\frz10\org(1461.98,618.21)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2880,-2529,1200,1200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.73,0:24:26.77,Captions-207+,,0,0,0,,{\pos(1450.15,550.12)\frz10\org(1461.9,618.13)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2920,-2569,1160,1160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.77,0:24:26.82,Captions-207+,,0,0,0,,{\pos(1449.99,550.1)\frz10\org(1461.74,618.09)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.13\fscy111.13\fade(255,0,255,-2960,-2609,1120,1120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.82,0:24:26.86,Captions-207+,,0,0,0,,{\pos(1449.88,550.03)\frz10\org(1461.63,618.02)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.12\fscy111.12\fade(255,0,255,-3010,-2659,1070,1070)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.86,0:24:26.90,Captions-207+,,0,0,0,,{\pos(1449.69,550.03)\frz10\org(1461.44,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.08\fscy111.08\fade(255,0,255,-3050,-2699,1030,1030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.90,0:24:26.94,Captions-207+,,0,0,0,,{\pos(1449.41,550.07)\frz10\org(1461.15,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.01\fscy111.01\fade(255,0,255,-3090,-2739,990,990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.94,0:24:26.98,Captions-207+,,0,0,0,,{\pos(1449.26,550.05)\frz10\org(1461,617.95)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.98\fscy110.98\fade(255,0,255,-3130,-2779,950,950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.98,0:24:27.02,Captions-207+,,0,0,0,,{\pos(1449.05,550.06)\frz10\org(1460.77,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.93\fscy110.93\fade(255,0,255,-3170,-2819,910,910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.02,0:24:27.07,Captions-207+,,0,0,0,,{\pos(1448.76,550.11)\frz10\org(1460.48,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.85\fscy110.85\fade(255,0,255,-3210,-2859,870,870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.07,0:24:27.11,Captions-207+,,0,0,0,,{\pos(1448.54,550.12)\frz10\org(1460.25,617.91)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.79\fscy110.79\fade(255,0,255,-3260,-2909,820,820)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.11,0:24:27.15,Captions-207+,,0,0,0,,{\pos(1448.31,550.15)\frz10\org(1460.02,617.9)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.73\fscy110.73\fade(255,0,255,-3300,-2949,780,780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.15,0:24:27.19,Captions-207+,,0,0,0,,{\pos(1448.15,550.13)\frz10\org(1459.85,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.7\fscy110.7\fade(255,0,255,-3340,-2989,740,740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.19,0:24:27.23,Captions-207+,,0,0,0,,{\pos(1447.89,550.18)\frz10\org(1459.59,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.63\fscy110.63\fade(255,0,255,-3380,-3029,700,700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.23,0:24:27.27,Captions-207+,,0,0,0,,{\pos(1447.69,550.19)\frz10\org(1459.39,617.84)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.58\fscy110.58\fade(255,0,255,-3420,-3069,660,660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.27,0:24:27.32,Captions-207+,,0,0,0,,{\pos(1447.51,550.19)\frz10\org(1459.2,617.81)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3460,-3109,620,620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.32,0:24:27.36,Captions-207+,,0,0,0,,{\pos(1447.43,550.12)\frz10\org(1459.11,617.74)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3510,-3159,570,570)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.36,0:24:27.40,Captions-207+,,0,0,0,,{\pos(1447.19,550.14)\frz10\org(1458.87,617.73)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.47\fscy110.47\fade(255,0,255,-3550,-3199,530,530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.40,0:24:27.44,Captions-207+,,0,0,0,,{\pos(1447.02,550.12)\frz10\org(1458.7,617.69)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.43\fscy110.43\fade(255,0,255,-3590,-3239,490,490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.44,0:24:27.48,Captions-207+,,0,0,0,,{\pos(1446.9,550.07)\frz10\org(1458.58,617.63)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.42\fscy110.42\fade(255,0,255,-3630,-3279,450,450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.48,0:24:27.52,Captions-207+,,0,0,0,,{\pos(1446.71,550.05)\frz10\org(1458.38,617.58)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.38\fscy110.38\fade(255,0,255,-3670,-3319,410,410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.52,0:24:27.57,Captions-207+,,0,0,0,,{\pos(1446.6,550)\frz10\org(1458.27,617.52)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.37\fscy110.37\fade(255,0,255,-3710,-3359,370,370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.57,0:24:27.61,Captions-207+,,0,0,0,,{\pos(1446.43,549.97)\frz10\org(1458.1,617.48)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.34\fscy110.34\fade(255,0,255,-3760,-3409,320,320)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.61,0:24:27.65,Captions-207+,,0,0,0,,{\pos(1446.2,549.99)\frz10\org(1457.86,617.46)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.28\fscy110.28\fade(255,0,255,-3800,-3449,280,280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.65,0:24:27.69,Captions-207+,,0,0,0,,{\pos(1446.06,549.94)\frz10\org(1457.72,617.4)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.26\fscy110.26\fade(255,0,255,-3840,-3489,240,240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.69,0:24:27.73,Captions-207+,,0,0,0,,{\pos(1446.07,549.8)\frz10\org(1457.73,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.3\fscy110.3\fade(255,0,255,-3880,-3529,200,200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.73,0:24:27.77,Captions-207+,,0,0,0,,{\pos(1445.48,550)\frz10\org(1457.12,617.37)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.11\fscy110.11\fade(255,0,255,-3920,-3569,160,160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.77,0:24:27.82,Captions-207+,,0,0,0,,{\pos(1445.43,549.92)\frz10\org(1457.07,617.29)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.13\fscy110.13\fade(255,0,255,-3960,-3609,120,120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.82,0:24:27.86,Captions-207+,,0,0,0,,{\pos(1445.25,549.93)\frz10\org(1456.89,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.08\fscy110.08\fade(255,0,255,-4010,-3659,70,70)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.86,0:24:27.90,Captions-207+,,0,0,0,,{\pos(1445,550)\frz10\org(1456.63,617.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fade(255,0,255,-4050,-3699,30,30)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.81,0:24:23.85,Captions-207+,,0,0,0,,{\pos(1463.78,550.36)\frz10\org(1475.86,620.27)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.26\fscy114.26\fade(255,0,255,0,351,4080,4080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.85,0:24:23.90,Captions-207+,,0,0,0,,{\pos(1463.59,550.35)\frz10\org(1475.66,620.23)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.22\fscy114.22\fade(255,0,255,-40,311,4040,4040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.90,0:24:23.94,Captions-207+,,0,0,0,,{\pos(1463.4,550.35)\frz10\org(1475.47,620.2)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.18\fscy114.18\fade(255,0,255,-90,261,3990,3990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.94,0:24:23.98,Captions-207+,,0,0,0,,{\pos(1463.21,550.34)\frz10\org(1475.28,620.17)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.13\fscy114.13\fade(255,0,255,-130,221,3950,3950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:23.98,0:24:24.02,Captions-207+,,0,0,0,,{\pos(1462.99,550.35)\frz10\org(1475.05,620.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.08\fscy114.08\fade(255,0,255,-170,181,3910,3910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.02,0:24:24.06,Captions-207+,,0,0,0,,{\pos(1462.8,550.34)\frz10\org(1474.86,620.11)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.04\fscy114.04\fade(255,0,255,-210,141,3870,3870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.06,0:24:24.10,Captions-207+,,0,0,0,,{\pos(1462.66,550.31)\frz10\org(1474.71,620.07)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx114.02\fscy114.02\fade(255,0,255,-250,101,3830,3830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.10,0:24:24.15,Captions-207+,,0,0,0,,{\pos(1462.48,550.29)\frz10\org(1474.53,620.03)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.98\fscy113.98\fade(255,0,255,-290,61,3790,3790)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.15,0:24:24.19,Captions-207+,,0,0,0,,{\pos(1462.24,550.31)\frz10\org(1474.29,620.01)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.92\fscy113.92\fade(255,0,255,-340,11,3740,3740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.19,0:24:24.23,Captions-207+,,0,0,0,,{\pos(1462,550.34)\frz10\org(1474.04,620)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.86\fscy113.86\fade(255,0,255,-380,-29,3700,3700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.23,0:24:24.27,Captions-207+,,0,0,0,,{\pos(1461.82,550.32)\frz10\org(1473.86,619.96)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.82\fscy113.82\fade(255,0,255,-420,-69,3660,3660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.27,0:24:24.31,Captions-207+,,0,0,0,,{\pos(1461.61,550.32)\frz10\org(1473.64,619.93)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.77\fscy113.77\fade(255,0,255,-460,-109,3620,3620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.31,0:24:24.35,Captions-207+,,0,0,0,,{\pos(1461.44,550.31)\frz10\org(1473.46,619.89)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.74\fscy113.74\fade(255,0,255,-500,-149,3580,3580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.35,0:24:24.40,Captions-207+,,0,0,0,,{\pos(1461.31,550.26)\frz10\org(1473.33,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.72\fscy113.72\fade(255,0,255,-540,-189,3540,3540)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.40,0:24:24.44,Captions-207+,,0,0,0,,{\pos(1461.03,550.31)\frz10\org(1473.04,619.83)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.64\fscy113.64\fade(255,0,255,-590,-239,3490,3490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.44,0:24:24.48,Captions-207+,,0,0,0,,{\pos(1460.9,550.26)\frz10\org(1472.91,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.62\fscy113.62\fade(255,0,255,-630,-279,3450,3450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.48,0:24:24.52,Captions-207+,,0,0,0,,{\pos(1460.64,550.3)\frz10\org(1472.64,619.77)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.55\fscy113.55\fade(255,0,255,-670,-319,3410,3410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.52,0:24:24.56,Captions-207+,,0,0,0,,{\pos(1460.42,550.32)\frz10\org(1472.42,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.49\fscy113.49\fade(255,0,255,-710,-359,3370,3370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.56,0:24:24.60,Captions-207+,,0,0,0,,{\pos(1460.13,550.37)\frz10\org(1472.12,619.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.41\fscy113.41\fade(255,0,255,-750,-399,3330,3330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.60,0:24:24.65,Captions-207+,,0,0,0,,{\pos(1459.93,550.37)\frz10\org(1471.92,619.72)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.36\fscy113.36\fade(255,0,255,-790,-439,3290,3290)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.65,0:24:24.69,Captions-207+,,0,0,0,,{\pos(1459.57,550.4)\frz10\org(1471.55,619.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.27\fscy113.27\fade(255,0,255,-840,-489,3240,3240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.69,0:24:24.73,Captions-207+,,0,0,0,,{\pos(1459.42,550.46)\frz10\org(1471.39,619.73)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.22\fscy113.22\fade(255,0,255,-880,-529,3200,3200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.73,0:24:24.77,Captions-207+,,0,0,0,,{\pos(1459.28,550.4)\frz10\org(1471.25,619.66)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-920,-569,3160,3160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.77,0:24:24.81,Captions-207+,,0,0,0,,{\pos(1459.19,550.33)\frz10\org(1471.16,619.59)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.21\fscy113.21\fade(255,0,255,-960,-609,3120,3120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.81,0:24:24.85,Captions-207+,,0,0,0,,{\pos(1459.07,550.27)\frz10\org(1471.04,619.53)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.2\fscy113.2\fade(255,0,255,-1000,-649,3080,3080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.85,0:24:24.90,Captions-207+,,0,0,0,,{\pos(1458.91,550.25)\frz10\org(1470.87,619.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.16\fscy113.16\fade(255,0,255,-1040,-689,3040,3040)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.90,0:24:24.94,Captions-207+,,0,0,0,,{\pos(1458.71,550.24)\frz10\org(1470.67,619.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.12\fscy113.12\fade(255,0,255,-1090,-739,2990,2990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.94,0:24:24.98,Captions-207+,,0,0,0,,{\pos(1458.6,550.18)\frz10\org(1470.56,619.38)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.11\fscy113.11\fade(255,0,255,-1130,-779,2950,2950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:24.98,0:24:25.02,Captions-207+,,0,0,0,,{\pos(1458.4,550.18)\frz10\org(1470.36,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx113.06\fscy113.06\fade(255,0,255,-1170,-819,2910,2910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.02,0:24:25.06,Captions-207+,,0,0,0,,{\pos(1458.06,550.26)\frz10\org(1470.01,619.37)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.96\fscy112.96\fade(255,0,255,-1210,-859,2870,2870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.06,0:24:25.11,Captions-207+,,0,0,0,,{\pos(1457.84,550.28)\frz10\org(1469.78,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.9\fscy112.9\fade(255,0,255,-1250,-899,2830,2830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.11,0:24:25.15,Captions-207+,,0,0,0,,{\pos(1457.56,550.33)\frz10\org(1469.49,619.36)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.82\fscy112.82\fade(255,0,255,-1300,-949,2780,2780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.15,0:24:25.19,Captions-207+,,0,0,0,,{\pos(1457.31,550.37)\frz10\org(1469.23,619.35)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.76\fscy112.76\fade(255,0,255,-1340,-989,2740,2740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.19,0:24:25.23,Captions-207+,,0,0,0,,{\pos(1457.07,550.38)\frz10\org(1468.99,619.33)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.69\fscy112.69\fade(255,0,255,-1380,-1029,2700,2700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.23,0:24:25.27,Captions-207+,,0,0,0,,{\pos(1456.9,550.37)\frz10\org(1468.81,619.3)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.66\fscy112.66\fade(255,0,255,-1420,-1069,2660,2660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.27,0:24:25.31,Captions-207+,,0,0,0,,{\pos(1456.68,550.37)\frz10\org(1468.59,619.26)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.61\fscy112.61\fade(255,0,255,-1460,-1109,2620,2620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.31,0:24:25.36,Captions-207+,,0,0,0,,{\pos(1456.51,550.36)\frz10\org(1468.41,619.24)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.57\fscy112.57\fade(255,0,255,-1500,-1149,2580,2580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.36,0:24:25.40,Captions-207+,,0,0,0,,{\pos(1456.32,550.36)\frz10\org(1468.22,619.21)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.53\fscy112.53\fade(255,0,255,-1550,-1199,2530,2530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.40,0:24:25.44,Captions-207+,,0,0,0,,{\pos(1456.22,550.3)\frz10\org(1468.12,619.14)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.52\fscy112.52\fade(255,0,255,-1590,-1239,2490,2490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.44,0:24:25.48,Captions-207+,,0,0,0,,{\pos(1456.02,550.3)\frz10\org(1467.91,619.12)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1630,-1279,2450,2450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.48,0:24:25.52,Captions-207+,,0,0,0,,{\pos(1455.92,550.24)\frz10\org(1467.82,619.05)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.47\fscy112.47\fade(255,0,255,-1670,-1319,2410,2410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.52,0:24:25.56,Captions-207+,,0,0,0,,{\pos(1455.75,550.23)\frz10\org(1467.64,619.02)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.44\fscy112.44\fade(255,0,255,-1710,-1359,2370,2370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.56,0:24:25.61,Captions-207+,,0,0,0,,{\pos(1455.59,550.19)\frz10\org(1467.48,618.97)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.41\fscy112.41\fade(255,0,255,-1750,-1399,2330,2330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.61,0:24:25.65,Captions-207+,,0,0,0,,{\pos(1455.45,550.15)\frz10\org(1467.34,618.91)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.39\fscy112.39\fade(255,0,255,-1800,-1449,2280,2280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.65,0:24:25.69,Captions-207+,,0,0,0,,{\pos(1455.28,550.13)\frz10\org(1467.16,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.35\fscy112.35\fade(255,0,255,-1840,-1489,2240,2240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.69,0:24:25.73,Captions-207+,,0,0,0,,{\pos(1454.99,550.19)\frz10\org(1466.86,618.87)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.27\fscy112.27\fade(255,0,255,-1880,-1529,2200,2200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.73,0:24:25.77,Captions-207+,,0,0,0,,{\pos(1454.77,550.19)\frz10\org(1466.64,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.22\fscy112.22\fade(255,0,255,-1920,-1569,2160,2160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.77,0:24:25.81,Captions-207+,,0,0,0,,{\pos(1454.51,550.23)\frz10\org(1466.36,618.84)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.14\fscy112.14\fade(255,0,255,-1960,-1609,2120,2120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.81,0:24:25.86,Captions-207+,,0,0,0,,{\pos(1454.32,550.23)\frz10\org(1466.17,618.81)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.1\fscy112.1\fade(255,0,255,-2000,-1649,2080,2080)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.86,0:24:25.90,Captions-207+,,0,0,0,,{\pos(1454.07,550.25)\frz10\org(1465.92,618.8)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.03\fscy112.03\fade(255,0,255,-2050,-1699,2030,2030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.90,0:24:25.94,Captions-207+,,0,0,0,,{\pos(1453.93,550.22)\frz10\org(1465.77,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx112.01\fscy112.01\fade(255,0,255,-2090,-1739,1990,1990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.94,0:24:25.98,Captions-207+,,0,0,0,,{\pos(1453.68,550.26)\frz10\org(1465.51,618.75)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.94\fscy111.94\fade(255,0,255,-2130,-1779,1950,1950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:25.98,0:24:26.02,Captions-207+,,0,0,0,,{\pos(1453.54,550.23)\frz10\org(1465.37,618.7)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.92\fscy111.92\fade(255,0,255,-2170,-1819,1910,1910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.02,0:24:26.06,Captions-207+,,0,0,0,,{\pos(1453.41,550.19)\frz10\org(1465.24,618.65)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.9\fscy111.9\fade(255,0,255,-2210,-1859,1870,1870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.06,0:24:26.11,Captions-207+,,0,0,0,,{\pos(1453.24,550.16)\frz10\org(1465.07,618.6)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.87\fscy111.87\fade(255,0,255,-2250,-1899,1830,1830)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.11,0:24:26.15,Captions-207+,,0,0,0,,{\pos(1453.13,550.11)\frz10\org(1464.96,618.55)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.86\fscy111.86\fade(255,0,255,-2300,-1949,1780,1780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.15,0:24:26.19,Captions-207+,,0,0,0,,{\pos(1452.94,550.11)\frz10\org(1464.77,618.52)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.82\fscy111.82\fade(255,0,255,-2340,-1989,1740,1740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.19,0:24:26.23,Captions-207+,,0,0,0,,{\pos(1452.74,550.1)\frz10\org(1464.56,618.48)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.77\fscy111.77\fade(255,0,255,-2380,-2029,1700,1700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.23,0:24:26.27,Captions-207+,,0,0,0,,{\pos(1452.57,550.09)\frz10\org(1464.38,618.45)\fnFOT-Greco Std DB Strp\bord0\blur0.81\c&H0E0B06&\fscx111.74\fscy111.74\fade(255,0,255,-2420,-2069,1660,1660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.27,0:24:26.31,Captions-207+,,0,0,0,,{\pos(1452.35,550.1)\frz10\org(1464.16,618.43)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.68\fscy111.68\fade(255,0,255,-2460,-2109,1620,1620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.31,0:24:26.36,Captions-207+,,0,0,0,,{\pos(1452.15,550.09)\frz10\org(1463.96,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.64\fscy111.64\fade(255,0,255,-2500,-2149,1580,1580)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.36,0:24:26.40,Captions-207+,,0,0,0,,{\pos(1451.89,550.13)\frz10\org(1463.68,618.39)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.57\fscy111.57\fade(255,0,255,-2550,-2199,1530,1530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.40,0:24:26.44,Captions-207+,,0,0,0,,{\pos(1451.72,550.11)\frz10\org(1463.51,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.53\fscy111.53\fade(255,0,255,-2590,-2239,1490,1490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.44,0:24:26.48,Captions-207+,,0,0,0,,{\pos(1451.44,550.16)\frz10\org(1463.22,618.35)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.45\fscy111.45\fade(255,0,255,-2630,-2279,1450,1450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.48,0:24:26.52,Captions-207+,,0,0,0,,{\pos(1451.16,550.22)\frz10\org(1462.93,618.36)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.37\fscy111.37\fade(255,0,255,-2670,-2319,1410,1410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.52,0:24:26.56,Captions-207+,,0,0,0,,{\pos(1450.92,550.23)\frz10\org(1462.69,618.33)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.31\fscy111.31\fade(255,0,255,-2710,-2359,1370,1370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.56,0:24:26.61,Captions-207+,,0,0,0,,{\pos(1450.78,550.21)\frz10\org(1462.54,618.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.28\fscy111.28\fade(255,0,255,-2750,-2399,1330,1330)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.61,0:24:26.65,Captions-207+,,0,0,0,,{\pos(1450.53,550.24)\frz10\org(1462.29,618.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.22\fscy111.22\fade(255,0,255,-2800,-2449,1280,1280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.65,0:24:26.69,Captions-207+,,0,0,0,,{\pos(1450.39,550.22)\frz10\org(1462.14,618.25)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.19\fscy111.19\fade(255,0,255,-2840,-2489,1240,1240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.69,0:24:26.73,Captions-207+,,0,0,0,,{\pos(1450.23,550.2)\frz10\org(1461.98,618.21)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2880,-2529,1200,1200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.73,0:24:26.77,Captions-207+,,0,0,0,,{\pos(1450.15,550.12)\frz10\org(1461.9,618.13)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.16\fscy111.16\fade(255,0,255,-2920,-2569,1160,1160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.77,0:24:26.82,Captions-207+,,0,0,0,,{\pos(1449.99,550.1)\frz10\org(1461.74,618.09)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.13\fscy111.13\fade(255,0,255,-2960,-2609,1120,1120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.82,0:24:26.86,Captions-207+,,0,0,0,,{\pos(1449.88,550.03)\frz10\org(1461.63,618.02)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.12\fscy111.12\fade(255,0,255,-3010,-2659,1070,1070)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.86,0:24:26.90,Captions-207+,,0,0,0,,{\pos(1449.69,550.03)\frz10\org(1461.44,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.08\fscy111.08\fade(255,0,255,-3050,-2699,1030,1030)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.90,0:24:26.94,Captions-207+,,0,0,0,,{\pos(1449.41,550.07)\frz10\org(1461.15,617.99)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx111.01\fscy111.01\fade(255,0,255,-3090,-2739,990,990)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.94,0:24:26.98,Captions-207+,,0,0,0,,{\pos(1449.26,550.05)\frz10\org(1461,617.95)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.98\fscy110.98\fade(255,0,255,-3130,-2779,950,950)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:26.98,0:24:27.02,Captions-207+,,0,0,0,,{\pos(1449.05,550.06)\frz10\org(1460.77,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.93\fscy110.93\fade(255,0,255,-3170,-2819,910,910)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.02,0:24:27.07,Captions-207+,,0,0,0,,{\pos(1448.76,550.11)\frz10\org(1460.48,617.93)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.85\fscy110.85\fade(255,0,255,-3210,-2859,870,870)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.07,0:24:27.11,Captions-207+,,0,0,0,,{\pos(1448.54,550.12)\frz10\org(1460.25,617.91)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.79\fscy110.79\fade(255,0,255,-3260,-2909,820,820)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.11,0:24:27.15,Captions-207+,,0,0,0,,{\pos(1448.31,550.15)\frz10\org(1460.02,617.9)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.73\fscy110.73\fade(255,0,255,-3300,-2949,780,780)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.15,0:24:27.19,Captions-207+,,0,0,0,,{\pos(1448.15,550.13)\frz10\org(1459.85,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.7\fscy110.7\fade(255,0,255,-3340,-2989,740,740)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.19,0:24:27.23,Captions-207+,,0,0,0,,{\pos(1447.89,550.18)\frz10\org(1459.59,617.86)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.63\fscy110.63\fade(255,0,255,-3380,-3029,700,700)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.23,0:24:27.27,Captions-207+,,0,0,0,,{\pos(1447.69,550.19)\frz10\org(1459.39,617.84)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.58\fscy110.58\fade(255,0,255,-3420,-3069,660,660)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.27,0:24:27.32,Captions-207+,,0,0,0,,{\pos(1447.51,550.19)\frz10\org(1459.2,617.81)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3460,-3109,620,620)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.32,0:24:27.36,Captions-207+,,0,0,0,,{\pos(1447.43,550.12)\frz10\org(1459.11,617.74)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.53\fscy110.53\fade(255,0,255,-3510,-3159,570,570)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.36,0:24:27.40,Captions-207+,,0,0,0,,{\pos(1447.19,550.14)\frz10\org(1458.87,617.73)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.47\fscy110.47\fade(255,0,255,-3550,-3199,530,530)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.40,0:24:27.44,Captions-207+,,0,0,0,,{\pos(1447.02,550.12)\frz10\org(1458.7,617.69)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.43\fscy110.43\fade(255,0,255,-3590,-3239,490,490)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.44,0:24:27.48,Captions-207+,,0,0,0,,{\pos(1446.9,550.07)\frz10\org(1458.58,617.63)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.42\fscy110.42\fade(255,0,255,-3630,-3279,450,450)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.48,0:24:27.52,Captions-207+,,0,0,0,,{\pos(1446.71,550.05)\frz10\org(1458.38,617.58)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.38\fscy110.38\fade(255,0,255,-3670,-3319,410,410)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.52,0:24:27.57,Captions-207+,,0,0,0,,{\pos(1446.6,550)\frz10\org(1458.27,617.52)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.37\fscy110.37\fade(255,0,255,-3710,-3359,370,370)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.57,0:24:27.61,Captions-207+,,0,0,0,,{\pos(1446.43,549.97)\frz10\org(1458.1,617.48)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.34\fscy110.34\fade(255,0,255,-3760,-3409,320,320)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.61,0:24:27.65,Captions-207+,,0,0,0,,{\pos(1446.2,549.99)\frz10\org(1457.86,617.46)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.28\fscy110.28\fade(255,0,255,-3800,-3449,280,280)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.65,0:24:27.69,Captions-207+,,0,0,0,,{\pos(1446.06,549.94)\frz10\org(1457.72,617.4)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.26\fscy110.26\fade(255,0,255,-3840,-3489,240,240)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.69,0:24:27.73,Captions-207+,,0,0,0,,{\pos(1446.07,549.8)\frz10\org(1457.73,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.3\fscy110.3\fade(255,0,255,-3880,-3529,200,200)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.73,0:24:27.77,Captions-207+,,0,0,0,,{\pos(1445.48,550)\frz10\org(1457.12,617.37)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.11\fscy110.11\fade(255,0,255,-3920,-3569,160,160)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.77,0:24:27.82,Captions-207+,,0,0,0,,{\pos(1445.43,549.92)\frz10\org(1457.07,617.29)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.13\fscy110.13\fade(255,0,255,-3960,-3609,120,120)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.82,0:24:27.86,Captions-207+,,0,0,0,,{\pos(1445.25,549.93)\frz10\org(1456.89,617.28)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110.08\fscy110.08\fade(255,0,255,-4010,-3659,70,70)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 1,0:24:27.86,0:24:27.90,Captions-207+,,0,0,0,,{\pos(1445,550)\frz10\org(1456.63,617.3)\fnFOT-Greco Std DB Strp\bord0\blur0.8\c&H0E0B06&\fscx110\fscy110\fade(255,0,255,-4050,-3699,30,30)}Page One\NAncient Saur-Saur Fruit\NSpinosaurus
+Dialogue: 123,0:25:25.17,0:25:31.09,Captions-207+,,0,0,0,,{\an5\pos(1586,290)\fscx75\fscy75\fnDFGKanTeiRyu-XB-CP\bord0\c&H000000&\blur0.8}Performance\N\NFloor\N\N\N\NSkull Dome
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\b600\c&H000000&}fedew
+Dialogue: 1,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 2,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew
+Dialogue: 0,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(1293,615)}Karaoke
+Dialogue: 1,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(1293,615)}Karaoke
+Dialogue: 0,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.8\fscx95\fscy95\c&H000000&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 1,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 2,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(1315,666)}KaitouYahiko
+Dialogue: 0,0:00:30.97,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.97,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.97,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(358,705)}Gab\NPhosCity
+Dialogue: 1,0:00:30.97,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab\NPhosCity
+Dialogue: 2,0:00:30.97,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab\NPhosCity
+Dialogue: 0,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Graphics
+Dialogue: 1,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\b600\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.65,0:00:43.19,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\b600\pos(800,620)}Translation
+Dialogue: 1,0:00:40.65,0:00:43.19,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\b600\pos(800,620)}Translation
+Dialogue: 0,0:00:40.65,0:00:43.19,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 1,0:00:40.65,0:00:43.19,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 2,0:00:40.65,0:00:43.19,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NDemonRin
+Dialogue: 0,0:00:43.23,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(806,660)}Closed Captioning
+Dialogue: 1,0:00:43.23,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(806,660)}Closed Captioning
+Dialogue: 0,0:00:43.23,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(830,708)}NateTheBird
+Dialogue: 1,0:00:43.23,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 2,0:00:43.23,0:00:44.69,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\an1\pos(811,328)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\an1\pos(811,328)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\an1\pos(831,520)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 1,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 2,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\an1\pos(831,520)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Gab\NGalaxy 9000\NGol D. Rocks
+Dialogue: 0,0:00:48.61,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,254)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Quality Control
+Dialogue: 1,0:00:48.61,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(811,254)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Quality Control
+Dialogue: 0,0:00:48.61,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(831,565)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}Pepperjack\NScolines\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:48.61,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NScolines\NWestfal\NZenef\NNateTheBird
+Dialogue: 2,0:00:48.61,0:00:50.20,Credits-207+,,0,0,0,,{\an1\pos(831,565)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}Pepperjack\NScolines\NWestfal\NZenef\NNateTheBird
+Dialogue: 0,0:00:51.20,0:00:53.66,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(810,680)}Timing
+Dialogue: 1,0:00:51.20,0:00:53.66,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(810,680)}Timing
+Dialogue: 0,0:00:51.20,0:00:53.66,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(834,727)}NateTheBird
+Dialogue: 1,0:00:51.20,0:00:53.66,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Dialogue: 2,0:00:51.20,0:00:53.66,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,727)}NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

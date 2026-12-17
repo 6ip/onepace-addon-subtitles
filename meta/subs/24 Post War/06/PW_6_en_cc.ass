@@ -1,0 +1,764 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Secondary-207+,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Narrator-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,300,300,27,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Title,Agency FB,94.5,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.75,0,1,2.7,0,2,15,15,375,1
+Style: Captions,Roboto,58.5,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,15,1
+Style: Credits,FOT-Greco Std B,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,95,100,1.5,0,1,3.3,0,1,120,15,150,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Dialogue: 0,0:00:00.00,0:00:10.00,Main-207+,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.03,0:00:00.05,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:02:31.00,0:02:31.02,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:17.87,0:00:17.89,Default,Merged OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:02:43.25,0:02:46.18,Main-207+,Pirate,0,0,0,,Damn! That is the biggest\NSea King I've ever seen!
+Dialogue: 100,0:02:41.34,0:02:43.25,Main-207-,Sea King A,0,0,0,,[SEA KING roars]
+Dialogue: 100,0:02:46.18,0:02:48.72,Main-207+,Pirate,0,0,0,,Why is it flipping out? It's scary!
+Dialogue: 100,0:02:48.72,0:02:50.35,Main-207-,Sea King A,0,0,0,,[SEA KING roars]
+Dialogue: 100,0:02:56.93,0:02:59.50,Main-207+,Penguin,0,0,0,,[PENGUIN] It's dead! Something killed it!
+Dialogue: 100,0:03:00.26,0:03:01.76,Main-207+,Shachi,0,0,0,,[SHACHI whimpers] You gotta be joking!
+Dialogue: 100,0:03:01.76,0:03:03.60,Main-207+,Penguin,0,0,0,,[PENGUIN] I didn't get a\Nlook at what happened.
+Dialogue: 100,0:03:03.60,0:03:05.50,Main-207+,Bepo,0,0,0,,[BEPO] I don't think I like this place!
+Dialogue: 100,0:03:09.67,0:03:11.57,Main-207+,Penguin,0,0,0,,[PENGUIN] Is that a man?
+Dialogue: 100,0:03:11.57,0:03:13.38,Main-207+,Shachi,0,0,0,,[SHACHI] Hey! Who're you?
+Dialogue: 100,0:03:13.61,0:03:15.38,Main-207-,Penguin & Shachi,0,0,0,,[PENGUIN, shachi gasping]
+Dialogue: 100,0:03:16.78,0:03:18.08,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH sighs] What a doozy.
+Dialogue: 100,0:03:19.01,0:03:20.51,Main-207+,Rayleigh,0,0,0,,{\an1\q2\pos(688,1053)}– It's you.\N– [RAYLEIGH sighs]
+Dialogue: 100,0:03:21.75,0:03:25.42,Main-207+,Bepo,0,0,0,,You're the... The Dark\NKing Silvers Rayleigh!
+Dialogue: 100,0:03:25.42,0:03:26.39,Main-207+,Heart Pirates,0,0,0,,[HEART PIRATES] What?
+Dialogue: 100,0:03:26.39,0:03:28.09,Main-207+,Rayleigh,0,0,0,,Oh, it's been a while.
+Dialogue: 100,0:03:28.09,0:03:30.56,Main-207+,Rayleigh,0,0,0,,I remember meeting you at Sabaody.
+Dialogue: 100,0:03:35.26,0:03:38.27,Main-207+,Rayleigh,0,0,0,,It's Gold Roger's first mate,\Nright here in the flesh.
+Dialogue: 100,0:03:38.27,0:03:39.87,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] So, funny story.
+Dialogue: 100,0:03:39.87,0:03:41.97,Main-207+,Rayleigh,0,0,0,,Things got kind of rocky in the storm.
+Dialogue: 100,0:03:41.97,0:03:44.61,Main-207+,Rayleigh,0,0,0,,My ship sank so I had\Nno choice but to swim here.
+Dialogue: 100,0:03:44.61,0:03:45.61,Main-207+,Rayleigh,0,0,0,,What?!
+Dialogue: 100,0:03:45.61,0:03:47.78,Main-207+,Pirate,0,0,0,,But they never have storms\Nin this part of the sea,
+Dialogue: 100,0:03:47.78,0:03:49.78,Main-207+,Pirate,0,0,0,,that's why they call it the Calm Belt!
+Dialogue: 100,0:03:49.78,0:03:50.78,Main-207+,Pirate,0,0,0,,But then that must mean...
+Dialogue: 100,0:03:50.78,0:03:54.48,Main-207+,Pirate,0,0,0,,He crashed in safe waters and swam\Nthrough that bed of Sea Kings?
+Dialogue: 100,0:03:54.48,0:03:56.29,Main-207+,Pirate,0,0,0,,How is that supposed to work?
+Dialogue: 100,0:03:56.95,0:03:58.79,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] I have a pretty good breaststroke.
+Dialogue: 100,0:03:58.79,0:04:00.96,Main-207+,Penguin,0,0,0,,[PENGUIN] Right. He says\Nit like it's no big deal.
+Dialogue: 100,0:04:00.96,0:04:03.69,Main-207+,Shachi,0,0,0,,[SHACHI] So, you killed that giant thing...
+Dialogue: 100,0:04:03.69,0:04:06.76,Main-207+,Shachi & Penguin,0,0,0,,{\q2}[SHACHI, PENGUIN]\N– ...with your bare hands?\N– ...with your bare hands?
+Dialogue: 100,0:04:06.76,0:04:08.80,Main-207+,Bepo,0,0,0,,[BEPO] I have actual bear hands\Nand I couldn't do that!
+Dialogue: 100,0:04:09.03,0:04:10.83,Main-207-,Bepo,0,0,0,,[yelps]
+Dialogue: 100,0:04:10.83,0:04:12.17,Main-207+,Bepo,0,0,0,,Forgive me, Dark King.
+Dialogue: 100,0:04:12.17,0:04:13.97,Main-207+,Shachi & Penguin,0,0,0,,{\q2}[SHACHI, PENGUIN]\N– What are you even sorry for?\N– What are you even sorry for?
+Dialogue: 100,0:04:13.97,0:04:14.67,Main-207+,Bepo,0,0,0,,[BEPO] Sorry!
+Dialogue: 100,0:04:15.07,0:04:16.57,Main-207+,Rayleigh,0,0,0,,Let me be frank.
+Dialogue: 100,0:04:16.87,0:04:17.47,Main-207-,Law,0,0,0,,[LAW grunts]
+Dialogue: 100,0:04:18.74,0:04:21.98,Main-207+,Rayleigh,0,0,0,,Something tells me Luffy's\Non this island. Is that correct?
+Dialogue: 100,0:04:21.98,0:04:22.75,Main-207-,Law,0,0,0,,[LAW gasps]
+Dialogue: 100,0:04:26.75,0:04:27.98,Main-207+,Margaret,0,0,0,,[MARGARET] Have you heard the news?
+Dialogue: 100,0:04:27.98,0:04:32.82,Main-207+,Margaret,0,0,0,,{\an8\q2}The princess and some others just left to\Ndeliver food to Luffy! They're so lucky!
+Dialogue: 100,0:04:32.82,0:04:35.66,Main-207+,Margaret,0,0,0,,I wanna make those cheeks of his stretch\Nand stretch and stretch and stretch...
+Dialogue: 100,0:04:35.66,0:04:36.96,Main-207+,Margaret,0,0,0,,[MARGARET] I heard they'll invite him over
+Dialogue: 100,0:04:36.96,0:04:39.20,Main-207+,Margaret,0,0,0,,once all his wounds heal.\NIt should be any day now!
+Dialogue: 100,0:04:39.20,0:04:41.56,Main-207+,Sweetpea,0,0,0,,[SWEET PEA] We should hold a feast again!
+Dialogue: 100,0:04:41.56,0:04:44.37,Main-207+,Aphelandra,0,0,0,,[APHELANDRA] A shame he's hurt, but I'm\Nglad he came back so soon!
+Dialogue: 100,0:04:45.37,0:04:47.97,Main-207+,Margaret,0,0,0,,Well, since he's here again,\Nmaybe I'll make him another
+Dialogue: 100,0:04:47.97,0:04:50.77,Main-207+,Margaret,0,0,0,,pair of clothes,\Nwithout all the frills!
+Dialogue: 100,0:04:50.77,0:04:52.94,Main-207-,All,0,0,0,,[ALL laughing]
+Dialogue: 100,0:04:55.48,0:04:57.45,Main-207+,Hancock,0,0,0,,[HANCOCK] How shameful it is for newlyweds
+Dialogue: 100,0:04:57.45,0:05:01.28,Main-207+,Hancock,0,0,0,,to be separated like this! What\Na tragic heroine I've become!
+Dialogue: 100,0:05:01.28,0:05:01.92,Main-207-,Hancock,0,0,0,,[NYON grunts]
+Dialogue: 100,0:05:01.92,0:05:03.92,Main-207+,Hancock,0,0,0,,"Sweetie, don't say that."
+Dialogue: 100,0:05:03.92,0:05:06.39,Main-207+,Hancock,0,0,0,,"You know, we're always\Ntogether in spirit!"
+Dialogue: 100,0:05:06.39,0:05:07.52,Main-207+,Hancock,0,0,0,,"Of course, dear!"
+Dialogue: 100,0:05:07.52,0:05:09.79,Main-207+,Hancock,0,0,0,,"No matter how far apart\Nthe world may keep us,
+Dialogue: 100,0:05:09.79,0:05:12.06,Main-207+,Hancock,0,0,0,,we are bound by a thread of passion!"
+Dialogue: 100,0:05:12.06,0:05:14.06,Main-207+,Hancock,0,0,0,,"Oh, Luffy!"
+Dialogue: 100,0:05:14.06,0:05:16.07,Main-207+,Hancock,0,0,0,,You always know just what to say!
+Dialogue: 100,0:05:16.07,0:05:18.00,Main-207+,Hancock,0,0,0,,My heart is aflame with affection!
+Dialogue: 100,0:05:18.00,0:05:20.50,Main-207+,Hancock,0,0,0,,I can feel the desire\Nbuilding up inside me!
+Dialogue: 100,0:05:20.50,0:05:22.97,Main-207+,Nyon,0,0,0,,You are hopeless! How foolish!
+Dialogue: 100,0:05:22.97,0:05:25.68,Main-207+,Nyon,0,0,0,,I've told you. Any man\Nmay remember your name,
+Dialogue: 100,0:05:25.68,0:05:28.85,Main-207+,Nyon,0,0,0,,but that doesn't mean\Nthat you're married!
+Dialogue: 100,0:05:28.85,0:05:30.91,Main-207+,Nyon,0,0,0,,Oh? Then what is marriage?
+Dialogue: 100,0:05:30.91,0:05:31.78,Main-207+,Nyon,0,0,0,,What else is there to do?
+Dialogue: 100,0:05:31.78,0:05:34.95,Main-207+,Nyon,0,0,0,,That is a difficult question to answer.
+Dialogue: 100,0:05:37.79,0:05:41.22,Main-207+,Jinbe,0,0,0,,[JIMBEI] You're too weak to travel to Sabaody,\Nespecially with that wound.
+Dialogue: 100,0:05:41.22,0:05:42.76,Main-207+,Luffy,0,0,0,,[LUFFY] I'll make it work.
+Dialogue: 100,0:05:42.76,0:05:45.23,Main-207+,Luffy,0,0,0,,I gotta see my friends\Nas soon as possible.
+Dialogue: 100,0:05:45.23,0:05:46.70,Main-207+,Luffy,0,0,0,,They'll be expecting me.
+Dialogue: 100,0:05:46.70,0:05:48.46,Main-207+,Luffy,0,0,0,,I promised them I'd be there.
+Dialogue: 100,0:05:48.46,0:05:50.20,Main-207+,Jinbe,0,0,0,,Well, nevertheless...
+Dialogue: 100,0:05:51.90,0:05:54.30,Main-207+,Jinbe,0,0,0,,[JIMBEI] Now, that's odd.\NThe submarine is gone.
+Dialogue: 100,0:05:54.30,0:05:56.04,Main-207+,Jinbe,0,0,0,,Surely they didn't depart?
+Dialogue: 100,0:05:56.64,0:05:58.31,Main-207+,Rayleigh,0,0,0,,Oh, hello there, Luffy!
+Dialogue: 100,0:05:59.38,0:06:01.88,Main-207+,Luffy,0,0,0,,Wha...? It's Rayleigh, the old guy!
+Dialogue: 100,0:06:01.88,0:06:03.55,Main-207+,Rayleigh,0,0,0,,[chuckles] Straightforward\Nas ever, I see.
+Dialogue: 100,0:06:03.91,0:06:05.55,Main-207+,Luffy,0,0,0,,[LUFFY] But why are you here?
+Dialogue: 100,0:06:05.55,0:06:08.55,Main-207+,Luffy,0,0,0,,I was about to use my Vivre\NCard to go to Sabaody
+Dialogue: 100,0:06:08.55,0:06:10.52,Main-207+,Luffy,0,0,0,,since my friends\Nshould be waiting there.
+Dialogue: 100,0:06:12.16,0:06:13.39,Main-207+,Luffy,0,0,0,,So, did you see them?
+Dialogue: 100,0:06:13.39,0:06:16.79,Main-207+,Rayleigh,0,0,0,,I haven't. Actually, it seems\Nthey haven't made it there yet.
+Dialogue: 100,0:06:17.09,0:06:21.20,Main-207+,Rayleigh,0,0,0,,As for my Vivre Card, I ended up\Nhanding it off to Shakky.
+Dialogue: 100,0:06:21.20,0:06:22.87,Main-207+,Rayleigh,0,0,0,,It's rather nice.
+Dialogue: 100,0:06:22.87,0:06:26.50,Main-207+,Rayleigh,0,0,0,,No one can find me and I\Ncan go wherever I please!
+Dialogue: 100,0:06:26.50,0:06:29.87,Main-207+,Jinbe,0,0,0,,Dark King Rayleigh!\NI don't believe this.
+Dialogue: 100,0:06:29.87,0:06:31.14,Main-207+,Jinbe,0,0,0,,Is it really you?
+Dialogue: 100,0:06:31.14,0:06:33.94,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] Hm.\NYou must be that former Warlord.
+Dialogue: 100,0:06:34.91,0:06:35.88,Main-207+,Luffy,0,0,0,,Something wrong?
+Dialogue: 100,0:06:35.88,0:06:40.28,Main-207+,Jinbe,0,0,0,,I didn't expect to come\Nface-to-face with a living legend.
+Dialogue: 100,0:06:40.28,0:06:43.15,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] Ah,\NI suppose you'd like your hat back.
+Dialogue: 100,0:06:43.15,0:06:44.62,Main-207+,Luffy,0,0,0,,[LUFFY] Oh, yeah. Thanks!
+Dialogue: 100,0:06:45.42,0:06:46.59,Main-207-,Luffy,0,0,0,,[LUFFY chuckles]
+Dialogue: 100,0:06:49.06,0:06:51.59,Main-207+,Luffy,0,0,0,,My head just doesn't\Nfeel right without it!
+Dialogue: 100,0:06:51.59,0:06:53.33,Main-207+,Luffy,0,0,0,,There, that's a lot better!
+Dialogue: 100,0:06:54.00,0:06:55.30,Main-207-,Jinbe,0,0,0,,[JIMBEI grunts]
+Dialogue: 100,0:06:56.43,0:06:59.74,Main-207+,Jinbe,0,0,0,,[JIMBEI] Have you seen a group of pirates\Nor a submarine around here?
+Dialogue: 100,0:06:59.74,0:07:03.04,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] If you're talking about\NTrafalgar Law, he took off.
+Dialogue: 100,0:07:03.74,0:07:05.88,Main-207+,Rayleigh,0,0,0,,He left a message for Luffy.
+Dialogue: 100,0:07:05.88,0:07:08.18,Main-207+,Rayleigh,0,0,0,,"Stay in bed for two more weeks."
+Dialogue: 100,0:07:10.51,0:07:12.35,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] He saved your life, didn't he?
+Dialogue: 100,0:07:18.22,0:07:21.66,Main-207+,Pirate,0,0,0,,Now that was a raw deal.\NAll those women right there.
+Dialogue: 100,0:07:21.66,0:07:24.89,Main-207+,Pirate,0,0,0,,And we were stuck on the shore.\NMan, what a tease.
+Dialogue: 100,0:07:24.89,0:07:26.80,Main-207+,Pirate,0,0,0,,They said bears were welcome\Nto visit, though.
+Dialogue: 100,0:07:26.80,0:07:28.60,Main-207+,Shachi & Penguin,0,0,0,,{\q2}[SHACHI, PENGUIN]\N– Hey, don't tell us that!\N– Hey, don't tell us that!
+Dialogue: 100,0:07:28.60,0:07:29.43,Main-207+,Bepo,0,0,0,,[BEPO] I'm sorry.
+Dialogue: 100,0:07:29.43,0:07:31.20,Main-207+,Shachi & Penguin,0,0,0,,{\q2}[SHACHI, PENGUIN]\N– Who cares?!\N– Who cares?!
+Dialogue: 100,0:07:31.20,0:07:34.07,Main-207+,Law,0,0,0,,I wonder what the Dark King is up to.
+Dialogue: 100,0:07:34.07,0:07:37.17,Main-207+,Law,0,0,0,,Seems he's drawn to another\Nman with the Will of D.
+Dialogue: 100,0:07:37.17,0:07:40.91,Main-207+,Law,0,0,0,,Heh. Well, whatever happens,\Nit's bound to be a storm.
+Dialogue: 100,0:07:42.45,0:07:45.98,Main-207+,Nyon,0,0,0,,[NYON] Nyo! It can't be!\NRayleigh, is that really you?
+Dialogue: 100,0:07:45.98,0:07:48.38,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] Oh, why hello, Gloriosa!
+Dialogue: 100,0:07:48.38,0:07:50.02,Main-207+,Rayleigh,0,0,0,,It sure has been awhile!
+Dialogue: 100,0:07:50.02,0:07:51.32,Main-207+,Rayleigh,0,0,0,,Hi, Rayleigh!
+Dialogue: 100,0:07:51.32,0:07:52.56,Main-207+,Rayleigh,0,0,0,,How're you?
+Dialogue: 100,0:07:52.56,0:07:54.86,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] I'm lovely! Good to see you!
+Dialogue: 100,0:07:54.86,0:07:56.06,Main-207+,Rayleigh,0,0,0,,It's Luffy!
+Dialogue: 100,0:07:56.06,0:07:58.36,Main-207+,Perona / Sandersonia,0,0,0,,{\q2}[SANDERSONIA, MARIGOLD]\N– Could you show some manners for once?\N– Could you show some manners for once?
+Dialogue: 100,0:07:58.36,0:08:00.56,Main-207+,Luffy,0,0,0,,Don't ignore the man\Nwho saved your life!
+Dialogue: 100,0:08:00.56,0:08:01.86,Main-207+,Luffy,0,0,0,,He "saved your life"?
+Dialogue: 100,0:08:01.86,0:08:04.30,Main-207+,Luffy,0,0,0,,So, the three of you know\Nold man Rayleigh, too?
+Dialogue: 100,0:08:04.30,0:08:05.60,Main-207+,Luffy,0,0,0,,Indeed!
+Dialogue: 100,0:08:05.60,0:08:08.24,Main-207+,Hancock,0,0,0,,It's a long story.\NWe'll spare you the details.
+Dialogue: 100,0:08:08.24,0:08:10.11,Main-207+,Hancock,0,0,0,,[HANCOCK] I'm so glad to see that you're well.
+Dialogue: 100,0:08:10.11,0:08:12.78,Main-207+,Hancock,0,0,0,,I've been awake for days,\Nworrying about you.
+Dialogue: 100,0:08:12.78,0:08:15.28,Main-207+,Hancock,0,0,0,,You must be starving!\NI've brought plenty of food.
+Dialogue: 100,0:08:15.28,0:08:17.85,Main-207+,Hancock,0,0,0,,Please, eat to your heart's content.
+Dialogue: 100,0:08:17.85,0:08:19.92,Main-207+,Nyon,0,0,0,,[NYON] You can't even bear to look at him.
+Dialogue: 100,0:08:19.92,0:08:22.59,Main-207+,Nyon,0,0,0,,How is this "marriage" of yours\Nsupposed to work out?
+Dialogue: 100,0:08:22.59,0:08:24.09,Main-207+,Hancock,0,0,0,,[HANCOCK] Serve the man!
+Dialogue: 100,0:08:24.92,0:08:27.32,Main-207+,Hancock,0,0,0,,Give him some food,\Nand be quick about it!
+Dialogue: 100,0:08:27.32,0:08:28.86,Main-207-,SDH,0,0,0,,[stomach rumbling]
+Dialogue: 100,0:08:30.56,0:08:31.73,Main-207+,Hancock,0,0,0,,No, Jimbei!
+Dialogue: 100,0:08:32.06,0:08:34.83,Main-207+,Hancock,0,0,0,,This cornucopia was not meant for you!
+Dialogue: 100,0:08:34.83,0:08:36.73,Main-207+,Hancock,0,0,0,,You may have one bite.
+Dialogue: 100,0:08:36.73,0:08:38.60,Main-207+,Jinbe,0,0,0,,[JIMBEI] How generous.
+Dialogue: 100,0:08:38.60,0:08:41.40,Main-207+,Jinbe,0,0,0,,I shall endeavor to curb my appetite.
+Dialogue: 100,0:08:42.84,0:08:45.51,Main-207+,Jinbe,0,0,0,,Come, Luffy. You need your strength.
+Dialogue: 100,0:08:45.51,0:08:48.44,Main-207+,Jinbe,0,0,0,,And as they say, "to eat is to live."
+Dialogue: 100,0:08:51.35,0:08:53.48,Main-207-,SDH,0,0,0,,[stomach rumbling]
+Dialogue: 100,0:09:03.86,0:09:07.23,Main-207+,Jinbe,0,0,0,,Well done! Back\Nto the old Luffy already!
+Dialogue: 100,0:09:09.10,0:09:11.67,Main-207+,Nyon,0,0,0,,[NYON] Hm? A letter from Shakky!
+Dialogue: 100,0:09:11.67,0:09:14.07,Main-207+,Nyon,0,0,0,,Thank you for bringing this, Rayleigh.
+Dialogue: 100,0:09:14.07,0:09:17.61,Main-207+,Nyon,0,0,0,,She hasn't changed, nyot one bit.
+Dialogue: 100,0:09:17.61,0:09:20.48,Main-207+,Rayleigh,0,0,0,,Yeah. If you were living\Nin Sabaody again,
+Dialogue: 100,0:09:20.48,0:09:23.91,Main-207+,Rayleigh,0,0,0,,it'd be just like old times.\NShe's doing well.
+Dialogue: 100,0:09:23.91,0:09:27.85,Main-207+,Rayleigh,0,0,0,,And you girls, you three have\Ngotten tough over the past 13 years,
+Dialogue: 100,0:09:27.85,0:09:30.95,Main-207+,Rayleigh,0,0,0,,possessing a strength that is only\Nmatched by your beauty.
+Dialogue: 100,0:09:30.95,0:09:34.12,Main-207+,Sandersonia,0,0,0,,Rayleigh, Granny Nyon, and Shakky.
+Dialogue: 100,0:09:34.12,0:09:35.32,Main-207+,Sandersonia,0,0,0,,If it weren't for you three,
+Dialogue: 100,0:09:35.32,0:09:38.83,Main-207+,Sandersonia,0,0,0,,we'd still be slaves to the Celestial\NDragons right now.
+Dialogue: 100,0:09:39.33,0:09:42.87,Main-207+,Nyon,0,0,0,,This troubles me. If you found him,
+Dialogue: 100,0:09:42.87,0:09:46.80,Main-207+,Nyon,0,0,0,,protecting Luffy may be more\Ndifficult than we thought.
+Dialogue: 100,0:09:46.80,0:09:50.57,Main-207+,Nyon,0,0,0,,I knyow you're friends,\Nbut if you could find Luffy so quickly,
+Dialogue: 100,0:09:50.57,0:09:54.51,Main-207+,Nyon,0,0,0,,I fear the Navy's search for him\Nmay prove successful as well.
+Dialogue: 100,0:09:54.51,0:09:56.21,Main-207+,Nyon,0,0,0,,Then we'd all be in danger.
+Dialogue: 100,0:09:56.21,0:10:00.28,Main-207+,Hancock,0,0,0,,Ah. If it isn't Rayleigh!\NIt's me, Hancock!
+Dialogue: 100,0:10:00.28,0:10:01.92,Main-207+,Hancock,0,0,0,,Do you remember me?
+Dialogue: 100,0:10:01.92,0:10:05.25,Main-207+,Nyon,0,0,0,,Really? You just now nyoticed him?!
+Dialogue: 100,0:10:06.02,0:10:09.96,Main-207+,Rayleigh,0,0,0,,Don't worry, I doubt the Navy will\Nguess that Luffy's staying here.
+Dialogue: 100,0:10:10.76,0:10:14.63,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] First off, the one who helped him\Nescape from the Sabaody Archipelago
+Dialogue: 100,0:10:14.63,0:10:17.13,Main-207+,Rayleigh,0,0,0,,told me he sent him off\Nin this direction.
+Dialogue: 100,0:10:19.07,0:10:21.30,Flashbacks-207+,Kuma,0,0,0,,[KUMA] I work for the Revolutionary Army.
+Dialogue: 100,0:10:21.30,0:10:25.34,Flashbacks-207+,Kuma,0,0,0,,Because Straw Hat shares a connection\Nwith Dragon, I will let his crew escape.
+Dialogue: 100,0:10:25.34,0:10:25.88,Flashbacks-207+,Rayleigh,0,0,0,,[RAYLEIGH] Hm?
+Dialogue: 100,0:10:26.44,0:10:28.91,Flashbacks-207+,Shakky,0,0,0,,[SHAKKY] Oh? That's quite the twist.
+Dialogue: 100,0:10:29.88,0:10:32.58,Flashbacks-207+,Shakky,0,0,0,,So, where did he end up\Nsending our Monkey boy?
+Dialogue: 100,0:10:33.65,0:10:34.88,Flashbacks-207+,Rayleigh,0,0,0,,Beats me.
+Dialogue: 100,0:10:38.15,0:10:41.22,Flashbacks-207+,Kuma,0,0,0,,[KUMA] I apologize for\Nmy abrupt manner earlier.
+Dialogue: 100,0:10:41.89,0:10:44.13,Flashbacks-207+,Kuma,0,0,0,,Can I speak with you for a moment?
+Dialogue: 100,0:10:45.09,0:10:49.16,Flashbacks-207+,Kuma,0,0,0,,I don't have much time, not as myself.
+Dialogue: 100,0:10:49.16,0:10:49.87,Flashbacks-207+,Rayleigh,0,0,0,,[RAYLEIGH] Hm?
+Dialogue: 100,0:10:50.90,0:10:52.40,Flashbacks-207+,Rayleigh,0,0,0,,Now, as for Straw Hat...
+Dialogue: 100,0:10:53.54,0:10:57.97,Main-207+,Rayleigh,0,0,0,,{\t(-621,860,1,\c&HFFFFFF&)}Kuma would only tell me what direction\Nhe sent our friend Luffy flying in.
+Dialogue: 100,0:10:57.97,0:11:01.01,Main-207+,Rayleigh,0,0,0,,But even that info didn't\Nnecessarily point to this island.
+Dialogue: 100,0:11:01.01,0:11:02.85,Main-207+,Rayleigh,0,0,0,,I spent a lot of time puzzling over
+Dialogue: 100,0:11:02.85,0:11:07.08,Main-207+,Rayleigh,0,0,0,,how Luffy was able to infiltrate\Nsuch a heavily guarded prison.
+Dialogue: 100,0:11:07.08,0:11:09.59,Main-207+,Rayleigh,0,0,0,,It made enough sense that Luffy\Ngot there by stowing away
+Dialogue: 100,0:11:09.59,0:11:13.16,Main-207+,Rayleigh,0,0,0,,on a Navy ship with Hancock,\Nbut it still didn't add up.
+Dialogue: 100,0:11:13.56,0:11:16.13,Flashbacks-207+,Nyon,0,0,0,,[NYON] Hmm.
+Dialogue: 100,0:11:17.26,0:11:20.83,Flashbacks-207+,Rayleigh,0,0,0,,[RAYLEIGH] Hancock is known to hate both\Nthe World Government and men.
+Dialogue: 100,0:11:20.83,0:11:25.47,Flashbacks-207+,Rayleigh,0,0,0,,{\q2}I don't think she'd willingly get on a\Ngovernment ship, certainly not to help a man.
+Dialogue: 100,0:11:26.64,0:11:29.81,Flashbacks-207+,Rayleigh,0,0,0,,Knowing that, how else would\NLuffy have gotten there?
+Dialogue: 100,0:11:29.81,0:11:31.71,Flashbacks-207+,Shakky,0,0,0,,[SHAKKY] Have you considered this one?
+Dialogue: 100,0:11:33.34,0:11:38.21,Flashbacks-207+,Shakky,0,0,0,,Maybe Hancock met Monkey and had\Na case of "love at first sight."
+Dialogue: 100,0:11:38.21,0:11:39.98,Flashbacks-207+,Shakky,0,0,0,,If so, everything fits.
+Dialogue: 100,0:11:42.55,0:11:44.95,Flashbacks-207+,Shakky,0,0,0,,[SHAKKY] He is pretty cute, after all.
+Dialogue: 100,0:11:46.32,0:11:51.16,Flashbacks-207+,Shakky,0,0,0,,It's also a lovely way to spite the Navy,\Nand now she's got the perfect opportunity
+Dialogue: 100,0:11:51.16,0:11:55.20,Flashbacks-207+,Shakky,0,0,0,,to nurse her poor, injured\Nloverboy back to health.
+Dialogue: 100,0:11:55.20,0:11:56.73,Flashbacks-207+,Rayleigh,0,0,0,,[laughs] I think you're\Nletting your imagination
+Dialogue: 100,0:11:56.73,0:11:58.03,Flashbacks-207+,Rayleigh,0,0,0,,get carried away, Shakky!
+Dialogue: 100,0:12:01.00,0:12:03.77,Main-207+,Rayleigh,0,0,0,,{\t(-747,710,1,\c&HFFFFFF&)}[RAYLEIGH] Guess that's the\Npower of women's intuition.
+Dialogue: 100,0:12:04.61,0:12:06.41,Main-207+,Rayleigh,0,0,0,,That's my Shakky!
+Dialogue: 100,0:12:06.41,0:12:09.88,Main-207+,Hancock,0,0,0,,The Snake Princess is,\Nwell, see for yourself.
+Dialogue: 100,0:12:09.88,0:12:12.95,Main-207+,Hancock,0,0,0,,[HANCOCK] Do you like it? Please\Nsay yes! It's all just for you!
+Dialogue: 100,0:12:13.92,0:12:18.62,Main-207+,Rayleigh,0,0,0,,Although our little theory turned out\Nto be true, it's still pretty ridiculous,
+Dialogue: 100,0:12:18.62,0:12:20.59,Main-207+,Rayleigh,0,0,0,,so the Navy won't act on it.
+Dialogue: 100,0:12:21.29,0:12:23.69,Main-207+,Rayleigh,0,0,0,,All right. It's time\Nwe got down to business.
+Dialogue: 100,0:12:25.26,0:12:26.23,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] Hey, Luffy.
+Dialogue: 100,0:12:27.16,0:12:29.57,Main-207+,Rayleigh,0,0,0,,Earlier you said you're\Nheading back to Sabaody
+Dialogue: 100,0:12:29.57,0:12:32.84,Main-207+,Rayleigh,0,0,0,,to meet up with your crew.\NDo you still plan on doing that?
+Dialogue: 100,0:12:35.40,0:12:38.31,Main-207+,Luffy,0,0,0,,Of course, I do. They need me.
+Dialogue: 100,0:12:39.54,0:12:42.91,Main-207+,Rayleigh,0,0,0,,Maybe they do,\Nbut is that the best choice?
+Dialogue: 100,0:12:49.29,0:12:52.89,Main-207+,Rayleigh,0,0,0,,Surely, you remember how your\Nlast trip to Sabaody ended.
+Dialogue: 100,0:12:52.89,0:12:53.99,Main-207-,Rayleigh,0,0,0,,[gasps]
+Dialogue: 100,0:13:00.33,0:13:01.60,Flashbacks-207+,Luffy,0,0,0,,Everyone!
+Dialogue: 100,0:13:01.60,0:13:04.47,Flashbacks-207+,Luffy,0,0,0,,Start running and look\Nafter yourselves!
+Dialogue: 100,0:13:04.77,0:13:09.14,Flashbacks-207+,Luffy,0,0,0,,We can't win this one! We're too weak!
+Dialogue: 100,0:13:09.14,0:13:10.97,Flashbacks-207+,Luffy,0,0,0,,Get moving!
+Dialogue: 100,0:13:13.78,0:13:16.45,Flashbacks-207+,Luffy,0,0,0,,I couldn't save any of them.
+Dialogue: 100,0:13:16.45,0:13:18.18,Flashbacks-207+,Luffy,0,0,0,,What's wrong with me?
+Dialogue: 100,0:13:30.06,0:13:33.06,Main-207+,Rayleigh,0,0,0,,As you are right now, do you\Nthink you would fare any better
+Dialogue: 100,0:13:33.06,0:13:35.66,Main-207+,Rayleigh,0,0,0,,if you were to face\Nthose enemies again?
+Dialogue: 100,0:13:52.52,0:13:53.85,Main-207+,Rayleigh,0,0,0,,I know, but I...
+Dialogue: 100,0:13:53.85,0:13:58.39,Main-207+,Rayleigh,0,0,0,,[RAYLEIGH] Do you want to be reunited with\Nyour friends, only to endure the same fate?
+Dialogue: 100,0:14:00.22,0:14:02.93,Main-207+,Rayleigh,0,0,0,,I would imagine that your answer is no.
+Dialogue: 100,0:14:03.76,0:14:06.06,Main-207+,Rayleigh,0,0,0,,So let me offer you some advice.
+Dialogue: 100,0:14:06.73,0:14:08.06,Main-207+,Rayleigh,0,0,0,,Do with it what you will.
+Dialogue: 100,0:14:17.38,0:14:21.52,Narrator-207+,Narrator,0,0,0,,{\an8}[NARRATOR] Meanwhile, on the\NBowin Islands on the Grand Line.
+Dialogue: 100,0:14:22.98,0:14:24.58,Main-207+,Heracles,0,0,0,,[HERACLES] Come back here, Usopp'n!
+Dialogue: 100,0:14:25.92,0:14:28.08,Main-207+,Usopp,0,0,0,,[USOPP] Don't try to stop me!
+Dialogue: 100,0:14:29.13,0:14:33.27,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Usopp seems to\Nbe... moving his massive body,
+Dialogue: 100,0:14:33.27,0:14:35.43,Narrator-207+,Narrator,0,0,0,,which has grown huge\Nfrom eating an abundant
+Dialogue: 100,0:14:35.43,0:14:38.17,Narrator-207+,Narrator,0,0,0,,variety of food from\Nthe Gorging Forest.
+Dialogue: 100,0:14:40.03,0:14:42.20,Narrator-207+,Narrator,0,0,0,,[NARRATOR] Some might call it running.
+Dialogue: 100,0:14:44.17,0:14:45.03,Main-207+,Heracles,0,0,0,,[HERACLES] Usopp'n, it's impossible!
+Dialogue: 100,0:14:45.03,0:14:48.04,Main-207+,Usopp,0,0,0,,[USOPP] No, it's not!\NI'll keep trying till I get it!
+Dialogue: 100,0:14:48.04,0:14:50.17,Main-207+,Usopp,0,0,0,,I can do it this time!
+Dialogue: 100,0:14:50.17,0:14:52.91,Main-207-,Luffy,0,0,0,,[GIANT beetle bellows]
+Dialogue: 100,0:14:54.44,0:14:55.41,Main-207+,Usopp,0,0,0,,There you are!
+Dialogue: 100,0:14:55.98,0:14:57.21,Main-207-,Usopp,0,0,0,,[GIANT beetle snarls]
+Dialogue: 100,0:14:59.45,0:15:02.22,Main-207+,Usopp,0,0,0,,[USOPP] Get out of my way, you big oaf!
+Dialogue: 100,0:15:02.92,0:15:04.92,Main-207+,Usopp,0,0,0,,{\fad(150,0)}Special Attack...
+Dialogue: 100,0:15:06.99,0:15:10.63,Main-207+,Heracles,0,0,0,,[HERACLES] Oh, no! Usopp'n!
+Dialogue: 100,0:15:11.86,0:15:14.70,Main-207-,Usopp,0,0,0,,[USOPP groans]
+Dialogue: 100,0:15:15.40,0:15:17.70,Main-207+,Heracles,0,0,0,,[HERACLES] Why won't\Nyou heed my warnings?
+Dialogue: 100,0:15:17.70,0:15:20.07,Main-207+,Heracles,0,0,0,,Damn it. So close.
+Dialogue: 100,0:15:20.07,0:15:21.54,Main-207+,Heracles,0,0,0,,[HERACLES] You can't do this!
+Dialogue: 100,0:15:21.54,0:15:24.37,Main-207+,Heracles,0,0,0,,Every time you try\Nto get off of the island'n,
+Dialogue: 100,0:15:24.37,0:15:26.78,Main-207+,Heracles,0,0,0,,terrifying creatures\Nlike the giant beetle'n
+Dialogue: 100,0:15:26.78,0:15:31.05,Main-207+,Heracles,0,0,0,,will stand in your way and force\Nyou back into the forest'n.
+Dialogue: 100,0:15:31.38,0:15:33.68,Main-207-,Usopp,0,0,0,,[USOPP grunts]
+Dialogue: 100,0:15:36.59,0:15:37.62,Main-207+,Heracles,0,0,0,,[HERACLES] There's nothing to stop you
+Dialogue: 100,0:15:37.62,0:15:41.69,Main-207+,Heracles,0,0,0,,from entering the island'n,\Nbut then, your fate is sealed!
+Dialogue: 100,0:15:42.16,0:15:44.59,Main-207+,Heracles,0,0,0,,Even if you can learn\Nto survive in the forest,
+Dialogue: 100,0:15:44.59,0:15:46.20,Main-207+,Heracles,0,0,0,,no one ever leaves this island'n alive!
+Dialogue: 100,0:15:47.43,0:15:50.03,Main-207+,Heracles,0,0,0,,And don't forget,\Nmy name is Heracles'n!
+Dialogue: 100,0:15:52.60,0:15:54.77,Main-207+,Heracles,0,0,0,,Huh? Usopp'n? Where did you go?
+Dialogue: 100,0:15:54.77,0:15:55.27,Main-207+,Heracles,0,0,0,,[HERACLES] Huh?
+Dialogue: 100,0:16:00.44,0:16:01.41,Main-207-,Heracles,0,0,0,,[GIANT sea hippo grunts]
+Dialogue: 100,0:16:01.61,0:16:03.11,Main-207+,Heracles,0,0,0,,[HERACLES] Oh, no!
+Dialogue: 100,0:16:03.11,0:16:06.05,Main-207+,Heracles,0,0,0,,The sea creature'n has just\Ncrawled onto the island'n!
+Dialogue: 100,0:16:07.42,0:16:09.28,Main-207+,Heracles,0,0,0,,Usopp'n! You're in danger!
+Dialogue: 100,0:16:12.68,0:16:17.03,Narrator-207+,Narrator,0,0,0,,[NARRATOR]\NThe sweet flavors and intoxicating aromas\Nthat emanate from the Bowin Islands
+Dialogue: 100,0:16:17.03,0:16:20.30,Narrator-207+,Narrator,0,0,0,,attract a plethora of giant\Ninsects and birds.
+Dialogue: 100,0:16:20.30,0:16:24.17,Narrator-207+,Narrator,0,0,0,,Even Sea Kings and other aquatic\Nanimals visit from time to time.
+Dialogue: 100,0:16:24.17,0:16:26.60,Main-207+,Usopp,0,0,0,,It's a sea hippo!
+Dialogue: 100,0:16:26.60,0:16:28.54,Main-207-,Usopp,0,0,0,,[GIANT sea hippo snorts, sniffs]
+Dialogue: 100,0:16:28.54,0:16:30.91,Main-207+,Usopp,0,0,0,,[USOPP] Now's not the time to stop and stare!
+Dialogue: 100,0:16:31.84,0:16:33.91,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The wonderful\Nsmells lead them deeper
+Dialogue: 100,0:16:33.91,0:16:38.95,Main-207+,Narrator,0,0,0,,{\an8}onto the island. There, they\Nfind ever more tempting flavors.
+Dialogue: 100,0:16:42.84,0:16:45.51,Narrator-207+,Narrator,0,0,0,,[NARRATOR] But while it's\Neasy to enter the island...
+Dialogue: 100,0:16:46.93,0:16:49.70,Narrator-207+,Narrator,0,0,0,,[NARRATOR] it's much harder to leave.
+Dialogue: 100,0:16:49.69,0:16:52.39,Main-207-,Usopp,0,0,0,,[USOPP panting]
+Dialogue: 100,0:16:52.40,0:16:53.80,Main-207+,Usopp,0,0,0,,{\an1\q2\pos(558.5,1053)}– [TEETHED PLANT A growls]\N– [USOPP] Another one!
+Dialogue: 100,0:16:53.80,0:16:55.93,Main-207+,Usopp,0,0,0,,{\fad(150,150)}Try my Exploding Star!
+Dialogue: 100,0:16:58.67,0:17:01.17,Main-207+,Usopp,0,0,0,,I'm getting out of here\Nno matter what it takes!
+Dialogue: 100,0:17:01.17,0:17:03.44,Main-207+,Usopp,0,0,0,,Don't you dare get in my way!
+Dialogue: 100,0:17:07.34,0:17:08.54,Main-207-,Usopp,0,0,0,,[USOPP grunts]
+Dialogue: 100,0:17:08.54,0:17:10.08,Main-207+,Heracles,0,0,0,,[HERACLES] The islands\Nare gonna move again!
+Dialogue: 100,0:17:10.08,0:17:11.95,Main-207+,Heracles,0,0,0,,Wait. Do what now?
+Dialogue: 100,0:17:17.15,0:17:18.89,Main-207+,Heracles,0,0,0,,[HERACLES] Usopp'n!\NGrab a tree and hang on!
+Dialogue: 100,0:17:18.89,0:17:20.82,Main-207+,Usopp,0,0,0,,[USOPP] How often does this happen?
+Dialogue: 100,0:17:20.82,0:17:23.46,Main-207+,Heracles,0,0,0,,[HERACLES] Every time it needs to feed!
+Dialogue: 100,0:17:29.13,0:17:33.37,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The so-called Bowin Islands are\Nnot at all what they appear.
+Dialogue: 100,0:17:39.07,0:17:41.54,Main-207-,Narrator,0,0,0,,[screaming]
+Dialogue: 100,0:17:46.26,0:17:47.80,Narrator-207+,Narrator,0,0,0,,[NARRATOR] The flower-shaped island is
+Dialogue: 100,0:17:47.80,0:17:51.97,Narrator-207+,Narrator,0,0,0,,actually an island-sized flower\Nknown as the Stomach Baron.
+Dialogue: 100,0:17:52.86,0:17:55.32,Main-207+,Heracles,0,0,0,,[HERACLES] Usopp'n!
+Dialogue: 100,0:18:04.60,0:18:06.50,Main-207+,Heracles,0,0,0,,[HERACLES] What has gotten into you?
+Dialogue: 100,0:18:08.97,0:18:12.68,Main-207+,Heracles,0,0,0,,{\q2}[HERACLES] Ever since the News Coo brought that paper,\Nyou've been acting like a maniac!
+Dialogue: 100,0:18:12.68,0:18:13.58,Main-207+,Heracles,0,0,0,,What did it say?
+Dialogue: 100,0:18:13.58,0:18:17.01,Main-207-,Usopp,0,0,0,,[crying]
+Dialogue: 100,0:18:17.01,0:18:19.68,Main-207+,Usopp,0,0,0,,[USOPP] I can't be here!
+Dialogue: 100,0:18:19.68,0:18:21.82,Main-207+,Usopp,0,0,0,,I have to go!
+Dialogue: 100,0:18:21.82,0:18:24.69,Main-207+,Usopp,0,0,0,,I've wasted enough time\Non this stupid island!
+Dialogue: 100,0:18:30.39,0:18:34.33,Main-207+,Usopp,0,0,0,,[USOPP] Luffy, he lost his brother in the war!
+Dialogue: 100,0:18:35.73,0:18:40.50,Main-207+,Usopp,0,0,0,,And now, he doesn't know where\Nwe are, or if we're alive!
+Dialogue: 100,0:18:40.50,0:18:41.04,Main-207-,Usopp,0,0,0,,[crying]
+Dialogue: 100,0:18:58.52,0:19:02.32,Main-207+,Usopp,0,0,0,,Luffy wouldn't let me suffer like that!
+Dialogue: 100,0:19:02.32,0:19:06.13,Main-207+,Usopp,0,0,0,,I'm his friend! I need\Nto be there for him!
+Dialogue: 100,0:19:06.13,0:19:08.23,Main-207-,Usopp,0,0,0,,[USOPP crying]
+Dialogue: 100,0:19:08.60,0:19:10.80,Main-207+,Usopp,0,0,0,,[USOPP] I'm sorry, Luffy!
+Dialogue: 100,0:19:18.07,0:19:20.61,Main-207+,Native H,0,0,0,,[NATIVE A] We not long ago make friends.
+Dialogue: 100,0:19:20.61,0:19:22.51,Main-207+,Native H,0,0,0,,Raccoon really leave now?
+Dialogue: 100,0:19:22.51,0:19:23.91,Main-207-,SDH,0,0,0,,[birds squawk]
+Dialogue: 100,0:19:24.41,0:19:25.21,Main-207+,Narrator,0,0,0,,[CHOPPER] Yeah.
+Dialogue: 100,0:19:25.21,0:19:28.98,Main-207+,Narrator,0,0,0,,As soon as I read that newspaper and found\Nout what my friend's been going through,
+Dialogue: 100,0:19:28.98,0:19:31.55,Main-207+,Narrator,0,0,0,,I realized I couldn't\Nstick around any longer.
+Dialogue: 100,0:19:32.86,0:19:35.49,Thoughts-207+,Chopper,0,0,0,,[CHOPPER] I had just met\NLuffy's brother in Alabasta.
+Dialogue: 100,0:19:36.26,0:19:38.36,Thoughts-207+,Chopper,0,0,0,,I can't believe what happened to him!
+Dialogue: 100,0:19:39.43,0:19:41.73,Main-207+,Narrator,0,0,0,,I'm worried about Luffy.
+Dialogue: 100,0:19:41.73,0:19:43.67,Main-207+,Narrator,0,0,0,,What if he needs medical attention?
+Dialogue: 100,0:19:43.67,0:19:46.44,Main-207+,Narrator,0,0,0,,He always pushes himself way too hard.
+Dialogue: 100,0:19:46.44,0:19:47.74,Main-207+,Narrator,0,0,0,,Good friend.
+Dialogue: 100,0:19:47.74,0:19:51.61,Main-207+,Chopper,0,0,0,,Anyway, It's good to see you and the\Nbirds are getting along better now.
+Dialogue: 100,0:19:51.61,0:19:56.18,Main-207+,Narrator,0,0,0,,Understanding only happen because brave\NRaccoon friend risking life to do talking!
+Dialogue: 100,0:19:56.18,0:19:57.48,Main-207+,Chopper,0,0,0,,[CHOPPER] Aww.
+Dialogue: 100,0:19:58.58,0:20:01.82,Main-207+,Chopper,0,0,0,,You guys remember not to pick\Nfights with the humans, okay?
+Dialogue: 100,0:20:01.82,0:20:02.32,Main-207-,SDH,0,0,0,,[birds squawk]
+Dialogue: 100,0:20:03.05,0:20:04.59,Main-207+,Chopper,0,0,0,,[CHOPPER] They're not gonna hurt you!
+Dialogue: 100,0:20:04.59,0:20:08.02,Main-207+,Chopper,0,0,0,,They just want you to let them pick\Nthe plants that grow on that tree!
+Dialogue: 100,0:20:08.02,0:20:10.16,Main-207+,Native H,0,0,0,,[NATIVE B] Raccoon speaking truth!
+Dialogue: 100,0:20:10.16,0:20:13.96,Main-207+,Narrator,0,0,0,,We no fight you or taking eggs.\NWe not same as bad humans
+Dialogue: 100,0:20:13.96,0:20:18.63,Main-207+,Narrator,0,0,0,,that stealing your treasure and chase\Nyou away! We your friends!
+Dialogue: 100,0:20:18.63,0:20:21.74,Main-207+,Narrator,0,0,0,,Oh, by the way, I was really\Nimpressed with that medicine
+Dialogue: 100,0:20:21.74,0:20:23.91,Main-207+,Narrator,0,0,0,,you guys gave me when\NI got injured before.
+Dialogue: 100,0:20:23.91,0:20:25.44,Main-207+,Narrator,0,0,0,,It's great stuff!
+Dialogue: 100,0:20:25.44,0:20:26.98,Main-207+,Narrator,0,0,0,,See, I'm better already!
+Dialogue: 100,0:20:26.98,0:20:32.15,Main-207+,Narrator,0,0,0,,Right! We using special medicine recipe\Nwe passing down over many generation!
+Dialogue: 100,0:20:33.88,0:20:37.09,Main-207+,Chopper,0,0,0,,[CHOPPER] To tell you the truth, I wish\NI could stay here with you guys
+Dialogue: 100,0:20:37.09,0:20:39.39,Main-207+,Chopper,0,0,0,,and study those plants for a while.
+Dialogue: 100,0:20:39.39,0:20:43.96,Main-207+,Chopper,0,0,0,,{\q2}I'm sure there's still a lot I could learn,\Nbut the timing's kinda bad right now.
+Dialogue: 100,0:20:43.96,0:20:45.46,Main-207+,Chopper,0,0,0,,Come back soon, okay?
+Dialogue: 100,0:20:45.46,0:20:48.73,Main-207+,Native H,0,0,0,,[NATIVE A] That right! You\Nalways welcome here, Raccoon!
+Dialogue: 100,0:20:48.73,0:20:50.73,Main-207-,Native H / All,0,0,0,,– [birds squawking]\N– [NATIVES cheering]
+Dialogue: 100,0:20:50.73,0:20:53.60,Main-207+,Chopper,0,0,0,,Really? That makes me so happy!
+Dialogue: 100,0:20:54.94,0:20:57.11,Main-207+,Chopper,0,0,0,,After my friends and I find each other,
+Dialogue: 100,0:20:57.11,0:20:59.88,Main-207+,Chopper,0,0,0,,I'll tell them all about\Nthis amazing place I found!
+Dialogue: 100,0:20:59.88,0:21:04.08,Main-207+,Chopper,0,0,0,,And I promise, when I can,\NI'll come back and visit, okay?
+Dialogue: 100,0:21:04.68,0:21:07.88,Main-207+,Rayleigh,0,0,0,,Take. Journey long. Maybe get hungry.
+Dialogue: 100,0:21:07.88,0:21:09.32,Main-207+,Rayleigh,0,0,0,,Oh, wow. Thanks!
+Dialogue: 100,0:21:09.32,0:21:11.05,Main-207+,Native H,0,0,0,,See Raccoon soon!
+Dialogue: 100,0:21:11.05,0:21:12.35,Main-207-,Baby,0,0,0,,[BABY birdie chirps]
+Dialogue: 100,0:21:13.46,0:21:15.96,Main-207+,Chopper,0,0,0,,Hey, I love cotton candy!
+Dialogue: 100,0:21:17.16,0:21:18.63,Main-207+,Chopper,0,0,0,,[CHOPPER] So long, everybody!
+Dialogue: 100,0:21:18.63,0:21:20.63,Main-207+,Chopper,0,0,0,,Be nice to each other!
+Dialogue: 100,0:21:20.63,0:21:23.50,Main-207+,Chopper,0,0,0,,[NATIVES] Goodbye, Raccoon, you travel safe!
+Dialogue: 100,0:21:23.50,0:21:24.93,Main-207+,Chopper,0,0,0,,Now that I've got a yummy lunch
+Dialogue: 100,0:21:24.93,0:21:27.40,Main-207+,Chopper,0,0,0,,and all the cotton candy\NI can eat, I'm ready to head
+Dialogue: 100,0:21:27.40,0:21:29.94,Main-207+,Chopper,0,0,0,,for the meeting spot\Nso I can help Luffy!
+Dialogue: 100,0:21:29.94,0:21:30.87,Main-207-,Chopper,0,0,0,,[gasps]
+Dialogue: 100,0:21:30.87,0:21:33.11,Main-207+,Chopper,0,0,0,,[CHOPPER] Wait, I just realized\NI don't have a pirate ship!
+Dialogue: 100,0:21:36.65,0:21:38.68,Main-207+,Chopper,0,0,0,,Why didn't I think of this\Nin the first place?
+Dialogue: 100,0:21:38.68,0:21:42.72,Main-207+,Chopper,0,0,0,,I'll be there in no time flat!\NYou're so fast, Mr. Bird!
+Dialogue: 100,0:21:42.72,0:21:43.52,Main-207-,SDH,0,0,0,,[bird squawks]
+Dialogue: 100,0:21:47.49,0:21:48.09,Main-207-,SDH,0,0,0,,[squawks]
+Dialogue: 105,0:21:48.92,0:21:51.26,Main-207+,Chopper,0,0,0,,[CHOPPER] I can read\Nthis while I have my lunch.
+Dialogue: 105,0:21:52.09,0:21:54.83,Main-207+,Narrator,0,0,0,,They should have some new\Ninfo about the war by now.
+Dialogue: 100,0:21:58.40,0:21:58.97,Main-207-,Narrator,0,0,0,,[screams]
+Dialogue: 100,0:22:02.10,0:22:03.47,Main-207-,SDH,0,0,0,,[bird squawks]
+Dialogue: 105,0:22:04.04,0:22:06.64,Main-207+,Narrator,0,0,0,,No way! I don't believe it!
+Dialogue: 105,0:22:06.64,0:22:09.04,Main-207+,Narrator,0,0,0,,{\fad(0,1200)}Luffy! What's going on?
+Dialogue: 100,0:22:11.87,0:22:18.34,Narrator-207+,Narrator,0,0,0,,{\an8}[NARRATOR]\NThis is Gloom Island, on the Grand Line,\Nhome to the ruins of the Muggy Kingdom.
+Dialogue: 100,0:22:18.35,0:22:21.59,Narrator-207+,Narrator,0,0,0,,An old castle remains from\Nthe long-dead empire.
+Dialogue: 100,0:22:21.59,0:22:26.16,Narrator-207+,Narrator,0,0,0,,Despite its age, a well-known\Nfigure has made the castle his home.
+Dialogue: 100,0:22:26.16,0:22:29.73,Main-207+,Luffy,0,0,0,,Why did Moria have\Nto get himself killed?
+Dialogue: 100,0:22:39.91,0:22:41.31,Main-207+,Mihawk,0,0,0,,[MIHAWK] You're being a pest.
+Dialogue: 100,0:22:41.31,0:22:43.14,Main-207+,Mihawk,0,0,0,,Go and cry somewhere else.
+Dialogue: 100,0:22:43.14,0:22:45.38,Main-207+,Rayleigh,0,0,0,,How can you be so heartless\Nwhen I'm grieving?
+Dialogue: 100,0:22:45.38,0:22:47.65,Main-207+,Perona,0,0,0,,Show some compassion, ya big meanie!
+Dialogue: 100,0:22:47.65,0:22:49.85,Main-207+,Perona,0,0,0,,Don't you have anything kind to say?
+Dialogue: 100,0:22:49.85,0:22:51.22,Main-207+,Narrator,0,0,0,,Offer me a tissue!
+Dialogue: 100,0:22:51.22,0:22:52.35,Main-207+,Narrator,0,0,0,,I'm your guest!
+Dialogue: 100,0:22:52.35,0:22:54.46,Main-207+,Narrator,0,0,0,,Your manners are appalling!
+Dialogue: 100,0:22:54.46,0:22:56.09,Main-207+,Mihawk,0,0,0,,[MIHAWK] I never invited you.
+Dialogue: 100,0:22:56.09,0:22:59.90,Main-207+,Mihawk,0,0,0,,The two of you showed up\Nand started living here without asking.
+Dialogue: 100,0:22:59.90,0:23:03.90,Main-207+,Jinbe,0,0,0,,Furthermore, this\Narticle is not credible.
+Dialogue: 100,0:23:03.90,0:23:04.90,Main-207+,Jinbe,0,0,0,,What?
+Dialogue: 100,0:23:04.90,0:23:07.74,Main-207+,Luffy,0,0,0,,But does that mean Moria\Ncould still be alive?
+Dialogue: 100,0:23:07.74,0:23:08.80,Main-207+,Perona,0,0,0,,He made it out?
+Dialogue: 100,0:23:09.27,0:23:12.24,Main-207+,Mihawk,0,0,0,,A good question, now you ask.
+Dialogue: 100,0:23:12.24,0:23:14.91,Main-207+,Mihawk,0,0,0,,If he died, then I didn't see it.
+Dialogue: 100,0:23:15.28,0:23:19.92,Main-207+,Mihawk,0,0,0,,Although, if he did escape, then\NI didn't see that either, I'm afraid.
+Dialogue: 100,0:23:19.92,0:23:23.79,Main-207+,Perona,0,0,0,,[PERONA]\NBut you think he might have survived and\Nthey're lying about it for some reason?
+Dialogue: 100,0:23:39.74,0:23:41.54,Main-207+,Narrator,0,0,0,,You can't fix that with your spit!
+Dialogue: 100,0:23:41.54,0:23:43.81,Main-207+,Rayleigh,0,0,0,,Who even taught you\Nthat garbage? Your grandma?
+Dialogue: 100,0:23:43.81,0:23:46.54,Main-207-,Chopper,0,0,0,,[humandrills yelling]
+Dialogue: 100,0:23:46.54,0:23:48.38,Main-207-,Chopper,0,0,0,,[pants]
+Dialogue: 100,0:23:48.38,0:23:52.65,Main-207+,Chopper,0,0,0,,Bastards, they may be stupid,\Nbut, damn, they're strong.
+Dialogue: 100,0:23:52.65,0:23:55.52,Main-207+,Chopper,0,0,0,,At this rate, I'm never\Ngonna make it to the sea.
+Dialogue: 100,0:23:55.52,0:23:58.12,Main-207-,Chopper,0,0,0,,[yells, gasps]
+Dialogue: 100,0:24:04.89,0:24:05.96,Main-207+,Chopper,0,0,0,,Hawk-Eye.
+Dialogue: 100,0:24:07.30,0:24:09.76,Main-207+,Mihawk,0,0,0,,[MIHAWK] It's been quite a while\Nsince you left the castle,
+Dialogue: 100,0:24:09.76,0:24:12.47,Main-207+,Mihawk,0,0,0,,yet you've only made it this far. Pity.
+Dialogue: 100,0:24:12.47,0:24:17.31,Main-207+,Mihawk,0,0,0,,And the boat I offered you.\NIt seems it's not seaworthy now.
+Dialogue: 100,0:24:17.31,0:24:19.11,Main-207+,Zoro,0,0,0,,Shut up! It's fine.
+Dialogue: 100,0:24:19.11,0:24:21.64,Main-207+,Zoro,0,0,0,,I can just hold onto a few\Nplanks and swim there.
+Dialogue: 100,0:24:21.64,0:24:23.65,Main-207+,Zoro,0,0,0,,I'm not one to give up\Nthat easily, all right?
+Dialogue: 100,0:24:24.21,0:24:28.35,Main-207+,Mihawk,0,0,0,,Your sentiment is admirable,\Nbut you can't defeat them.
+Dialogue: 100,0:24:29.25,0:24:34.29,Main-207+,Mihawk,0,0,0,,They're called Humandrills, baboons\Nthat develop by imitating human behavior.
+Dialogue: 100,0:24:34.29,0:24:35.99,Main-207+,Zoro,0,0,0,,[ZORO] Humandrills?
+Dialogue: 100,0:24:35.99,0:24:41.03,Main-207+,Mihawk,0,0,0,,{\q2}Had they grown up among peace-loving humans,\Nthey would've turned out differently,
+Dialogue: 100,0:24:41.03,0:24:42.93,Main-207+,Mihawk,0,0,0,,but not on this island.
+Dialogue: 100,0:24:44.07,0:24:47.87,Main-207+,Mihawk,0,0,0,,[MIHAWK] Up until seven years ago,\Nthis was the site of a great war.
+Dialogue: 100,0:24:49.20,0:24:54.91,Main-207+,Mihawk,0,0,0,,[MIHAWK] When I first came here to live, the\Nentire island still smelled of blood and smoke.
+Dialogue: 100,0:24:54.91,0:24:58.01,Main-207+,Mihawk,0,0,0,,Everywhere, dead bodies\Nlittered the ground.
+Dialogue: 100,0:24:58.48,0:25:00.95,Main-207+,Mihawk,0,0,0,,As the battles raged on,\Nthese baboons watched
+Dialogue: 100,0:25:00.95,0:25:03.42,Main-207+,Mihawk,0,0,0,,the violence between the humans unfold.
+Dialogue: 100,0:25:03.42,0:25:06.19,Main-207+,Mihawk,0,0,0,,In time, they learned how to use\Nhuman weapons and armor,
+Dialogue: 100,0:25:06.19,0:25:08.42,Main-207+,Mihawk,0,0,0,,{\t(1070,2070,0.8,\c&H000000&)}becoming warriors of the forest.
+Dialogue: 100,0:25:09.22,0:25:13.30,Main-207+,Mihawk,0,0,0,,Humans can defeat ordinary animals\Nby using weapons and intellect.
+Dialogue: 100,0:25:13.30,0:25:16.83,Main-207+,Mihawk,0,0,0,,But what happens when\Nanimals don weapons, as well?
+Dialogue: 100,0:25:16.83,0:25:20.70,Main-207+,Rayleigh,0,0,0,,As you can see, they make formidable\Nopponents for an arrogant young man.
+Dialogue: 100,0:25:20.70,0:25:21.90,Main-207+,Rayleigh,0,0,0,,You talkin' about me?
+Dialogue: 100,0:25:21.90,0:25:23.94,Main-207+,Rayleigh,0,0,0,,Well, who else?
+Dialogue: 100,0:25:23.94,0:25:26.68,Main-207+,Rayleigh,0,0,0,,Now, let's leave. It's late.
+Dialogue: 100,0:25:26.68,0:25:29.34,Main-207+,Luffy,0,0,0,,The Humandrills won't\Nset foot near the castle.
+Dialogue: 100,0:25:30.51,0:25:33.78,Main-207+,Luffy,0,0,0,,Yeah? You got no right\Ntellin' me what to do!
+Dialogue: 100,0:25:33.78,0:25:36.95,Main-207+,Heracles,0,0,0,,I've got to make it to the sea!
+Dialogue: 100,0:25:36.95,0:25:38.15,Main-207+,Mihawk,0,0,0,,Of course.
+Dialogue: 100,0:25:39.32,0:25:40.39,Main-207+,Mihawk,0,0,0,,Do as you like.
+Dialogue: 100,0:25:40.39,0:25:43.02,Main-207-,Usopp,0,0,0,,[panting]
+Dialogue: 100,0:25:43.02,0:25:46.09,Main-207+,Usopp,0,0,0,,I don't care if they're\N"forest warriors" or monkeys.
+Dialogue: 100,0:25:46.09,0:25:49.13,Main-207+,Usopp,0,0,0,,I've already wasted enough\Ntime stranded in this dump!
+Dialogue: 100,0:25:56.22,0:26:01.66,Narrator-207+,Narrator,0,0,0,,{\q2}[NARRATOR] Meanwhile, on the floating island of Weatheria,\Nthe world's foremost meteorologists
+Dialogue: 100,0:26:01.66,0:26:05.48,Narrator-207+,Narrator,0,0,0,,are busy coping\Nwith a most unruly guest.
+Dialogue: 100,0:26:16.52,0:26:18.49,Main-207+,Nami,0,0,0,,Get Haredas and he'll sort this out!
+Dialogue: 100,0:26:18.49,0:26:20.40,Main-207+,Nami,0,0,0,,Pretty please?
+Dialogue: 100,0:26:21.70,0:26:23.57,Main-207+,Old men,0,0,0,,We're old and you're scary!
+Dialogue: 100,0:26:23.57,0:26:25.97,Main-207+,Old men,0,0,0,,Who knows what kind\Nof trap you're plotting!
+Dialogue: 100,0:26:25.97,0:26:27.57,Main-207+,Old men,0,0,0,,This is a place of law!
+Dialogue: 100,0:26:27.57,0:26:29.20,Main-207+,Old men,0,0,0,,You'll be punished for your crimes!
+Dialogue: 100,0:26:29.20,0:26:30.84,Main-207+,Old men,0,0,0,,Yes, what if we shocked her?
+Dialogue: 100,0:26:30.84,0:26:32.77,Main-207+,Old men,0,0,0,,Or drowned her a bit?
+Dialogue: 100,0:26:32.77,0:26:35.04,Main-207+,Old men,0,0,0,,Which better befits a thief?
+Dialogue: 100,0:26:36.18,0:26:38.18,Main-207+,Nami,0,0,0,,Ugh. You guys got it all wrong.
+Dialogue: 100,0:26:38.18,0:26:41.15,Main-207+,Nami,0,0,0,,Please, let me out!\NAt least give me a trial!
+Dialogue: 100,0:26:41.15,0:26:42.98,Main-207+,Old men,0,0,0,,[OLD MEN] No way, missy!
+Dialogue: 100,0:26:44.09,0:26:45.65,Main-207+,Haredas,0,0,0,,[HAREDAS] Hey, hey! Hey, hey, hey!
+Dialogue: 100,0:26:45.65,0:26:47.82,Main-207+,Haredas,0,0,0,,Hey, hey! Hey, hey, hey, hey!
+Dialogue: 100,0:26:47.82,0:26:49.52,Main-207+,Haredas,0,0,0,,Oh, hello, Haredas!
+Dialogue: 100,0:26:49.52,0:26:51.93,Main-207+,Haredas,0,0,0,,[HAREDAS] Hey, hey, hey! Hey, hey, hey!
+Dialogue: 100,0:26:51.93,0:26:53.46,Main-207+,Haredas,0,0,0,,Hey, hey! Hey, hey, hey!
+Dialogue: 100,0:26:51.93,0:26:53.46,Secondary-207+,Haredas,0,0,0,,Hey, hey!
+Dialogue: 100,0:26:56.30,0:26:58.73,Main-207+,Haredas,0,0,0,,Well, well, what a pickle!
+Dialogue: 100,0:26:58.73,0:27:00.04,Main-207+,Haredas,0,0,0,,Hey, young lady.
+Dialogue: 100,0:27:00.04,0:27:01.14,Main-207+,Nami,0,0,0,,[NAMI] Hey, yourself.
+Dialogue: 100,0:27:01.14,0:27:02.47,Main-207+,Haredas,0,0,0,,Another outburst!
+Dialogue: 100,0:27:02.47,0:27:05.31,Main-207+,Haredas,0,0,0,,You just weren't made\Nto take it easy, were you?
+Dialogue: 100,0:27:06.04,0:27:07.28,Main-207+,Haredas,0,0,0,,But never fear!
+Dialogue: 100,0:27:07.28,0:27:09.21,Main-207+,Haredas,0,0,0,,You remember this fellow, right?
+Dialogue: 100,0:27:09.21,0:27:10.71,Main-207+,Haredas,0,0,0,,Here, I'll show you a trick.
+Dialogue: 100,0:27:10.71,0:27:14.08,Main-207+,Haredas,0,0,0,,Take your tightly tied\Nwind knots, like so...
+Dialogue: 100,0:27:14.08,0:27:14.82,Main-207-,Haredas / Old men,0,0,0,,– [thud]\N– [groans]
+Dialogue: 100,0:27:17.29,0:27:20.29,Main-207+,Old men,0,0,0,,[OLD MEN] Haredas! No!
+Dialogue: 100,0:27:21.76,0:27:23.16,Main-207-,Haredas,0,0,0,,[HAREDAS groaning]
+Dialogue: 100,0:27:23.16,0:27:25.06,Main-207+,Nami,0,0,0,,I was counting on you to help me!
+Dialogue: 100,0:27:25.06,0:27:26.19,Main-207+,Nami,0,0,0,,Get me outta here!
+Dialogue: 100,0:27:26.19,0:27:27.33,Main-207+,Nami,0,0,0,,I'm in a rush, all right?
+Dialogue: 100,0:27:27.33,0:27:28.96,Main-207+,Old men,0,0,0,,[OLD MEN] Are you okay?
+Dialogue: 100,0:27:28.96,0:27:31.87,Main-207+,Old men,0,0,0,,Haredas, speak to us!\NTell us you're not dead!
+Dialogue: 100,0:27:33.34,0:27:36.50,Main-207+,Haredas,0,0,0,,[groans] Yes. Or no? I mean, maybe?
+Dialogue: 100,0:27:36.50,0:27:39.57,Main-207+,Old men,0,0,0,,[OLD MAN I] She hit that kind and gentle man!
+Dialogue: 100,0:27:39.57,0:27:40.38,Main-207+,Old men,0,0,0,,What a beast!
+Dialogue: 100,0:27:40.38,0:27:43.48,Main-207+,Old Man J,0,0,0,,[OLD MAN J] Doctor! Someone call the doctor!
+Dialogue: 100,0:27:43.48,0:27:44.61,Main-207-,Nami,0,0,0,,[NAMI growling]
+Dialogue: 100,0:27:47.15,0:27:48.88,Main-207+,Haredas,0,0,0,,[HAREDAS] That's most curious!
+Dialogue: 100,0:27:48.88,0:27:52.32,Main-207+,Haredas,0,0,0,,So, she stole an armful of weather\Nballs and our research notes,
+Dialogue: 100,0:27:52.32,0:27:53.92,Main-207+,Haredas,0,0,0,,then tried to make a break for it?
+Dialogue: 100,0:27:53.92,0:27:56.56,Main-207+,Haredas,0,0,0,,See for yourself. It's all right here.
+Dialogue: 100,0:27:57.59,0:27:58.69,Main-207+,Haredas,0,0,0,,Young lady!
+Dialogue: 100,0:27:59.66,0:28:01.73,Main-207+,Nami,0,0,0,,I'm a pirate. What did you expect?
+Dialogue: 100,0:28:01.73,0:28:03.50,Main-207+,Nami,0,0,0,,What's wrong with a little theft?
+Dialogue: 100,0:28:04.60,0:28:06.47,Main-207+,Nami,0,0,0,,Gotta make a living somehow, don't I?
+Dialogue: 100,0:28:06.47,0:28:09.87,Main-207+,Old men,0,0,0,,[OLD MEN] Simply reprehensible!\NSuch an awful human being!
+Dialogue: 100,0:28:09.87,0:28:13.64,Main-207+,Old men,0,0,0,,We have a villain in our midst!\NWhatever shall we do?
+Dialogue: 100,0:28:14.01,0:28:17.05,Main-207+,Nami,0,0,0,,Ugh. Just let me go.
+Dialogue: 100,0:28:17.05,0:28:19.88,Main-207+,Nami,0,0,0,,You guys don't want me here\Nand I don't want to be here!
+Dialogue: 100,0:28:19.88,0:28:22.95,Main-207+,Nami,0,0,0,,You got back everything I stole.\NWhat does it even matter?
+Dialogue: 100,0:28:23.32,0:28:27.06,Main-207+,Nami,0,0,0,,{\q2}Would you stop flipping out for five seconds\Nand listen to me? I'm in a hurry here!
+Dialogue: 100,0:28:27.06,0:28:28.59,Main-207+,Nami,0,0,0,,This is important!
+Dialogue: 100,0:28:29.06,0:28:32.89,Main-207+,Old Man E,0,0,0,,[OLD MAN I] Don't get too close!\NShe's terribly violent!
+Dialogue: 100,0:28:36.03,0:28:38.17,Main-207+,Haredas,0,0,0,,All right, I'm listening. Let's talk.
+Dialogue: 100,0:28:39.10,0:28:43.74,Main-207+,Haredas,0,0,0,,Though I should tell you, stealing\Na balloon was both foolish and dangerous.
+Dialogue: 100,0:28:43.74,0:28:46.04,Main-207+,Haredas,0,0,0,,You need proper training to pilot one.
+Dialogue: 100,0:28:46.04,0:28:48.04,Main-207+,Haredas,0,0,0,,You could've easily died.
+Dialogue: 100,0:28:49.98,0:28:52.15,Main-207+,Haredas,0,0,0,,{\an1\q2\pos(535,1053)}– [OLD MEN whimpering]\N– [NAMI] Read the front page.
+Dialogue: 100,0:28:52.98,0:28:54.72,Main-207+,Haredas,0,0,0,,[HAREDAS] The paper, eh?
+Dialogue: 100,0:28:55.75,0:28:58.82,Main-207+,Nami,0,0,0,,You see that article about\Nthe pirate named "Luffy"?
+Dialogue: 100,0:28:58.82,0:29:00.46,Main-207+,Nami,0,0,0,,He's the captain of our ship.
+Dialogue: 100,0:29:00.46,0:29:01.52,Main-207+,Haredas,0,0,0,,Is he?
+Dialogue: 100,0:29:03.02,0:29:05.16,Main-207+,Old men,0,0,0,,Oh, I've seen that fellow before!
+Dialogue: 100,0:29:05.16,0:29:06.73,Main-207+,Old men,0,0,0,,The boy's a real upstart.
+Dialogue: 100,0:29:06.73,0:29:09.26,Main-207+,Old men,0,0,0,,Caused quite the ruckus\Nin Marineford, they say.
+Dialogue: 100,0:29:09.26,0:29:11.43,Main-207+,Old men,0,0,0,,He's famous for that straw\Nhat that he wears.
+Dialogue: 100,0:29:11.43,0:29:14.00,Main-207+,Nami,0,0,0,,[NAMI] Our crew has been\Nseparated for a while now,
+Dialogue: 100,0:29:14.00,0:29:16.40,Main-207+,Nami,0,0,0,,so he doesn't even know\Nif we're alive or dead.
+Dialogue: 100,0:29:16.90,0:29:20.24,Main-207+,Nami,0,0,0,,I had no idea what he was going\Nthrough until I read that paper.
+Dialogue: 100,0:29:22.98,0:29:25.18,Main-207+,Nami,0,0,0,,I've been taking it easy all this time
+Dialogue: 100,0:29:25.18,0:29:27.78,Main-207+,Nami,0,0,0,,while he was down there\Nfighting for his life.
+Dialogue: 100,0:29:32.19,0:29:32.89,Main-207+,Haredas,0,0,0,,[HAREDAS] Hmm?
+Dialogue: 100,0:29:33.66,0:29:37.03,Main-207+,Nami,0,0,0,,He saw his brother killed\Nright before his eyes.
+Dialogue: 100,0:29:37.03,0:29:38.73,Main-207+,Nami,0,0,0,,I didn't even know.
+Dialogue: 100,0:29:38.73,0:29:40.86,Main-207+,Nami,0,0,0,,I couldn't do anything.
+Dialogue: 100,0:29:42.30,0:29:44.17,Main-207+,Nami,0,0,0,,And now he's waiting for me.
+Dialogue: 100,0:29:44.73,0:29:47.57,Main-207+,Nami,0,0,0,,And for the rest of the crew, I'm sure.
+Dialogue: 100,0:29:47.57,0:29:49.37,Main-207-,Old men,0,0,0,,[OLD MEN gasping]
+Dialogue: 100,0:29:49.74,0:29:52.77,Main-207+,Nami,0,0,0,,Luffy is strong, but this\Nis too much to bear.
+Dialogue: 100,0:29:55.78,0:29:59.25,Main-207+,Nami,0,0,0,,I want to be there for him.\NI want to help him.
+Dialogue: 100,0:29:59.91,0:30:01.45,Main-207-,Nami,0,0,0,,[NAMI crying]
+Dialogue: 100,0:30:02.18,0:30:03.92,Main-207-,Old men,0,0,0,,[OLD MEN screaming]
+Dialogue: 100,0:30:04.25,0:30:07.69,Main-207+,Haredas,0,0,0,,Hey, hey! Don't cry. You'll be okay!
+Dialogue: 100,0:30:07.69,0:30:09.49,Main-207+,Old Man E,0,0,0,,[OLD MAN H] Hurry up and let her out!
+Dialogue: 100,0:30:09.49,0:30:11.96,Main-207+,Old Man E,0,0,0,,[OLD MAN E] We're the real villains!\NLook at us!
+Dialogue: 100,0:30:11.96,0:30:14.73,Main-207+,Old men,0,0,0,,Abducting an innocent young\Ngirl and making her cry!
+Dialogue: 100,0:30:14.73,0:30:16.20,Main-207+,Old Man J,0,0,0,,[OLD MAN J] Give Haredas the key!
+Dialogue: 100,0:30:16.20,0:30:17.50,Main-207+,Haredas,0,0,0,,[OLD MAN K] Quickly now!
+Dialogue: 100,0:30:19.13,0:30:21.10,Main-207+,Haredas,0,0,0,,Let's sort this out and...
+Dialogue: 100,0:30:21.10,0:30:23.71,Main-207-,Haredas,0,0,0,,– [OLD MEN gasp]\N– [HAREDAS screams]
+Dialogue: 100,0:30:27.24,0:30:29.08,Main-207+,Old Man E,0,0,0,,[OLD MAN I] That's odd. Where did she go?
+Dialogue: 100,0:30:29.08,0:30:31.18,Main-207+,Old Man E,0,0,0,,[OLD MAN E] I don't see Haredas, either.
+Dialogue: 100,0:30:31.18,0:30:31.95,Main-207-,Old men,0,0,0,,[OLD MEN gasp]
+Dialogue: 100,0:30:37.32,0:30:40.86,Main-207+,Old men,0,0,0,,[OLD MEN] Huh? How did she move so fast?
+Dialogue: 100,0:30:40.86,0:30:43.29,Main-207+,Nami,0,0,0,,Thanks for everything!
+Dialogue: 100,0:30:43.29,0:30:44.23,Main-207+,Nami,0,0,0,,Bye, bye!
+Dialogue: 100,0:30:44.23,0:30:46.53,Main-207+,Old men,0,0,0,,[OLD MEN] Huh? "Bye, bye"?
+Dialogue: 100,0:30:46.53,0:30:49.76,Main-207+,Old men,0,0,0,,She pretended to cry\Nto take Haredas hostage?
+Dialogue: 100,0:30:49.76,0:30:52.40,Main-207+,Old men,0,0,0,,And she's stealing\Nour stuff again, too!
+Dialogue: 100,0:30:52.40,0:30:56.57,Main-207+,Old Man E,0,0,0,,[OLD MAN H] The world below isn't ready\Nfor the genius of our research!
+Dialogue: 100,0:30:56.57,0:30:58.47,Main-207+,Old Man E,0,0,0,,[OLD MAN E] I know! I know!
+Dialogue: 100,0:30:58.47,0:31:02.21,Main-207+,Nami,0,0,0,,Take me to the sea! Anywhere!\NI can't do it by myself!
+Dialogue: 100,0:31:02.21,0:31:03.41,Main-207+,Haredas,0,0,0,,Impossible!
+Dialogue: 100,0:31:03.41,0:31:04.71,Main-207+,Nami,0,0,0,,[NAMI] Make it possible!
+Dialogue: 100,0:31:06.11,0:31:09.52,Thoughts-207+,Nami,0,0,0,,[NAMI] Luffy, hang on,\Njust a little bit longer.
+Dialogue: 100,0:31:09.52,0:31:13.69,Thoughts-207+,Nami,0,0,0,,I'm sorry. Every time we've been in\Ntrouble, you've been there to help us.
+Dialogue: 100,0:31:13.69,0:31:16.96,Thoughts-207+,Nami,0,0,0,,Just this once, I hope\Nwe can return the favor.
+Dialogue: 100,0:31:16.96,0:31:20.06,Main-207+,Old men,0,0,0,,[OLD MEN] Help! Thief! Get back here!
+Dialogue: 100,0:31:21.80,0:31:24.17,Main-207+,Haredas,0,0,0,,You've already captured me, young lady.
+Dialogue: 100,0:31:24.17,0:31:26.94,Main-207+,Haredas,0,0,0,,You don't need to pretend\Nto cry like that anymore.
+Dialogue: 100,0:31:33.01,0:31:36.21,Narrator-207+,Narrator,0,0,0,,[NARRATOR] We now return\Nto Future Land Baldimore,
+Dialogue: 100,0:31:36.21,0:31:40.68,Narrator-207+,Narrator,0,0,0,,a mechanical island where the genius,\NDr. Vegapunk, was born.
+Dialogue: 100,0:31:43.32,0:31:45.29,Main-207+,Marine C,0,0,0,,[MARINE C] We have an intruder!
+Dialogue: 100,0:31:45.29,0:31:47.92,Main-207+,Marine D,0,0,0,,[MARINE D] Someone's broken\Ninto Dr. Vegapunk's lab!
+Dialogue: 100,0:31:47.92,0:31:48.79,Main-207+,Marine D,0,0,0,,What should we do?
+Dialogue: 100,0:31:50.16,0:31:52.69,Main-207+,Commander,0,0,0,,Dammit! Apprehend them,\Nbut don't use any firearms!
+Dialogue: 100,0:31:52.69,0:31:54.20,Main-207+,Commander,0,0,0,,His inventions are too valuable.
+Dialogue: 100,0:31:54.20,0:31:57.17,Main-207+,Commander,0,0,0,,We can't afford to have\Neven one damaged. Understand?
+Dialogue: 100,0:31:57.17,0:31:58.17,Main-207+,Marine D,0,0,0,,[MARINE D] Yes, sir!
+Dialogue: 100,0:31:58.57,0:32:00.03,Main-207-,Franky,0,0,0,,[FRANKY panting]
+Dialogue: 100,0:32:00.03,0:32:01.70,Main-207+,Franky,0,0,0,,Get back here!
+Dialogue: 100,0:32:01.70,0:32:04.97,Main-207+,Franky,0,0,0,,Crap! They musta tightened security\Nafter the last time I broke in!
+Dialogue: 100,0:32:08.24,0:32:10.24,Main-207+,Franky,0,0,0,,Hold on. I get it now.
+Dialogue: 100,0:32:11.25,0:32:12.65,Main-207+,Franky,0,0,0,,We can't shoot in here.
+Dialogue: 100,0:32:13.85,0:32:17.29,Flashbacks-207+,Franky,0,0,0,,{\fad(0,500)}[FRANKY] Wait, what d'you mean\Nthe lab is full of treasure?
+Dialogue: 100,0:32:17.29,0:32:19.82,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER] Vegapunk is\Nthe head of the Navy's science division,
+Dialogue: 100,0:32:19.82,0:32:23.19,Main-207+,Kitton's Grandfather,0,0,0,,so all of his works are valuable.\NPriceless, really.
+Dialogue: 100,0:32:23.76,0:32:25.49,Main-207+,Kitton's Grandfather,0,0,0,,Our country's very proud of him.
+Dialogue: 100,0:32:25.83,0:32:29.96,Main-207+,Kitton's Grandfather,0,0,0,,Although, I suppose it's his\Nmind that's the real treasure.
+Dialogue: 100,0:32:29.96,0:32:34.84,Main-207+,Kitton's Grandfather,0,0,0,,At any rate, he spent his youth\Nworking in that lab, tirelessly.
+Dialogue: 100,0:32:37.21,0:32:38.87,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER] Have\Nyou noticed that mountain?
+Dialogue: 100,0:32:38.87,0:32:41.04,Main-207+,Kitton's Grandfather,0,0,0,,A rather unnatural shape, isn't it?
+Dialogue: 100,0:32:41.04,0:32:43.51,Main-207+,Franky,0,0,0,,I never gave it much thought, but yeah.
+Dialogue: 100,0:32:43.51,0:32:45.15,Main-207+,Franky,0,0,0,,There's a story behind it?
+Dialogue: 100,0:32:45.15,0:32:46.68,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER] It's\Na project Vegapunk
+Dialogue: 100,0:32:46.68,0:32:51.52,Main-207+,Kitton's Grandfather,0,0,0,,began as a child. It was meant to protect\Nthe island's people from frigid weather.
+Dialogue: 100,0:32:52.05,0:32:57.12,Main-207+,Kitton's Grandfather,0,0,0,,He built it by transforming the animals\Nin the forest into a robotic work force.
+Dialogue: 100,0:32:57.12,0:32:59.83,Main-207+,Kitton's Grandfather,0,0,0,,Unfortunately, it remains unfinished.
+Dialogue: 100,0:32:59.83,0:33:03.97,Main-207+,Kitton's Grandfather,0,0,0,,It's a sort of geothermal system\Nto heat up the whole island.
+Dialogue: 100,0:33:06.53,0:33:09.77,Main-207+,Kitton's Grandfather,0,0,0,,The world just can't keep\Nup with his imagination.
+Dialogue: 100,0:33:09.77,0:33:14.24,Main-207+,Kitton's Grandfather,0,0,0,,That's why so many of his works remain\Nburied here in a state of half-completion.
+Dialogue: 100,0:33:14.61,0:33:18.85,Main-207+,Kitton's Grandfather,0,0,0,,Sometimes, the technology\Nor funds he needed didn't exist.
+Dialogue: 100,0:33:18.85,0:33:23.02,Main-207+,Kitton's Grandfather,0,0,0,,Even though he couldn't get rid\Nof the cold, knowing that he cared,
+Dialogue: 100,0:33:23.02,0:33:27.39,Main-207+,Kitton's Grandfather,0,0,0,,knowing that he worked so hard,\Nwarmed our hearts at least.
+Dialogue: 100,0:33:29.46,0:33:29.99,Main-207-,Franky,0,0,0,,[whimpers]
+Dialogue: 100,0:33:30.89,0:33:34.10,Main-207+,Franky,0,0,0,,That story is super depressing!
+Dialogue: 100,0:33:34.10,0:33:35.30,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER] Ya think so?
+Dialogue: 100,0:33:36.56,0:33:40.87,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER]\NBut the people here are happy to wait\Nfor his return. Whenever that may be.
+Dialogue: 100,0:33:42.84,0:33:45.64,Main-207+,Kitton's Grandfather,0,0,0,,Please respect our feelings\Nand stay out of that lab.
+Dialogue: 100,0:33:45.64,0:33:49.68,Main-207+,Kitton's Grandfather,0,0,0,,{\q2}After all, it's equipped with a self-destruct\Nbutton, in case you wanted to know.
+Dialogue: 100,0:33:49.68,0:33:51.98,Main-207+,Franky,0,0,0,,But why? Not the button.
+Dialogue: 100,0:33:51.98,0:33:53.95,Main-207+,Franky,0,0,0,,I mean, why did you think\NI would want to know that?
+Dialogue: 100,0:33:53.95,0:33:56.28,Main-207+,Franky,0,0,0,,Like I was gonna press the dumb thing?
+Dialogue: 100,0:33:57.18,0:33:59.29,Main-207+,Kitton,0,0,0,,Either way, that sounds pretty scary.
+Dialogue: 100,0:33:59.29,0:34:02.02,Main-207+,Kitton,0,0,0,,Why don't we forget about\Nthis whole mess and go home?
+Dialogue: 100,0:34:02.02,0:34:04.33,Main-207+,Kitton,0,0,0,,I'll make you some nice, hot tea, okay?
+Dialogue: 100,0:34:04.33,0:34:05.93,Main-207+,Franky,0,0,0,,Sorry, kiddo, no way.
+Dialogue: 100,0:34:05.93,0:34:09.40,Main-207+,Franky,0,0,0,,I didn't come all the way out here\Nwith no pants on just to turn around.
+Dialogue: 100,0:34:09.40,0:34:12.73,Main-207+,Franky,0,0,0,,I'm gettin' that icebreaker\Nif it's the last thing I do.
+Dialogue: 100,0:34:13.70,0:34:18.34,Main-207+,Franky,0,0,0,,Don't get me wrong, I appreciate your\Nhospitality, but I read the paper today
+Dialogue: 100,0:34:18.34,0:34:21.61,Main-207+,Franky,0,0,0,,and it turns out that my captain\Nhas gone through hell and back.
+Dialogue: 100,0:34:22.28,0:34:23.11,Main-207+,Franky,0,0,0,,So, bye!
+Dialogue: 100,0:34:23.74,0:34:25.91,Main-207+,Franky,0,0,0,,You guys have a nice life!
+Dialogue: 100,0:34:25.91,0:34:30.02,Main-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER]\NI know it's tempting, but no matter what,\Ndon't press that self-destruct button!
+Dialogue: 100,0:34:30.02,0:34:32.19,Main-207+,Franky,0,0,0,,Would you give it a rest already?
+Dialogue: 100,0:34:32.19,0:34:35.12,Main-207+,Franky,0,0,0,,Why the hell would I want\Nto do something like that?
+Dialogue: 100,0:34:35.12,0:34:36.59,Main-207-,Franky,0,0,0,,[KITTON'S GRANDFATHER grunts]
+Dialogue: 100,0:34:37.09,0:34:40.40,Main-207+,Franky,0,0,0,,I can't believe the doctor cooked up\Nall this stuff when he was so young.
+Dialogue: 100,0:34:40.40,0:34:43.60,Main-207+,Franky,0,0,0,,'Cause this is super brilliant\Nwork if I've ever seen it.
+Dialogue: 100,0:34:43.60,0:34:44.93,Main-207+,Franky,0,0,0,,Half of this is so advanced,
+Dialogue: 100,0:34:44.93,0:34:47.67,Main-207+,Franky,0,0,0,,it'll take another hundred years\Nbefore the world is ready.
+Dialogue: 100,0:34:48.27,0:34:50.04,Main-207+,Franky,0,0,0,,Maybe I don't wanna mess with this.
+Dialogue: 100,0:34:50.04,0:34:52.91,Main-207+,Franky,0,0,0,,As a fellow engineer,\NI gotta respect the man's work.
+Dialogue: 100,0:34:52.91,0:34:53.94,Main-207+,Franky,0,0,0,,Did you hear?
+Dialogue: 100,0:34:53.94,0:34:56.41,Main-207+,Franky,0,0,0,,The Marines came by and said\Nsomeone broke into the lab.
+Dialogue: 100,0:34:56.41,0:34:58.91,Main-207+,Franky,0,0,0,,That's not good. Let's just\Nhope they catch him.
+Dialogue: 100,0:34:58.91,0:35:01.42,Main-207+,Franky,0,0,0,,They're probably looking to sell\Nstuff on the black market.
+Dialogue: 100,0:35:01.42,0:35:03.65,Main-207+,Franky,0,0,0,,Even a blueprint from that place\Nwould be worth a fortune.
+Dialogue: 100,0:35:03.65,0:35:06.62,Main-207+,Franky,0,0,0,,[MARINE A] but so much as sneeze on one of\NDr. Vegapunk's masterpieces,
+Dialogue: 100,0:35:06.62,0:35:08.79,Main-207+,Franky,0,0,0,,and you'll spend the rest\Nof your life in prison!
+Dialogue: 100,0:35:08.79,0:35:10.52,Main-207+,Franky,0,0,0,,I don't care if you're a Marine!
+Dialogue: 100,0:35:13.03,0:35:16.13,Main-207+,Franky,0,0,0,,Sweet! He's got a pirate mark, too?
+Dialogue: 100,0:35:37.08,0:35:42.16,Flashbacks-207+,Franky,0,0,0,,{\q2}[FRANKY] So, hypothetically... if by some crazy\Nchance I press that button, like you said...
+Dialogue: 100,0:35:42.16,0:35:43.19,Flashbacks-207+,Kitton's Grandfather,0,0,0,,[KITTON'S GRANDFATHER] Hm?
+Dialogue: 100,0:35:43.19,0:35:44.46,Flashbacks-207+,Franky,0,0,0,,Yeah, go on.
+Dialogue: 100,0:35:45.26,0:35:47.70,Flashbacks-207+,Franky,0,0,0,,[FRANKY] You wouldn't, like,\Nhold it against me, would you?
+Dialogue: 100,0:35:47.70,0:35:50.20,Flashbacks-207+,Kitton's Grandfather & Kitton,0,0,0,,{\q2}[KITTON'S GRANDFATHER, KITTON]\N– Of course, we would!\N– Of course, we would!
+Dialogue: 100,0:35:50.81,0:35:54.24,Narrator-207+,Narrator,0,0,0,,[NARRATOR] News of this incident\Nquickly spread across the world
+Dialogue: 100,0:35:54.24,0:35:59.10,Narrator-207+,Narrator,0,0,0,,and history would remember it\Nas "Baldimore's Nightmare."
+Dialogue: 100,0:36:02.51,0:36:04.55,Main-207+,Man,0,0,0,,You're truly a blessing from hell!
+Dialogue: 100,0:36:04.55,0:36:06.15,Main-207+,Man,0,0,0,,Thank you, Lord Satan.
+Dialogue: 100,0:36:06.51,0:36:07.58,Main-207-,Man,0,0,0,,[laughs]
+Dialogue: 100,0:36:08.02,0:36:09.05,Main-207+,Satanic Priest,0,0,0,,[SATANIC PRIEST] It's unreal.
+Dialogue: 100,0:36:09.05,0:36:12.32,Main-207+,Man,0,0,0,,I never imagined that one day we'd\Nbe able to fight back like that,
+Dialogue: 100,0:36:12.32,0:36:14.52,Main-207+,Man,0,0,0,,much less beat them\Nand put them in a cage!
+Dialogue: 100,0:36:14.52,0:36:17.39,Main-207+,Man,0,0,0,,The music...something\Nabout it changed us.
+Dialogue: 100,0:36:17.39,0:36:19.46,Main-207+,Man,0,0,0,,I've never felt so uplifted before!
+Dialogue: 100,0:36:19.46,0:36:22.40,Main-207+,Man,0,0,0,,He's right! Courage and strength\Nwelled up in our hearts.
+Dialogue: 100,0:36:22.80,0:36:26.40,Main-207+,Man,0,0,0,,We stood up and defended ourselves\Nfor the first time in our lives.
+Dialogue: 100,0:36:27.10,0:36:29.70,Main-207+,Satanic Priest,0,0,0,,[SATANIC PRIEST] Of course, we had no idea\Nhow to use our weapons.
+Dialogue: 100,0:36:29.70,0:36:33.04,Main-207+,Man,0,0,0,,Ultimately, you did most\Nof the actual fighting by yourself.
+Dialogue: 100,0:36:33.04,0:36:33.98,Main-207+,Man,0,0,0,,But that's okay!
+Dialogue: 100,0:36:33.98,0:36:37.18,Main-207+,Man,0,0,0,,What matters is the people who\Nwere abducted came back safely!
+Dialogue: 100,0:36:37.91,0:36:39.45,Main-207-,Brook,0,0,0,,[BROOK laughs]
+Dialogue: 100,0:36:39.45,0:36:42.75,Main-207+,Brook,0,0,0,,No, you're too modest!\NI only helped a teeny bit.
+Dialogue: 100,0:36:43.58,0:36:47.56,Main-207+,Brook,0,0,0,,Neither gods nor devils will help\Nthose who won't fight on their own.
+Dialogue: 100,0:36:47.56,0:36:51.06,Main-207+,Brook,0,0,0,,In times like these, it is important\Nto stand resolute against evil,
+Dialogue: 100,0:36:51.06,0:36:53.16,Main-207+,Brook,0,0,0,,even if the odds seem insurmountable.
+Dialogue: 100,0:36:53.16,0:36:55.66,Main-207+,Brook,0,0,0,,You have the courage.\NYou proved that today.
+Dialogue: 100,0:36:55.66,0:36:57.47,Main-207+,Man,0,0,0,,Such a wise god!
+Dialogue: 100,0:36:57.47,0:36:58.93,Main-207+,Man,0,0,0,,You've inspired us.
+Dialogue: 100,0:36:58.93,0:37:01.00,Main-207+,Man,0,0,0,,We'll do our best to make you proud!
+Dialogue: 100,0:37:01.00,0:37:02.87,Main-207+,Satan Worshippers,0,0,0,,[SATAN WORSHIPPERS] Thank\Nyou very much for your teachings.
+Dialogue: 100,0:37:02.87,0:37:05.01,Main-207+,Brook,0,0,0,,Hail Lord Satan!
+Dialogue: 100,0:37:05.01,0:37:07.34,Main-207+,Brook,0,0,0,,[BROOK] I hope that repaid their kindness.
+Dialogue: 100,0:37:08.24,0:37:11.21,Main-207+,Brook,0,0,0,,[BROOK] Still, I can't believe the news.
+Dialogue: 100,0:37:11.21,0:37:15.12,Main-207+,Brook,0,0,0,,Please stay strong, Luffy.\NI hope you're all right.
+Dialogue: 100,0:37:15.12,0:37:17.59,Main-207+,Brook,0,0,0,,I'll be there soon\Nto share in your grief.
+Dialogue: 100,0:37:18.29,0:37:20.35,Main-207+,Brook,0,0,0,,If I had a heart, it would be heavy!
+Dialogue: 100,0:37:20.99,0:37:23.96,Main-207+,Brook,0,0,0,,Until I can return to your side,\Nall I can do is play a song,
+Dialogue: 100,0:37:23.96,0:37:26.73,Main-207+,Brook,0,0,0,,and hope that it reaches you, somehow.
+Dialogue: 100,0:37:26.73,0:37:28.10,Main-207+,Longhand Man,0,0,0,,Damn it! Guh!
+Dialogue: 100,0:37:28.10,0:37:30.43,Main-207+,Longhand Man,0,0,0,,I can't believe they got\Nthe devil as their bodyguard!
+Dialogue: 100,0:37:30.43,0:37:31.77,Main-207+,Longhand Man,0,0,0,,What an embarrassment!
+Dialogue: 100,0:37:31.77,0:37:33.63,Main-207+,Longhand Man,0,0,0,,They should be the ones\Nin cages with those
+Dialogue: 100,0:37:33.63,0:37:36.04,Main-207+,Longhand Man,0,0,0,,freakish single-jointed\Narms of theirs on display!
+Dialogue: 100,0:37:36.04,0:37:39.61,Main-207+,Longhand Man,0,0,0,,Actually, we could make a lot\Nof money doing that, couldn't we?
+Dialogue: 100,0:37:39.61,0:37:40.58,Main-207+,Satanic Priest,0,0,0,,[SATANIC PRIEST chuckles] Good idea.
+Dialogue: 100,0:37:40.58,0:37:41.14,Main-207+,Longarms,0,0,0,,[LONGARMS] Huh?
+Dialogue: 100,0:37:41.14,0:37:44.75,Main-207+,Man,0,0,0,,We'll put their freakish\Ndouble-jointed arms on display.
+Dialogue: 100,0:37:44.75,0:37:48.35,Main-207+,Man,0,0,0,,They owe us and we can certainly\Nmake a lot of money doing that!
+Dialogue: 100,0:37:48.35,0:37:49.52,Main-207+,Brook,0,0,0,,[BROOK] Wait, just a minute!
+Dialogue: 100,0:37:49.53,0:37:50.87,Main-207+,Brook,0,0,0,,{\an1\q2\pos(588,1053)}– [BROOK] That's wrong!\N– [SATANIC PRIEST] Huh?
+Dialogue: 100,0:37:50.89,0:37:53.89,Main-207+,Brook,0,0,0,,And it's immoral! I'm certain\Nthat you didn't appreciate it
+Dialogue: 100,0:37:53.89,0:37:55.16,Main-207+,Brook,0,0,0,,when they were cruel to you.
+Dialogue: 100,0:37:55.16,0:37:56.66,Main-207+,Satan Worshippers,0,0,0,,[SATAN WORSHIPPERS] Huh?
+Dialogue: 100,0:37:56.66,0:37:58.73,Main-207+,Brook,0,0,0,,[BROOK] Everyone, listen to me!
+Dialogue: 100,0:37:59.79,0:38:02.86,Main-207+,Man,0,0,0,,Let them go? How could we, Lord Satan?
+Dialogue: 100,0:38:02.86,0:38:04.93,Main-207+,Man,0,0,0,,They'll just come back\Nand attack us again!
+Dialogue: 100,0:38:04.93,0:38:09.84,Main-207+,Brook,0,0,0,,No, they will not. I'll make sure of that\Nby binding them to a devil's contract.
+Dialogue: 100,0:38:11.17,0:38:13.57,Main-207+,Brook,0,0,0,,[BROOK] Heed my words well.
+Dialogue: 100,0:38:13.57,0:38:17.01,Main-207+,Brook,0,0,0,,If you break your oath with me\Nand commit a wrongful act
+Dialogue: 100,0:38:17.01,0:38:22.25,Main-207+,Brook,0,0,0,,against the people in this country\Nagain, I will hunt each of you down.
+Dialogue: 100,0:38:22.25,0:38:23.68,Main-207+,Brook,0,0,0,,And then I will eat your heart!
+Dialogue: 100,0:38:24.42,0:38:25.59,Main-207-,Longarms,0,0,0,,[LONGARMS scream]
+Dialogue: 100,0:38:26.42,0:38:29.69,Main-207+,Longhand Man,0,0,0,,Thank you, sir!\NWe promise you we'll behave!
+Dialogue: 100,0:38:29.69,0:38:31.73,Main-207+,Longhand Man,0,0,0,,We're going straight back to our homes!
+Dialogue: 100,0:38:31.73,0:38:34.90,Main-207+,Longhand Man,0,0,0,,We'll never come back again,\Noh, please don't hurt us!
+Dialogue: 100,0:38:35.23,0:38:36.30,Main-207-,Longarms,0,0,0,,[LONGARMS grunt]
+Dialogue: 100,0:38:38.17,0:38:39.50,Main-207+,Longarms,0,0,0,,[LONGARMS] Now, grab him!
+Dialogue: 100,0:38:39.50,0:38:41.14,Main-207+,Brook,0,0,0,,[BROOK] Ah! Woah!
+Dialogue: 100,0:38:41.14,0:38:44.04,Main-207+,Brook,0,0,0,,Wha... Huh... What's the big idea here?
+Dialogue: 100,0:38:44.04,0:38:46.04,Main-207+,Longarms,0,0,0,,[LONGARMS] Away we go!
+Dialogue: 100,0:38:46.34,0:38:49.14,Main-207+,Longarm Boss,0,0,0,,[LONGARM BOSS] Sorry,\Nbut we don't believe in curses!
+Dialogue: 100,0:38:49.14,0:38:53.51,Main-207+,Longarm Twintails,0,0,0,,[LONGARM TWINTAILS]\NAlso, your speech was stupid and you\Nfell for the oldest trick in the book!
+Dialogue: 100,0:38:53.51,0:38:54.25,Main-207+,Longarm A,0,0,0,,[LONGARM A chuckles] If we bring back
+Dialogue: 100,0:38:54.25,0:38:56.65,Main-207+,Longhand Man,0,0,0,,an actual walking, talking skeleton...
+Dialogue: 100,0:38:56.65,0:38:58.22,Main-207+,Longarm Twintails,0,0,0,,[LONGARM TWINTAILS] ...we\Ncan make a whole ton of money!
+Dialogue: 100,0:38:58.22,0:39:00.45,Main-207+,Brook,0,0,0,,[BROOK] Wait a minute! Let me go!
+Dialogue: 100,0:39:00.45,0:39:02.39,Main-207+,Brook,0,0,0,,I have somewhere I need to be!
+Dialogue: 100,0:39:02.39,0:39:03.52,Main-207+,Satanic Priest,0,0,0,,[SATANIC PRIEST] Oh, no.
+Dialogue: 100,0:39:04.43,0:39:07.96,Main-207+,Man,0,0,0,,We have an emergency! Lord Satan\Nhas just been kidnapped!
+Dialogue: 100,0:39:08.66,0:39:12.73,Main-207+,Man,0,0,0,,Everyone, prepare to summon\Nanother devil and fast!
+Dialogue: 100,0:39:12.73,0:39:17.07,Main-207+,Man,0,0,0,,Yes! We can still summon devils\Nwith the magical power of underwear!
+Dialogue: 100,0:39:17.07,0:39:19.77,Main-207-,Satan Worshippers,0,0,0,,[SATAN WORSHIPPERS cheer]
+Dialogue: 100,0:39:19.77,0:39:23.48,Thoughts-207+,Brook,0,0,0,,[BROOK] Luffy, when you\Nfeel sad, just sing a song!
+Dialogue: 100,0:39:23.48,0:39:25.75,Thoughts-207+,Brook,0,0,0,,Music is meant to make you happy!
+Dialogue: 100,0:39:25.75,0:39:27.78,Thoughts-207+,Brook,0,0,0,,So sing as you wait for me!
+Dialogue: 100,0:39:27.78,0:39:29.12,Thoughts-207+,Brook,0,0,0,,I'll try to...
+Dialogue: 100,0:39:29.12,0:39:32.25,Thoughts-207+,Brook,0,0,0,,No, I will be there!
+Dialogue: 100,0:39:32.25,0:39:34.52,Thoughts-207+,Brook,0,0,0,,Till then, if you can hear me,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:02:59.83,0:03:05.46,Title,,0,0,0,,{\c&H000000&\1a&HFF&\blur0.6\fad(550,550)\t(505,550,\1a&H00&)\t(5080,5125,\1a&HFF&)}Cheer
+Dialogue: 1,0:02:59.83,0:03:05.46,Title,,0,0,0,,{\bord0\4a&HFF&\blur0.6\fad(550,550)}Cheer
+Dialogue: 0,0:02:31.00,0:02:34.40,Captions,,0,0,0,,{\pos(960,832.5)\fs75\bord2.85\c&H1B1B1B&\3c&H1B1B1B&\1a&HFF&\blur0.6\fad(700,0)\t(655,700,\1a&H00&)}Calm Belt
+Dialogue: 1,0:02:31.00,0:02:34.40,Captions,,0,0,0,,{\pos(960,832.5)\fs75\bord0\4a&HFF&\blur0.6\fad(700,0)}Calm Belt
+Dialogue: 0,0:04:28.18,0:04:32.82,Captions,,0,0,0,,{\pos(960,691.5)\fs75\bord2.625\c&H1B1B1B&\3c&H1B1B1B&\1a&HFF&\blur0.6\fad(500,0)\t(455,500,\1a&H00&)}Center of the Island\N Isle of Women, Amazon Lily
+Dialogue: 1,0:04:28.18,0:04:32.82,Captions,,0,0,0,,{\pos(960,691.5)\fs75\bord0\4a&HFF&\blur0.6\fad(500,0)}Center of the Island\N Isle of Women, Amazon Lily
+Dialogue: 0,0:14:16.60,0:14:22.21,Captions,,0,0,0,,{\pos(960,732)\fs75\bord2.85\c&H1B1B1B&\3c&H1B1B1B&\blur0.6}Grand Line\NBowin Archipelago
+Dialogue: 1,0:14:16.60,0:14:22.21,Captions,,0,0,0,,{\pos(960,732)\fs75\bord0\4a&HFF&\blur0.6}Grand Line\NBowin Archipelago
+Dialogue: 0,0:19:14.33,0:19:18.07,Captions,,0,0,0,,{\pos(960,819)\fs75\c&H1B1B1B&\3c&H1B1B1B&\1a&HFF&\blur0.6\fad(700,0)\t(655,700,\1a&H00&)}Torino Kingdom
+Dialogue: 1,0:19:14.33,0:19:18.07,Captions,,0,0,0,,{\pos(960,819)\fs75\bord0\4a&HFF&\blur0.6\fad(700,0)}Torino Kingdom
+Dialogue: 0,0:22:11.74,0:22:17.11,Captions,,0,0,0,,{\pos(960,862.5)\fs75\bord2.7\c&H000000&\1a&HFF&\blur0.6\fad(800,900)\t(755,800,\1a&H00&)\t(4470,4515,\1a&HFF&)}Gloom Island
+Dialogue: 1,0:22:11.74,0:22:17.11,Captions,,0,0,0,,{\pos(960,862.5)\fs75\bord0\4a&HFF&\blur0.6\fad(800,900)}Gloom Island
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:03.62,0:00:06.49,Credits,,0,0,0,,{\fad(800,400)\fs60\pos(108,978)}Editing\N{\fs75}Sewil
+Dialogue: 0,0:00:06.49,0:00:09.22,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}{\fs75}Timing: NateTheBird
+Dialogue: 0,0:00:09.22,0:00:11.76,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}Karaoke\N{\fs75}KaitouYahiko
+Dialogue: 0,0:00:11.76,0:00:14.66,Credits,,0,0,0,,{\an1\fad(600,400)\fs60\pos(108,978)}QC\N{\fs75}Galaxy 9000\NPepperjack\NZenef
+Dialogue: 0,0:00:14.66,0:00:16.76,Credits,,0,0,0,,{\fad(600,400)\fs60\pos(108,978)}Translation\N{\fs75}Yibis\NGaijin
+Dialogue: 0,0:00:16.76,0:00:18.50,Credits,,0,0,0,,{\fad(600,600)\fs60\pos(108,978)}Raws\N{\fs75}df68
+Dialogue: 0,0:00:12.62,0:00:15.22,Credits,,0,0,0,,{\fad(800,400)\fs60\pos(1800,180)}{\fs75}{\an9}Closed Captioning: NateTheBird
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

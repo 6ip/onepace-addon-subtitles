@@ -1,0 +1,869 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1440
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Narrator-207-,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,8,180,180,27,1
+Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
+Style: Captions_v2-207-,Chinacat,101,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.45,0,2,16,16,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: RogerMonologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.2,0,2,23,23,383,1
+Style: Captions_v2-207- (JP-EN),Chinacat,101,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.45093,0,2,16,16,27,1
+Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:49.92,0:01:49.94,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:41.06,0:00:41.08,Default,OP,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}============================= OPENING NARRATION ==============================
+Dialogue: 0,0:00:13.28,0:00:14.72,RogerMonologue,Gold Roger,0,0,0,,Destiny... {\alpha&HFF&}Fate... Dreams...
+Dialogue: 0,0:00:14.72,0:00:15.84,RogerMonologue,Gold Roger,0,0,0,,Destiny... Fate... {\alpha&HFF&}Dreams...
+Dialogue: 0,0:00:15.84,0:00:17.21,RogerMonologue,Gold Roger,0,0,0,,Destiny... Fate... Dreams...
+Dialogue: 0,0:00:17.21,0:00:21.83,RogerMonologue,Gold Roger,0,0,0,,These unstoppable ideals are\Nheld deep in the heart of man.
+Dialogue: 0,0:00:21.83,0:00:25.34,RogerMonologue,Gold Roger,0,0,0,,As long as there are people\Nwho seek freedom in this life,
+Dialogue: 0,0:00:25.34,0:00:28.01,RogerMonologue,Gold Roger,0,0,0,,{\fad(0,400)}these things shall not\Nvanish from the earth!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING NARRATION ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}================================== OPENING ===================================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=10}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:49.92,0:01:59.92,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=11}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=12}===============================DIALOGUE============================
+Dialogue: 50,0:01:57.39,0:01:58.89,Main-207-,Usopp,0,0,0,,And that's when it happened!
+Dialogue: 50,0:01:58.89,0:02:01.10,Main-207-,Usopp,0,0,0,,I looked him straight\Nin the eye and yelled,
+Dialogue: 50,0:02:01.10,0:02:03.89,Main-207-,Usopp,0,0,0,,"You bowlegged bastard!"
+Dialogue: 50,0:02:03.89,0:02:05.23,Main-207-,Usopp,0,0,0,,And ever since that day,
+Dialogue: 50,0:02:05.23,0:02:07.02,Main-207-,Usopp,0,0,0,,crabs throughout\Nthe world have been
+Dialogue: 50,0:02:07.02,0:02:08.52,Main-207-,Usopp,0,0,0,,self-conscious about\Nbeing bowlegged.
+Dialogue: 50,0:02:08.52,0:02:09.94,Main-207-,Chopper,0,0,0,,Oh!
+Dialogue: 50,0:02:09.94,0:02:11.99,Main-207-,Chopper,0,0,0,,That's the reason they walk sideways?
+Dialogue: 50,0:02:11.99,0:02:14.11,Main-207-,Usopp,0,0,0,,Yep.\NAnd at that pivotal moment,
+Dialogue: 50,0:02:14.11,0:02:15.86,Main-207-,Usopp,0,0,0,,a lobster happened\Nto be within earshot
+Dialogue: 50,0:02:15.86,0:02:17.37,Main-207-,Usopp,0,0,0,,and heard the whole thing!
+Dialogue: 50,0:02:17.37,0:02:18.66,Main-207-,Chopper,0,0,0,,Oh.
+Dialogue: 50,0:02:19.20,0:02:20.95,Main-207-,Chopper,0,0,0,,So lobsters are crabs too?
+Dialogue: 50,0:02:20.95,0:02:22.25,Main-207-,Chopper,0,0,0,,Better believe it!
+Dialogue: 50,0:02:22.25,0:02:23.71,Main-207-,Chopper,0,0,0,,Oh!
+Dialogue: 50,0:02:24.67,0:02:26.63,Main-207-,Nami,0,0,0,,Zoro. Why don't you relax?
+Dialogue: 50,0:02:26.63,0:02:28.67,Main-207-,Nami,0,0,0,,You're just wasting\Nyour energy doing that.
+Dialogue: 50,0:02:28.67,0:02:29.92,Main-207-,Nami,0,0,0,,Who asked you?
+Dialogue: 50,0:02:29.92,0:02:32.46,Main-207-,Sanji,0,0,0,,Excuse him, Nami. He's hopeless.
+Dialogue: 50,0:02:32.46,0:02:34.59,Main-207-,Sanji,0,0,0,,Guys like Zoro...\Nthey gotta keep moving
+Dialogue: 50,0:02:34.59,0:02:36.55,Main-207-,Sanji,0,0,0,,or they won't stay focused.
+Dialogue: 50,0:02:36.55,0:02:39.30,Main-207-,Sanji,0,0,0,,They have one-track minds,\N'specially...
+Dialogue: 50,0:02:42.06,0:02:43.89,Main-207-,Sanji,0,0,0,,...our own resident\Nmuscle-freak, here,
+Dialogue: 50,0:02:43.89,0:02:46.27,Main-207-,Sanji,0,0,0,,now that he's had a taste\Nof the Seven Warlords.
+Dialogue: 50,0:02:47.27,0:02:48.44,Main-207-,Sanji,0,0,0,,Stop whining.
+Dialogue: 50,0:02:48.44,0:02:51.61,Main-207-,Sanji,0,0,0,,Just say what's on your\Nmind, or shut up!
+Dialogue: 50,0:02:51.61,0:02:53.82,Main-207-,Sanji,0,0,0,,Ah, you need me to spell it out?
+Dialogue: 50,0:02:53.82,0:02:56.41,Main-207-,Sanji,0,0,0,,All this tough-guy bluster\Nis just a sad attempt
+Dialogue: 50,0:02:56.41,0:02:58.78,Main-207-,Sanji,0,0,0,,to mask your fear that Luffy\Nmight lose this one.
+Dialogue: 50,0:02:59.20,0:03:00.24,Main-207-,Zoro,0,0,0,,Who, me?
+Dialogue: 50,0:03:00.24,0:03:02.29,Main-207-,Zoro,0,0,0,,You sayin' I'm scared? Huh?
+Dialogue: 50,0:03:02.29,0:03:04.12,Main-207-,Zoro,0,0,0,,Is that what you're sayin'?\NLook at me!
+Dialogue: 50,0:03:04.12,0:03:05.21,Main-207-,Zoro,0,0,0,,Fancy eyebrows!
+Dialogue: 50,0:03:05.21,0:03:08.00,Main-207-,Sanji,0,0,0,,That's it!\NI've had enough of you!
+Dialogue: 50,0:03:08.33,0:03:09.88,Main-207-,Sanji,0,0,0,,Ya damn moss-head!
+Dialogue: 50,0:03:09.88,0:03:11.46,Main-207-,Zoro,0,0,0,,What'd you call me?!
+Dialogue: 50,0:03:11.46,0:03:13.13,Main-207-,Zoro,0,0,0,,You wanna go at it?
+Dialogue: 50,0:03:15.34,0:03:16.05,Main-207-,Chopper,0,0,0,,Cut it out! This is pointless!
+Dialogue: 50,0:03:16.05,0:03:17.33,Main-207-,Chopper,0,0,0,,She's strong!
+Dialogue: 50,0:03:18.97,0:03:19.72,Thoughts-207-,Usopp,0,0,0,,Look at 'em.
+Dialogue: 50,0:03:19.72,0:03:22.52,Thoughts-207-,Usopp,0,0,0,,They're at each other's throats.\NEveryone's worked up.
+Dialogue: 50,0:03:22.52,0:03:25.35,Thoughts-207-,Usopp,0,0,0,,It's up to me, as vice-captain,\Nto take charge.
+Dialogue: 50,0:03:25.35,0:03:27.60,Main-207-,Vivi,0,0,0,,Calm down! All of you!
+Dialogue: 50,0:03:27.60,0:03:28.94,Main-207-,Vivi,0,0,0,,Everyone's frightened, yes,
+Dialogue: 50,0:03:28.94,0:03:30.73,Main-207-,Vivi,0,0,0,,but we mustn't turn on each other!
+Dialogue: 50,0:03:30.73,0:03:33.44,Main-207-,Vivi,0,0,0,,Luffy's counting on us\Nto meet him in Alubarna!
+Dialogue: 50,0:03:33.44,0:03:36.70,Main-207-,Vivi,0,0,0,,Yeah, well, you seem more\Non-edge than any of us!
+Dialogue: 50,0:03:38.24,0:03:40.99,Main-207-,Vivi,0,0,0,,Keep your mind on the rebellion\Nand leave the rest to us.
+Dialogue: 50,0:03:42.03,0:03:43.70,Main-207-,Sanji,0,0,0,,Sorry about that, Vivi.
+Dialogue: 50,0:03:43.70,0:03:46.66,Main-207-,Sanji,0,0,0,,If we tear each other\Napart, we've already lost.
+Dialogue: 50,0:03:47.75,0:03:49.29,Main-207-,Nami,0,0,0,,All right, that's settled.
+Dialogue: 50,0:03:49.29,0:03:51.84,Main-207-,Nami,0,0,0,,Now, let's devote\Nour attention to Alubarna!
+Dialogue: 50,0:03:51.84,0:03:53.67,Main-207-,Usopp,0,0,0,,Full speed, Scissors!
+Dialogue: 50,0:03:53.67,0:03:54.38,Main-207-,Usopp,0,0,0,,Huh?
+Dialogue: 50,0:03:56.26,0:03:57.30,Main-207-,Usopp,0,0,0,,"Scissors"?
+Dialogue: 50,0:03:57.30,0:03:58.51,Main-207-,Nami,0,0,0,,Name for the crab.
+Dialogue: 50,0:03:58.51,0:03:59.51,Main-207-,Chopper,0,0,0,,Oh!
+Dialogue: 50,0:03:59.51,0:04:00.80,Main-207-,Usopp,0,0,0,,You just make that up?
+Dialogue: 50,0:04:00.80,0:04:01.85,Main-207-,Nami,0,0,0,,Got something better?
+Dialogue: 50,0:04:01.85,0:04:03.10,Main-207-,Usopp,0,0,0,,No, not really.
+Dialogue: 50,0:04:12.69,0:04:16.53,Main-207-,Tashigi,0,0,0,,Water!\NI can hardly believe my eyes.
+Dialogue: 50,0:04:17.15,0:04:19.11,Main-207-,Smoker,0,0,0,,Precious water.
+Dialogue: 50,0:04:20.36,0:04:22.91,Main-207-,Smoker,0,0,0,,The water is coming forth!
+Dialogue: 50,0:04:25.12,0:04:27.29,Main-207-,Smoker,0,0,0,,Didn't I tell you, Luffy?
+Dialogue: 50,0:04:28.83,0:04:30.75,Main-207-,Smoker,0,0,0,,This land is strong.
+Dialogue: 50,0:04:33.92,0:04:36.17,Main-207-,Smoker,0,0,0,,Through it all, Yuba lives on.
+Dialogue: 50,0:04:40.47,0:04:42.93,Main-207-,Crocodile,0,0,0,,This sand storm\Nwill deal Yuba a final,
+Dialogue: 50,0:04:42.93,0:04:44.56,Main-207-,Crocodile,0,0,0,,destructive blow.
+Dialogue: 50,0:04:46.22,0:04:48.93,Main-207-,Crocodile,0,0,0,,Fanning the flames of anger\Nwithin the rebel army
+Dialogue: 50,0:04:48.93,0:04:51.44,Main-207-,Crocodile,0,0,0,,until an inferno ignites.
+Dialogue: 50,0:04:53.69,0:04:56.32,Main-207-,Crocodile,0,0,0,,But in the end,\Nthe bleeding hearts
+Dialogue: 50,0:04:56.32,0:04:59.36,Main-207-,Crocodile,0,0,0,,which infest this land\Nare what's killing it.
+Dialogue: 50,0:04:59.99,0:05:03.95,Main-207-,Crocodile,0,0,0,,And you, Straw Hat Luffy,\Nare the worst of them all.
+Dialogue: 50,0:05:04.32,0:05:07.24,Main-207-,Crocodile,0,0,0,,If only you had purged\Nyourself of such weakness,
+Dialogue: 50,0:05:07.24,0:05:09.41,Main-207-,Crocodile,0,0,0,,you may have lived a little longer.
+Dialogue: 50,0:05:11.33,0:05:12.37,Main-207-,Crocodile,0,0,0,,Water.
+Dialogue: 50,0:05:14.13,0:05:17.92,Main-207-,Crocodile,0,0,0,,I assume you don't feel\Nso indebted to this water now.
+Dialogue: 50,0:05:30.89,0:05:34.31,Main-207-,Luffy,0,0,0,,What's this? You're still alive?
+Dialogue: 50,0:05:53.00,0:05:54.96,Main-207-,Crocodile,0,0,0,,That looks like it hurts.
+Dialogue: 50,0:05:54.96,0:05:57.67,Main-207-,Crocodile,0,0,0,,But you'll be out\Nof your misery soon enough.
+Dialogue: 50,0:06:06.14,0:06:07.76,Main-207-,Crocodile,0,0,0,,Goodbye.
+Dialogue: 50,0:06:13.23,0:06:16.15,Main-207-,Crocodile,0,0,0,,That was a complete\Nwaste of my time.
+Dialogue: 50,0:06:28.16,0:06:29.54,Main-207-,Toto,0,0,0,,Not so bad.
+Dialogue: 50,0:06:29.54,0:06:31.33,Main-207-,Toto,0,0,0,,Once we've weathered this storm,
+Dialogue: 50,0:06:31.33,0:06:34.08,Main-207-,Toto,0,0,0,,the rain will bless\Nus with sweet relief.
+Dialogue: 50,0:06:34.08,0:06:35.96,Main-207-,Toto,0,0,0,,Just like always.
+Dialogue: 50,0:06:38.75,0:06:43.01,Main-207-,Toto,0,0,0,,Your winds will never\Nvanquish us, you cowardly storm!
+Dialogue: 50,0:06:43.02,0:06:45.54,Main-207-,Toto,0,0,0,,Yuba will never give in to the sand!
+Dialogue: 50,0:06:55.85,0:06:58.19,Main-207-,Tashigi,0,0,0,,Me, go to Alubarna?
+Dialogue: 50,0:06:59.11,0:07:01.32,Main-207-,Smoker,0,0,0,,Are we chasing after\Nthe Straw Hat pirates?
+Dialogue: 50,0:07:01.32,0:07:04.15,Main-207-,Smoker,0,0,0,,Or, uh, reinforcing\Nthe royal army?
+Dialogue: 50,0:07:04.15,0:07:05.49,Main-207-,Smoker,0,0,0,,That's up to you.
+Dialogue: 50,0:07:06.95,0:07:09.37,Main-207-,Smoker,0,0,0,,You'll have to decide\Nwhich is more important
+Dialogue: 50,0:07:09.37,0:07:10.37,Main-207-,Smoker,0,0,0,,when you get there.
+Dialogue: 50,0:07:10.74,0:07:14.16,Main-207-,Smoker,0,0,0,,But Sir. I don't understand.\NWhat's going on?
+Dialogue: 50,0:07:14.16,0:07:16.58,Main-207-,Smoker,0,0,0,,Rely on your sense of justice.
+Dialogue: 50,0:07:17.67,0:07:21.96,Main-207-,Smoker,0,0,0,,Whatever happens, I'll\Naccept responsibility.
+Dialogue: 50,0:07:22.96,0:07:24.59,Main-207-,Smoker,0,0,0,,Captain, where are you going?
+Dialogue: 50,0:07:24.59,0:07:25.92,Main-207-,Smoker,0,0,0,,I have to head out to sea.
+Dialogue: 50,0:07:25.92,0:07:27.43,Main-207-,Smoker,0,0,0,,Something unforeseen has come up.
+Dialogue: 50,0:07:27.93,0:07:30.01,Main-207-,Smoker,0,0,0,,Be on alert to receive\Ncommunication from me
+Dialogue: 50,0:07:30.01,0:07:31.18,Main-207-,Smoker,0,0,0,,at any time.
+Dialogue: 50,0:07:31.18,0:07:31.89,Main-207-,Smoker,0,0,0,,Right!
+Dialogue: 50,0:07:32.85,0:07:35.14,Main-207-,Smoker,0,0,0,,I need you to keep a vigilant\Neye on this country
+Dialogue: 50,0:07:35.14,0:07:36.85,Main-207-,Smoker,0,0,0,,and where it ends up.
+Dialogue: 50,0:07:39.48,0:07:41.82,Main-207-,Smoker,0,0,0,,Whether it falls,\Nor whether it survives.
+Dialogue: 50,0:07:41.82,0:07:44.15,Main-207-,Smoker,0,0,0,,The dawn of a brand\Nnew and historic age
+Dialogue: 50,0:07:44.15,0:07:45.53,Main-207-,Smoker,0,0,0,,is on the horizon.
+Dialogue: 50,0:07:52.49,0:07:55.54,Main-207-,Marine A,0,0,0,,Sergeant Major. Sergeant Major!
+Dialogue: 50,0:07:55.97,0:07:57.70,Main-207-,,0,0,0,,{\an1\q2\pos(511,1053)}– Your orders?\N– Yes.
+Dialogue: 50,0:08:00.33,0:08:02.67,Flashbacks-207-,Smoker,0,0,0,,Whether it falls,\Nor whether it survives.
+Dialogue: 50,0:08:02.67,0:08:04.96,Flashbacks-207-,Smoker,0,0,0,,The dawn of a brand\Nnew and historic age
+Dialogue: 50,0:08:04.96,0:08:06.55,Flashbacks-207-,Smoker,0,0,0,,is on the horizon.
+Dialogue: 50,0:08:13.51,0:08:15.85,Main-207-,Tashigi,0,0,0,,Our target is the pirate\NStraw Hat Luffy,
+Dialogue: 50,0:08:15.85,0:08:17.73,Main-207-,Tashigi,0,0,0,,and everyone\Nwho serves under him!
+Dialogue: 50,0:08:17.73,0:08:21.90,Main-207-,Tashigi,0,0,0,,All hands reinforce your gear!\NPrepare to depart for Alubarna!
+Dialogue: 50,0:08:21.90,0:08:22.44,Main-207-,Marines,0,0,0,,– Right!\N– Right!
+Dialogue: 50,0:08:24.44,0:08:26.15,Main-207-,Marines,0,0,0,,Straw Hat Luffy.
+Dialogue: 50,0:08:35.41,0:08:36.75,Main-207-,Koza,0,0,0,,Damn you, Cobra!
+Dialogue: 50,0:08:36.75,0:08:39.16,Main-207-,Usopp,0,0,0,,My brethren and I are willing\Nto defend Alabasta
+Dialogue: 50,0:08:39.16,0:08:41.50,Main-207-,Usopp,0,0,0,,with every last drop\Nof blood in our bodies.
+Dialogue: 50,0:08:41.50,0:08:44.13,Main-207-,Usopp,0,0,0,,We will die before\Nturning it over to you!
+Dialogue: 50,0:08:52.34,0:08:54.01,Main-207-,Usopp,0,0,0,,Hurry! Step lively!
+Dialogue: 50,0:08:54.01,0:08:56.14,Main-207-,Usopp,0,0,0,,the southern gate!\NStop dawdling around and focus!
+Dialogue: 50,0:08:56.14,0:08:58.64,Main-207-,Usopp,0,0,0,,{\q2}We need more cannonballs over here!
+Dialogue: 50,0:09:01.48,0:09:02.52,Main-207-,Usopp,0,0,0,,Chaka!
+Dialogue: 50,0:09:03.98,0:09:07.03,Main-207-,Usopp,0,0,0,,The enemy's number is said\Nto be well over two million!
+Dialogue: 50,0:09:08.69,0:09:10.82,Main-207-,Chaka,0,0,0,,Tell me, soldier, what do\Nyou think of His Majesty's
+Dialogue: 50,0:09:10.82,0:09:12.36,Main-207-,Chaka,0,0,0,,attack on Nanohana?
+Dialogue: 50,0:09:12.36,0:09:14.70,Main-207-,Chaka,0,0,0,,I have served his Majesty\Nfor over ten years
+Dialogue: 50,0:09:14.70,0:09:16.49,Main-207-,Chaka,0,0,0,,and I was quite surprised.
+Dialogue: 50,0:09:16.49,0:09:17.37,Main-207-,Chaka,0,0,0,,You're right.
+Dialogue: 50,0:09:17.37,0:09:20.46,Main-207-,Chaka,0,0,0,,There's really no way\Nanyone could rationalize it.
+Dialogue: 50,0:09:20.46,0:09:23.42,Main-207-,Chaka,0,0,0,,Logic would suggest something\Nhas happened to the king.
+Dialogue: 50,0:09:25.09,0:09:26.21,Main-207-,Chaka,0,0,0,,If true...
+Dialogue: 50,0:09:26.21,0:09:28.17,Main-207-,Chaka,0,0,0,,It is all the more reason\Nwhy we must not
+Dialogue: 50,0:09:28.17,0:09:29.80,Main-207-,Chaka,0,0,0,,lose this fight.
+Dialogue: 50,0:09:29.80,0:09:31.68,Main-207-,Chaka,0,0,0,,Bury your fear deep.
+Dialogue: 50,0:09:31.68,0:09:33.51,Main-207-,Chaka,0,0,0,,For your King's sake.
+Dialogue: 50,0:09:33.51,0:09:35.60,Main-207-,Chaka,0,0,0,,As well\Nas that of Princess Vivi!
+Dialogue: 50,0:09:36.18,0:09:38.56,Main-207-,Chaka,0,0,0,,We will defend\Nthis country at all cost!
+Dialogue: 50,0:09:39.56,0:09:41.27,Main-207-,Royal Army Soldier,0,0,0,,{\q2}Everyone who is not prepared to fight
+Dialogue: 50,0:09:41.27,0:09:43.19,Main-207-,Royal Army Soldier,0,0,0,,take shelter outside the city!
+Dialogue: 50,0:09:43.19,0:09:45.40,Main-207-,Royal Army Soldier,0,0,0,,We cannot guarantee your\Nsafety if you elect to stay!
+Dialogue: 50,0:09:45.40,0:09:46.82,Main-207-,Man,0,0,0,,Run!
+Dialogue: 50,0:09:46.82,0:09:50.11,Main-207-,Man,0,0,0,,If we don't get outta here,\Nwe'll be in the line of fire!
+Dialogue: 50,0:09:51.20,0:09:52.74,Main-207-,Miss Merry Christmas,0,0,0,,Things are getting\Nhectic down there,
+Dialogue: 50,0:09:52.74,0:09:53.74,Main-207-,Miss Merry Christmas,0,0,0,,I see.
+Dialogue: 50,0:09:54.36,0:09:57.37,Main-207-,Miss Merry Christmas,0,0,0,,But it's still moving too slow.\NHurry up and fight already!
+Dialogue: 50,0:09:57.37,0:09:58.58,Main-207-,Miss Merry Christmas,0,0,0,,I can't stand waiting!
+Dialogue: 50,0:10:04.21,0:10:06.38,Main-207-,Mr. four,0,0,0,,I can't take this.\NI really don't care if he is
+Dialogue: 50,0:10:06.38,0:10:07.46,Main-207-,Mr. four,0,0,0,,or isn't the king.
+Dialogue: 50,0:10:07.46,0:10:09.46,Main-207-,Mr. four,0,0,0,,I'm gonna go outta my mind\Nif I have to stand here
+Dialogue: 50,0:10:09.46,0:10:10.76,Main-207-,Mr. four,0,0,0,,guarding him any longer.
+Dialogue: 50,0:10:10.76,0:10:13.51,Main-207-,Mr. four,0,0,0,,Can't. Can't. Can't take this.
+Dialogue: 50,0:10:13.51,0:10:14.97,Main-207-,Mr. 4,0,0,0,,Four!
+Dialogue: 50,0:10:15.59,0:10:16.89,Main-207-,Miss Merry Christmas,0,0,0,,I mean, sure, slipping past
+Dialogue: 50,0:10:16.89,0:10:18.72,Main-207-,Miss Merry Christmas,0,0,0,,the palace guards\Nand kidnapping this royal
+Dialogue: 50,0:10:18.72,0:10:20.64,Main-207-,Miss Merry Christmas,0,0,0,,pain-in-the-rear is a mission\Nwhich only a team
+Dialogue: 50,0:10:20.64,0:10:22.39,Main-207-,Miss Merry Christmas,0,0,0,,of our accomplished\Nskills could pull off.
+Dialogue: 50,0:10:22.39,0:10:24.14,Main-207-,Koza,0,0,0,,But, now that it's over,\Nthis assignment has
+Dialogue: 50,0:10:24.14,0:10:25.85,Main-207-,Koza,0,0,0,,become a tedious bore!
+Dialogue: 50,0:10:25.85,0:10:27.40,Main-207-,Miss Merry Christmas,0,0,0,,Right, Mr. 4?
+Dialogue: 50,0:10:27.40,0:10:29.52,Main-207-,Mr. four,0,0,0,,Did anything I said\Nmanage to seep through
+Dialogue: 50,0:10:29.52,0:10:32.28,Main-207-,Mr. four,0,0,0,,that thick head of yours?\NSlow, you're so slow.
+Dialogue: 50,0:10:33.36,0:10:34.99,Main-207-,Miss Merry Christmas,0,0,0,,My back is killing me!
+Dialogue: 50,0:10:34.99,0:10:37.32,Main-207-,Cobra,0,0,0,,Chaka. Koza.
+Dialogue: 50,0:10:37.32,0:10:38.62,Thoughts-207-,Cobra,0,0,0,,You mustn't fight.
+Dialogue: 50,0:10:38.62,0:10:41.95,Thoughts-207-,Cobra,0,0,0,,The two of you embody\Nthe spirit of this great country.
+Dialogue: 50,0:10:41.95,0:10:44.62,Thoughts-207-,Chaka,0,0,0,,Divided, you only weaken her resolve.
+Dialogue: 50,0:10:46.79,0:10:49.49,Narrator-207-,Narrator,0,0,0,,There are those\Nwho lament war...
+Dialogue: 50,0:10:54.68,0:10:57.30,Narrator-207-,Narrator,0,0,0,,...and those who race\Ntowards it.
+Dialogue: 50,0:11:04.48,0:11:06.23,Main-207-,Smoker,0,0,0,,Just go ahead and run away.
+Dialogue: 50,0:11:06.23,0:11:06.73,Main-207-,Smoker,0,0,0,,Four!
+Dialogue: 50,0:11:10.48,0:11:13.57,Main-207-,Narrator,0,0,8,,{\an8}Still, others incite war.
+Dialogue: 50,0:11:13.90,0:11:16.36,Narrator-207-,Narrator,0,0,0,,But for the very few\Nwho know the truth,
+Dialogue: 50,0:11:16.36,0:11:18.32,Main-207-,Narrator,0,0,8,,{\an8}they strive to prevent it.
+Dialogue: 50,0:11:18.32,0:11:22.41,Main-207-,Marines,0,0,0,,These widely opposing viewpoints\Nall have one thing in common.
+Dialogue: 50,0:11:22.41,0:11:24.12,Narrator-207-,Marines,0,0,0,,They are about to clash,
+Dialogue: 50,0:11:24.12,0:11:27.46,Narrator-207-,Marines,0,0,0,,here in the capital\Ncity of Alubarna.
+Dialogue: 50,0:11:31.59,0:11:32.55,Main-207-,Vivi,0,0,0,,What?!
+Dialogue: 50,0:11:32.55,0:11:34.51,Main-207-,Vivi,0,0,0,,What do you mean we\Ncan't cross this river?
+Dialogue: 50,0:11:34.51,0:11:35.76,Main-207-,Vivi,0,0,0,,Think about it.
+Dialogue: 50,0:11:35.76,0:11:37.47,Main-207-,Vivi,0,0,0,,Moving Crabs are creatures\Nof the desert.
+Dialogue: 50,0:11:37.47,0:11:38.59,Main-207-,Usopp,0,0,0,,They don't take to water.
+Dialogue: 50,0:11:38.59,0:11:40.26,Main-207-,Usopp,0,0,0,,Has everyone gone nuts?
+Dialogue: 50,0:11:40.26,0:11:44.22,Main-207-,Usopp,0,0,0,,It's a crab! They can exist\Non land and water!
+Dialogue: 50,0:11:44.22,0:11:46.10,Main-207-,Usopp,0,0,0,,Guys, this is not good!
+Dialogue: 50,0:11:46.10,0:11:47.94,Main-207-,Usopp,0,0,0,,This is a serious problem!\NLook!
+Dialogue: 50,0:11:47.94,0:11:49.73,Main-207-,Usopp,0,0,0,,If we just carelessly spend our energy
+Dialogue: 50,0:11:49.73,0:11:52.44,Main-207-,Usopp,0,0,0,,swimming across the river,\Nwe're not gonna make it in time!
+Dialogue: 50,0:11:52.44,0:11:53.15,Main-207-,Usopp,0,0,0,,See here?
+Dialogue: 50,0:11:53.15,0:11:55.03,Main-207-,Usopp,0,0,0,,After the river,\Nthere's tons of desert
+Dialogue: 50,0:11:55.03,0:11:55.94,Main-207-,Usopp,0,0,0,,to deal with!
+Dialogue: 50,0:11:55.94,0:11:58.11,Main-207-,Usopp,0,0,0,,So, if this crab can't make it\Nto the other shore,
+Dialogue: 50,0:11:58.11,0:12:00.62,Main-207-,Usopp,0,0,0,,are we supposed to run\Nthe rest of the way on foot?
+Dialogue: 50,0:12:00.62,0:12:01.91,Main-207-,Usopp,0,0,0,,We don't have a choice.
+Dialogue: 50,0:12:01.91,0:12:03.74,Main-207-,Usopp,0,0,0,,We won't make it in time!
+Dialogue: 50,0:12:03.74,0:12:05.95,Main-207-,Usopp,0,0,0,,It's absolutely impossible!
+Dialogue: 50,0:12:13.17,0:12:15.30,Main-207-,Usopp,0,0,0,,Uh-oh. Hey, I can see it!
+Dialogue: 50,0:12:15.30,0:12:17.09,Main-207-,Chopper,0,0,0,,Sandora River straight ahead!
+Dialogue: 50,0:12:17.09,0:12:17.88,Main-207-,Chopper,0,0,0,,Oh, great.
+Dialogue: 50,0:12:17.88,0:12:20.43,Main-207-,Chopper,0,0,0,,Help us, Scissors!\NPretty please!
+Dialogue: 50,0:12:20.43,0:12:23.56,Main-207-,Chopper,0,0,0,,I know.\NScissors loves dancer girls.
+Dialogue: 50,0:12:25.72,0:12:26.68,Main-207-,Chopper,0,0,0,,Will this do?
+Dialogue: 50,0:12:26.68,0:12:27.52,Main-207-,Chopper,0,0,0,,Probably.
+Dialogue: 50,0:12:28.10,0:12:30.06,Main-207-,Chopper,0,0,0,,Wow! I can't take it!
+Dialogue: 50,0:12:32.11,0:12:33.56,Main-207-,Chopper,0,0,0,,He's looking this way!
+Dialogue: 50,0:12:35.94,0:12:37.61,Main-207-,Chopper,0,0,0,,We're accelerating!
+Dialogue: 50,0:12:37.61,0:12:40.32,Main-207-,Sanji,0,0,0,,Nami swan!
+Dialogue: 50,0:12:43.78,0:12:45.91,Main-207-,Zoro,0,0,0,,Great! Now we've\Ngot two animals in heat!
+Dialogue: 50,0:12:45.91,0:12:48.20,Main-207-,Chopper,0,0,0,,All right! We're moving now!
+Dialogue: 50,0:12:49.33,0:12:52.13,Main-207-,Usopp,0,0,0,,And what exactly\Nhas this solved, Chopper?
+Dialogue: 50,0:12:52.13,0:12:53.17,Main-207-,Usopp,0,0,0,,Nothing!
+Dialogue: 50,0:12:59.51,0:13:00.63,Main-207-,Usopp,0,0,0,,Go faster!
+Dialogue: 50,0:13:04.26,0:13:05.39,Main-207-,Chopper,0,0,0,,He did it!
+Dialogue: 50,0:13:06.14,0:13:07.98,Main-207-,Sanji,0,0,0,,I'm seeing it,\Nbut I don't believe it.
+Dialogue: 50,0:13:07.98,0:13:09.89,Main-207-,Sanji,0,0,0,,This crab is incredible!
+Dialogue: 50,0:13:10.69,0:13:11.81,Main-207-,Usopp,0,0,0,,Way to go!
+Dialogue: 50,0:13:11.81,0:13:14.77,Main-207-,Sanji,0,0,0,,Now, don't you stop!\NJust keep on going. Hurry!
+Dialogue: 50,0:13:14.77,0:13:16.86,Main-207-,Sanji,0,0,0,,Run, run, run all the way!
+Dialogue: 50,0:13:16.86,0:13:18.78,Main-207-,Sanji,0,0,0,,Go! Keep moving!
+Dialogue: 50,0:13:18.78,0:13:21.36,Main-207-,Sanji,0,0,0,,Nothing can stop us now!\NOh! I love this crab!
+Dialogue: 50,0:13:21.36,0:13:23.41,Main-207-,Sanji,0,0,0,,Hey, wait a minute!\NWhat's going on?
+Dialogue: 50,0:13:23.41,0:13:26.58,Main-207-,Sanji,0,0,0,,If I didn't know better,\NI'd think we were sinking!
+Dialogue: 50,0:13:31.25,0:13:32.92,Main-207-,Zoro,0,0,0,,You stupid crab!
+Dialogue: 50,0:13:32.92,0:13:33.96,Main-207-,Zoro,0,0,0,,It's over.
+Dialogue: 50,0:13:33.96,0:13:36.50,Main-207-,Usopp,0,0,0,,No use whining about it.\NKeep moving.
+Dialogue: 50,0:13:37.05,0:13:38.30,Main-207-,Usopp,0,0,0,,Hold on a second!
+Dialogue: 50,0:13:38.30,0:13:40.13,Main-207-,Usopp,0,0,0,,Are you sure there aren't\Nany boats around here?
+Dialogue: 50,0:13:40.13,0:13:42.05,Main-207-,Usopp,0,0,0,,How long will it take\Nus to reach the shore?
+Dialogue: 50,0:13:42.05,0:13:43.34,Main-207-,Vivi,0,0,0,,The rest of the night.
+Dialogue: 50,0:13:43.34,0:13:45.14,Main-207-,Usopp,0,0,0,,That's insane!
+Dialogue: 50,0:13:46.56,0:13:48.39,Main-207-,Usopp,0,0,0,,Thanks a lot!
+Dialogue: 50,0:13:48.39,0:13:50.56,Main-207-,Usopp,0,0,0,,Thanks for the ride.\NBye, Scissors.
+Dialogue: 50,0:13:50.56,0:13:53.40,Main-207-,Usopp,0,0,0,,Oh, shut up! He's the reason\Nwe're in this mess!
+Dialogue: 50,0:13:56.27,0:13:57.23,Main-207-,Usopp,0,0,0,,{\fad(0,900)}What the...?
+Dialogue: 50,0:14:00.07,0:14:02.03,Main-207-,Vivi,0,0,0,,It's a Sandoran catfish!
+Dialogue: 50,0:14:02.03,0:14:03.66,Main-207-,Vivi,0,0,0,,They're rarely seen by humans!
+Dialogue: 50,0:14:03.66,0:14:05.66,Main-207-,Vivi,0,0,0,,Doesn't seem that rare to me!
+Dialogue: 50,0:14:06.87,0:14:08.99,Main-207-,Vivi,0,0,0,,Did I mention they\Nlove to eat human flesh?
+Dialogue: 50,0:14:08.99,0:14:11.33,Main-207-,Usopp,0,0,0,,You could've\Ntold us a bit sooner!
+Dialogue: 50,0:14:20.46,0:14:23.51,Main-207-,Usopp,0,0,0,,Get off of me, dammit!\NI can't see a thing
+Dialogue: 50,0:14:23.51,0:14:24.47,Main-207-,Usopp,0,0,0,,with you hanging\Non so tight! Chopper!
+Dialogue: 50,0:14:31.68,0:14:32.98,Main-207-,Usopp,0,0,0,,Kung Fu Dugongs?
+Dialogue: 50,0:14:35.52,0:14:36.94,Main-207-,Chopper,0,0,0,,They say they\Nwere just looking out for
+Dialogue: 50,0:14:36.94,0:14:38.19,Main-207-,Chopper,0,0,0,,their fellow pupils.
+Dialogue: 50,0:14:38.19,0:14:39.07,Main-207-,Usopp,0,0,0,,Pupils?
+Dialogue: 50,0:14:39.07,0:14:41.78,Main-207-,Usopp,0,0,0,,What, they think Luffy's\Nour master? Please.
+Dialogue: 50,0:14:41.78,0:14:43.44,Main-207-,Vivi,0,0,0,,You really want\Nto argue with them?
+Dialogue: 50,0:14:43.44,0:14:44.74,Main-207-,Usopp,0,0,0,,Hang in there, little guys!
+Dialogue: 50,0:14:44.74,0:14:46.74,Main-207-,Usopp,0,0,0,,{\fad(0,450)}Just a little further!
+Dialogue: 50,0:14:46.74,0:14:48.16,Main-207-,Usopp,0,0,0,,{\fad(500,0)}Thanks a lot!
+Dialogue: 50,0:14:48.16,0:14:50.45,Main-207-,Chopper,0,0,0,,Bye-bye!
+Dialogue: 50,0:14:52.62,0:14:53.96,Main-207-,Chopper,0,0,0,,Now that things are going smoothly,
+Dialogue: 50,0:14:53.96,0:14:55.12,Main-207-,Chopper,0,0,0,,can we make it in time?
+Dialogue: 50,0:14:55.46,0:14:56.50,Main-207-,Vivi,0,0,0,,I don't know.
+Dialogue: 50,0:14:56.50,0:14:58.54,Main-207-,Vivi,0,0,0,,Even riding Eyelash,\NI'm not sure when
+Dialogue: 50,0:14:58.54,0:14:59.54,Main-207-,Vivi,0,0,0,,we would get there.
+Dialogue: 50,0:14:59.54,0:15:01.63,Main-207-,Usopp,0,0,0,,Not to be pessimistic,\Nbut Eyelash can only
+Dialogue: 50,0:15:01.63,0:15:02.67,Main-207-,Usopp,0,0,0,,carry two of us.
+Dialogue: 50,0:15:02.67,0:15:04.09,Main-207-,Usopp,0,0,0,,If Baroque Works\Nis going to attack us,
+Dialogue: 50,0:15:04.09,0:15:06.64,Main-207-,Usopp,0,0,0,,it'll be from here on,\Nso we can't split up.
+Dialogue: 50,0:15:06.64,0:15:09.30,Main-207-,Usopp,0,0,0,,Isn't there any way\Nfor us to stick together?
+Dialogue: 50,0:15:12.10,0:15:14.31,Main-207-,Usopp,0,0,0,,Damn. This isn't good.
+Dialogue: 50,0:15:17.44,0:15:19.06,Main-207-,Usopp,0,0,0,,Look! Over there!
+Dialogue: 50,0:15:19.06,0:15:20.77,Main-207-,Vivi,0,0,0,,What is it now?\NIs it the enemy?
+Dialogue: 50,0:15:20.77,0:15:23.28,Main-207-,Vivi,0,0,0,,Don't tell me they're here\Nto kill us already!
+Dialogue: 50,0:15:25.03,0:15:27.91,Main-207-,Vivi,0,0,0,,No wait! That sound!
+Dialogue: 50,0:15:27.91,0:15:29.03,Main-207-,Vivi,0,0,0,,Karoo!
+Dialogue: 50,0:15:30.74,0:15:33.41,Main-207-,Vivi,0,0,0,,And the Supersonic\NDuck Squadron!
+Dialogue: 50,0:15:35.50,0:15:36.92,Main-207-,Vivi,0,0,0,,You've come to help\Nus, haven't you?
+Dialogue: 50,0:15:38.38,0:15:39.38,Main-207-,Vivi,0,0,0,,Karoo!
+Dialogue: 50,0:16:01.77,0:16:05.11,Main-207-,Luffy,0,0,0,,Meat!
+Dialogue: 50,0:16:12.28,0:16:14.33,Flashbacks-207-,Crocodile,0,0,0,,We may both be pirates.
+Dialogue: 50,0:16:15.45,0:16:18.12,Flashbacks-207-,Crocodile,0,0,0,,But you fall grossly\Nshort on skill.
+Dialogue: 50,0:16:18.12,0:16:20.83,Flashbacks-207-,Crocodile,0,0,0,,This sand storm will\Ndeal Yuba a final,
+Dialogue: 50,0:16:20.83,0:16:22.71,Main-207-,Crocodile,0,0,0,,destructive blow.
+Dialogue: 50,0:16:22.71,0:16:25.38,Flashbacks-207-,Crocodile,0,0,0,,Fanning the flames of anger\Nwithin the rebel army
+Dialogue: 50,0:16:25.38,0:16:27.84,Main-207-,Crocodile,0,0,0,,until an inferno ignites.
+Dialogue: 50,0:17:15.14,0:17:16.81,Main-207-,Luffy,0,0,0,,Thank... Thank you.
+Dialogue: 50,0:17:22.35,0:17:24.27,Main-207-,Robin,0,0,0,,Why do you fight?
+Dialogue: 50,0:17:29.57,0:17:31.70,Main-207-,Robin,0,0,0,,Those of you\Nwith the name of "D."
+Dialogue: 50,0:17:31.70,0:17:37.41,Main-207-,Robin,0,0,0,,"D"?
+Dialogue: 50,0:17:37.41,0:17:38.70,Thoughts-207-,Robin,0,0,0,,Who are you people?
+Dialogue: 50,0:17:38.70,0:17:40.54,Thoughts-207-,Robin,0,0,0,,What are your intentions?
+Dialogue: 50,0:17:42.37,0:17:44.04,Main-207-,Robin,0,0,0,,Apparently,\Nyou don't have a clue
+Dialogue: 50,0:17:44.04,0:17:45.71,Main-207-,Robin,0,0,0,,what I'm talking about.
+Dialogue: 50,0:17:51.13,0:17:52.97,Main-207-,Pell,0,0,0,,I found you!
+Dialogue: 50,0:17:58.18,0:17:59.52,Main-207-,Robin,0,0,0,,Where is Vivi?
+Dialogue: 50,0:18:00.14,0:18:01.23,Main-207-,Robin,0,0,0,,My.
+Dialogue: 50,0:18:02.18,0:18:03.73,Main-207-,Robin,0,0,0,,Awake already?
+Dialogue: 50,0:18:04.85,0:18:07.02,Main-207-,Pell,0,0,0,,Now that I've\Nstudied your ability,
+Dialogue: 50,0:18:07.02,0:18:09.53,Main-207-,Pell,0,0,0,,this won't turn out\Nlike it did last time!
+Dialogue: 50,0:18:11.49,0:18:12.86,Main-207-,Pell,0,0,0,,Be careful, Pell.
+Dialogue: 50,0:18:12.86,0:18:14.82,Main-207-,Pell,0,0,0,,Don't wanna overexert yourself.
+Dialogue: 50,0:18:20.75,0:18:22.46,Main-207-,Robin,0,0,0,,Perfect timing.
+Dialogue: 50,0:18:22.46,0:18:25.63,Main-207-,Robin,0,0,0,,Why don't you save\Nthe boy before he dies?
+Dialogue: 50,0:18:27.71,0:18:30.05,Main-207-,Robin,0,0,0,,After all, if it weren't\Nfor his courage
+Dialogue: 50,0:18:30.05,0:18:33.13,Main-207-,Robin,0,0,0,,and selflessness, who knows\Nif your precious princess
+Dialogue: 50,0:18:33.13,0:18:35.09,Main-207-,Robin,0,0,0,,would've made\Nit back alive at all.
+Dialogue: 50,0:18:35.09,0:18:38.05,Main-207-,Pell,0,0,0,,It must please you to know Vivi's safe.
+Dialogue: 50,0:18:38.05,0:18:41.06,Main-207-,Pell,0,0,0,,That even as we speak, she's\Non her way to Alubarna.
+Dialogue: 50,0:18:41.06,0:18:43.73,Main-207-,Pell,0,0,0,,Though it's a long trip,\Nand anything could happen.
+Dialogue: 50,0:18:43.73,0:18:46.19,Main-207-,Pell,0,0,0,,Guess the situation is what it is.
+Dialogue: 50,0:19:00.04,0:19:02.83,Thoughts-207-,Pell,0,0,0,,If I'm not able to stop\Nher, then who can?
+Dialogue: 50,0:19:02.83,0:19:06.08,Thoughts-207-,Pell,0,0,0,,Vivi must be protected\Nfor everyone's sake!
+Dialogue: 50,0:19:10.71,0:19:12.00,Main-207-,Luffy,0,0,0,,Meat!
+Dialogue: 50,0:19:13.38,0:19:16.47,Main-207-,Igaram,0,0,0,,So, the final revolt has begun.
+Dialogue: 50,0:19:16.47,0:19:18.60,Main-207-,Igaram,0,0,0,,There was a lone ship.\NHopefully that means
+Dialogue: 50,0:19:18.60,0:19:21.10,Main-207-,Igaram,0,0,0,,Princess Vivi and the others\Nwere able to make it
+Dialogue: 50,0:19:21.10,0:19:22.89,Main-207-,Igaram,0,0,0,,to Alabasta in one piece.
+Dialogue: 50,0:19:22.89,0:19:26.52,Main-207-,Igaram,0,0,0,,I must hurry.\NI pray there's still time.
+Dialogue: 50,0:19:27.85,0:19:30.23,Main-207-,Pell,0,0,0,,Hey, kid! Are you all right?
+Dialogue: 50,0:19:30.23,0:19:31.94,Main-207-,Luffy,0,0,0,,Need meat!
+Dialogue: 50,0:19:35.44,0:19:36.66,Main-207-,Luffy,0,0,0,,Meat.
+Dialogue: 50,0:19:37.32,0:19:40.16,Main-207-,Luffy,0,0,0,,Meat? You don't need food now.
+Dialogue: 50,0:19:40.16,0:19:42.12,Main-207-,Luffy,0,0,0,,That's the least of your worries.
+Dialogue: 50,0:19:42.12,0:19:44.62,Main-207-,Luffy,0,0,0,,Hang on.\NI'll get a doctor for you.
+Dialogue: 50,0:19:49.17,0:19:52.84,Main-207-,Luffy,0,0,0,,I am going to make\Nsure Crocodile pays for this.
+Dialogue: 50,0:19:55.30,0:19:57.97,Main-207-,Luffy,0,0,0,,He insulted Vivi,\Nand that old man
+Dialogue: 50,0:19:57.97,0:20:00.80,Main-207-,Luffy,0,0,0,,with the shovel\Nwho gave me water.
+Dialogue: 50,0:20:01.10,0:20:03.76,Main-207-,Luffy,0,0,0,,He's definitely gonna pay!
+Dialogue: 50,0:20:05.93,0:20:07.60,Main-207-,Luffy,0,0,0,,Who is this person?
+Dialogue: 50,0:20:09.90,0:20:11.02,Main-207-,Luffy,0,0,0,,Meat.
+Dialogue: 50,0:20:32.88,0:20:33.88,Main-207-,Rebel Soldier A,0,0,0,,There it is!
+Dialogue: 50,0:20:33.88,0:20:36.55,Main-207-,Rebel Soldier A,0,0,0,,It's still in the distance,\Nbut it's Alubarna!
+Dialogue: 50,0:20:37.34,0:20:39.93,Main-207-,Koza,0,0,0,,Koza! We're less than\Nthirty minutes away.
+Dialogue: 50,0:20:39.93,0:20:41.26,Main-207-,Koza,0,0,0,,Yeah.
+Dialogue: 50,0:20:41.26,0:20:43.72,Main-207-,Koza,0,0,0,,We're nearing Alubarna now!
+Dialogue: 50,0:20:44.18,0:20:46.39,Main-207-,Koza,0,0,0,,The time has come, men!
+Dialogue: 50,0:20:51.94,0:20:53.40,Main-207-,Royal Soldier A,0,0,0,,Chaka, we've sighted\Nthe rebel army.
+Dialogue: 50,0:20:53.40,0:20:54.86,Main-207-,Royal Soldier,0,0,0,,They're about ten\Nmiles to the south!
+Dialogue: 50,0:20:55.36,0:20:57.49,Main-207-,Royal Soldier,0,0,0,,Their forces are bearing\Ndown on the southern gate
+Dialogue: 50,0:20:57.49,0:20:58.90,Main-207-,Royal Soldier,0,0,0,,as we speak!
+Dialogue: 50,0:20:58.90,0:21:02.82,Main-207-,Chaka,0,0,0,,East. West. South.\NSoutheast. Southwest!
+Dialogue: 50,0:21:02.82,0:21:04.53,Main-207-,Chaka,0,0,0,,Guard each gate with your life!
+Dialogue: 50,0:21:05.12,0:21:08.54,Main-207-,Chaka,0,0,0,,Do not let even one of them\Nset foot within our walls!
+Dialogue: 50,0:21:08.54,0:21:09.71,Main-207-,Group,0,0,0,,– Right!\N– Right!
+Dialogue: 50,0:21:25.18,0:21:27.26,Main-207-,Mr. 2,0,0,0,,Hey, take a look over there!
+Dialogue: 50,0:21:27.26,0:21:29.39,Main-207-,Mr. two,0,0,0,,The rebel army is approaching!
+Dialogue: 50,0:21:29.39,0:21:30.98,Main-207-,Mr. two,0,0,0,,And there are so many of them!
+Dialogue: 50,0:21:30.98,0:21:33.10,Main-207-,Mr. two,0,0,0,,The princess is such\Na little idiot
+Dialogue: 50,0:21:33.10,0:21:34.56,Main-207-,Mr. two,0,0,0,,to think she can stop them!
+Dialogue: 50,0:21:34.56,0:21:37.28,Main-207-,Mr. two,0,0,0,,But then, is the little\Nidiot even coming?
+Dialogue: 50,0:21:37.28,0:21:39.40,Main-207-,Mr. two,0,0,0,,Really, now will she show up?
+Dialogue: 50,0:21:39.40,0:21:43.11,Main-207-,Mr. two,0,0,0,,Or will she not? Or will she?\NOr will she not?
+Dialogue: 50,0:21:43.11,0:21:44.49,Main-207-,Mr. two,0,0,0,,The outcome is vague!
+Dialogue: 50,0:21:44.49,0:21:45.95,Main-207-,Miss Merry Christmas,0,0,0,,What, what, what, what, what?
+Dialogue: 50,0:21:45.95,0:21:48.20,Main-207-,Miss Merry Christmas,0,0,0,,Are we sure about this?\NShouldn't we be sure?
+Dialogue: 50,0:21:48.20,0:21:50.08,Main-207-,Miss Merry Christmas,0,0,0,,The princess and the pirates\Nare really coming, right?
+Dialogue: 50,0:21:50.08,0:21:52.16,Main-207-,Miss Merry Christmas,0,0,0,,At this rate, the rebel army\Nis going to beat them here!
+Dialogue: 50,0:21:52.16,0:21:54.33,Main-207-,Miss Merry Christmas,0,0,0,,I thought those idiots\Nwanted to stop the fighting!
+Dialogue: 50,0:21:54.33,0:21:56.25,Main-207-,Miss Merry Christmas,0,0,0,,Shouldn't they at least\Ntry to be on time?
+Dialogue: 50,0:21:56.25,0:21:57.63,Main-207-,Mr. four,0,0,0,,I think it's entirely possible
+Dialogue: 50,0:21:57.63,0:21:59.59,Main-207-,Mr. four,0,0,0,,that they won't\Nmake it soon enough.
+Dialogue: 50,0:21:59.59,0:22:01.01,Secondary-207-,Mr. four,0,0,0,,{\an8}It might even be likely, really.
+Dialogue: 50,0:22:01.01,0:22:02.76,Secondary-207-,Mr. four,0,0,0,,After all, they did\Nlose precious time
+Dialogue: 50,0:22:02.76,0:22:04.39,Secondary-207-,Mr. four,0,0,0,,when they were in Rainbase.
+Dialogue: 50,0:22:04.01,0:22:06.51,Main-207-,Miss Merry Christmas,0,0,0,,What? They did?
+Dialogue: 50,0:22:06.51,0:22:08.06,Main-207-,Mr. 2,0,0,0,,All right, then.\NLet's suppose the rebellion
+Dialogue: 50,0:22:08.06,0:22:09.39,Main-207-,Mr. two,0,0,0,,does get started first.
+Dialogue: 50,0:22:09.39,0:22:12.14,Main-207-,Mr. two,0,0,0,,What are we supposed\Nto deux if that does happen?
+Dialogue: 50,0:22:12.56,0:22:15.02,Main-207-,Mr. two,0,0,0,,We wouldn't have to "deux"\Nanything, would we?
+Dialogue: 50,0:22:15.02,0:22:17.06,Main-207-,Mr. two,0,0,0,,Think about it. Once\Nthe rebellion gets under way,
+Dialogue: 50,0:22:17.06,0:22:18.94,Main-207-,Mr. two,0,0,0,,there's nothing even\Nthe princess will be able
+Dialogue: 50,0:22:18.94,0:22:19.82,Main-207-,Mr. two,0,0,0,,to do to stop it.
+Dialogue: 50,0:22:19.82,0:22:21.82,Main-207-,Mr. two,0,0,0,,All we need to do is eliminate
+Dialogue: 50,0:22:21.82,0:22:23.61,Main-207-,Mr. two,0,0,0,,whoever we're told to.
+Dialogue: 50,0:22:23.61,0:22:26.03,Main-207-,Mr. two,0,0,0,,Can't you even manage\Nto figure that much out
+Dialogue: 50,0:22:26.03,0:22:26.45,Main-207-,Mr. two,0,0,0,,on your own?
+Dialogue: 50,0:22:26.45,0:22:28.54,Main-207-,Mr. 2,0,0,0,,It sounds like\Nyou're just dying to see
+Dialogue: 50,0:22:28.54,0:22:29.79,Main-207-,Mr. two,0,0,0,,some of my dance moves.
+Dialogue: 50,0:22:29.79,0:22:31.91,Main-207-,Miss Doublefinger,0,0,0,,Just calm down\Nand let it go, you two.
+Dialogue: 50,0:22:31.91,0:22:33.62,Main-207-,Miss Merry Christmas,0,0,0,,My back. It hurts!
+Dialogue: 50,0:22:33.62,0:22:35.21,Secondary-207-,Miss Merry Christmas,0,0,0,,Get over here\Nand massage it, Mr. 4!
+Dialogue: 50,0:22:35.21,0:22:39.75,Main-207-,Mr. four,0,0,0,,They're... com... ing... now.
+Dialogue: 50,0:22:39.75,0:22:41.38,Main-207-,Mr. four,0,0,0,,Really?!
+Dialogue: 50,0:22:41.38,0:22:44.38,Main-207-,Mr. four,0,0,0,,Why didn't you tell us\Nthat earlier, you idiot?
+Dialogue: 50,0:22:47.93,0:22:50.22,Main-207-,Miss Merry Christmas,0,0,0,,Ducks! They're on ducks?!
+Dialogue: 50,0:22:50.60,0:22:52.14,Main-207-,Mr. four,0,0,0,,They're on ducks?
+Dialogue: 50,0:22:52.14,0:22:54.69,Main-207-,Mr. four,0,0,0,,Are you sure?\NDo you see anything else?
+Dialogue: 50,0:22:54.69,0:22:56.65,Main-207-,Mr. four,0,0,0,,Seems like their number's\Ngone up, too.
+Dialogue: 50,0:22:56.65,0:22:58.06,Main-207-,Mr. four,0,0,0,,There are six of 'em.
+Dialogue: 50,0:22:58.06,0:22:59.27,Main-207-,Mr. four,0,0,0,,With Straw Hat out of the way,
+Dialogue: 50,0:22:59.27,0:23:02.11,Main-207-,Mr. four,0,0,0,,I thought there was only\Nsupposed to be four left.
+Dialogue: 50,0:23:02.53,0:23:04.65,Main-207-,Miss Doublefinger,0,0,0,,Not quite, Miss Merry Christmas.
+Dialogue: 50,0:23:04.65,0:23:06.49,Main-207-,Miss Doublefinger,0,0,0,,Don't you remember\Nwhat the boss said?
+Dialogue: 50,0:23:06.49,0:23:09.12,Main-207-,Miss Doublefinger,0,0,0,,He told us there's that Mr.\NPrince guy, too.
+Dialogue: 50,0:23:09.12,0:23:10.74,Main-207-,Miss Doublefinger,0,0,0,,And apparently there's\Nmore than one of him,
+Dialogue: 50,0:23:10.74,0:23:12.54,Main-207-,Miss Doublefinger,0,0,0,,so the numbers do add up.
+Dialogue: 50,0:23:12.54,0:23:13.62,Main-207-,Miss Doublefinger,0,0,0,,Just do the math.
+Dialogue: 50,0:23:14.25,0:23:15.71,Main-207-,Miss Doublefinger,0,0,0,,It doesn't matter.
+Dialogue: 50,0:23:15.71,0:23:17.29,Main-207-,Miss Doublefinger,0,0,0,,Vivi is our only target.
+Dialogue: 50,0:23:18.42,0:23:20.50,Main-207-,Miss Merry Christmas,0,0,0,,What are you so worried about?
+Dialogue: 50,0:23:21.17,0:23:23.30,Main-207-,Miss Merry Christmas,0,0,0,,Well, Mr. 1.
+Dialogue: 50,0:23:23.30,0:23:26.59,Main-207-,Miss Merry Christmas,0,0,0,,You say Princess Vivi is the only\None we need to eliminate?
+Dialogue: 50,0:23:27.68,0:23:29.05,Main-207-,Miss Merry Christmas,0,0,0,,Okay.
+Dialogue: 50,0:23:30.39,0:23:32.18,Main-207-,Miss Merry Christmas,0,0,0,,Then how 'bout you\Ntake a stab at guessing
+Dialogue: 50,0:23:32.18,0:23:34.31,Main-207-,Miss Merry Christmas,0,0,0,,which one she is!
+Dialogue: 50,0:23:34.31,0:23:36.52,Main-207-,Mr. 2,0,0,0,,They're all wearing\Nidentical outfits!
+Dialogue: 50,0:23:38.48,0:23:40.48,Main-207-,Mr. two,0,0,0,,Even worse, those birds\Nare the quickest
+Dialogue: 50,0:23:40.48,0:23:41.69,Main-207-,Mr. two,0,0,0,,in the whole kingdom.
+Dialogue: 50,0:23:41.69,0:23:43.28,Main-207-,Mr. two,0,0,0,,Supersonic ducks!
+Dialogue: 50,0:23:48.28,0:23:50.32,Main-207-,Mr. 2,0,0,0,,Those sneaky rats!
+Dialogue: 50,0:23:50.32,0:23:52.12,Main-207-,Mr. two,0,0,0,,How're we supposed\Nto tell which one is Vivi
+Dialogue: 50,0:23:52.12,0:23:53.33,Main-207-,Mr. two,0,0,0,,like this?
+Dialogue: 50,0:23:53.33,0:23:56.50,Main-207-,Mr. two,0,0,0,,{\fad(0,150)}It's just not a fair\Nthing to do, you know?!
+Dialogue: 50,0:24:06.17,0:24:07.93,Main-207-,Usopp,0,0,0,,Let them have it now, Mr. 4!
+Dialogue: 50,0:24:12.06,0:24:13.72,Main-207-,Usopp,0,0,0,,Dodge it!
+Dialogue: 50,0:24:16.06,0:24:17.10,Main-207-,Usopp,0,0,0,,Missed them!
+Dialogue: 50,0:24:17.10,0:24:19.48,Main-207-,Usopp,0,0,0,,Those damn birds!\NThey're too fast!
+Dialogue: 50,0:24:20.90,0:24:22.77,Main-207-,Usopp,0,0,0,,Two just broke off from the rest!
+Dialogue: 50,0:24:22.77,0:24:24.28,Main-207-,Usopp,0,0,0,,They're splitting up!
+Dialogue: 50,0:24:24.28,0:24:26.36,Main-207-,Usopp,0,0,0,,Looks like they're planning\Nto go for the south gate.
+Dialogue: 50,0:24:26.74,0:24:29.28,Thoughts-207-,Usopp,0,0,0,,Those two are heading straight\Ntoward the rebel army.
+Dialogue: 50,0:24:29.28,0:24:32.08,Thoughts-207-,Usopp,0,0,0,,Which means one\Nof them must be Vivi.
+Dialogue: 50,0:24:32.08,0:24:34.41,Main-207-,Usopp,0,0,0,,We'll go ahead and take\Ncare of those two.
+Dialogue: 50,0:24:34.41,0:24:36.16,Main-207-,Usopp,0,0,0,,Move it, Mr. 4!
+Dialogue: 50,0:24:39.46,0:24:42.29,Main-207-,Usopp,0,0,0,,{\fad(150,150)}Special attack! Fire star!
+Dialogue: 50,0:24:45.30,0:24:47.30,Main-207-,Mr. 2,0,0,0,,Two more of them\Nare breaking off that way,
+Dialogue: 50,0:24:47.30,0:24:49.43,Main-207-,Mr. two,0,0,0,,Mr. 1. That could be Vivi.
+Dialogue: 50,0:24:49.43,0:24:52.39,Main-207-,Mr. two,0,0,0,,Seems they're planning to go\Nin through the west gate.
+Dialogue: 50,0:24:52.39,0:24:55.64,Main-207-,Mr. two,0,0,0,,Damn brats. Let's go!
+Dialogue: 50,0:24:57.68,0:24:58.35,Main-207-,Mr. 2,0,0,0,,Un... Deux!
+Dialogue: 50,0:24:59.56,0:25:02.81,Main-207-,Usopp,0,0,0,,Okay! Let's head\Nfor the southwest gate now!
+Dialogue: 50,0:25:05.73,0:25:06.98,Main-207-,Miss Doublefinger,0,0,0,,{\q2}So they're going to approach three
+Dialogue: 50,0:25:06.98,0:25:09.40,Main-207-,Miss Doublefinger,0,0,0,,of Alubarna's five\Ngates from the west?
+Dialogue: 50,0:25:10.28,0:25:11.82,Main-207-,Miss Doublefinger,0,0,0,,If they're gonna split\Nup and enter that way,
+Dialogue: 50,0:25:11.82,0:25:12.99,Main-207-,Miss Doublefinger,0,0,0,,then we'll do the same thing.
+Dialogue: 50,0:25:12.99,0:25:15.03,Main-207-,Miss Doublefinger,0,0,0,,We can wipe them\Nout inside the city!
+Dialogue: 50,0:25:16.16,0:25:18.50,Main-207-,Miss Doublefinger,0,0,0,,You're not getting away from me!
+Dialogue: 50,0:25:22.96,0:25:24.92,Main-207-,Royal Soldier J A,0,0,0,,Hey! Someone's coming!
+Dialogue: 50,0:25:24.92,0:25:26.30,Main-207-,Royal Soldier,0,0,0,,Is it the rebels?
+Dialogue: 50,0:25:26.30,0:25:27.42,Main-207-,Royal Soldier B,0,0,0,,No, wait!
+Dialogue: 50,0:25:27.80,0:25:29.80,Main-207-,Royal Soldier,0,0,0,,It's the Supersonic\NDuck Squadron!
+Dialogue: 50,0:25:29.80,0:25:30.76,Main-207-,Royal Soldier,0,0,0,,Let them in!
+Dialogue: 50,0:25:45.52,0:25:46.82,Main-207-,Mr. 2,0,0,0,,I'm not kidding here!
+Dialogue: 50,0:25:46.82,0:25:49.61,Main-207-,Mr,0,0,0,,{\fad(0,100)}There's no way you're getting\Naway with this!
+Dialogue: 50,0:25:49.61,0:25:53.82,Main-207-,Mr. 4,0,0,0,,Four. Four. Four. Four.
+Dialogue: 50,0:26:02.50,0:26:05.25,Main-207-,Usopp,0,0,0,,Tee hee hee! Thank you\Nso much for following us
+Dialogue: 50,0:26:05.25,0:26:06.88,Main-207-,Usopp,0,0,0,,all the way here.
+Dialogue: 50,0:26:06.88,0:26:08.42,Main-207-,Mr. 2,0,0,0,,Say what?
+Dialogue: 50,0:26:11.76,0:26:13.26,Main-207-,Nami,0,0,0,,Now! Stop!
+Dialogue: 50,0:26:13.59,0:26:16.43,Main-207-,Nami,0,0,0,,Wow, you guys\Nare very good, you know?
+Dialogue: 50,0:26:16.43,0:26:18.56,Main-207-,Nami,0,0,0,,That's right.\NI'm the real Princess Vivi.
+Dialogue: 50,0:26:18.56,0:26:21.27,Main-207-,Zoro,0,0,0,,What are you...I mean,\Nwhat are you talking about?
+Dialogue: 50,0:26:21.27,0:26:23.73,Main-207-,Zoro,0,0,0,,I am the real Princess Vivi!
+Dialogue: 50,0:26:26.40,0:26:29.07,Main-207-,Sanji,0,0,0,,I wonder if this\Nis far enough now.
+Dialogue: 50,0:26:33.20,0:26:35.78,Main-207-,Sanji,0,0,0,,I have to say, it's\Nreally entertaining how easily
+Dialogue: 50,0:26:35.78,0:26:37.58,Main-207-,Sanji,0,0,0,,you all fell for this.
+Dialogue: 50,0:26:37.58,0:26:41.70,Main-207-,Group,0,0,0,,Now. We can go ahead\Nand take these silly cloaks off.
+Dialogue: 50,0:26:42.91,0:26:45.88,Main-207-,Group,0,0,0,,{\q2}– Too bad! It looks like your guess was wrong!\N– Too bad! It looks like your guess was wrong!
+Dialogue: 50,0:26:49.71,0:26:51.80,Main-207-,Group,0,0,0,,– What?!\N– What?!
+Dialogue: 50,0:26:58.05,0:27:00.26,Thoughts-207-,Vivi,0,0,0,,Thank you so much, everyone.
+Dialogue: 50,0:27:02.35,0:27:03.68,Main-207-,Vivi,0,0,0,,I have to hurry now.
+Dialogue: 50,0:27:03.68,0:27:05.90,Main-207-,Vivi,0,0,0,,The rebel army\Nis almost to the city!
+Dialogue: 50,0:27:07.44,0:27:08.52,Main-207-,Vivi,0,0,0,,Let's go, Karoo!
+Dialogue: 50,0:27:10.52,0:27:12.19,Main-207-,Zoro,0,0,0,,Camel?!
+Dialogue: 50,0:27:12.48,0:27:15.45,Main-207-,Zoro,0,0,0,,And I recognize you\Nfrom the ship, too, don't I?
+Dialogue: 50,0:27:15.45,0:27:17.16,Main-207-,Zoro,0,0,0,,Sorry!
+Dialogue: 50,0:27:17.16,0:27:19.12,Main-207-,Zoro,0,0,0,,Yeah, come on, Zoro,\Nlet 'em have it!
+Dialogue: 50,0:27:19.12,0:27:21.24,Main-207-,Zoro,0,0,0,,Would you keep quiet over there?
+Dialogue: 50,0:27:21.24,0:27:23.00,Main-207-,Mr. 1,0,0,0,,They fooled us.
+Dialogue: 50,0:27:23.00,0:27:24.41,Main-207-,Miss Doublefinger,0,0,0,,Quite a farce.
+Dialogue: 50,0:27:24.41,0:27:26.54,Main-207-,Zoro,0,0,0,,I don't owe that anymore!\NYou cleared me!
+Dialogue: 50,0:27:26.54,0:27:29.67,Main-207-,Sanji,0,0,0,,It looks like there\Nwon't be any rebellion now.
+Dialogue: 50,0:27:29.67,0:27:31.04,Main-207-,Miss Merry Christmas,0,0,0,,What did you say?
+Dialogue: 50,0:27:34.13,0:27:36.34,Thoughts-207-,Vivi,0,0,0,,I have to stop them at any cost.
+Dialogue: 50,0:27:36.34,0:27:39.97,Thoughts-207-,Vivi,0,0,0,,If I don't, then all of this\Nstruggling has been for nothing!
+Dialogue: 50,0:27:40.85,0:27:43.02,Flashbacks-207-,Crocodile,0,0,0,,Whatever the cost,\NVivi and her friends
+Dialogue: 50,0:27:43.02,0:27:44.98,Flashbacks-207-,Crocodile,0,0,0,,must be prevented\Nfrom making contact
+Dialogue: 50,0:27:44.98,0:27:46.19,Flashbacks-207-,Crocodile,0,0,0,,with the rebel army.
+Dialogue: 50,0:27:53.57,0:27:55.44,Main-207-,Royal Soldier A,0,0,0,,Secure the cannonballs!
+Dialogue: 50,0:27:55.44,0:27:57.32,Main-207-,Royal Soldier,0,0,0,,I don't want them rolling away!
+Dialogue: 50,0:27:57.32,0:27:58.70,Main-207-,Royal Soldier B,0,0,0,,You heard him, men!
+Dialogue: 50,0:27:58.70,0:28:02.03,Main-207-,Royal Soldier,0,0,0,,Man your posts! Keep\Nthe artillery under control!
+Dialogue: 50,0:28:02.83,0:28:04.62,Main-207-,Royal Soldier,0,0,0,,The ground is really moving, huh?
+Dialogue: 50,0:28:04.62,0:28:07.54,Main-207-,Royal Soldier,0,0,0,,The enemy army is made up\Nof two million angry men.
+Dialogue: 50,0:28:07.54,0:28:10.04,Main-207-,Royal Soldier,0,0,0,,Even the ground shakes\Na little before them.
+Dialogue: 50,0:28:10.04,0:28:11.25,Main-207-,Royal Soldier,0,0,0,,Stay strong!
+Dialogue: 50,0:28:22.60,0:28:25.35,Main-207-,Vivi,0,0,0,,It's okay, Karoo,\Nyou don't have to be here.
+Dialogue: 50,0:28:28.52,0:28:30.73,Main-207-,Vivi,0,0,0,,You could get trampled,\Nso just be careful.
+Dialogue: 50,0:28:42.53,0:28:43.95,Thoughts-207-,Vivi,0,0,0,,Please, Leader.
+Dialogue: 50,0:28:43.95,0:28:45.87,Thoughts-207-,Vivi,0,0,0,,Please listen to what I have to say.
+Dialogue: 50,0:28:45.87,0:28:47.37,Thoughts-207-,Vivi,0,0,0,,You must hear it.
+Dialogue: 50,0:28:52.71,0:28:54.13,Main-207-,Vivi,0,0,0,,Everyone listen!
+Dialogue: 50,0:28:54.13,0:28:56.21,Main-207-,Vivi,0,0,0,,Close your ranks and stay together!
+Dialogue: 50,0:28:56.21,0:28:58.84,Main-207-,Vivi,0,0,0,,We'll knock through the guards\Nat the southern gate!
+Dialogue: 50,0:28:58.84,0:29:00.55,Main-207-,Soldiers,0,0,0,,The rest will fall from there!
+Dialogue: 50,0:29:01.18,0:29:03.93,Main-207-,Soldiers,0,0,0,,Do not lose heart!
+Dialogue: 50,0:29:11.56,0:29:13.69,Main-207-,Vivi,0,0,0,,Rebel army, you must stop!
+Dialogue: 50,0:29:13.69,0:29:16.44,Main-207-,Vivi,0,0,0,,This fight is pointless!\NIt's all a set-up!
+Dialogue: 50,0:29:19.70,0:29:23.03,Main-207-,Soldiers,0,0,0,,Please slow down!\NYou have got to listen to me!
+Dialogue: 50,0:29:34.50,0:29:37.00,Main-207-,Koza,0,0,0,,Hey! Did you see a person\Nstanding in front of us
+Dialogue: 50,0:29:37.00,0:29:37.76,Main-207-,Koza,0,0,0,,just now?
+Dialogue: 50,0:29:37.76,0:29:38.67,Main-207-,Rebel Soldier A,0,0,0,,Person?
+Dialogue: 50,0:29:38.67,0:29:40.26,Main-207-,Vivi,0,0,0,,That isn't important right now!
+Dialogue: 50,0:29:40.26,0:29:42.80,Main-207-,Vivi,0,0,0,,The enemy is already shooting at us!
+Dialogue: 50,0:29:46.85,0:29:48.22,Main-207-,Vivi,0,0,0,,Why did they do that?
+Dialogue: 50,0:29:48.22,0:29:50.89,Main-207-,Vivi,0,0,0,,Neither side can see anything now!
+Dialogue: 50,0:29:52.98,0:29:55.15,Main-207-,Vivi,0,0,0,,What is the royal army thinking?
+Dialogue: 50,0:29:56.48,0:29:57.82,Main-207-,Vivi,0,0,0,,What the hell?!
+Dialogue: 50,0:29:57.82,0:30:00.44,Main-207-,Vivi,0,0,0,,I haven't given anyone\Nthe order to open fire!
+Dialogue: 50,0:30:00.44,0:30:02.20,Main-207-,Vivi,0,0,0,,Do not act without my say-so!
+Dialogue: 50,0:30:02.20,0:30:05.03,Main-207-,Vivi,0,0,0,,Uh, sir!\NI'm terribly sorry about that!
+Dialogue: 50,0:30:05.03,0:30:07.74,Main-207-,Vivi,0,0,0,,I guess my hand just slipped!\NSorry!
+Dialogue: 50,0:30:27.97,0:30:29.14,Main-207-,Rebel Soldier B,0,0,0,,Don't back down!
+Dialogue: 50,0:30:29.14,0:30:30.22,Main-207-,Rebel Soldier B,0,0,0,,Charge through!
+Dialogue: 50,0:30:30.22,0:30:32.27,Main-207-,Rebel Soldier B,0,0,0,,It's just a cloud of sand.
+Dialogue: 50,0:30:32.27,0:30:34.73,Main-207-,Rebel Soldier B,0,0,0,,No, everyone!\NYou have to stop now!
+Dialogue: 50,0:30:37.06,0:30:39.65,Main-207-,Rebel Soldier B,0,0,0,,We'll make the king pay!
+Dialogue: 50,0:30:39.65,0:30:41.11,Main-207-,Vivi,0,0,0,,Leader!
+Dialogue: 50,0:30:50.37,0:30:51.04,Main-207-,Vivi,0,0,0,,Leader!
+Dialogue: 50,0:31:00.42,0:31:02.17,Main-207-,Rebel Soldier B,0,0,0,,Koza. What is it?
+Dialogue: 50,0:31:02.17,0:31:04.18,Main-207-,Koza,0,0,0,,Nothing. It's nothing.
+Dialogue: 50,0:31:06.22,0:31:07.68,Thoughts-207-,Koza,0,0,0,,Was I imagining it?
+Dialogue: 50,0:31:21.61,0:31:22.65,Main-207-,Vivi,0,0,0,,Leader.
+Dialogue: 50,0:31:24.95,0:31:25.90,Main-207-,Koza,0,0,0,,Remember, men!
+Dialogue: 50,0:31:25.90,0:31:28.53,Main-207-,Koza,0,0,0,,Today will be our final battle!
+Dialogue: 50,0:31:30.33,0:31:32.29,Main-207-,Vivi,0,0,0,,Wait! Listen to me!
+Dialogue: 50,0:31:34.75,0:31:37.50,Main-207-,Vivi,0,0,0,,Leader!
+Dialogue: 50,0:31:53.64,0:31:54.89,Main-207-,Royal Soldier A,0,0,0,,They're here!
+Dialogue: 50,0:31:55.73,0:31:58.19,Main-207-,Royal Soldier A,0,0,0,,Cannons ready!
+Dialogue: 50,0:32:03.40,0:32:06.57,Main-207-,Koza,0,0,0,,Fire!
+Dialogue: 50,0:32:22.46,0:32:25.01,Main-207-,Koza,0,0,0,,Save the country!
+Dialogue: 50,0:32:26.17,0:32:28.38,Main-207-,Koza,0,0,0,,Tear down Alubarna!
+Dialogue: 50,0:32:56.16,0:32:57.20,Main-207-,Vivi,0,0,0,,No, Karoo!
+Dialogue: 50,0:33:00.92,0:33:01.88,Main-207-,Kuro,0,0,0,,Karoo!
+Dialogue: 50,0:33:06.80,0:33:09.34,Main-207-,Vivi,0,0,0,,You shielded me from them.
+Dialogue: 50,0:33:11.80,0:33:13.47,Main-207-,Vivi,0,0,0,,I'm sorry.
+Dialogue: 50,0:33:13.47,0:33:15.43,Main-207-,Vivi,0,0,0,,We've come so far.
+Dialogue: 50,0:33:15.43,0:33:19.77,Main-207-,Vivi,0,0,0,,We've done so much,\Nbut the rebellion has started.
+Dialogue: 50,0:33:19.77,0:33:20.85,Main-207-,Vivi,0,0,0,,I'm so sorry.
+Dialogue: 50,0:33:21.40,0:33:23.27,Main-207-,Vivi,0,0,0,,But I will still stop it.
+Dialogue: 50,0:33:23.27,0:33:25.86,Main-207-,Vivi,0,0,0,,No matter how many times\Nthey refuse to listen.
+Dialogue: 50,0:33:25.86,0:33:28.28,Main-207-,Vivi,0,0,0,,No matter how loudly I have to yell.
+Dialogue: 50,0:33:28.28,0:33:30.40,Main-207-,Vivi,0,0,0,,I will not let mindless\Nfighting destroy
+Dialogue: 50,0:33:30.40,0:33:32.20,Main-207-,Vivi,0,0,0,,what we've worked so hard for.
+Dialogue: 50,0:33:32.20,0:33:35.12,Main-207-,Vivi,0,0,0,,That's something I learned\Nwhile I was onboard the ship.
+Dialogue: 50,0:33:36.28,0:33:38.08,Main-207-,Usopp,0,0,0,,Do not ever give up.
+Dialogue: 50,0:33:40.81,0:33:42.14,Main-207-,Usopp,0,0,0,,{\an1\q2\pos(663,1053)}Vivi!
+Dialogue: 50,0:33:43.67,0:33:45.46,Main-207-,Vivi,0,0,0,,At last! I found you!
+Dialogue: 50,0:33:45.46,0:33:46.75,Main-207-,Vivi,0,0,0,,Usopp!
+Dialogue: 50,0:33:46.75,0:33:48.76,Main-207-,Usopp,0,0,0,,We can still make it in time!
+Dialogue: 50,0:33:48.76,0:33:50.05,Main-207-,Usopp,0,0,0,,Hurry and hop on!
+Dialogue: 50,0:33:50.05,0:33:50.72,Main-207-,Usopp,0,0,0,,Right!
+Dialogue: 50,0:33:50.72,0:33:52.18,Main-207-,Usopp,0,0,0,,Hang in there, Karoo!
+Dialogue: 50,0:33:52.18,0:33:54.18,Main-207-,Usopp,0,0,0,,Oh, forget about that bird.
+Dialogue: 50,0:33:56.18,0:33:59.06,Main-207-,Usopp,0,0,0,,What's the matter, Vivi? Come\Non. We need to get going now!
+Dialogue: 50,0:33:59.06,0:34:00.31,Main-207-,Usopp,0,0,0,,Hurry it up!
+Dialogue: 50,0:34:03.65,0:34:06.11,Thoughts-207-,Vivi,0,0,0,,That... bird?
+Dialogue: 50,0:34:09.99,0:34:10.94,Flashbacks-207-,Usopp,0,0,0,,Let's go, Karoo!
+Dialogue: 50,0:34:15.99,0:34:17.28,Main-207-,Vivi,0,0,0,,Come on!
+Dialogue: 50,0:34:17.28,0:34:19.66,Main-207-,Vivi,0,0,0,,The rebellion will\Nonly get worse.
+Dialogue: 50,0:34:22.08,0:34:23.12,Main-207-,Vivi,0,0,0,,Usopp...
+Dialogue: 50,0:34:24.29,0:34:25.92,Main-207-,Vivi,0,0,0,,Prove yourself.
+Dialogue: 50,0:34:25.92,0:34:27.92,Main-207-,Vivi,0,0,0,,Hm? Really?
+Dialogue: 50,0:34:27.92,0:34:29.71,Main-207-,Vivi,0,0,0,,You don't believe that it's me?
+Dialogue: 50,0:34:31.55,0:34:32.34,Main-207-,Vivi,0,0,0,,See?
+Dialogue: 50,0:34:32.76,0:34:33.63,Main-207-,Vivi,0,0,0,,No!
+Dialogue: 50,0:34:35.68,0:34:37.72,Main-207-,Sanji,0,0,0,,Usopp! Hey, Usopp!
+Dialogue: 50,0:34:37.72,0:34:39.26,Main-207-,Sanji,0,0,0,,Eyelash! Wake up!
+Dialogue: 50,0:34:40.27,0:34:41.56,Main-207-,Usopp,0,0,0,,Oh, it's you, Sanji!
+Dialogue: 50,0:34:41.56,0:34:43.06,Main-207-,Usopp,0,0,0,,Is it morning already?
+Dialogue: 50,0:34:43.06,0:34:44.35,Main-207-,Sanji,0,0,0,,Uh, sure.
+Dialogue: 50,0:34:44.35,0:34:46.65,Main-207-,Usopp,0,0,0,,So, this is how\Nour fight turned out.
+Dialogue: 50,0:34:46.65,0:34:48.48,Main-207-,Usopp,0,0,0,,The part of the mission\Nwhere we lured them away
+Dialogue: 50,0:34:48.48,0:34:50.82,Main-207-,Usopp,0,0,0,,went really well, but then...
+Dialogue: 50,0:34:50.82,0:34:52.74,Main-207-,Usopp,0,0,0,,Well, you see...
+Dialogue: 50,0:34:52.74,0:34:54.66,Main-207-,Usopp,0,0,0,,Then it was over in two seconds.
+Dialogue: 50,0:34:54.66,0:34:56.53,Main-207-,Usopp,0,0,0,,One second each.
+Dialogue: 50,0:34:56.53,0:34:58.20,Main-207-,Usopp,0,0,0,,You couldn't have held out longer?
+Dialogue: 50,0:34:59.99,0:35:02.20,Main-207-,Usopp,0,0,0,,What are you doing here anyway?
+Dialogue: 50,0:35:02.20,0:35:03.25,Main-207-,Sanji,0,0,0,,Your ducks got me.
+Dialogue: 50,0:35:03.25,0:35:05.08,Main-207-,Sanji,0,0,0,,They came to get some\Nhelp for you two.
+Dialogue: 50,0:35:05.08,0:35:05.92,Main-207-,Sanji,0,0,0,,But that aside...
+Dialogue: 50,0:35:06.38,0:35:08.92,Main-207-,Sanji,0,0,0,,You let Mr. 2 get\Naway, didn't you?
+Dialogue: 50,0:35:08.92,0:35:09.88,Main-207-,Sanji,0,0,0,,Yeah.
+Dialogue: 50,0:35:14.97,0:35:15.68,Flashbacks-207-,Zoro,0,0,0,,Listen up.
+Dialogue: 50,0:35:15.68,0:35:18.60,Flashbacks-207-,Zoro,0,0,0,,That creepy ballerina's\Ntransformations are perfect.
+Dialogue: 50,0:35:18.60,0:35:19.93,Flashbacks-207-,Zoro,0,0,0,,There's no telling\Nwhen he might pose
+Dialogue: 50,0:35:19.93,0:35:22.31,Flashbacks-207-,Zoro,0,0,0,,as one of us and make\Nan attempt on Vivi's life.
+Dialogue: 50,0:35:22.31,0:35:23.77,Flashbacks-207-,Zoro,0,0,0,,Does everyone understand?
+Dialogue: 50,0:35:24.48,0:35:27.73,Flashbacks-207-,Zoro,0,0,0,,If you ever feel like one\Nof us is acting suspicious...
+Dialogue: 50,0:35:29.73,0:35:31.28,Flashbacks-207-,Zoro,0,0,0,,...ask them to take\Noff this wrapping,
+Dialogue: 50,0:35:31.28,0:35:32.48,Flashbacks-207-,Zoro,0,0,0,,reveal their mark.
+Dialogue: 50,0:35:32.48,0:35:34.53,Flashbacks-207-,Zoro,0,0,0,,If they can't do that,\Nthey're an imposter.
+Dialogue: 50,0:35:34.94,0:35:35.78,Flashbacks-207-,Zoro,0,0,0,,Whoa.
+Dialogue: 50,0:35:35.78,0:35:37.82,Flashbacks-207-,Sanji,0,0,0,,Having such a well\Nthought out plan like this
+Dialogue: 50,0:35:37.82,0:35:40.20,Flashbacks-207-,Sanji,0,0,0,,seems uncharacteristically\Nsmart for you.
+Dialogue: 50,0:35:40.58,0:35:43.45,Flashbacks-207-,Sanji,0,0,0,,So how can we be sure you\Naren't already an imposter?
+Dialogue: 50,0:35:43.45,0:35:44.79,Flashbacks-207-,Zoro,0,0,0,,I'll stab you!
+Dialogue: 50,0:35:44.79,0:35:46.29,Flashbacks-207-,Zoro,0,0,0,,Yeah, that's him.
+Dialogue: 50,0:35:47.21,0:35:48.96,Flashbacks-207-,Zoro,0,0,0,,Whew! Definitely Zoro.
+Dialogue: 50,0:35:54.51,0:35:55.84,Main-207-,Usopp,0,0,0,,You're lying.
+Dialogue: 50,0:35:56.55,0:35:57.84,Main-207-,Usopp,0,0,0,,You're not really Usopp.
+Dialogue: 50,0:35:59.68,0:36:01.81,Main-207-,Mr. two,0,0,0,,Well, that's too bad.
+Dialogue: 50,0:36:03.22,0:36:06.81,Main-207-,Mr. two,0,0,0,,Now, really! You knew? How?
+Dialogue: 50,0:36:06.81,0:36:09.40,Main-207-,Mr. two,0,0,0,,I thought my imitation was perfect.
+Dialogue: 50,0:36:10.44,0:36:12.40,Main-207-,Mr. two,0,0,0,,We even had a helpful\Nreport from the boss
+Dialogue: 50,0:36:12.40,0:36:14.28,Main-207-,Mr. two,0,0,0,,that you all had the same\Nbandages wrapped up
+Dialogue: 50,0:36:14.28,0:36:15.69,Main-207-,Mr. two,0,0,0,,on your arm like this.
+Dialogue: 50,0:36:15.69,0:36:17.20,Main-207-,Mr. two,0,0,0,,So smart of you.
+Dialogue: 50,0:36:18.86,0:36:20.28,Secondary-207-,Sanji,0,0,0,,This isn't good.
+Dialogue: 50,0:36:21.83,0:36:23.62,Secondary-207-,Sanji,0,0,0,,Vivi's in danger!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=13}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=14}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:50.01,0:01:53.68,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(900,0)\3c&H2A2A2A&\c&H2A2A2A&\1a&HFF&\t(855,900,\1a&H00&)}Showdown at Alubarna
+Dialogue: 1,0:01:50.01,0:01:53.68,Episode-Title-207-,,0,0,0,,{\bord0\blur0.5\fad(900,0)\c&HE6E6E6&\4a&HFF&}Showdown at Alubarna
+Dialogue: 0,0:04:05.48,0:04:10.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord2.75\fad(950,0)\3c&H040404&\c&HE6E6E5&\1a&HFF&\t(905,950,\1a&H00&)\pos(720,783)}Yuba\NFormer Rebel Base Camp
+Dialogue: 1,0:04:05.48,0:04:10.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord0\fad(950,0)\c&HE7E6E6&\4a&HFF&\pos(720,783)}Yuba\NFormer Rebel Base Camp
+Dialogue: 0,0:08:47.42,0:08:52.34,Captions_v2-207-,,0,0,0,,{\fad(800,0)\bord0\c&HFBFBFC&\fs105\fsp0\fnAsul\b700\blur0.9\pos(720,769)}Alubarna, the Capital
+Dialogue: 0,0:15:29.03,0:15:34.12,Captions_v2-207-,,0,0,0,,{\blur0.5\bord2.75\fad(900,0)\c&H000000&\1a&HFF&\t(855,900,\1a&H00&)\pos(720,715.4)}Squadron Leader Karoo\NSupersonic Duck Squad\N(Swiftest Unit in Alabasta)
+Dialogue: 1,0:15:29.03,0:15:34.12,Captions_v2-207-,,0,0,0,,{\blur0.5\bord0\fad(900,0)\c&HE4E6E6&\4a&HFF&\pos(720,715.4)}Squadron Leader Karoo\NSupersonic Duck Squad\N(Swiftest Unit in Alabasta)
+Dialogue: 0,0:18:38.10,0:18:42.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord2.75\fad(900,0)\pos(720,585)\c&H000000&\1a&HFF&\t(855,900,\1a&H00&)}Accelegator\NThe Second Fastest\NAnimal in Alabasta
+Dialogue: 1,0:18:38.10,0:18:42.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord0\c&HE4E6E6&\fad(900,0)\pos(720,585)\4a&HFF&}Accelegator\NThe Second Fastest\NAnimal in Alabasta
+Dialogue: 0,0:18:38.10,0:18:42.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord2.75\fad(900,0)\fscy230\pos(720,593)\c&H000000&\1a&HFF&\t(855,900,\1a&H00&)}(                                )
+Dialogue: 1,0:18:38.10,0:18:42.27,Captions_v2-207-,,0,0,0,,{\blur0.5\bord0\c&HE4E6E6&\fad(900,0)\fscy230\pos(720,593)\4a&HFF&}(                                )
+Dialogue: 0,0:19:12.71,0:19:17.30,Captions_v2-207-,,0,0,0,,{\fad(250,550)\b700\pos(720,761)\bord0\c&HFDFEFD&\fnAsul\blur0.9\fs105\fsp0}Nanohana, a Port Town
+Dialogue: 0,0:21:20.51,0:21:26.52,Captions_v2-207-,,0,0,0,,{\blur1.5\fad(0,1800)\3c&H222222&\c&H222222&\fnDFPGiHi-W7-Strp\b0\fsp2.25\bord4\pos(720,767.8)\t(4210,4255,\1a&HFF&)\t(4930,6010,0.3,\bord2)}West Gate, Alubarna
+Dialogue: 1,0:21:20.51,0:21:26.52,Captions_v2-207-,,0,0,0,,{\bord0\blur1\fad(0,1800)\c&HFAFCFB&\4a&HFF&\fnDFPGiHi-W7-Strp\pos(720,767.8)\b0\fsp2.25\t(4210,6010,0.1,\1a&HFF&)}West Gate, Alubarna
+Dialogue: 2,0:21:20.51,0:21:26.52,Captions_v2-207-,,0,0,0,,{\bord0\blur1\fad(0,1800)\c&HFAFCFB&\4a&HFF&\fnDFPGiHi-W7-Strp\pos(720,767.8)\b0\fsp2.25}West Gate, Alubarna
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(951.58,86.1)}Alubarna
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(951.58,86.1)}Alubarna
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(255.26,91)}Rainbase
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(255.26,91)}Rainbase
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(1183,776.9)}Katorea
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(1183,776.9)}Katorea
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(875.81,877.31)}Nanohana
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(875.81,877.31)}Nanohana
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(231.42,653.54)}Erumalu
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(231.42,653.54)}Erumalu
+Dialogue: 1,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord1.2\yshad1\xshad2.2\fnRoboto\b1\fsp2.25\fs45\3c&H444348&\c&H444348&\4c&H444348&\an7\pos(170.72,389.64)}Yuba
+Dialogue: 2,0:11:22.20,0:11:28.17,Captions_v2-207- (JP-EN),,0,0,0,,{\blur0.9\bord0\yshad1\xshad2\fnRoboto\b1\fsp2.25\fs45\c&HE7E4E3&\4c&H444348&\4a&HFF&\an7\pos(170.72,389.64)}Yuba
+Dialogue: 0,0:25:05.32,0:25:10.03,Captions_v2-207-,,0,0,0,,{\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(408.4,333)}West
+Dialogue: 0,0:25:05.32,0:25:10.03,Captions_v2-207-,,0,0,0,,{\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1272.8,333)}East
+Dialogue: 0,0:25:05.32,0:25:10.03,Captions_v2-207-,,0,0,0,,{\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(424.4,591.4)}Southwest
+Dialogue: 0,0:25:05.32,0:25:10.03,Captions_v2-207-,,0,0,0,,{\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1270,591.4)}Southeast
+Dialogue: 0,0:25:05.32,0:25:10.03,Captions_v2-207-,,0,0,0,,{\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(855.6,768.6)}South
+Dialogue: 0,0:25:10.03,0:25:10.07,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,0,0,-20,880)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(408.4,333)}West
+Dialogue: 0,0:25:10.07,0:25:10.11,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-40,-40,-60,840)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(399.96,333)}West
+Dialogue: 0,0:25:10.11,0:25:10.15,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-80,-80,-100,800)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(385.85,333)}West
+Dialogue: 0,0:25:10.15,0:25:10.19,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-120,-120,-140,760)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(366.39,333)}West
+Dialogue: 0,0:25:10.19,0:25:10.23,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-160,-160,-180,720)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(341.97,333)}West
+Dialogue: 0,0:25:10.23,0:25:10.28,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-200,-200,-220,680)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(310.24,333)}West
+Dialogue: 0,0:25:10.28,0:25:10.32,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-250,-250,-270,630)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(277.4,333)}West
+Dialogue: 0,0:25:10.32,0:25:10.36,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-290,-290,-310,590)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(241.6,333)}West
+Dialogue: 0,0:25:10.36,0:25:10.40,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-330,-330,-350,550)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(199.25,333)}West
+Dialogue: 0,0:25:10.40,0:25:10.44,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-370,-370,-390,510)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(158.48,333)}West
+Dialogue: 0,0:25:10.44,0:25:10.48,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-410,-410,-430,470)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(116.29,333)}West
+Dialogue: 0,0:25:10.48,0:25:10.53,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-450,-450,-470,430)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(68.5,333)}West
+Dialogue: 0,0:25:10.53,0:25:10.57,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-500,-500,-520,380)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(24.71,333)}West
+Dialogue: 0,0:25:10.57,0:25:10.61,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-540,-540,-560,340)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-19,333)}West
+Dialogue: 0,0:25:10.61,0:25:10.65,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-580,-580,-600,300)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-63.06,333)}West
+Dialogue: 0,0:25:10.65,0:25:10.69,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-620,-620,-640,260)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-104.49,333)}West
+Dialogue: 0,0:25:10.69,0:25:10.73,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-660,-660,-680,220)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-145.4,333)}West
+Dialogue: 0,0:25:10.73,0:25:10.78,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-700,-700,-720,180)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-182.71,333)}West
+Dialogue: 0,0:25:10.78,0:25:10.82,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-750,-750,-770,130)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-219,333)}West
+Dialogue: 0,0:25:10.82,0:25:10.86,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-790,-790,-810,90)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-246.23,333)}West
+Dialogue: 0,0:25:10.86,0:25:10.90,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-830,-830,-850,50)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-271.83,333)}West
+Dialogue: 0,0:25:10.03,0:25:10.07,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,0,0,-20,880)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1272.8,333)}East
+Dialogue: 0,0:25:10.07,0:25:10.11,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-40,-40,-60,840)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1264.36,333)}East
+Dialogue: 0,0:25:10.11,0:25:10.15,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-80,-80,-100,800)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1250.25,333)}East
+Dialogue: 0,0:25:10.15,0:25:10.19,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-120,-120,-140,760)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1230.79,333)}East
+Dialogue: 0,0:25:10.19,0:25:10.23,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-160,-160,-180,720)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1206.37,333)}East
+Dialogue: 0,0:25:10.23,0:25:10.28,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-200,-200,-220,680)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1174.64,333)}East
+Dialogue: 0,0:25:10.28,0:25:10.32,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-250,-250,-270,630)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1141.8,333)}East
+Dialogue: 0,0:25:10.32,0:25:10.36,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-290,-290,-310,590)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1106,333)}East
+Dialogue: 0,0:25:10.36,0:25:10.40,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-330,-330,-350,550)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1063.65,333)}East
+Dialogue: 0,0:25:10.40,0:25:10.44,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-370,-370,-390,510)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1022.88,333)}East
+Dialogue: 0,0:25:10.44,0:25:10.48,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-410,-410,-430,470)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(980.69,333)}East
+Dialogue: 0,0:25:10.48,0:25:10.53,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-450,-450,-470,430)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(932.9,333)}East
+Dialogue: 0,0:25:10.53,0:25:10.57,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-500,-500,-520,380)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(889.11,333)}East
+Dialogue: 0,0:25:10.57,0:25:10.61,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-540,-540,-560,340)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(845.4,333)}East
+Dialogue: 0,0:25:10.61,0:25:10.65,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-580,-580,-600,300)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(801.34,333)}East
+Dialogue: 0,0:25:10.65,0:25:10.69,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-620,-620,-640,260)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(759.91,333)}East
+Dialogue: 0,0:25:10.69,0:25:10.73,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-660,-660,-680,220)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(719,333)}East
+Dialogue: 0,0:25:10.73,0:25:10.78,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-700,-700,-720,180)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(681.69,333)}East
+Dialogue: 0,0:25:10.78,0:25:10.82,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-750,-750,-770,130)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(645.4,333)}East
+Dialogue: 0,0:25:10.82,0:25:10.86,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-790,-790,-810,90)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(618.17,333)}East
+Dialogue: 0,0:25:10.86,0:25:10.90,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-830,-830,-850,50)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(592.57,333)}East
+Dialogue: 0,0:25:10.03,0:25:10.07,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,0,0,-20,880)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(424.4,591.4)}Southwest
+Dialogue: 0,0:25:10.07,0:25:10.11,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-40,-40,-60,840)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(415.96,591.4)}Southwest
+Dialogue: 0,0:25:10.11,0:25:10.15,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-80,-80,-100,800)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(401.85,591.4)}Southwest
+Dialogue: 0,0:25:10.15,0:25:10.19,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-120,-120,-140,760)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(382.39,591.4)}Southwest
+Dialogue: 0,0:25:10.19,0:25:10.23,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-160,-160,-180,720)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(357.97,591.4)}Southwest
+Dialogue: 0,0:25:10.23,0:25:10.28,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-200,-200,-220,680)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(326.24,591.4)}Southwest
+Dialogue: 0,0:25:10.28,0:25:10.32,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-250,-250,-270,630)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(293.4,591.4)}Southwest
+Dialogue: 0,0:25:10.32,0:25:10.36,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-290,-290,-310,590)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(257.6,591.4)}Southwest
+Dialogue: 0,0:25:10.36,0:25:10.40,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-330,-330,-350,550)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(215.25,591.4)}Southwest
+Dialogue: 0,0:25:10.40,0:25:10.44,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-370,-370,-390,510)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(174.48,591.4)}Southwest
+Dialogue: 0,0:25:10.44,0:25:10.48,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-410,-410,-430,470)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(132.29,591.4)}Southwest
+Dialogue: 0,0:25:10.48,0:25:10.53,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-450,-450,-470,430)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(84.5,591.4)}Southwest
+Dialogue: 0,0:25:10.53,0:25:10.57,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-500,-500,-520,380)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(40.71,591.4)}Southwest
+Dialogue: 0,0:25:10.57,0:25:10.61,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-540,-540,-560,340)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-3,591.4)}Southwest
+Dialogue: 0,0:25:10.61,0:25:10.65,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-580,-580,-600,300)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-47.06,591.4)}Southwest
+Dialogue: 0,0:25:10.65,0:25:10.69,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-620,-620,-640,260)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-88.49,591.4)}Southwest
+Dialogue: 0,0:25:10.69,0:25:10.73,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-660,-660,-680,220)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-129.4,591.4)}Southwest
+Dialogue: 0,0:25:10.73,0:25:10.78,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-700,-700,-720,180)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-166.71,591.4)}Southwest
+Dialogue: 0,0:25:10.78,0:25:10.82,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-750,-750,-770,130)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-203,591.4)}Southwest
+Dialogue: 0,0:25:10.82,0:25:10.86,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-790,-790,-810,90)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-230.23,591.4)}Southwest
+Dialogue: 0,0:25:10.86,0:25:10.90,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-830,-830,-850,50)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(-255.83,591.4)}Southwest
+Dialogue: 0,0:25:10.03,0:25:10.07,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,0,0,-20,880)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1270,591.4)}Southeast
+Dialogue: 0,0:25:10.07,0:25:10.11,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-40,-40,-60,840)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1261.56,591.4)}Southeast
+Dialogue: 0,0:25:10.11,0:25:10.15,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-80,-80,-100,800)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1247.45,591.4)}Southeast
+Dialogue: 0,0:25:10.15,0:25:10.19,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-120,-120,-140,760)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1227.99,591.4)}Southeast
+Dialogue: 0,0:25:10.19,0:25:10.23,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-160,-160,-180,720)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1203.57,591.4)}Southeast
+Dialogue: 0,0:25:10.23,0:25:10.28,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-200,-200,-220,680)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1171.84,591.4)}Southeast
+Dialogue: 0,0:25:10.28,0:25:10.32,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-250,-250,-270,630)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1139,591.4)}Southeast
+Dialogue: 0,0:25:10.32,0:25:10.36,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-290,-290,-310,590)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1103.2,591.4)}Southeast
+Dialogue: 0,0:25:10.36,0:25:10.40,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-330,-330,-350,550)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1060.85,591.4)}Southeast
+Dialogue: 0,0:25:10.40,0:25:10.44,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-370,-370,-390,510)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(1020.08,591.4)}Southeast
+Dialogue: 0,0:25:10.44,0:25:10.48,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-410,-410,-430,470)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(977.89,591.4)}Southeast
+Dialogue: 0,0:25:10.48,0:25:10.53,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-450,-450,-470,430)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(930.1,591.4)}Southeast
+Dialogue: 0,0:25:10.53,0:25:10.57,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-500,-500,-520,380)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(886.31,591.4)}Southeast
+Dialogue: 0,0:25:10.57,0:25:10.61,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-540,-540,-560,340)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(842.6,591.4)}Southeast
+Dialogue: 0,0:25:10.61,0:25:10.65,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-580,-580,-600,300)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(798.54,591.4)}Southeast
+Dialogue: 0,0:25:10.65,0:25:10.69,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-620,-620,-640,260)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(757.11,591.4)}Southeast
+Dialogue: 0,0:25:10.69,0:25:10.73,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-660,-660,-680,220)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(716.2,591.4)}Southeast
+Dialogue: 0,0:25:10.73,0:25:10.78,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-700,-700,-720,180)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(678.89,591.4)}Southeast
+Dialogue: 0,0:25:10.78,0:25:10.82,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-750,-750,-770,130)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(642.6,591.4)}Southeast
+Dialogue: 0,0:25:10.82,0:25:10.86,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-790,-790,-810,90)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(615.37,591.4)}Southeast
+Dialogue: 0,0:25:10.86,0:25:10.90,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-830,-830,-850,50)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(589.77,591.4)}Southeast
+Dialogue: 0,0:25:10.03,0:25:10.07,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,0,0,-20,880)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(855.6,768.6)}South
+Dialogue: 0,0:25:10.07,0:25:10.11,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-40,-40,-60,840)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(847.16,768.6)}South
+Dialogue: 0,0:25:10.11,0:25:10.15,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-80,-80,-100,800)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(833.05,768.6)}South
+Dialogue: 0,0:25:10.15,0:25:10.19,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-120,-120,-140,760)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(813.59,768.6)}South
+Dialogue: 0,0:25:10.19,0:25:10.23,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-160,-160,-180,720)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(789.17,768.6)}South
+Dialogue: 0,0:25:10.23,0:25:10.28,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-200,-200,-220,680)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(757.44,768.6)}South
+Dialogue: 0,0:25:10.28,0:25:10.32,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-250,-250,-270,630)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(724.6,768.6)}South
+Dialogue: 0,0:25:10.32,0:25:10.36,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-290,-290,-310,590)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(688.8,768.6)}South
+Dialogue: 0,0:25:10.36,0:25:10.40,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-330,-330,-350,550)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(646.45,768.6)}South
+Dialogue: 0,0:25:10.40,0:25:10.44,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-370,-370,-390,510)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(605.68,768.6)}South
+Dialogue: 0,0:25:10.44,0:25:10.48,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-410,-410,-430,470)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(563.49,768.6)}South
+Dialogue: 0,0:25:10.48,0:25:10.53,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-450,-450,-470,430)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(515.7,768.6)}South
+Dialogue: 0,0:25:10.53,0:25:10.57,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-500,-500,-520,380)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(471.91,768.6)}South
+Dialogue: 0,0:25:10.57,0:25:10.61,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-540,-540,-560,340)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(428.2,768.6)}South
+Dialogue: 0,0:25:10.61,0:25:10.65,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-580,-580,-600,300)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(384.14,768.6)}South
+Dialogue: 0,0:25:10.65,0:25:10.69,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-620,-620,-640,260)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(342.71,768.6)}South
+Dialogue: 0,0:25:10.69,0:25:10.73,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-660,-660,-680,220)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(301.8,768.6)}South
+Dialogue: 0,0:25:10.73,0:25:10.78,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-700,-700,-720,180)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(264.49,768.6)}South
+Dialogue: 0,0:25:10.78,0:25:10.82,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-750,-750,-770,130)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(228.2,768.6)}South
+Dialogue: 0,0:25:10.82,0:25:10.86,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-790,-790,-810,90)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(200.97,768.6)}South
+Dialogue: 0,0:25:10.86,0:25:10.90,Captions_v2-207-,,0,0,0,,{\fade(255,0,255,-830,-830,-850,50)\fnRoboto\fsp0\bord0\c&H596267&\fs65\blur0.9\an8\pos(175.37,768.6)}South
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=15}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=16}===============================CREDITS==============================
+Dialogue: 0,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Video Editing
+Dialogue: 1,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Video Editing
+Dialogue: 0,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Gigglebot\NZenef
+Dialogue: 1,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Gigglebot\NZenef
+Dialogue: 0,0:00:03.73,0:00:05.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Timing
+Dialogue: 1,0:00:03.73,0:00:05.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Timing
+Dialogue: 0,0:00:03.73,0:00:05.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:03.73,0:00:05.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 0,0:00:05.73,0:00:09.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Quality Control
+Dialogue: 1,0:00:05.73,0:00:09.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Quality Control
+Dialogue: 0,0:00:05.73,0:00:09.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(3800,3845,\1a&HFF&)}Galaxy 9000\NPepperjack\NScolines\NZenef\NNateTheBird
+Dialogue: 1,0:00:05.73,0:00:09.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Galaxy 9000\NPepperjack\NScolines\NZenef\NNateTheBird
+Dialogue: 0,0:00:09.73,0:00:11.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Soundtracking
+Dialogue: 1,0:00:09.73,0:00:11.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Soundtracking
+Dialogue: 0,0:00:09.73,0:00:11.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Halee
+Dialogue: 1,0:00:09.73,0:00:11.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Halee
+Dialogue: 0,0:00:11.73,0:00:13.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Graphics
+Dialogue: 1,0:00:11.73,0:00:13.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Graphics
+Dialogue: 0,0:00:11.73,0:00:13.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Datenshi
+Dialogue: 1,0:00:11.73,0:00:13.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Datenshi
+Dialogue: 0,0:00:13.73,0:00:15.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Karaoke
+Dialogue: 1,0:00:13.73,0:00:15.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Karaoke
+Dialogue: 0,0:00:13.73,0:00:15.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}KaitouYahiko
+Dialogue: 1,0:00:13.73,0:00:15.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:00:15.73,0:00:17.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Dubtitles
+Dialogue: 1,0:00:15.73,0:00:17.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Dubtitles
+Dialogue: 0,0:00:15.73,0:00:17.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}NateTheBird
+Dialogue: 1,0:00:15.73,0:00:17.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}NateTheBird
+Dialogue: 0,0:00:17.73,0:00:19.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Translation
+Dialogue: 1,0:00:17.73,0:00:19.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Translation
+Dialogue: 0,0:00:17.73,0:00:19.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}arch1t3cht\NFunimation
+Dialogue: 1,0:00:17.73,0:00:19.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}arch1t3cht\NFunimation
+Dialogue: 0,0:00:19.73,0:00:22.73,Credits-207-,,0,0,0,,{\blur0.6\pos(60,40)\fad(600,200)\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}Raws
+Dialogue: 1,0:00:19.73,0:00:22.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(60,40)\fad(600,200)\4a&HFF&}Raws
+Dialogue: 0,0:00:19.73,0:00:22.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(2800,2845,\1a&HFF&)}Neo-Raws
+Dialogue: 1,0:00:19.73,0:00:22.73,Credits-207-,,0,0,0,,{\bord0\blur0.6\pos(90,83)\fad(600,200)\fscx115\fscy120\4a&HFF&}Neo-Raws
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=17}===============================CREDITS==============================
+Dialogue: 0,0:00:12.83,0:00:14.70,OnePaceLyrics,,0,0,0,,Inherited will...
+Dialogue: 0,0:00:14.70,0:00:17.58,OnePaceLyrics,,0,0,0,,the tides of time, and people's dreams...
+Dialogue: 0,0:00:17.58,0:00:20.29,OnePaceLyrics,,0,0,0,,They cannot be stopped.
+Dialogue: 0,0:00:20.29,0:00:23.46,OnePaceLyrics,,0,0,0,,As long as people seek freedom,
+Dialogue: 0,0:00:23.46,0:00:26.26,OnePaceLyrics,,0,0,0,,these things will never cease to be.
+Dialogue: 0,0:00:34.82,0:00:41.04,OnePaceLyrics,,0,0,0,,I only believe in the future -- I don't care if anyone laughs
+Dialogue: 0,0:00:41.08,0:00:46.56,OnePaceLyrics,,0,0,0,,That racing passion makes you shine
+Dialogue: 0,0:00:46.58,0:00:52.10,OnePaceLyrics,,0,0,0,,It's too bright, but I want to gaze at it
+Dialogue: 0,0:00:52.44,0:00:56.08,OnePaceLyrics,,0,0,0,,I sense "aesthetics" somewhere
+Dialogue: 0,0:00:59.44,0:01:02.70,OnePaceLyrics,,0,0,0,,I follow, follow in the footsteps
+Dialogue: 0,0:01:02.70,0:01:05.99,OnePaceLyrics,,0,0,0,,of a dream that resembles no one
+Dialogue: 0,0:01:05.99,0:01:09.22,OnePaceLyrics,,0,0,0,,Until I dramatically get it
+Dialogue: 0,0:01:18.08,0:01:21.12,OnePaceLyrics,,0,0,0,,I'm going to catch, catch the shape
+Dialogue: 0,0:01:21.22,0:01:24.20,OnePaceLyrics,,0,0,0,,of a dream no one can see
+Dialogue: 0,0:01:24.48,0:01:30.22,OnePaceLyrics,,0,0,0,,I'm going to go with you, so passionate feelings
+Dialogue: 0,0:01:30.46,0:01:33.58,OnePaceLyrics,,0,0,0,,I don't really need everything to add up
+Dialogue: 0,0:01:33.56,0:01:36.75,OnePaceLyrics,,0,0,0,,Rather than run-of-the-mill daily life,
+Dialogue: 0,0:01:36.76,0:01:40.35,OnePaceLyrics,,0,0,0,,run for paradise instead
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e0;1;8
+Data: 8,_aegi_folddata,e1;1;8
+Data: 9,_aegi_folddata,e1;1;7
+Data: 10,_aegi_folddata,e0;1;11
+Data: 11,_aegi_folddata,e1;1;11
+Data: 12,_aegi_folddata,e0;1;13
+Data: 13,_aegi_folddata,e1;1;13
+Data: 14,_aegi_folddata,e0;1;15
+Data: 15,_aegi_folddata,e1;1;15
+Data: 16,_aegi_folddata,e0;1;17
+Data: 17,_aegi_folddata,e1;1;17

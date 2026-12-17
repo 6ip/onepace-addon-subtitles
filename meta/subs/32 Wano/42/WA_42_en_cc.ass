@@ -1,0 +1,890 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Secondary-207+,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Captions-207+,FOT-Greco Std DB Strp,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,15,15,30,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:31.86,0:01:31.88,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:18.96,0:00:18.98,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:31.86,0:01:41.85,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:36.03,0:01:37.99,Main-207+,Kanjuro,0,0,0,,[KANJURO] What in the world is going on?
+Dialogue: 100,0:01:37.99,0:01:40.29,Main-207+,Kanjuro,0,0,0,,How did Luffy's crew find us?
+Dialogue: 100,0:01:40.29,0:01:41.83,Main-207+,Kanjuro,0,0,0,,And Law is here as well!
+Dialogue: 100,0:01:41.83,0:01:44.29,Main-207+,Kanjuro,0,0,0,,I was told that he\Nhad been apprehended!
+Dialogue: 100,0:01:45.17,0:01:47.25,Main-207+,Kanjuro,0,0,0,,[gasps] You unhand me\Nthis instant, Kanjuro!
+Dialogue: 100,0:01:48.25,0:01:50.09,Main-207+,Kanjuro,0,0,0,,[KANJURO gasps]\NI dutifully reported everything
+Dialogue: 100,0:01:50.09,0:01:52.22,Main-207+,Kanjuro,0,0,0,,to Lord Orochi just like always!
+Dialogue: 100,0:01:52.22,0:01:53.93,Main-207+,Kanjuro,0,0,0,,What could have gone awry?
+Dialogue: 100,0:01:53.93,0:01:55.18,Main-207+,Kanjuro,0,0,0,,It can't be.
+Dialogue: 100,0:01:55.18,0:01:58.68,Main-207+,Kanjuro,0,0,0,,Did Lord Orochi not arrange\Nany countermeasures for this?
+Dialogue: 100,0:01:58.68,0:02:00.68,Main-207+,Franky,0,0,0,,Do you really think\Na regular old bomb
+Dialogue: 100,0:02:00.68,0:02:02.68,Main-207+,Franky,0,0,0,,would take down a ship like ours?
+Dialogue: 100,0:02:02.68,0:02:04.52,Main-207+,Franky,0,0,0,,Not a chance in hell, bro!
+Dialogue: 100,0:02:04.85,0:02:07.65,Main-207+,Franky,0,0,0,,[FRANKY] The Sunny can\Ncross a thousand seas!
+Dialogue: 100,0:02:07.65,0:02:09.98,Main-207+,Franky,0,0,0,,It's made of wood\Nfrom the Tree of Adam!
+Dialogue: 100,0:02:09.98,0:02:12.53,Main-207+,Franky,0,0,0,,It won't go down that easy!
+Dialogue: 100,0:02:12.53,0:02:13.90,Main-207+,Franky,0,0,0,,You got anything else?
+Dialogue: 100,0:02:13.90,0:02:16.91,Main-207+,Franky,0,0,0,,'Cause those weak-ass bombs\Nain't gonna cut it!
+Dialogue: 100,0:02:16.91,0:02:19.33,Main-207+,Franky,0,0,0,,So the sabotage wasn't enough?
+Dialogue: 100,0:02:19.33,0:02:21.20,Main-207+,Franky,0,0,5,,[FRANKY] Those sneaky scumbags couldn't
+Dialogue: 100,0:02:21.20,0:02:22.66,Main-207+,Franky,0,0,5,,put a scratch on our ship!
+Dialogue: 100,0:02:23.41,0:02:26.46,Main-207+,Franky,0,0,5,,Uh, the sails are another\Nstory, though.
+Dialogue: 100,0:02:29.50,0:02:30.76,Main-207-,Usopp,0,0,0,,[gasps]
+Dialogue: 100,0:02:30.76,0:02:32.84,Main-207+,Usopp,0,0,0,,Sorry we're late, Kin'emon!
+Dialogue: 100,0:02:32.84,0:02:35.55,Main-207+,Usopp,0,0,0,,We had to patch up the sails\Nand that took a little while!
+Dialogue: 100,0:02:35.55,0:02:38.93,Main-207+,Kin'emon,0,0,0,,Quite all right!\NThough it gave me a scare!
+Dialogue: 100,0:02:38.93,0:02:40.39,Main-207+,Luffy,0,0,0,,[LUFFY] Hey, Kin!
+Dialogue: 100,0:02:41.39,0:02:42.93,Main-207+,Luffy,0,0,0,,Where is everybody?
+Dialogue: 100,0:02:42.93,0:02:44.48,Main-207+,Luffy,0,0,0,,I thought you were bringing backup!
+Dialogue: 100,0:02:44.48,0:02:47.69,Main-207+,Luffy,0,0,0,,I guess our original plans\Nkinda changed, huh?
+Dialogue: 100,0:02:47.69,0:02:50.61,Main-207+,Luffy,0,0,0,,Is it okay if we smash those\Nbattleships to pieces then?
+Dialogue: 100,0:02:50.61,0:02:52.28,Main-207+,Brook,0,0,0,,Yes, what happened?
+Dialogue: 100,0:02:52.28,0:02:53.82,Main-207+,Brook,0,0,0,,I was under the impression\Nwe would have
+Dialogue: 100,0:02:53.82,0:02:55.70,Main-207+,Brook,0,0,0,,lots of reinforcements here.
+Dialogue: 100,0:02:55.70,0:03:00.33,Main-207+,Brook,0,0,0,,Yeah! Where are the 3,500 people\Nfrom the Labor Camp?
+Dialogue: 100,0:03:00.33,0:03:02.70,Main-207+,Kanjuro,0,0,0,,Indeed. What's the status?
+Dialogue: 100,0:03:02.70,0:03:04.46,Main-207+,Sanji,0,0,0,,Where are the yakuza\Nwho were supposed to be
+Dialogue: 100,0:03:04.46,0:03:06.12,Main-207+,Sanji,0,0,0,,coming from all over the country?
+Dialogue: 100,0:03:06.58,0:03:08.96,Main-207+,Sanji,0,0,0,,Weren't there about\N200 or so of them?
+Dialogue: 100,0:03:10.13,0:03:11.00,Main-207+,Franky,0,0,0,,Something is not adding up.
+Dialogue: 100,0:03:11.00,0:03:13.84,Main-207+,Franky,0,0,0,,Dogstorm had 200 Musketeers\Nat Itachi Port.
+Dialogue: 100,0:03:14.17,0:03:17.93,Main-207+,Franky,0,0,0,,And then the Atamayama\NThieves Brigade had 280!
+Dialogue: 100,0:03:17.93,0:03:20.14,Main-207+,Usopp,0,0,0,,Yeah, and where are all\Nthe ships we repaired?
+Dialogue: 100,0:03:20.14,0:03:22.43,Main-207+,Usopp,0,0,0,,There were dozens of them,\Nwhat happened?
+Dialogue: 100,0:03:22.43,0:03:24.64,Main-207+,Zoro,0,0,0,,And what about that supply\Nof swords and spears
+Dialogue: 100,0:03:24.64,0:03:26.64,Main-207+,Zoro,0,0,0,,that was coming in from Ringo?
+Dialogue: 100,0:03:26.64,0:03:29.27,Main-207+,Zoro,0,0,0,,Without weapons for our\Ntroops, we're screwed!
+Dialogue: 100,0:03:29.77,0:03:33.15,Main-207+,Nami,0,0,0,,[NAMI] Hey, Kin'emon!\NKnow anything about this?
+Dialogue: 100,0:03:44.70,0:03:48.46,Main-207+,Kin'emon,0,0,0,,[KIN'EMON] I confess.\NA substantial misstep was made.
+Dialogue: 100,0:03:50.21,0:03:52.42,Main-207+,Kin'emon,0,0,0,,[KIN'EMON] My deepest\Napologies, Sir Luffy!
+Dialogue: 100,0:03:52.92,0:03:56.84,Main-207+,Kin'emon,0,0,0,,Regrettably, the entire\Nplan was leaked!
+Dialogue: 100,0:03:58.05,0:04:00.14,Main-207+,Kin'emon,0,0,0,,I wish I could tell you\Nwhere the others are,
+Dialogue: 100,0:04:00.14,0:04:01.72,Main-207+,Kin'emon,0,0,0,,but I know nothing at all!
+Dialogue: 100,0:04:02.05,0:04:04.22,Main-207+,Kin'emon,0,0,0,,So that's the reason\Nwhy nobody's here!
+Dialogue: 100,0:04:04.22,0:04:06.39,Main-207+,Kin'emon,0,0,0,,We should think about\Nretreating, maybe?
+Dialogue: 100,0:04:06.39,0:04:09.35,Main-207+,Luffy,0,0,0,,No way! That's messed up!
+Dialogue: 100,0:04:09.35,0:04:11.52,Main-207+,Beast Pirate A,0,0,0,,We don't know jack\Nabout what's going on!
+Dialogue: 100,0:04:11.52,0:04:14.90,Main-207+,Beast Pirate A,0,0,0,,In fact, we thought we sunk your\Nship until just a second ago.
+Dialogue: 100,0:04:14.90,0:04:17.70,Main-207+,Beast Pirate A,0,0,0,,But we did sink all\Nof the ships at the dock.
+Dialogue: 100,0:04:17.70,0:04:19.70,Main-207+,Beast Pirate A,0,0,0,,You should have seen\Nthe port last night!
+Dialogue: 100,0:04:20.03,0:04:21.78,Main-207+,Beast Pirate A,0,0,0,,The shogun was thorough.
+Dialogue: 100,0:04:21.78,0:04:24.24,Main-207+,Beast Pirate A,0,0,0,,He had us bomb\Nthe major bridges, too.
+Dialogue: 100,0:04:24.24,0:04:27.75,Main-207+,Beast Pirate A,0,0,0,,Now there's no passage\Nbetween the regions.
+Dialogue: 100,0:04:27.75,0:04:29.87,Main-207+,Beast Pirate A,0,0,0,,You get it, right? [laughs]
+Dialogue: 100,0:04:29.87,0:04:33.34,Main-207+,Beast Pirate A,0,0,0,,There's not a chance in hell\Nanyone's coming to help you!
+Dialogue: 100,0:04:33.34,0:04:35.05,Main-207+,Bird Gifter A,0,0,0,,[BIRD GIFTER A] Even if they\Nmade it to the port,
+Dialogue: 100,0:04:35.05,0:04:38.42,Main-207+,Beast Pirate A,0,0,0,,no one's gonna be reaching\NOnigashima without a boat!
+Dialogue: 100,0:04:38.42,0:04:40.26,Main-207+,Beast Pirate A,0,0,0,,And this was your last chance!
+Dialogue: 100,0:04:40.26,0:04:42.47,Main-207+,Beast Pirate A,0,0,0,,The only day the raid\Nmight succeed!
+Dialogue: 100,0:04:42.47,0:04:44.72,Main-207+,Butterfly Gifter A,0,0,0,,[BUTTERFLY GIFTER A] And by\Nthe way, I heard we're going to
+Dialogue: 100,0:04:44.72,0:04:47.43,Main-207+,Beast Pirate A,0,0,0,,start killing all the rebels\Nwe rounded up tomorrow!
+Dialogue: 100,0:04:48.93,0:04:50.31,Main-207+,Beast Pirate A,0,0,0,,I almost forgot!
+Dialogue: 100,0:04:50.31,0:04:52.81,Main-207+,Beast Pirate A,0,0,0,,There's one last thing\Nwe need to tell you!
+Dialogue: 100,0:04:52.81,0:04:54.40,Main-207+,Bird Gifter A,0,0,0,,[BIRD GIFTER A] Sorry about that.
+Dialogue: 100,0:04:54.40,0:04:56.98,Main-207+,Kin'emon,0,0,0,,Figured there's only so much\Nbad news you can take!
+Dialogue: 100,0:04:57.61,0:04:58.99,Main-207+,Kin'emon,0,0,0,,Bad news, you say?
+Dialogue: 100,0:04:58.99,0:04:59.49,Main-207+,Bird Gifter A,0,0,0,,[BIRD GIFTER A] That banquet we're having
+Dialogue: 100,0:04:59.49,0:05:00.15,Main-207+,Bird Gifter A,0,0,0,,[BUTTERFLY GIFTER A] That\Nbanquet we're having
+Dialogue: 100,0:05:00.65,0:05:01.99,Main-207+,Bird Gifter A,0,0,0,,isn't just for the Fire Festival,
+Dialogue: 100,0:05:00.15,0:05:00.65,Main-207+,Bird Gifter A,0,0,0,,isn't just for the Fire Festival,
+Dialogue: 100,0:05:02.49,0:05:03.49,Main-207+,Bird Gifter A,0,0,0,,it's much bigger than that!
+Dialogue: 100,0:05:01.99,0:05:02.49,Main-207+,Bird Gifter A,0,0,0,,it's much bigger than that!
+Dialogue: 100,0:05:03.95,0:05:06.24,Main-207+,Beast Pirate A,0,0,0,,It's a once-in-a-lifetime celebration!
+Dialogue: 100,0:05:06.24,0:05:09.12,Main-207+,Beast Pirate A,0,0,0,,Because the Beast Pirates\Nand the Big Mom Pirates
+Dialogue: 100,0:05:09.12,0:05:12.04,Main-207+,Beast Pirate A,0,0,0,,are forming the ultimate alliance!
+Dialogue: 100,0:05:13.12,0:05:15.17,Main-207+,Beast Pirate A,0,0,0,,You have got to be shitting me.
+Dialogue: 100,0:05:15.17,0:05:17.63,Main-207+,Beast Pirate A,0,0,0,,Two Emperors teaming up?
+Dialogue: 100,0:05:17.63,0:05:19.76,Main-207+,Beast Pirate A,0,0,0,,We're unstoppable\Nwith both Commander Kaido
+Dialogue: 100,0:05:19.76,0:05:21.26,Main-207+,Beast Pirate A,0,0,0,,and Big Mom on our side!
+Dialogue: 100,0:05:21.26,0:05:24.01,Main-207+,Beast Pirate A,0,0,0,,No matter who you recruit,\Nyou got nothing on us!
+Dialogue: 100,0:05:24.01,0:05:26.93,Main-207+,Beast Pirate A,0,0,0,,The Worst Generation?\NYeah, I'll say!
+Dialogue: 100,0:05:26.93,0:05:29.89,Main-207+,Beast Pirate A,0,0,0,,Sink 'em and get this\Nover with already!
+Dialogue: 100,0:05:30.60,0:05:32.39,Main-207+,Beast Pirate A,0,0,0,,Now, get ready to fire!
+Dialogue: 100,0:05:39.36,0:05:41.95,Main-207+,Luffy,0,0,0,,Man, you're really\Nfull of yourselves, huh?
+Dialogue: 100,0:05:43.03,0:05:45.91,Main-207+,Luffy,0,0,0,,Well, I'm sick of it!\NStand back, you guys!
+Dialogue: 100,0:05:46.24,0:05:48.87,Main-207+,Luffy,0,0,0,,You stand back!\NTake your own dumb advice.
+Dialogue: 100,0:05:49.31,0:05:50.85,Main-207+,Luffy,0,0,0,,{\an8\pos(615,27)}I got this, Traffy.
+Dialogue: 100,0:05:50.85,0:05:53.19,Secondary-207+,,0,0,0,,{\an8\pos(615,27)}Make yourself useful\Nand stay out of it!
+Dialogue: 100,0:05:53.04,0:05:54.71,Main-207+,Luffy,0,125,0,,{\an9}I said no, back off!
+Dialogue: 100,0:05:54.71,0:05:58.42,Main-207+,Luffy,0,0,0,,All right, ladies,\Nstop your bickering. I got this.
+Dialogue: 100,0:05:58.65,0:06:00.86,Main-207+,Luffy,0,0,0,,{\an8\pos(594,27)}Dammit, Jaggy! Not you, too!
+Dialogue: 100,0:06:00.86,0:06:02.82,Main-207+,Kid,0,0,0,,{\an8\pos(1540,27)}[KID] Pipe down! You're annoying!
+Dialogue: 100,0:06:02.82,0:06:05.03,Secondary-207+,,0,0,0,,{\an8\pos(894,27)}Neither of you better\Nget in my way!
+Dialogue: 100,0:06:04.84,0:06:07.39,Main-207+,Luffy,0,0,0,,Watch me! I was here first!
+Dialogue: 100,0:06:07.39,0:06:09.26,Main-207+,Luffy,0,0,0,,Get back here!
+Dialogue: 100,0:06:09.26,0:06:11.06,Main-207+,Luffy,0,0,0,,[LUFFY] I said I got this!
+Dialogue: 100,0:06:11.06,0:06:12.77,Main-207+,Luffy,0,0,0,,Oh, like hell you do!
+Dialogue: 100,0:06:13.14,0:06:14.73,Main-207-,Luffy & Kid,0,0,0,,[LUFFY, KID yell]
+Dialogue: 100,0:06:17.31,0:06:18.32,Main-207-,Luffy & Kid,0,0,0,,[LUFFY, KID gasp]
+Dialogue: 100,0:06:18.32,0:06:19.44,Main-207+,Luffy,0,0,0,,{\pos(311,1053)}You back off!
+Dialogue: 100,0:06:19.44,0:06:20.53,Main-207+,Luffy,0,0,0,,{\pos(1614,1053)}Go away!
+Dialogue: 100,0:06:20.53,0:06:22.99,Main-207+,Luffy,0,0,0,,Room's even more\Neffective in the rain.
+Dialogue: 100,0:06:22.99,0:06:25.16,Main-207+,Luffy,0,0,0,,No fair! Your power's too cool!
+Dialogue: 100,0:06:25.16,0:06:26.87,Main-207+,Luffy,0,0,0,,Why do you gotta go and rub it in?
+Dialogue: 100,0:06:26.87,0:06:27.87,Main-207+,Luffy,0,0,0,,Suck it up.
+Dialogue: 100,0:06:27.87,0:06:30.08,Main-207+,Kid,0,0,0,,You don't need to be\Na damn showoff!
+Dialogue: 100,0:06:30.08,0:06:31.75,Main-207+,Kid,0,0,0,,Oh, the kettle has an opinion.
+Dialogue: 100,0:06:31.75,0:06:33.29,Main-207+,Luffy,0,0,0,,You're both dumb!
+Dialogue: 100,0:06:33.29,0:06:35.33,Main-207+,Luffy,0,0,0,,I can wrap this up\Nin one shot, you know!
+Dialogue: 100,0:06:35.33,0:06:36.75,Main-207+,Luffy,0,0,0,,Would you shut up?
+Dialogue: 100,0:06:36.75,0:06:39.96,Main-207+,Kid,0,0,0,,Also, I can do the same damn\Nthing in half the time as you!
+Dialogue: 100,0:06:39.96,0:06:41.46,Main-207+,Kid,0,0,0,,We're wasting time!
+Dialogue: 100,0:06:41.46,0:06:43.47,Main-207+,Law,0,0,0,,I'm going in, and you can't stop me.
+Dialogue: 100,0:06:43.47,0:06:44.97,Main-207+,Law,0,0,0,,You got that, losers?
+Dialogue: 100,0:06:44.97,0:06:46.64,Main-207+,Luffy & Kid,0,0,0,,{\q2}[LUFFY, KID]\N– Losers?\N– Losers?
+Dialogue: 100,0:06:46.64,0:06:48.51,Main-207+,Kid,0,0,0,,[KID] Now I'll kick your ass first!
+Dialogue: 100,0:06:48.51,0:06:50.47,Main-207+,Luffy,0,0,0,,[LUFFY] Good! 'Cuz I'll\Nhandle these guys!
+Dialogue: 100,0:06:50.47,0:06:51.72,Main-207+,Law,0,0,0,,[LAW] You're ridiculous.
+Dialogue: 100,0:06:51.72,0:06:53.18,Main-207+,Law,0,0,0,,Hey! You three!
+Dialogue: 100,0:06:53.18,0:06:55.23,Main-207+,Law,0,0,0,,Don't go thinking\Nthat you'll leave here alive!
+Dialogue: 100,0:06:55.23,0:06:57.40,Main-207+,Law,0,0,0,,Shut up! You're beneath me!
+Dialogue: 100,0:06:57.40,0:06:59.52,Main-207+,Law,0,0,0,,[LAW] You shut up.\NI'll take care of 'em.
+Dialogue: 100,0:06:59.52,0:07:02.69,Main-207+,Law,0,0,0,,Oh yeah? It's on now!
+Dialogue: 100,0:07:03.28,0:07:05.99,Main-207-,Law,0,0,0,,[KID, LUFFY grunt]
+Dialogue: 100,0:07:07.07,0:07:07.66,Main-207+,Law,0,0,0,,{\fad(150,150)}Room!
+Dialogue: 100,0:07:09.74,0:07:12.70,Main-207-,Beast Pirates,0,0,0,,[BEAST PIRATES gasping]
+Dialogue: 100,0:07:12.70,0:07:15.62,Main-207-,Kid,0,0,0,,[KID grunting]
+Dialogue: 100,0:07:19.50,0:07:20.29,Main-207+,Luffy,0,0,0,,[BEAST PIRATE B] Boss?
+Dialogue: 100,0:07:20.29,0:07:22.63,Main-207-,Bird Gifter A,0,0,0,,[grunts]
+Dialogue: 100,0:07:25.09,0:07:26.18,Main-207-,Bird Gifter A,0,0,0,,[gasps]
+Dialogue: 100,0:07:30.85,0:07:31.97,Main-207-,Bird Gifter A,0,0,0,,[BIRD GIFTER A grunts]
+Dialogue: 100,0:07:38.31,0:07:41.69,Main-207+,Luffy,0,0,0,,{\fad(150,150)}[grunts] Bounce-Man!
+Dialogue: 100,0:07:48.32,0:07:50.28,Main-207+,Luffy,0,0,0,,{\fad(150,150)}Punk Vise!
+Dialogue: 100,0:07:55.70,0:07:58.08,Main-207-,Butterfly Gifter A,0,0,0,,[BUTTERFLY GIFTER A groans]
+Dialogue: 100,0:08:01.08,0:08:03.25,Main-207+,Law,0,0,0,,{\fad(150,150)}Injection Shot!
+Dialogue: 100,0:08:13.97,0:08:14.89,Main-207-,Law,0,0,0,,[LAW grunts]
+Dialogue: 100,0:08:35.54,0:08:39.21,Main-207+,Law,0,0,0,,See what I did there?\NWho's the loser now, loser?
+Dialogue: 100,0:08:39.66,0:08:42.25,Main-207+,Law,0,0,0,,Let me make one thing\Nperfectly clear.
+Dialogue: 100,0:08:42.25,0:08:44.92,Main-207+,Law,0,0,0,,I'm the one who sank that last ship.
+Dialogue: 100,0:08:44.92,0:08:46.92,Main-207+,Law,0,0,0,,I sank that thing!\NIt was all me!
+Dialogue: 100,0:08:47.63,0:08:48.55,Main-207+,Luffy,0,0,0,,Get outta here with that!
+Dialogue: 100,0:08:48.55,0:08:50.47,Main-207+,Luffy,0,0,0,,You're taking credit for my work!
+Dialogue: 100,0:08:50.80,0:08:53.76,Main-207+,Beast Pirate J,0,0,0,,Wait, aren't those three\Nguys in an alliance?
+Dialogue: 100,0:08:59.89,0:09:01.06,Main-207-,Beast Pirate C,0,0,0,,[chuckles]
+Dialogue: 100,0:09:01.06,0:09:02.81,Main-207+,Beast Pirate C,0,0,0,,[BEAST PIRATE K] That's the\NKyoshiro Family's ship!
+Dialogue: 100,0:09:02.81,0:09:07.98,Main-207+,Kanjuro,0,0,0,,Perfect timing, Kyoshiro!\NWe had nothing to fear!
+Dialogue: 100,0:09:08.49,0:09:09.86,Main-207+,Denjiro,0,0,0,,Seems you're in quite\Na bit of trouble.
+Dialogue: 100,0:09:07.98,0:09:08.49,Main-207+,Denjiro,0,0,0,,Seems you're in quite\Na bit of trouble.
+Dialogue: 100,0:09:09.86,0:09:11.99,Main-207+,Denjiro,0,0,0,,We could really use some help!
+Dialogue: 100,0:09:11.99,0:09:13.66,Main-207+,Denjiro,0,0,0,,The shogun ordered\Nfor them to be sunk
+Dialogue: 100,0:09:13.66,0:09:15.20,Main-207+,Denjiro,0,0,0,,to the bottom of the sea, but...
+Dialogue: 100,0:09:17.12,0:09:17.62,Main-207+,Luffy,0,0,0,,But
+Dialogue: 100,0:09:15.53,0:09:17.12,Main-207+,Luffy,0,0,0,,You don't say.
+Dialogue: 100,0:09:17.62,0:09:19.16,Main-207+,Luffy,0,0,0,,Orders to sink the enemy, huh?
+Dialogue: 100,0:09:19.16,0:09:20.79,Main-207+,Luffy,0,0,0,,Allow me.
+Dialogue: 100,0:09:30.38,0:09:30.97,Main-207+,Kanjuro,0,0,0,,Of course!
+Dialogue: 100,0:09:34.51,0:09:36.26,Main-207+,Denjiro,0,0,0,,I've no desire to sink you.
+Dialogue: 100,0:09:36.26,0:09:38.18,Main-207+,Denjiro,0,0,0,,So I simply disabled the cannons
+Dialogue: 100,0:09:38.18,0:09:40.31,Main-207+,Denjiro,0,0,0,,you had aimed\Nat the samurai's vessel.
+Dialogue: 100,0:09:40.31,0:09:42.81,Main-207+,Kin'emon,0,0,0,,I know him. We fought before.
+Dialogue: 100,0:09:42.81,0:09:44.06,Main-207+,Shutenmaru,0,0,0,,[SHUTENMARU] Careful of this one!
+Dialogue: 100,0:09:44.06,0:09:44.56,Main-207+,Shutenmaru,0,0,0,,He's terrifying with a blade.
+Dialogue: 100,0:09:44.56,0:09:45.52,Main-207+,Shutenmaru,0,0,0,,[ZORO] He's
+Dialogue: 100,0:09:45.81,0:09:48.32,Main-207+,Shutenmaru,0,0,0,,This man is one\Nof the shogun's lapdogs.
+Dialogue: 100,0:09:48.32,0:09:51.53,Main-207+,Shutenmaru,0,0,0,,He's the yakuza boss who\Ntook over after Hyogoro.
+Dialogue: 100,0:09:54.78,0:09:56.99,Main-207+,Denjiro,0,0,0,,Greetings to you, Akazaya samurai!
+Dialogue: 100,0:09:57.53,0:10:01.08,Main-207+,Denjiro,0,0,0,,I'm the reputable gangster\Nwho runs the Flower Capital!
+Dialogue: 100,0:10:01.08,0:10:03.42,Main-207+,Denjiro,0,0,0,,The people there know me\Nas Napping Kyoshiro!
+Dialogue: 100,0:10:04.04,0:10:06.25,Main-207+,Denjiro,0,0,0,,[DENJIRO] My family's made up of 200 men!
+Dialogue: 100,0:10:06.25,0:10:09.59,Main-207+,Denjiro,0,0,0,,Our swords are at your\Ndisposal for the raid!
+Dialogue: 100,0:10:12.42,0:10:12.92,Main-207+,Beast Pirates,0,0,0,,that you?
+Dialogue: 100,0:10:10.67,0:10:12.42,Main-207+,Beast Pirates,0,0,0,,[BEAST PIRATES] They're doing what now?
+Dialogue: 100,0:10:12.92,0:10:13.42,Main-207+,Beast Pirates,0,0,0,,Are you joking, Boss?
+Dialogue: 100,0:10:13.42,0:10:14.51,Main-207+,Kikunojo,0,0,0,,Explain yourself!
+Dialogue: 100,0:10:14.51,0:10:16.05,Main-207+,Kikunojo,0,0,0,,What favor do you owe us?
+Dialogue: 100,0:10:16.05,0:10:18.10,Main-207+,Kikunojo,0,0,0,,Do you not operate under Orochi?
+Dialogue: 100,0:10:21.27,0:10:24.19,Main-207+,Denjiro,0,0,0,,[DENJIRO] My intent is to\Npay back the immeasurable debt
+Dialogue: 100,0:10:24.19,0:10:26.02,Main-207+,Denjiro,0,0,0,,that I owe the Kozuki Clan.
+Dialogue: 100,0:10:28.82,0:10:31.94,Main-207+,Denjiro,0,0,0,,You have been in my thoughts,\NKin, for years.
+Dialogue: 100,0:10:32.94,0:10:34.11,Main-207+,Denjiro,0,0,0,,[gasps] You know me?
+Dialogue: 100,0:10:34.11,0:10:35.86,Main-207+,Denjiro,0,0,0,,Do you recall when\Nthe Mountain God
+Dialogue: 100,0:10:35.86,0:10:38.49,Main-207+,Denjiro,0,0,0,,charged into the capital\N40 years ago?
+Dialogue: 100,0:10:38.49,0:10:39.08,Main-207-,Denjiro,0,0,0,,[roars]
+Dialogue: 100,0:10:41.37,0:10:43.29,Main-207+,Denjiro,0,0,0,,[DENJIRO] The public\Nbelieved that the chaos
+Dialogue: 100,0:10:43.29,0:10:46.42,Main-207+,Denjiro,0,0,0,,was the result\Nof Lord Oden's antics.
+Dialogue: 100,0:10:46.42,0:10:48.50,Main-207+,Denjiro,0,0,0,,But they were wrong\Nin that assumption.
+Dialogue: 100,0:10:48.50,0:10:52.21,Main-207+,Denjiro,0,0,0,,It was, in fact, caused by you\Nand your ill-advised plan
+Dialogue: 100,0:10:52.21,0:10:55.05,Main-207+,Denjiro,0,0,0,,to get rich by selling a young boar!
+Dialogue: 100,0:10:59.43,0:11:01.85,Main-207+,Kin'emon,0,0,0,,[KIN'EMON] What? But only one man knows
+Dialogue: 100,0:11:01.85,0:11:03.98,Main-207+,Kin'emon,0,0,0,,about what happened that day!
+Dialogue: 100,0:11:05.44,0:11:08.27,Flashbacks-207+,Denjiro,0,0,0,,Why do you think everyone\Ncalls it the Mountain God?
+Dialogue: 100,0:11:08.27,0:11:09.19,Flashbacks-207+,Kin'emon,0,0,0,,What?
+Dialogue: 100,0:11:09.48,0:11:11.23,Flashbacks-207+,Kin'emon,0,0,0,,It's all my fault!
+Dialogue: 100,0:11:11.23,0:11:13.90,Flashbacks-207+,Kin'emon,0,0,0,,The capital's doomed\Nand it's my fault!
+Dialogue: 100,0:11:14.61,0:11:16.95,Main-207+,Kin'emon,0,0,0,,[KIN'EMON] No. Don't tell me.
+Dialogue: 100,0:11:17.28,0:11:18.74,Main-207+,Kin'emon,0,0,0,,Is that you, Denjiro?
+Dialogue: 100,0:11:18.76,0:11:21.79,Main-207+,,0,0,0,,{\an1\q2\pos(722,1053)}– It can't be!\N– It's really true?
+Dialogue: 100,0:11:21.78,0:11:25.58,Main-207+,Denjiro,0,0,0,,That's impossible!
+Dialogue: 100,0:11:28.21,0:11:30.54,Main-207+,Denjiro,0,0,0,,[DENJIRO] I suppose you\Nwouldn't recognize me.
+Dialogue: 100,0:11:30.54,0:11:32.17,Main-207+,Denjiro,0,0,0,,I wished to join you right away.
+Dialogue: 100,0:11:32.17,0:11:34.09,Main-207+,Denjiro,0,0,0,,However, I determined\Nit'd be wiser to
+Dialogue: 100,0:11:34.09,0:11:36.88,Main-207+,Denjiro,0,0,0,,appear to be your enemy,\Njust a bit longer.
+Dialogue: 100,0:11:37.18,0:11:39.76,Main-207+,Denjiro,0,0,0,,Imagine if I revealed who I was?
+Dialogue: 100,0:11:39.76,0:11:41.80,Main-207+,Denjiro,0,0,0,,The betrayer in your\Nmidst would have
+Dialogue: 100,0:11:41.80,0:11:44.64,Main-207+,Denjiro,0,0,0,,relayed that to Orochi\Nand had me killed!
+Dialogue: 100,0:11:46.27,0:11:47.60,Main-207+,Momonosuke,0,0,0,,Denjiro!
+Dialogue: 100,0:11:47.60,0:11:48.98,Main-207+,Denjiro,0,0,0,,Silence, you!
+Dialogue: 100,0:11:49.73,0:11:52.69,Main-207+,Denjiro,0,0,0,,[DENJIRO] Instead, I retained\Nhis trust until the end,
+Dialogue: 100,0:11:52.69,0:11:55.03,Main-207+,Denjiro,0,0,0,,and I liberated the 1,000 samurai
+Dialogue: 100,0:11:55.03,0:11:58.07,Main-207+,Denjiro,0,0,0,,locked in the Rasetsu\NPrison Quarters!
+Dialogue: 100,0:11:58.53,0:11:59.49,Main-207+,Denjiro,0,0,0,,There're more ships!
+Dialogue: 100,0:11:59.49,0:12:01.24,Main-207+,Franky,0,0,0,,[FRANKY] Enemy reinforcements?
+Dialogue: 100,0:12:02.03,0:12:06.41,Main-207+,Denjiro,0,0,0,,[DENJIRO] You can add\N1,200 soldiers to the total!
+Dialogue: 100,0:12:06.83,0:12:08.29,Main-207-,Samurai,0,0,0,,[SAMURAI yelling]
+Dialogue: 100,0:12:12.29,0:12:13.71,Main-207+,Samurai,0,0,0,,We've been waiting for this day,
+Dialogue: 100,0:12:13.71,0:12:16.01,Main-207+,Samurai,0,0,0,,and we're ready to fight\Nwith all we've got!
+Dialogue: 100,0:12:16.01,0:12:17.76,Main-207+,Gifter,0,0,0,,Since when is Boss Kyoshiro
+Dialogue: 100,0:12:17.76,0:12:20.64,Main-207+,Gifter,0,0,0,,one of the damned\NAkazaya Samurai?
+Dialogue: 100,0:12:20.64,0:12:23.43,Main-207+,Gifter,0,0,0,,Go inform Onigashima\Nbefore it's too late!
+Dialogue: 100,0:12:23.43,0:12:24.56,Main-207+,Beast Pirate A,0,0,0,,[BEAST PIRATE A gasps] Yessir!
+Dialogue: 100,0:12:30.90,0:12:32.73,Main-207+,Kin'emon,0,0,0,,It's really you!
+Dialogue: 100,0:12:33.32,0:12:35.15,Main-207+,Denjiro,0,0,0,,[DENJIRO] Commendable work, Kin!
+Dialogue: 100,0:12:35.15,0:12:38.03,Main-207+,Denjiro,0,0,0,,I knew you were sharp,\Nbut I must hand it to you!
+Dialogue: 100,0:12:38.03,0:12:41.66,Main-207+,Denjiro,0,0,0,,You understood Lord Yasuie's\Nmessage and adapted quickly!
+Dialogue: 100,0:12:42.28,0:12:44.91,Flashbacks-207+,Kin'emon,0,0,0,,Two birds aflame to represent time.
+Dialogue: 100,0:12:44.91,0:12:47.45,Flashbacks-207+,Kin'emon,0,0,0,,A {\i0}habu{\i1} viper to indicate location.
+Dialogue: 100,0:12:47.45,0:12:50.54,Flashbacks-207+,Kin'emon,0,0,0,,And a reversed crescent moon,\Nwhich signifies rebellion!
+Dialogue: 100,0:12:51.12,0:12:54.84,Flashbacks-207+,Kin'emon,0,0,0,,"Twilight, the second hour\Nof the bird at Fire Festival.
+Dialogue: 100,0:12:54.84,0:12:57.26,Flashbacks-207+,Kin'emon,0,0,0,,It shall take place at Habu Port."
+Dialogue: 100,0:12:57.26,0:13:00.22,Main-207+,Denjiro,0,0,0,,The initial symbol did not\Nhave those two lines.
+Dialogue: 100,0:13:02.09,0:13:05.14,Main-207+,Denjiro,0,0,0,,[DENJIRO] That was the one\Nthat Orochi got his hands on.
+Dialogue: 100,0:13:06.56,0:13:09.02,Main-207+,Denjiro,0,0,0,,[DENJIRO] Before his death,\NLord Yasuie altered it
+Dialogue: 100,0:13:09.02,0:13:10.52,Main-207+,Denjiro,0,0,0,,and helped get word out!
+Dialogue: 100,0:13:11.73,0:13:13.60,Main-207+,Denjiro,0,0,0,,Obviously the newly added lines
+Dialogue: 100,0:13:13.60,0:13:15.19,Main-207+,Denjiro,0,0,0,,going through\Nthe serpents stomachs
+Dialogue: 100,0:13:15.19,0:13:18.36,Main-207+,Denjiro,0,0,0,,instruct the reader to remove\Nthe midsection of the word.
+Dialogue: 100,0:13:18.78,0:13:20.53,Main-207+,Denjiro,0,0,0,,So without the letters in the center,
+Dialogue: 100,0:13:20.53,0:13:25.28,Main-207+,Denjiro,0,0,0,,Habu Port, also called\N"Habuminato," becomes "Hato"!
+Dialogue: 100,0:13:28.12,0:13:31.25,Main-207+,Denjiro,0,0,0,,[DENJIRO] It means "wharf."\NLord Yasuie always did love
+Dialogue: 100,0:13:31.25,0:13:33.96,Main-207+,Denjiro,0,0,0,,the view of the maple tree\Nforest from there.
+Dialogue: 100,0:13:35.33,0:13:38.21,Main-207+,Denjiro,0,0,0,,{\an1\q2\pos(685,1053)}– Huh?\N– [KANJURO gasps]
+Dialogue: 100,0:13:38.30,0:13:40.22,Main-207+,Denjiro,0,0,0,,[DENJIRO] Even though it was\Na simple message,
+Dialogue: 100,0:13:40.22,0:13:43.47,Main-207+,Denjiro,0,0,0,,you deliberately misinterpreted\Nit when you spoke.
+Dialogue: 100,0:13:45.47,0:13:47.97,Main-207+,Denjiro,0,0,0,,[DENJIRO] Sensing there was\Na spy was amongst your group,
+Dialogue: 100,0:13:47.97,0:13:51.39,Main-207+,Denjiro,0,0,0,,you pretended to direct\Nyour associates elsewhere!
+Dialogue: 100,0:13:51.39,0:13:54.81,Main-207+,Denjiro,0,0,0,,But you knew they were wise\Nenough to discern the truth!
+Dialogue: 100,0:13:54.81,0:13:57.44,Flashbacks-207+,Kin'emon,0,0,0,,At any rate, the point is,\Neach of these ports
+Dialogue: 100,0:13:57.44,0:14:00.03,Flashbacks-207+,Kin'emon,0,0,0,,is associated\Nwith a particular animal.
+Dialogue: 100,0:14:00.03,0:14:00.53,Flashbacks-207+,Kin'emon,0,0,0,,With a moment's consideration,
+Dialogue: 100,0:14:00.53,0:14:01.40,Flashbacks-207+,Kin'emon,0,0,0,,And with a moment's consideration,
+Dialogue: 100,0:14:01.40,0:14:04.45,Flashbacks-207+,Kin'emon,0,0,0,,the image of a lizard\Nwill likely come to mind.
+Dialogue: 100,0:14:04.45,0:14:07.08,Flashbacks-207+,Kin'emon,0,0,0,,Thus, Tokage port in Udon.
+Dialogue: 100,0:14:08.87,0:14:13.29,Main-207+,Kin'emon,0,0,0,,Thinking back, that symbol\Nnever did look like a lizard.
+Dialogue: 100,0:14:13.29,0:14:14.88,Main-207+,Kikunojo,0,0,0,,I had no reason to question it
+Dialogue: 100,0:14:14.88,0:14:17.34,Main-207+,Kikunojo,0,0,0,,because Master Kin\Nwas so confident.
+Dialogue: 100,0:14:17.34,0:14:19.30,Main-207+,Denjiro,0,0,0,,[DENJIRO] The unwitting spy passed along
+Dialogue: 100,0:14:19.30,0:14:22.05,Main-207+,Denjiro,0,0,0,,word of the false\Nrendezvous point to Orochi,
+Dialogue: 100,0:14:22.05,0:14:24.80,Main-207+,Denjiro,0,0,0,,just as you planned, Master Kin!
+Dialogue: 100,0:14:26.30,0:14:28.06,Main-207+,Denjiro,0,0,0,,[DENJIRO] Such is the foolishness of a man
+Dialogue: 100,0:14:28.06,0:14:30.35,Main-207+,Denjiro,0,0,0,,who did as he pleased for too long!
+Dialogue: 100,0:14:30.35,0:14:33.14,Main-207+,Denjiro,0,0,0,,Orochi misjudged the distance\Nbetween locations
+Dialogue: 100,0:14:33.14,0:14:35.40,Main-207+,Denjiro,0,0,0,,and waited until last night to act.
+Dialogue: 100,0:14:35.40,0:14:37.27,Main-207+,Denjiro,0,0,0,,[DENJIRO] By the time\Nthey began their assault,
+Dialogue: 100,0:14:37.27,0:14:40.36,Main-207+,Denjiro,0,0,0,,all of your allied forces had\Nalready crossed the bridges,
+Dialogue: 100,0:14:40.36,0:14:42.65,Main-207+,Denjiro,0,0,0,,and the ships you need\Nhad left the port!
+Dialogue: 100,0:14:42.65,0:14:46.24,Main-207+,Denjiro,0,0,0,,The ones they sank\Nwere those few left behind!
+Dialogue: 100,0:14:46.24,0:14:47.82,Main-207+,Denjiro,0,0,0,,So according to your plan,
+Dialogue: 100,0:14:47.82,0:14:50.87,Main-207+,Denjiro,0,0,0,,the 4,200 troops\Nconcealed themselves!
+Dialogue: 100,0:14:50.87,0:14:53.25,Main-207+,Denjiro,0,0,0,,They laid in wait,\Nwithin the maple forest
+Dialogue: 100,0:14:53.25,0:14:56.12,Main-207+,Denjiro,0,0,0,,near the wharf at Habu Port!
+Dialogue: 100,0:14:56.12,0:14:58.13,Main-207+,Denjiro,0,0,0,,You mean they're still alive?
+Dialogue: 100,0:15:09.47,0:15:12.89,Main-207-,Samurai,0,0,0,,[SAMURAI yelling]
+Dialogue: 100,0:15:13.52,0:15:15.60,Main-207+,Omasa,0,0,0,,It may be 20 years later,
+Dialogue: 100,0:15:15.60,0:15:18.48,Main-207+,Omasa,0,0,0,,but I still remember\NLord Oden's legendary death!
+Dialogue: 100,0:15:18.90,0:15:22.65,Main-207+,Omasa,0,0,0,,We've lived every day believing\Nthe Kozuki Clan would return!
+Dialogue: 100,0:15:24.36,0:15:26.36,Main-207+,Hyogoro,0,0,0,,Akazaya Nine!\NLet us fight together!
+Dialogue: 100,0:15:26.36,0:15:28.70,Main-207+,Hyogoro,0,0,0,,We are here to aid you!
+Dialogue: 100,0:15:31.16,0:15:33.08,Main-207+,Denjiro,0,0,0,,[DENJIRO] The plan to raid Onigashima
+Dialogue: 100,0:15:33.08,0:15:35.16,Main-207+,Denjiro,0,0,0,,hasn't missed a single step!
+Dialogue: 100,0:15:36.79,0:15:39.79,Main-207+,Denjiro,0,0,0,,[DENJIRO] Combine our 1,200\Nsoldiers with your troops
+Dialogue: 100,0:15:39.79,0:15:44.01,Main-207+,Denjiro,0,0,0,,and you now stand\Nat 5,400 strong!
+Dialogue: 100,0:15:44.01,0:15:46.51,Main-207-,Samurai,0,0,0,,[SAMURAI yell]
+Dialogue: 100,0:15:48.89,0:15:49.84,Main-207+,Denjiro,0,0,0,,To
+Dialogue: 100,0:15:48.14,0:15:48.89,Main-207+,Denjiro,0,0,0,,Onward! To the banquet!
+Dialogue: 100,0:15:53.22,0:15:54.56,Main-207+,Denjiro,0,0,0,,[laughs] Would ya look at that!
+Dialogue: 100,0:15:56.48,0:15:57.98,Main-207+,Denjiro,0,0,0,,I don't really follow what happened,
+Dialogue: 100,0:15:57.98,0:16:00.02,Main-207+,Denjiro,0,0,0,,but looks like\Neverything worked out!
+Dialogue: 100,0:16:00.02,0:16:01.82,Main-207+,Beast Pirate A,0,0,0,,There's too many of them!
+Dialogue: 100,0:16:01.82,0:16:03.94,Main-207+,Gifter,0,0,0,,Things aren't looking good for us!
+Dialogue: 100,0:16:03.94,0:16:05.90,Main-207+,Gifter,0,0,0,,Any news from Onigashima?
+Dialogue: 100,0:16:05.90,0:16:07.28,Main-207+,Gifter,0,0,0,,Can't get ahold of them!
+Dialogue: 100,0:16:07.28,0:16:10.28,Main-207+,Gifter,0,0,0,,I bet they're preoccupied\Nwith the big party right now!
+Dialogue: 100,0:16:11.03,0:16:14.83,Thoughts-207+,Kanjuro,0,0,0,,[KANJURO] So my efforts were\Nall for naught in the end?
+Dialogue: 100,0:16:14.83,0:16:18.08,Thoughts-207+,Kanjuro,0,0,0,,Damn you, Kin'emon!
+Dialogue: 100,0:16:18.92,0:16:22.29,Main-207+,Denjiro,0,0,0,,[DENJIRO] Bravo! As expected,\Nyou have risen to the occasion
+Dialogue: 100,0:16:22.29,0:16:24.96,Main-207+,Denjiro,0,0,0,,and proven to be quite\Nthe capable leader!
+Dialogue: 100,0:16:24.96,0:16:27.42,Main-207-,Samurai,0,0,0,,[SAMURAI cheering]
+Dialogue: 100,0:16:52.53,0:16:55.83,Main-207+,Kanjuro,0,0,0,,You-gara can be honest\Nwith us, Kin'emon.
+Dialogue: 100,0:16:55.83,0:16:57.75,Main-207+,Shutenmaru,0,0,0,,No offense, but we've\Nknown you long enough
+Dialogue: 100,0:16:57.75,0:17:00.75,Main-207+,Shutenmaru,0,0,0,,to know that a plan like this\Nis not within your skillset.
+Dialogue: 100,0:17:01.67,0:17:04.71,Main-207+,Shutenmaru,0,0,0,,Just admit you made a mistake,\Nand we won't be angry.
+Dialogue: 100,0:17:04.71,0:17:05.50,Main-207+,Kin'emon,0,0,0,,Stop it.
+Dialogue: 100,0:17:06.05,0:17:08.09,Main-207+,Raizo,0,0,0,,You thought the message\Nwas "Tokage."
+Dialogue: 100,0:17:08.09,0:17:09.34,Main-207+,Raizo,0,0,0,,You cannot fool me!
+Dialogue: 100,0:17:09.34,0:17:10.18,Main-207+,Kin'emon,0,0,0,,I said stop it.
+Dialogue: 100,0:17:10.18,0:17:12.76,Main-207+,Kin'emon,0,0,0,,At least the mistake\Nsettled in our favor!
+Dialogue: 100,0:17:12.76,0:17:14.72,Main-207+,Kin'emon,0,0,0,,What a happy accident.
+Dialogue: 100,0:17:17.31,0:17:19.06,Main-207+,Kin'emon,0,0,0,,To be honest, I fear that I might
+Dialogue: 100,0:17:19.06,0:17:20.85,Main-207+,Kin'emon,0,0,0,,perish in the battle ahead.
+Dialogue: 100,0:17:20.85,0:17:21.98,Main-207-,All,0,0,0,,[ALL gasp]
+Dialogue: 100,0:17:21.98,0:17:23.98,Main-207+,Kin'emon,0,0,0,,I did just use up a whole lifetime's
+Dialogue: 100,0:17:23.98,0:17:25.36,Main-207+,Kin'emon,0,0,0,,worth of luck, after all.
+Dialogue: 100,0:17:27.28,0:17:29.61,Main-207+,Kin'emon,0,0,0,,I can scarcely disagree with that!
+Dialogue: 100,0:17:29.61,0:17:31.20,Main-207+,Samurai D,0,0,0,,[SAMURAI D] Master Kin'emon!
+Dialogue: 100,0:17:31.20,0:17:32.99,Main-207+,Samurai,0,0,0,,[SAMURAI E] We'll follow you anywhere!
+Dialogue: 100,0:17:32.99,0:17:34.87,Main-207+,Shutenmaru,0,0,0,,[SHUTENMARU] Though if you are lucky,
+Dialogue: 100,0:17:34.87,0:17:38.33,Main-207+,Shutenmaru,0,0,0,,then we are lucky to have you\Nat our side in this battle!
+Dialogue: 100,0:17:42.29,0:17:43.96,Main-207+,Shutenmaru,0,0,0,,And even if you die out there,
+Dialogue: 100,0:17:43.96,0:17:46.13,Main-207+,Shutenmaru,0,0,0,,at the very least,\Nwe will all die beside you!
+Dialogue: 100,0:17:46.13,0:17:49.21,Main-207+,Shutenmaru,0,0,0,,We served Lord Oden together,\Nand we'll avenge him together.
+Dialogue: 100,0:17:49.21,0:17:51.13,Main-207+,Shutenmaru,0,0,0,,We may have come\Nfrom different worlds,
+Dialogue: 100,0:17:51.13,0:17:53.97,Main-207+,Shutenmaru,0,0,0,,but we are comrades\Nin arms now, till the end!
+Dialogue: 100,0:18:02.14,0:18:04.73,Main-207+,Kin'emon,0,0,0,,Such pleasantries\Nfrom scoundrels like you?
+Dialogue: 100,0:18:04.73,0:18:06.31,Main-207+,Kin'emon,0,0,0,,Hardly comforting.
+Dialogue: 100,0:18:06.31,0:18:07.94,Main-207-,All,0,0,0,,[ALL chuckle]
+Dialogue: 100,0:18:08.90,0:18:11.03,Main-207+,Denjiro,0,0,0,,Hold up your sword with pride, Kin!
+Dialogue: 100,0:18:11.03,0:18:13.45,Main-207+,Denjiro,0,0,0,,We shall claim victory\Nin the opening fight!
+Dialogue: 100,0:18:13.70,0:18:16.82,Main-207-,Samurai,0,0,0,,[SAMURAI yell]
+Dialogue: 100,0:18:19.08,0:18:21.37,Main-207+,Kin'emon,0,0,0,,Win or lose, I'm prepared!
+Dialogue: 100,0:18:22.41,0:18:24.33,Main-207+,Kin'emon,0,0,0,,We will avenge Lord Oden!
+Dialogue: 100,0:18:24.33,0:18:25.67,Main-207+,Kin'emon,0,0,0,,The time is now!
+Dialogue: 100,0:18:25.67,0:18:28.21,Main-207-,Samurai,0,0,0,,[SAMURAI yelling]
+Dialogue: 100,0:18:29.17,0:18:32.09,Main-207+,Samurai G,0,0,0,,[SAMURAI G] You have our full\Nsupport no matter the cost!
+Dialogue: 100,0:18:37.43,0:18:41.18,Main-207+,Kanjuro,0,0,0,,[KANJURO] Never mind Kin'emon.\NI must make haste to Onigashima!
+Dialogue: 100,0:18:41.18,0:18:44.39,Main-207+,Kanjuro,0,0,0,,The role assigned to me by Lord\NOrochi is still unfulfilled!
+Dialogue: 100,0:18:46.02,0:18:48.61,Main-207+,Kanjuro,0,0,0,,There's one thing I have left to do!
+Dialogue: 100,0:18:48.90,0:18:49.90,Main-207-,Kanjuro,0,0,0,,[gasps]
+Dialogue: 100,0:18:58.82,0:19:01.49,Main-207+,Kawamatsu,0,0,0,,You won't take Lord Momonosuke!
+Dialogue: 100,0:19:07.29,0:19:08.42,Main-207+,Kin'emon,0,0,0,,Kawamatsu! I am on my way!
+Dialogue: 100,0:19:08.42,0:19:10.71,Main-207+,Kawamatsu,0,0,0,,Stop it! You'll drown\Nif you jump into the sea!
+Dialogue: 100,0:19:11.17,0:19:15.22,Main-207+,Kawamatsu,0,0,0,,You would trample our dreams\Nand gut us with a smile?!
+Dialogue: 100,0:19:15.63,0:19:18.47,Main-207+,Kawamatsu,0,0,0,,You bastard!
+Dialogue: 100,0:19:18.47,0:19:21.43,Main-207+,Kanjuro,0,0,0,,I admit, I do find pleasure\Nin this moment!
+Dialogue: 100,0:19:22.31,0:19:25.77,Main-207+,Kanjuro,0,0,0,,Sabotage, duplicity, betrayal\Nwith a surprise ending!
+Dialogue: 100,0:19:25.77,0:19:28.65,Main-207+,Kanjuro,0,0,0,,What a complex role\NI had the honor to play!
+Dialogue: 100,0:19:29.40,0:19:32.48,Main-207+,Kanjuro,0,0,0,,And speaking of roles,\Nthank you all so much
+Dialogue: 100,0:19:32.48,0:19:34.44,Main-207+,Kanjuro,0,0,0,,for playing the fool!
+Dialogue: 100,0:19:34.44,0:19:36.20,Main-207-,Kawamatsu,0,0,0,,[KAWAMATSU gasps]
+Dialogue: 100,0:19:36.61,0:19:39.03,Main-207+,Kawamatsu,0,0,0,,Kanjuro!
+Dialogue: 100,0:19:41.16,0:19:41.74,Main-207-,Kawamatsu,0,0,0,,[KAWAMATSU grunts]
+Dialogue: 100,0:19:43.41,0:19:44.08,Main-207-,Kanjuro,0,0,0,,[KANJURO chuckles]
+Dialogue: 100,0:19:44.08,0:19:46.04,Main-207+,Kanjuro,0,0,0,,What better way to end the play
+Dialogue: 100,0:19:46.04,0:19:48.83,Main-207+,Kanjuro,0,0,0,,than to stain the stage\Nwith Kozuki blood?
+Dialogue: 100,0:19:53.38,0:19:53.96,Main-207-,Momonosuke,0,0,0,,[gasps]
+Dialogue: 100,0:19:55.46,0:19:57.38,Main-207+,Momonosuke,0,0,0,,Kawamatsu, help!
+Dialogue: 100,0:19:57.38,0:19:59.14,Main-207+,Kawamatsu,0,0,0,,[KAWAMATSU] Lord Momonosuke!
+Dialogue: 100,0:19:59.64,0:20:01.60,Main-207+,Kanjuro,0,0,0,,Don't you worry, Momonosuke.
+Dialogue: 100,0:20:01.60,0:20:04.02,Main-207+,Kanjuro,0,0,0,,I'll let your sister\Nfollow you into death.
+Dialogue: 100,0:20:04.02,0:20:05.56,Main-207+,Kanjuro,0,0,0,,You hear that, Kawamatsu?
+Dialogue: 100,0:20:05.56,0:20:08.27,Main-207+,Kanjuro,0,0,0,,I will find Hiyori and slay her, too!
+Dialogue: 100,0:20:08.27,0:20:11.40,Main-207+,Kanjuro,0,0,0,,You fools confirmed\Nshe's alive, after all!
+Dialogue: 100,0:20:14.40,0:20:15.99,Main-207+,Kin'emon,0,0,0,,Damn you, Kanjuro!
+Dialogue: 100,0:20:16.40,0:20:19.11,Main-207+,Kin'emon,0,0,0,,That crane you painted\Nis flying immaculately!
+Dialogue: 100,0:20:19.11,0:20:21.24,Main-207+,Kin'emon,0,0,0,,What of the monstrosities\Nyou made us?
+Dialogue: 100,0:20:21.24,0:20:23.33,Main-207+,Kin'emon,0,0,0,,They washed away with water!
+Dialogue: 100,0:20:23.33,0:20:25.83,Main-207+,Kin'emon,0,0,0,,I thought you lacked talent!
+Dialogue: 100,0:20:25.83,0:20:27.33,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE cries] It's too high!
+Dialogue: 100,0:20:27.33,0:20:31.46,Main-207+,Momonosuke,0,0,0,,Someone please get me down from\Nhere, please, I don't wanna die!
+Dialogue: 100,0:20:31.46,0:20:33.29,Main-207+,Luffy,0,0,0,,[LUFFY] Kanjuro? Momo?
+Dialogue: 100,0:20:33.84,0:20:35.50,Main-207+,Luffy,0,0,0,,Wait! Where are you going?
+Dialogue: 100,0:20:35.50,0:20:38.30,Main-207+,Kanjuro,0,0,0,,This is the last\Nyou'll ever see of me!
+Dialogue: 100,0:20:41.30,0:20:42.64,Main-207+,Kanjuro,0,0,0,,[KANJURO] This is only a fraction
+Dialogue: 100,0:20:42.64,0:20:44.64,Main-207+,Kanjuro,0,0,0,,of Commander Kaido's army!
+Dialogue: 100,0:20:44.64,0:20:48.14,Main-207+,Kanjuro,0,0,0,,You'll be dead before\Nyou ever reach the shore!
+Dialogue: 100,0:20:48.14,0:20:49.44,Main-207-,Kanjuro,0,0,0,,[cackles]
+Dialogue: 100,0:20:56.86,0:20:58.24,Main-207+,Samurai,0,0,0,,Let him go!
+Dialogue: 100,0:20:58.24,0:20:59.90,Main-207+,Samurai,0,0,0,,Lord Momonosuke, no!
+Dialogue: 100,0:20:59.90,0:21:02.07,Main-207+,Samurai,0,0,0,,You'll pay for betraying\Nthe Akazaya Nine, Kanjuro!
+Dialogue: 100,0:21:02.07,0:21:02.70,Main-207+,Kawamatsu,0,0,0,,Kanjuro!
+Dialogue: 100,0:21:02.70,0:21:04.58,Main-207+,Samurai,0,0,0,,Stay strong, Lord Momonosuke!
+Dialogue: 100,0:21:04.58,0:21:05.91,Main-207+,Samurai,0,0,0,,This is terrible!
+Dialogue: 100,0:21:07.16,0:21:09.87,Main-207+,Sanji,0,0,0,,Damn. So the whole plan\Nnearly fell apart
+Dialogue: 100,0:21:09.87,0:21:12.67,Main-207+,Sanji,0,0,0,,'cause Kanjuro's been\Nfeeding info to the enemy?
+Dialogue: 100,0:21:12.67,0:21:14.13,Main-207+,Robin,0,0,0,,So it would seem.
+Dialogue: 100,0:21:14.13,0:21:15.75,Main-207+,Robin,0,0,0,,We'd better save Momo, quick.
+Dialogue: 100,0:21:15.75,0:21:17.38,Main-207-,Chopper,0,0,0,,[gasps]
+Dialogue: 100,0:21:17.71,0:21:18.67,Main-207+,Chopper,0,0,0,,On it!
+Dialogue: 100,0:21:22.30,0:21:24.22,Main-207-,Sanji,0,0,0,,[SANJI grunts]
+Dialogue: 100,0:21:24.22,0:21:25.85,Main-207+,Chopper,0,0,0,,Hey, Luffy!
+Dialogue: 100,0:21:25.85,0:21:29.10,Main-207+,Chopper,0,0,0,,It turns out Kanjuro\Nis actually an enemy spy!
+Dialogue: 100,0:21:29.10,0:21:31.81,Main-207+,Chopper,0,0,0,,He's taking Momo away right now!
+Dialogue: 100,0:21:31.81,0:21:34.02,Main-207+,Luffy,0,0,0,,Huh?! Are you sure?
+Dialogue: 100,0:21:34.02,0:21:37.61,Main-207+,Luffy,0,0,0,,No way! He fooled us all this\Ntime and nobody had a clue?
+Dialogue: 100,0:21:39.44,0:21:41.36,Main-207+,Luffy,0,0,0,,[LUFFY] What a jerk!
+Dialogue: 100,0:21:44.62,0:21:46.83,Main-207+,Franky,0,0,0,,We can't let that bastard get away!
+Dialogue: 100,0:21:47.16,0:21:48.62,Main-207+,Usopp,0,0,0,,I'll try to shoot him down!
+Dialogue: 100,0:21:50.33,0:21:51.50,Main-207+,Usopp,0,0,0,,{\fad(150,0)}[USOPP] Special Attack!
+Dialogue: 100,0:21:51.50,0:21:55.67,Main-207+,Usopp,0,0,0,,{\fad(0,150)}Green Star Platanus Shuriken!
+Dialogue: 100,0:21:58.38,0:22:01.22,Main-207-,Kanjuro,0,0,0,,[KANJURO grunts]
+Dialogue: 100,0:22:01.22,0:22:03.26,Main-207+,Kanjuro,0,0,0,,A valiant effort, but not enough!
+Dialogue: 100,0:22:03.26,0:22:06.51,Main-207+,Kanjuro,0,0,0,,I don't have time to entertain\Nimbeciles like you!
+Dialogue: 100,0:22:07.43,0:22:09.06,Main-207-,Sanji,0,0,0,,[SANJI grunts]
+Dialogue: 100,0:22:18.52,0:22:19.94,Main-207+,Sanji,0,0,0,,[SANJI] What's that cloud?
+Dialogue: 100,0:22:19.94,0:22:22.86,Main-207+,Kin'emon,0,0,0,,I have a bad feeling\Nabout this, Sir Sanji!
+Dialogue: 100,0:22:22.86,0:22:24.82,Main-207+,Kin'emon,0,0,0,,Turn back, immediately!
+Dialogue: 100,0:22:24.82,0:22:25.41,Main-207-,Kanjuro,0,0,0,,[KANJURO cackling]
+Dialogue: 100,0:22:26.37,0:22:29.41,Main-207+,Kanjuro,0,0,0,,Whatever technique he's doing,\NI have never seen before!
+Dialogue: 100,0:22:29.91,0:22:31.79,Main-207+,Kanjuro,0,0,0,,{\fad(150,150)}[KANJURO] Ink Clouds!
+Dialogue: 100,0:22:46.05,0:22:49.56,Main-207+,Kanjuro,0,0,0,,{\fad(150,150)}[KANJURO] Ukiyo Portrait: Evening Shower!
+Dialogue: 100,0:22:49.89,0:22:53.31,Main-207-,Samurai,0,0,0,,[SAMURAI screaming]
+Dialogue: 100,0:22:55.98,0:22:59.32,Main-207+,Samurai,0,0,0,,It's dangerous here!\NTurn the boat around quickly!
+Dialogue: 100,0:23:08.58,0:23:10.54,Main-207+,Sanji,0,0,0,,Only one man's allowed\Nto shoot an arrow
+Dialogue: 100,0:23:10.54,0:23:13.08,Main-207+,Sanji,0,0,0,,through Nami and Robin's\Nheart, figuratively.
+Dialogue: 100,0:23:13.08,0:23:15.16,Main-207+,Sanji,0,0,0,,And that man is me!
+Dialogue: 100,0:23:15.71,0:23:17.38,Main-207+,Momonosuke,0,0,0,,Sanji!
+Dialogue: 100,0:23:17.38,0:23:19.42,Main-207-,Momonosuke,0,0,0,,[cackles]
+Dialogue: 100,0:23:19.75,0:23:22.84,Main-207+,Momonosuke,0,0,0,,I am begging you to please\Nstop this, Kanjuro!
+Dialogue: 100,0:23:22.84,0:23:25.76,Main-207+,Momonosuke,0,0,0,,You are going to kill\Nevery last one of them!
+Dialogue: 100,0:23:26.34,0:23:28.22,Main-207+,Kanjuro,0,0,0,,That I shall!
+Dialogue: 100,0:23:28.22,0:23:30.47,Main-207+,Kanjuro,0,0,0,,And rightfully so.
+Dialogue: 100,0:23:30.47,0:23:32.56,Main-207+,Kanjuro,0,0,0,,It's their time!
+Dialogue: 100,0:23:34.52,0:23:37.35,Main-207+,Kanjuro,0,0,0,,[KANJURO] Your father Oden\Nand your mother Toki
+Dialogue: 100,0:23:37.35,0:23:40.23,Main-207+,Kanjuro,0,0,0,,dangled a false hope\Nin front of those poor fools
+Dialogue: 100,0:23:40.23,0:23:42.57,Main-207+,Kanjuro,0,0,0,,by delaying their inevitable deaths.
+Dialogue: 100,0:23:42.90,0:23:45.11,Main-207+,Kanjuro,0,0,0,,Now, 20 years later,
+Dialogue: 100,0:23:45.11,0:23:48.28,Main-207+,Kanjuro,0,0,0,,their execution must\Nbe completed at last.
+Dialogue: 100,0:23:49.91,0:23:51.62,Main-207+,Kanjuro,0,0,0,,Frankly it would be a mercy,
+Dialogue: 100,0:23:51.62,0:23:54.41,Main-207+,Kanjuro,0,0,0,,since those foolish samurai\Nare now serving under
+Dialogue: 100,0:23:54.41,0:23:57.25,Main-207+,Kanjuro,0,0,0,,a cowardly little imp\Nlike yourself. Ugh.
+Dialogue: 100,0:23:57.25,0:24:00.50,Main-207+,Kanjuro,0,0,0,,You are nothing but an imprudent\Nchild lacking in conviction
+Dialogue: 100,0:24:00.50,0:24:03.34,Main-207+,Kanjuro,0,0,0,,and whimpering\Nat the first sign of danger.
+Dialogue: 100,0:24:06.05,0:24:07.59,Main-207-,Kanjuro,0,0,0,,[KANJURO cackling]
+Dialogue: 100,0:24:08.38,0:24:10.72,Main-207+,Kanjuro,0,0,0,,[KANJURO] You can cry, but I will laugh!
+Dialogue: 100,0:24:11.14,0:24:12.93,Main-207+,Momonosuke,0,0,0,,What am I to say?
+Dialogue: 100,0:24:15.93,0:24:20.06,Main-207+,Momonosuke,0,0,0,,I know, best of all,\Nthat I'm no Kozuki Oden!
+Dialogue: 100,0:24:20.06,0:24:22.56,Main-207+,Momonosuke,0,0,0,,For how could I ever\Nhope to measure up?
+Dialogue: 100,0:24:27.15,0:24:29.91,Thoughts-207+,Momonosuke,0,0,0,,[MOMONOSUKE] What am I\Nsupposed to do? I'm helpless!
+Dialogue: 100,0:24:31.45,0:24:34.58,Main-207-,Samurai,0,0,0,,[SAMURAI gasping]
+Dialogue: 100,0:24:36.00,0:24:38.87,Thoughts-207+,Momonosuke,0,0,0,,[MOMONOSUKE] Are you certain\Nthat's what you want to say?
+Dialogue: 100,0:24:38.87,0:24:42.50,Thoughts-207+,Momonosuke,0,0,0,,If you tell them that,\Nno one will come to your aid.
+Dialogue: 100,0:24:44.25,0:24:45.30,Thoughts-207+,Momonosuke,0,0,0,,[MOMONOSUKE] But...
+Dialogue: 100,0:24:52.47,0:24:56.14,Main-207+,Momonosuke,0,0,0,,Everyone! Can you hear me?
+Dialogue: 100,0:24:59.73,0:25:01.15,Main-207+,Momonosuke,0,0,0,,That's Lord Momonosuke!
+Dialogue: 100,0:25:02.23,0:25:06.73,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] I ask you that you\Ndo not worry about my wellbeing!
+Dialogue: 100,0:25:07.78,0:25:11.91,Main-207+,Momonosuke,0,0,0,,[MOMONOSUKE] That is exactly\Nwhat the enemy wants you to do!
+Dialogue: 100,0:25:12.99,0:25:16.79,Main-207+,Momonosuke,0,0,0,,I promise to you.\NI shall escape all on my own!
+Dialogue: 100,0:25:16.79,0:25:20.04,Main-207+,Momonosuke,0,0,0,,You must defeat Kaido\Nand Orochi without me.
+Dialogue: 100,0:25:20.04,0:25:23.84,Main-207+,Momonosuke,0,0,0,,Please, find a way to protect\Nthe Land of Wano!
+Dialogue: 100,0:25:23.84,0:25:26.59,Main-207-,Luffy,0,0,0,,[LUFFY gasps]
+Dialogue: 100,0:25:26.84,0:25:28.46,Main-207-,Kin'emon,0,0,0,,[KIN'EMON gasps]
+Dialogue: 100,0:25:28.46,0:25:31.51,Main-207+,Inuarashi,0,0,0,,Such noble words\Nfrom the young lord.
+Dialogue: 100,0:25:31.51,0:25:33.47,Main-207+,Inuarashi,0,0,0,,It stirs my heart to hear them!
+Dialogue: 100,0:25:33.47,0:25:36.85,Main-207+,Inuarashi,0,0,0,,How brave you've\Nturned out to be! Oh!
+Dialogue: 100,0:25:36.85,0:25:37.89,Main-207-,Samurai,0,0,0,,[SAMURAI N cries]
+Dialogue: 100,0:25:37.89,0:25:40.18,Main-207+,Samurai,0,0,0,,We all put our faith in you!
+Dialogue: 100,0:25:40.56,0:25:44.06,Main-207+,Luffy,0,0,0,,That was pretty manly.\NNice job, Momo.
+Dialogue: 100,0:25:46.90,0:25:48.61,Main-207+,Luffy,0,0,0,,[LUFFY] Hey, Momo!
+Dialogue: 100,0:25:48.61,0:25:49.28,Main-207-,Luffy,0,0,0,,[gasps]
+Dialogue: 100,0:25:49.78,0:25:51.24,Main-207+,Luffy,0,0,0,,It's okay, I know!
+Dialogue: 100,0:25:51.82,0:25:55.03,Main-207+,Luffy,0,0,0,,You're just a little crybaby\Nwith a dumb top knot!
+Dialogue: 100,0:25:55.37,0:25:59.08,Main-207+,Luffy,0,0,0,,What are you gonna do anyway?\NNothin', and you know it, too!
+Dialogue: 100,0:25:59.08,0:26:02.29,Main-207+,Samurai,0,0,0,,How could you be so rude to him?\NYou better take that back!
+Dialogue: 100,0:26:02.29,0:26:04.88,Main-207+,Samurai,0,0,0,,Who's this guy anyway?\NI'll chop him up!
+Dialogue: 100,0:26:05.33,0:26:07.75,Main-207+,Luffy,0,0,0,,You gotta find a way\Nto survive, okay?
+Dialogue: 100,0:26:07.75,0:26:11.42,Main-207+,Luffy,0,0,0,,Just hang on!\NAnd we'll come rescue you!
+Dialogue: 100,0:26:15.60,0:26:16.10,Main-207+,Luffy,0,0,0,,'Cause you're my friend!
+Dialogue: 100,0:26:16.10,0:26:17.06,Main-207+,Luffy,0,0,0,,'Cause you're my friend!
+Dialogue: 100,0:26:44.83,0:26:46.79,Main-207+,Luffy,0,0,0,,Off to Onigashima!
+Dialogue: 100,0:27:04.69,0:27:08.77,Main-207+,Franky,0,0,0,,[FRANKY] Luffy! One of the enemy\Nships is getting away!
+Dialogue: 100,0:27:09.86,0:27:11.48,Main-207+,Luffy,0,0,0,,Just let it go!
+Dialogue: 100,0:27:11.48,0:27:13.94,Main-207+,Luffy,0,0,0,,We're all headed in the same\Ndirection anyway,
+Dialogue: 100,0:27:13.94,0:27:15.40,Main-207+,Luffy,0,0,0,,we can sink 'em later!
+Dialogue: 100,0:27:16.70,0:27:19.16,Main-207+,Usopp,0,0,0,,[USOPP] Huh? Hey,\Nwasn't there another ship?
+Dialogue: 100,0:27:19.16,0:27:21.74,Main-207+,Luffy,0,0,0,,[LUFFY] There was, but then I sunk it.
+Dialogue: 100,0:27:21.74,0:27:22.33,Main-207-,Luffy,0,0,0,,[CHOPPER gasps]
+Dialogue: 100,0:27:24.00,0:27:27.04,Main-207+,Shinobu,0,0,0,,Master Kin! Forgive me!
+Dialogue: 100,0:27:27.04,0:27:29.08,Main-207+,Shinobu,0,0,0,,I failed to protect him!
+Dialogue: 100,0:27:29.08,0:27:31.21,Main-207+,Kin'emon,0,0,0,,You are alive and that's enough.
+Dialogue: 100,0:27:31.21,0:27:34.30,Main-207+,Kin'emon,0,0,0,,I doubt they will take Lord\NMomonosuke's life right away.
+Dialogue: 100,0:27:34.76,0:27:36.43,Main-207+,Raizo,0,0,0,,[RAIZO] One question, though.
+Dialogue: 100,0:27:37.01,0:27:41.01,Main-207+,Denjiro,0,0,0,,Your face! How did it transform so?
+Dialogue: 100,0:27:43.77,0:27:45.77,Main-207+,Denjiro,0,0,0,,A tale for another time.
+Dialogue: 100,0:27:47.94,0:27:49.94,Main-207+,Denjiro,0,0,0,,It is good to see you.
+Dialogue: 100,0:27:50.52,0:27:53.36,Main-207+,Denjiro,0,0,0,,Is everyone all right?\NWho needs help?
+Dialogue: 100,0:27:53.36,0:27:55.40,Main-207+,Samurai P,0,0,0,,[SAMURAI P] We have a few injuries,
+Dialogue: 100,0:27:55.40,0:27:57.53,Main-207+,Samurai,0,0,0,,and some ships in need of repair!
+Dialogue: 100,0:27:57.53,0:27:59.95,Main-207+,Samurai,0,0,0,,Appreciate it, but just\Nhead for the island!
+Dialogue: 100,0:28:00.45,0:28:03.58,Main-207+,Samurai C,0,0,0,,[SAMURAI Q] I didn't come this\Nfar just to die at sea!
+Dialogue: 100,0:28:03.58,0:28:04.45,Main-207+,Law,0,0,0,,Hey!
+Dialogue: 100,0:28:05.58,0:28:09.00,Main-207+,Law,0,0,0,,My ship is not your\Npersonal samurai garrison!
+Dialogue: 100,0:28:09.00,0:28:13.96,Main-207+,Law,0,0,0,,Take your boat and leave!
+Dialogue: 100,0:28:15.17,0:28:18.63,Main-207+,Law,0,0,0,,I said you're not\Nwelcome here! Pack it up!
+Dialogue: 100,0:28:18.63,0:28:23.39,Main-207+,Kid,0,0,0,,[KID] Men! Make sure the Straw\NHats don't hog all the glory!
+Dialogue: 100,0:28:29.31,0:28:29.94,Main-207-,Samurai,0,0,0,,[SAMURAI yelling]
+Dialogue: 100,0:28:31.15,0:28:32.61,Main-207+,Samurai,0,0,0,,What was that? Who is firing?
+Dialogue: 100,0:28:34.82,0:28:37.24,Main-207+,Samurai,0,0,0,,[gasps] It's the ship\Nthat got away!
+Dialogue: 100,0:28:38.49,0:28:40.03,Main-207+,Franky,0,0,0,,Long-range cannon?
+Dialogue: 100,0:28:40.03,0:28:42.99,Main-207+,Usopp,0,0,0,,They can still hit us\Nfrom all the way over there?
+Dialogue: 100,0:28:42.99,0:28:45.74,Main-207+,Nami,0,0,0,,So they weren't running away,\Nthey were just repositioning!
+Dialogue: 100,0:28:50.88,0:28:53.13,Main-207+,Beast Pirate E,0,0,0,,These are our high\Nprecision cannons.
+Dialogue: 100,0:28:53.13,0:28:54.80,Main-207+,Beast Pirate E,0,0,0,,The best in Wano!
+Dialogue: 100,0:28:54.80,0:28:57.17,Main-207+,Beast Pirate E,0,0,0,,We got weapons factories\Nall over the country
+Dialogue: 100,0:28:57.17,0:28:59.09,Main-207+,Beast Pirate E,0,0,0,,pumping these bad boys out!
+Dialogue: 100,0:28:59.09,0:29:00.76,Main-207+,Beast Pirate E,0,0,0,,And if these don't do the job,
+Dialogue: 100,0:29:00.76,0:29:03.51,Main-207+,Beast Pirate E,0,0,0,,we have plenty of other\Nways to blow you up!
+Dialogue: 100,0:29:03.51,0:29:05.14,Main-207+,Beast Pirate E,0,0,0,,Why don't you come at us?
+Dialogue: 100,0:29:05.14,0:29:08.10,Main-207+,Beast Pirate E,0,0,0,,Show us whatcha got!\NAre you scared?
+Dialogue: 100,0:29:13.65,0:29:14.90,Main-207+,Omasa,0,0,0,,[OMASA] Pull the ship back!
+Dialogue: 100,0:29:14.90,0:29:17.24,Main-207+,Omasa,0,0,0,,Those shots can sink us from here!
+Dialogue: 100,0:29:17.69,0:29:19.03,Main-207-,Samurai,0,0,0,,[SAMURAI screaming]
+Dialogue: 100,0:29:28.83,0:29:31.00,Main-207+,Luffy,0,0,0,,Dammit! I thought it was weird\Nthat they fled without a fight!
+Dialogue: 100,0:29:33.58,0:29:37.30,Main-207+,Luffy,0,0,0,,Full speed ahead!\NWe've gotta get closer!
+Dialogue: 100,0:29:40.22,0:29:42.38,Main-207+,Kid,0,0,0,,I don't care how many\Nsamurai ships sink,
+Dialogue: 100,0:29:42.38,0:29:44.55,Main-207+,Kid,0,0,0,,as long as we make it there.
+Dialogue: 100,0:29:52.69,0:29:55.02,Main-207+,Denjiro,0,0,0,,[DENJIRO] Dammit! We can't\Nlet them keep this distance!
+Dialogue: 100,0:29:56.06,0:29:58.78,Main-207+,Denjiro,0,0,0,,We'll sink!\NWe must close the gap!
+Dialogue: 100,0:30:04.95,0:30:07.45,Main-207+,Beast Pirate E,0,0,0,,[laughs] Seems this\Nbattle's already over!
+Dialogue: 100,0:30:07.45,0:30:09.95,Main-207+,Beast Pirate E,0,0,0,,We're untouchable from back here!
+Dialogue: 100,0:30:10.16,0:30:13.37,Main-207-,Denjiro,0,0,0,,[BEAST PIRATES laughing]
+Dialogue: 100,0:30:16.17,0:30:18.63,Main-207-,Beast Pirates,0,0,0,,[BEAST PIRATES laughing]
+Dialogue: 100,0:30:20.67,0:30:23.34,Main-207+,Beast Pirates,0,0,0,,Now, fire! Fire!
+Dialogue: 100,0:30:27.30,0:30:32.73,Main-207+,Jinbe,0,0,0,,{\fad(150,150)}Fishman Karate! Spear Wave!
+Dialogue: 100,0:30:33.10,0:30:33.69,Main-207-,Jinbe,0,0,0,,[JIMBEI grunts]
+Dialogue: 100,0:30:35.27,0:30:36.27,Main-207+,Beast Pirates,0,0,0,,[BEAST PIRATES] Huh?
+Dialogue: 100,0:30:51.45,0:30:53.79,Main-207+,Jinbe,0,0,0,,Aw crap! There's a huge\Nhole in the ship!
+Dialogue: 100,0:30:53.81,0:30:56.35,Main-207+,Jinbe,0,0,0,,{\an1\q2\pos(526.5,1053)}– [BEAST PIRATE D] Help!\N– [BEAST PIRATE E] I'm falling!
+Dialogue: 100,0:31:01.26,0:31:07.26,Main-207+,Jinbe,0,0,0,,{\fad(150,150)}[JINBE] Fishman Karate!\NSpear Wave: Murasame!
+Dialogue: 100,0:31:08.93,0:31:10.72,Main-207-,Beast Pirates,0,0,0,,[BEAST PIRATES gasp]
+Dialogue: 100,0:31:19.44,0:31:22.48,Main-207+,Beast Pirate E,0,0,0,,That guy just destroyed\Nall of our cannons!
+Dialogue: 100,0:31:25.24,0:31:27.07,Main-207+,Robin,0,0,0,,Something is happening over there!
+Dialogue: 100,0:31:27.07,0:31:28.95,Main-207+,Robin,0,0,0,,What if a child drowned at sea
+Dialogue: 100,0:31:28.95,0:31:30.70,Main-207+,Robin,0,0,0,,and came back as a vengeful ghost,
+Dialogue: 100,0:31:30.70,0:31:32.08,Main-207+,Robin,0,0,0,,intent on killing them all?
+Dialogue: 100,0:31:32.08,0:31:33.08,Main-207+,Usopp,0,0,0,,No!
+Dialogue: 100,0:31:33.08,0:31:35.79,Main-207+,Usopp,0,0,0,,[USOPP] Huh, y'got\Nthe vengeful part right!
+Dialogue: 100,0:31:35.79,0:31:37.29,Main-207+,Usopp,0,0,0,,But what was that?
+Dialogue: 100,0:31:46.63,0:31:48.14,Main-207+,Luffy,0,0,0,,I think somebody's down there.
+Dialogue: 100,0:31:50.97,0:31:55.43,Main-207+,Jinbe,0,0,0,,[JINBE] Everyone! If I may have a word?
+Dialogue: 100,0:31:57.47,0:31:57.98,Main-207+,Jinbe,0,0,0,,[JINBE] I hail from the Fishman\NDistrict of the Ryuguu Kingdom,
+Dialogue: 100,0:31:57.98,0:32:02.82,Main-207+,Jinbe,0,0,0,,I hail from the Fishman District\Nof the Ryugu Kingdom.
+Dialogue: 100,0:32:02.82,0:32:07.11,Main-207+,Jinbe,0,0,0,,A place beneath the waves\Nfor those bold enough to seek passage.
+Dialogue: 100,0:32:07.11,0:32:09.57,Main-207-,Kanjuro,0,0,0,,[ALL gasp]
+Dialogue: 100,0:32:10.03,0:32:13.16,Main-207+,Jinbe,0,0,0,,[JINBE] My apologies for the\Ntrouble I may have caused you,
+Dialogue: 100,0:32:13.16,0:32:15.96,Main-207+,Jinbe,0,0,0,,especially seeing\Nthat I'm a new recruit.
+Dialogue: 100,0:32:15.96,0:32:17.66,Main-207+,Jinbe,0,0,0,,But I have ventured here today
+Dialogue: 100,0:32:17.66,0:32:20.21,Main-207+,Jinbe,0,0,0,,to share a ceremonial cup of saké
+Dialogue: 100,0:32:20.21,0:32:23.38,Main-207+,Jinbe,0,0,0,,with the boss of the Straw\NHat pirate crew.
+Dialogue: 100,0:32:23.38,0:32:25.63,Main-207+,Jinbe,0,0,0,,If you'll have me, that is.
+Dialogue: 100,0:32:30.51,0:32:32.35,Main-207+,Jinbe,0,0,0,,[JINBE] I am known as
+Dialogue: 100,0:32:32.35,0:32:32.93,Main-207+,Jinbe,0,0,0,,[JINBE] I'm known as
+Dialogue: 100,0:32:32.93,0:32:35.85,Main-207+,Jinbe,0,0,0,,"First Son of the Sea" Jinbe!
+Dialogue: 100,0:32:39.10,0:32:40.77,Main-207+,Law,0,0,0,,Are you kidding?
+Dialogue: 100,0:32:40.77,0:32:43.98,Main-207+,Jinbe,0,0,0,,He is seriously going\Nto join the Straw Hats?!
+Dialogue: 100,0:32:45.15,0:32:48.95,Main-207+,Jinbe,0,0,0,,{\an8}It hasn't been long,\Nso I'm certain you remember me.
+Dialogue: 100,0:32:48.95,0:32:52.28,Main-207+,Jinbe,0,0,0,,{\an8}Now, let's make this\Nofficial, shall we?
+Dialogue: 100,0:32:54.91,0:32:57.25,Main-207-,Luffy,0,0,0,,[LUFFY gasps]
+Dialogue: 100,0:32:57.25,0:32:57.91,Main-207-,Luffy,0,0,0,,[laughs]
+Dialogue: 100,0:32:59.37,0:33:01.12,Main-207+,Franky,0,0,0,,{\an1\q2\pos(570.5,1053)}– [LUFFY, CHOPPER] Jinbe!\N– It's really Jinbe!
+Dialogue: 100,0:33:01.12,0:33:02.38,Main-207+,Franky & Usopp,0,0,0,,[FRANKY, USOPP] Welcome back!
+Dialogue: 100,0:33:02.38,0:33:04.25,Main-207+,Carrot & Nami,0,0,0,,{\q2}[CARROT, NAMI]\N– It's Jinbe!\N– It's Jinbe!
+Dialogue: 100,0:33:06.96,0:33:07.46,Main-207+,Jinbe,0,0,0,,[laughs] So sorry to\Nkeep you waiting,
+Dialogue: 100,0:33:07.46,0:33:08.59,Main-207+,Jinbe,0,0,0,,So sorry to keep you waiting,
+Dialogue: 100,0:33:08.59,0:33:10.80,Main-207+,Jinbe,0,0,0,,but I thank you for indulging me!
+Dialogue: 100,0:33:10.80,0:33:14.93,Main-207+,Jinbe,0,0,0,,Luffy, I have come back alive,\Njust as I promised!
+Dialogue: 100,0:33:14.93,0:33:18.10,Main-207+,Jinbe,0,0,0,,Glad I made it back\Nin time for the big battle!
+Dialogue: 100,0:33:18.39,0:33:19.94,Main-207-,Jinbe,0,0,0,,[laughs]
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 2,0:01:38.04,0:01:40.29,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.6\fad(725,0)}Kin'emon's Clever Ruse
+Dialogue: 1,0:01:38.04,0:01:40.29,Episode-Title-207+,,0,0,0,,{\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.6\fad(725,0)\t(684,725,\1a&H00&)}Kin'emon's Clever Ruse
+Dialogue: 0,0:13:18.36,0:13:23.53,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\pos(966,855)\frz1.516}Habuminato
+Dialogue: 0,0:13:22.70,0:13:22.78,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx1200\fscy200\blur1\frz1.516\pos(967.6,869.4)\clip(m 983.4 765.16 l 1066.17 821.82 1152.39 747.43 1021.34 739.05)}/
+Dialogue: 0,0:13:22.78,0:13:22.87,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx1200\fscy200\blur1\frz1.516\pos(967.6,869.4)\clip(m 898.17 800.15 l 932.66 849.42 1145.5 776.5 1095.24 715.89)}/
+Dialogue: 0,0:13:22.87,0:13:23.53,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx1200\fscy200\blur1\frz1.516\pos(967.6,869.4)}/
+Dialogue: 0,0:13:22.95,0:13:23.03,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx1200\fscy200\blur1\frz1.516\fry-180\pos(967.6,869.4)\clip(m 939.55 820.35 l 1017.89 789.31 907.53 713.92 785.34 739.54 798.65 828.23)}/
+Dialogue: 0,0:13:23.03,0:13:23.53,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx1200\fscy200\blur1\frz1.516\fry-180\pos(967.6,869.4)}/
+Dialogue: 0,0:13:23.53,0:13:23.57,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(951.02,831.47)}Hato
+Dialogue: 0,0:13:23.57,0:13:23.61,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(957.21,837.53)}Hato
+Dialogue: 0,0:13:23.61,0:13:23.65,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(954.65,832.27)}Hato
+Dialogue: 0,0:13:23.65,0:13:23.69,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(951.02,836.66)}Hato
+Dialogue: 0,0:13:23.69,0:13:23.74,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(955.36,833.05)}Hato
+Dialogue: 0,0:13:23.74,0:13:23.78,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(955.77,835.84)}Hato
+Dialogue: 0,0:13:23.78,0:13:23.82,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(953.96,833.79)}Hato
+Dialogue: 0,0:13:23.82,0:13:24.99,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\frz0.3101\pos(955,835)\fad(0,436)}Hato
+Dialogue: 0,0:13:24.58,0:13:26.54,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\pos(955,835)\fad(433,0)\frz0.3101}Wharf
+Dialogue: 0,0:13:26.54,0:13:26.58,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\pos(955,835)\frz0.3101\clip(m 815.12 791.47 l 851.41 805.31 861.88 800.39 906.48 811.77 922.78 809 961.23 824.07 973.23 818.84 1003.99 821 1012.6 816.69 1100.26 831.15 1109.8 868.37 789.59 853.91)}Wharf
+Dialogue: 0,0:13:26.58,0:13:26.62,Captions-207+,,0,0,0,,{\fnElmer_P HenNeko\bord0\c&H090606&\fscx200\fscy200\blur1\pos(955,835)\frz0.3101\clip(m 809.89 800.69 l 849.88 814.84 856.34 808.38 908.94 821.61 916.01 818.84 962.15 830.84 972.61 826.23 1003.68 831.15 1010.14 824.07 1097.19 839.15 1094.42 866.83 792.67 847.45)}Wharf
+Dialogue: 0,0:13:24.58,0:13:26.54,Captions-207+,,0,0,0,,{\an5\fnElmer_P HenNeko\bord0\c&H090606&\fscx125\fscy125\blur1\fad(433,0)\frz0.3101\pos(953.4,266)}(Hato)
+Dialogue: 0,0:13:26.54,0:13:26.58,Captions-207+,,0,0,0,,{\an5\fnElmer_P HenNeko\bord0\c&H090606&\fscx125\fscy125\blur1\frz0.3101\pos(953.4,266)\clip(m 857.05 266.22 l 882.76 257.31 906.4 254.24 918.41 246.29 936.34 242.83 947.79 238.3 974.15 238.51 980.85 230.09 1203.93 233.22 1092.02 340.72 795.28 350.78)}(Hato)
+Dialogue: 0,0:13:26.58,0:13:26.62,Captions-207+,,0,0,0,,{\an5\fnElmer_P HenNeko\bord0\c&H090606&\fscx125\fscy125\blur1\frz0.3101\pos(953.4,266)\clip(m 856.57 260.92 l 880.49 251.97 890.3 249.05 905.1 249.05 913.88 244.24 918.18 240.27 940.21 236.83 948.12 232.18 975.49 234.59 1032.63 239.06 1056.44 248.14 1057.59 284.19 1023.46 318.32 847.07 311.8)}(Hato)
+Dialogue: 0,0:13:26.62,0:13:26.66,Captions-207+,,0,0,0,,{\an5\fnElmer_P HenNeko\bord0\c&H090606&\fscx125\fscy125\blur1\frz0.3101\pos(953.4,266)\clip(m 857.52 254.24 l 871.06 249.43 879.38 247.01 900.59 244.29 910.65 239.61 917.71 235.24 1099.2 225.6 1099.2 321.6 811.2 324.8)}(Hato)
+Dialogue: 1,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\fscx160\fscy160\bord0\c&H010304&\blur0.8}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H89714C&\3c&H89714C&\clip(507,849,512,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H88714D&\3c&H88714D&\clip(512,849,517,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H87714D&\3c&H87714D&\clip(517,849,522,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H86714E&\3c&H86714E&\clip(522,849,527,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H85714F&\3c&H85714F&\clip(527,849,532,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H847150&\3c&H847150&\clip(532,849,537,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H837150&\3c&H837150&\clip(537,849,542,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H817151&\3c&H817151&\clip(542,849,547,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H807152&\3c&H807152&\clip(547,849,552,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7F7152&\3c&H7F7152&\clip(552,849,557,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7E7153&\3c&H7E7153&\clip(557,849,562,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7D7054&\3c&H7D7054&\clip(562,849,567,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7C7055&\3c&H7C7055&\clip(567,849,572,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7B7055&\3c&H7B7055&\clip(572,849,577,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H7A7056&\3c&H7A7056&\clip(577,849,582,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H797057&\3c&H797057&\clip(582,849,587,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H787057&\3c&H787057&\clip(587,849,592,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H777058&\3c&H777058&\clip(592,849,597,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H767059&\3c&H767059&\clip(597,849,602,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H75705A&\3c&H75705A&\clip(602,849,607,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H73705A&\3c&H73705A&\clip(607,849,612,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H72705B&\3c&H72705B&\clip(612,849,617,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H71705C&\3c&H71705C&\clip(617,849,622,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H70705D&\3c&H70705D&\clip(622,849,627,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6F705D&\3c&H6F705D&\clip(627,849,632,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6E705E&\3c&H6E705E&\clip(632,849,637,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6D705F&\3c&H6D705F&\clip(637,849,642,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6C705F&\3c&H6C705F&\clip(642,849,647,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6B7060&\3c&H6B7060&\clip(647,849,652,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H6A7061&\3c&H6A7061&\clip(652,849,657,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H697062&\3c&H697062&\clip(657,849,662,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H686F62&\3c&H686F62&\clip(662,849,667,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H676F63&\3c&H676F63&\clip(667,849,672,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H656F64&\3c&H656F64&\clip(672,849,677,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H646F64&\3c&H646F64&\clip(677,849,682,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H636F65&\3c&H636F65&\clip(682,849,687,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H626F66&\3c&H626F66&\clip(687,849,692,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H616F67&\3c&H616F67&\clip(692,849,697,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H606F67&\3c&H606F67&\clip(697,849,702,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5F6F68&\3c&H5F6F68&\clip(702,849,707,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5E6F69&\3c&H5E6F69&\clip(707,849,712,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5D6F69&\3c&H5D6F69&\clip(712,849,717,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5C6F6A&\3c&H5C6F6A&\clip(717,849,722,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5B6F6B&\3c&H5B6F6B&\clip(722,849,727,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H5A6F6C&\3c&H5A6F6C&\clip(727,849,732,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H596F6C&\3c&H596F6C&\clip(732,849,737,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H576F6D&\3c&H576F6D&\clip(737,849,742,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H566F6E&\3c&H566F6E&\clip(742,849,747,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H556F6E&\3c&H556F6E&\clip(747,849,752,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H546F6F&\3c&H546F6F&\clip(752,849,757,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H536F70&\3c&H536F70&\clip(757,849,762,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H526F71&\3c&H526F71&\clip(762,849,767,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H516E71&\3c&H516E71&\clip(767,849,772,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H506E72&\3c&H506E72&\clip(772,849,777,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H4F6E73&\3c&H4F6E73&\clip(777,849,782,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H4E6E74&\3c&H4E6E74&\clip(782,849,787,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H4D6E74&\3c&H4D6E74&\clip(787,849,792,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H4C6E75&\3c&H4C6E75&\clip(792,849,797,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H4A6E76&\3c&H4A6E76&\clip(797,849,802,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H496E76&\3c&H496E76&\clip(802,849,807,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H486E77&\3c&H486E77&\clip(807,849,812,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H476E78&\3c&H476E78&\clip(812,849,817,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H466E79&\3c&H466E79&\clip(817,849,822,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H456E79&\3c&H456E79&\clip(822,849,827,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H446E7A&\3c&H446E7A&\clip(827,849,832,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H436E7B&\3c&H436E7B&\clip(832,849,837,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H426E7B&\3c&H426E7B&\clip(837,849,842,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H416E7C&\3c&H416E7C&\clip(842,849,847,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H406E7D&\3c&H406E7D&\clip(847,849,852,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H3F6E7E&\3c&H3F6E7E&\clip(852,849,857,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H3E6E7E&\3c&H3E6E7E&\clip(857,849,862,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H3C6E7F&\3c&H3C6E7F&\clip(862,849,867,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H3B6E80&\3c&H3B6E80&\clip(867,849,872,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H3A6D80&\3c&H3A6D80&\clip(872,849,877,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H396D81&\3c&H396D81&\clip(877,849,882,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H386D82&\3c&H386D82&\clip(882,849,887,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H376D83&\3c&H376D83&\clip(887,849,892,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H366D83&\3c&H366D83&\clip(892,849,897,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H356D84&\3c&H356D84&\clip(897,849,902,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H346D85&\3c&H346D85&\clip(902,849,907,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H336D85&\3c&H336D85&\clip(907,849,912,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H326D86&\3c&H326D86&\clip(912,849,917,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H316D87&\3c&H316D87&\clip(917,849,922,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H306D88&\3c&H306D88&\clip(922,849,927,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H2E6D88&\3c&H2E6D88&\clip(927,849,932,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H2D6D89&\3c&H2D6D89&\clip(932,849,937,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H2C6D8A&\3c&H2C6D8A&\clip(937,849,942,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H2B6D8B&\3c&H2B6D8B&\clip(942,849,947,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H2A6D8B&\3c&H2A6D8B&\clip(947,849,952,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H296D8C&\3c&H296D8C&\clip(952,849,957,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H286D8D&\3c&H286D8D&\clip(957,849,962,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H276D8D&\3c&H276D8D&\clip(962,849,967,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H266D8E&\3c&H266D8E&\clip(967,849,972,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H256C8F&\3c&H256C8F&\clip(972,849,977,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H246C90&\3c&H246C90&\clip(977,849,982,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H236C90&\3c&H236C90&\clip(982,849,987,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H226C91&\3c&H226C91&\clip(987,849,992,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H206C92&\3c&H206C92&\clip(992,849,997,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1F6C92&\3c&H1F6C92&\clip(997,849,1002,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1E6C93&\3c&H1E6C93&\clip(1002,849,1007,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1D6C94&\3c&H1D6C94&\clip(1007,849,1012,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1C6C95&\3c&H1C6C95&\clip(1012,849,1017,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1B6C95&\3c&H1B6C95&\clip(1017,849,1022,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\c&H1A6C96&\3c&H1A6C96&\clip(1022,849,1027,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H1A6C96&\3c&H1A6C96&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1025,774,1030,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H1B6D97&\3c&H1B6D97&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1030,774,1035,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H1C6E97&\3c&H1C6E97&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1035,774,1040,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H1D6F98&\3c&H1D6F98&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1040,774,1045,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H1F7099&\3c&H1F7099&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1045,774,1050,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H207199&\3c&H207199&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1050,774,1055,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H21729A&\3c&H21729A&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1055,774,1060,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H22739A&\3c&H22739A&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1060,774,1065,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H23749B&\3c&H23749B&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1065,774,1070,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H24759C&\3c&H24759C&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1070,774,1075,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H25769C&\3c&H25769C&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1075,774,1080,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H26779D&\3c&H26779D&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1080,774,1085,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H28789E&\3c&H28789E&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1085,774,1090,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H29799E&\3c&H29799E&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1090,774,1095,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H2A799F&\3c&H2A799F&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1095,774,1100,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H2B7A9F&\3c&H2B7A9F&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1100,774,1105,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H2C7BA0&\3c&H2C7BA0&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1105,774,1110,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H2D7CA1&\3c&H2D7CA1&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1110,774,1115,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H2E7DA1&\3c&H2E7DA1&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1115,774,1120,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H307EA2&\3c&H307EA2&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1120,774,1125,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H317FA3&\3c&H317FA3&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1125,774,1130,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3280A3&\3c&H3280A3&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1130,774,1135,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3381A4&\3c&H3381A4&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1135,774,1140,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3482A4&\3c&H3482A4&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1140,774,1145,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3583A5&\3c&H3583A5&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1145,774,1150,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3684A6&\3c&H3684A6&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1150,774,1155,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3785A6&\3c&H3785A6&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1155,774,1160,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3986A7&\3c&H3986A7&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1160,774,1165,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3A87A8&\3c&H3A87A8&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1165,774,1170,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3B88A8&\3c&H3B88A8&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1170,774,1175,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3C89A9&\3c&H3C89A9&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1175,774,1180,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3D8AA9&\3c&H3D8AA9&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1180,774,1185,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3E8BAA&\3c&H3E8BAA&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1185,774,1190,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H3F8CAB&\3c&H3F8CAB&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1190,774,1195,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H418DAB&\3c&H418DAB&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1195,774,1200,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H428EAC&\3c&H428EAC&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1200,774,1205,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H438FAD&\3c&H438FAD&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1205,774,1210,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4490AD&\3c&H4490AD&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1210,774,1215,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4591AE&\3c&H4591AE&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1215,774,1220,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4692AE&\3c&H4692AE&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1220,774,1225,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4793AF&\3c&H4793AF&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1225,774,1230,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4894B0&\3c&H4894B0&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1230,774,1235,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4A94B0&\3c&H4A94B0&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1235,774,1240,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4B95B1&\3c&H4B95B1&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1240,774,1245,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4C96B2&\3c&H4C96B2&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1245,774,1250,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4D97B2&\3c&H4D97B2&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1250,774,1255,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4E98B3&\3c&H4E98B3&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1255,774,1260,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H4F99B3&\3c&H4F99B3&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1260,774,1265,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H509AB4&\3c&H509AB4&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1265,774,1270,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H519BB5&\3c&H519BB5&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1270,774,1275,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H539CB5&\3c&H539CB5&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1275,774,1280,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H549DB6&\3c&H549DB6&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1280,774,1285,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H559EB7&\3c&H559EB7&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1285,774,1290,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H569FB7&\3c&H569FB7&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1290,774,1295,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H57A0B8&\3c&H57A0B8&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1295,774,1300,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H58A1B8&\3c&H58A1B8&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1300,774,1305,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H59A2B9&\3c&H59A2B9&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1305,774,1310,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H5BA3BA&\3c&H5BA3BA&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1310,774,1315,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H5CA4BA&\3c&H5CA4BA&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1315,774,1320,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H5DA5BB&\3c&H5DA5BB&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1320,774,1325,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H5EA6BC&\3c&H5EA6BC&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1325,774,1330,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H5FA7BC&\3c&H5FA7BC&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1330,774,1335,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H60A8BD&\3c&H60A8BD&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1335,774,1340,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H61A9BD&\3c&H61A9BD&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1340,774,1345,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H62AABE&\3c&H62AABE&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1345,774,1350,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H64ABBF&\3c&H64ABBF&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1350,774,1355,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H65ACBF&\3c&H65ACBF&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1355,774,1360,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H66ADC0&\3c&H66ADC0&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1360,774,1365,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H67AEC1&\3c&H67AEC1&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1365,774,1370,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H68AFC1&\3c&H68AFC1&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1370,774,1375,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H69AFC2&\3c&H69AFC2&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1375,774,1380,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H6AB0C2&\3c&H6AB0C2&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1380,774,1385,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H6CB1C3&\3c&H6CB1C3&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1385,774,1390,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H6DB2C4&\3c&H6DB2C4&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1390,774,1395,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H6EB3C4&\3c&H6EB3C4&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1395,774,1400,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H6FB4C5&\3c&H6FB4C5&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1400,774,1405,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H70B5C6&\3c&H70B5C6&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1405,774,1410,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H71B6C6&\3c&H71B6C6&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1410,774,1415,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H72B7C7&\3c&H72B7C7&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1415,774,1420,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H73B8C7&\3c&H73B8C7&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1420,774,1425,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H75B9C8&\3c&H75B9C8&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1425,774,1430,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H76BAC9&\3c&H76BAC9&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1430,774,1435,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H77BBC9&\3c&H77BBC9&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1435,774,1440,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 0,0:32:36.10,0:32:38.81,Captions-207+,,0,0,0,,{\fnArtificeSSK\c&H78BCCA&\3c&H78BCCA&\pos(976,1010)\bord5\fscx160\fscy160\blur0.8\clip(1440,774,1445,1037)}Jinbe, "Knight of the Sea"
+Dialogue: 200,0:32:43.98,0:32:54.16,Captions-207+,,0,0,0,,{\an5\pos(1368,850)\fscx57\fscy57\fnDFGKanTeiRyu-XB-CP\bord0\c&H050508&\blur0.8}Jinbe, "Knight of the Sea"{\fscx65\fscy65\fnT3}\N\NHelmsman of the Straw Hat Pirates\NBounty: 438 Million Belly
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Video Editing
+Dialogue: 1,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(330,669)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Video Editing
+Dialogue: 0,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.3\bord4\fscx120\fscy120\b600\c&H000000&}fedew\NFeeso\NGigglebot\NSewil
+Dialogue: 1,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew\NFeeso\NGigglebot\NSewil
+Dialogue: 2,0:00:25.13,0:00:27.26,Credits-207+,,0,0,0,,{\pos(350,720)\blur0.4\bord0\fscx120\fscy120\b600\4a&HFF&}fedew\NFeeso\NGigglebot\NSewil
+Dialogue: 0,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(1293,615)}Quality Control
+Dialogue: 1,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(1293,615)}Quality Control
+Dialogue: 0,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx105\fscy105\c&H000000&\b600\pos(1315,666)}Galaxy 9000\NPepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 1,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx105\fscy105\4a&HFF&\b600\pos(1315,666)}Galaxy 9000\NPepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 2,0:00:27.34,0:00:29.51,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx105\fscy105\4a&HFF&\b600\pos(1315,666)}Galaxy 9000\NPepperjack\NWestfal\NZenef\NNateTheBird
+Dialogue: 0,0:00:30.85,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(326,650)}Typesetting
+Dialogue: 1,0:00:30.85,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(326,650)}Typesetting
+Dialogue: 0,0:00:30.85,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(358,705)}Gab
+Dialogue: 1,0:00:30.85,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 2,0:00:30.85,0:00:32.56,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(358,705)}Gab
+Dialogue: 0,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 1,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 2,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,148.4)}Soundtracking
+Dialogue: 0,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(965,213.4)}Halee
+Dialogue: 1,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 2,0:00:34.77,0:00:39.27,Credits-207+,,0,0,0,,{\an5\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(965,213.4)}Halee
+Dialogue: 0,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.3\bord3.4\fscx83\fscy88\fsp2\b600\c&H000000&}Graphics
+Dialogue: 1,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(442,589)\blur0.4\bord0\fscx83\fscy88\fsp2\b600\4a&HFF&}Graphics
+Dialogue: 0,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.3\bord4\fscx100\fscy100\b600\c&H000000&}Datenshi
+Dialogue: 1,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 2,0:00:39.36,0:00:40.61,Credits-207+,,0,0,0,,{\pos(467,640)\blur0.4\bord0\fscx100\fscy100\b600\4a&HFF&}Datenshi
+Dialogue: 0,0:00:40.65,0:00:43.07,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx83\fscy88\fsp3\c&H000000&\b600\pos(800,620)}Translation
+Dialogue: 1,0:00:40.65,0:00:43.07,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx83\fscy88\fsp3\4a&HFF&\b600\pos(800,620)}Translation
+Dialogue: 0,0:00:40.65,0:00:43.07,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx95\fscy95\c&H000000&\b600\pos(820,671)}Crunchyroll\NLiisa-Pekka
+Dialogue: 1,0:00:40.65,0:00:43.07,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NLiisa-Pekka
+Dialogue: 2,0:00:40.65,0:00:43.07,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx95\fscy95\4a&HFF&\b600\pos(820,671)}Crunchyroll\NLiisa-Pekka
+Dialogue: 0,0:00:43.19,0:00:44.70,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(806,660)}Closed Captioning
+Dialogue: 1,0:00:43.19,0:00:44.70,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(806,660)}Closed Captioning
+Dialogue: 0,0:00:43.19,0:00:44.70,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(830,708)}NateTheBird
+Dialogue: 1,0:00:43.19,0:00:44.70,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 2,0:00:43.19,0:00:44.70,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(830,708)}NateTheBird
+Dialogue: 0,0:00:44.74,0:00:45.99,Credits-207+,,0,0,0,,{\blur0.3\bord3.4\fscx85\fscy90\fsp3\c&H000000&\b600\pos(810,818)}Timing
+Dialogue: 1,0:00:44.74,0:00:45.99,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx85\fscy90\fsp3\4a&HFF&\b600\pos(810,818)}Timing
+Dialogue: 0,0:00:44.74,0:00:45.99,Credits-207+,,0,0,0,,{\blur0.3\bord4\fscx110\fscy110\c&H000000&\b600\pos(834,865)}NateTheBird
+Dialogue: 1,0:00:44.74,0:00:45.99,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,865)}NateTheBird
+Dialogue: 2,0:00:44.74,0:00:45.99,Credits-207+,,0,0,0,,{\blur0.4\bord0\fscx110\fscy110\4a&HFF&\b600\pos(834,865)}NateTheBird
+Dialogue: 0,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\pos(813,767)\blur0.3\bord3.4\fscx83\fscy88\fsp3\b600\c&H000000&}Karaoke
+Dialogue: 1,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\pos(813,767)\blur0.4\bord0\fscx83\fscy88\fsp3\b600\4a&HFF&}Karaoke
+Dialogue: 0,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\pos(831,818)\blur0.3\bord4\fscx110\fscy110\b600\c&H000000&}KaitouYahiko
+Dialogue: 1,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\pos(831,818)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}KaitouYahiko
+Dialogue: 2,0:00:47.24,0:00:48.49,Credits-207+,,0,0,0,,{\pos(831,818)\blur0.4\bord0\fscx110\fscy110\b600\4a&HFF&}KaitouYahiko
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8

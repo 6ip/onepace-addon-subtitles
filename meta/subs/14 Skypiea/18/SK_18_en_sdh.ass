@@ -1,0 +1,598 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1440
+LayoutResX: 1440
+LayoutResY: 1080
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
+Style: Flashbacks-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
+Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,100,100,5,0,1,3.4,0,2,16,16,27,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
+Style: Episode-Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,383,1
+Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:01:50.05,0:02:00.04,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\org(0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Main-207-,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:50.05,0:01:50.09,Main-207-,chptr,0,0,0,,{Episode}
+Comment: 0,0:32:33.01,0:32:33.06,Main-207-,chptr,0,0,0,,{Ending}
+Comment: 0,0:00:03.07,0:00:03.11,Main-207-,OP,0,0,0,,
+Comment: 0,0:33:29.65,0:33:29.70,Main-207-,ED,0,0,0,,
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 50,0:02:04.40,0:02:08.23,Main-207-,,0,0,0,,[ENERU]\NIf you do not wish\Nto be aboard this ship,
+Dialogue: 50,0:02:08.35,0:02:11.47,Main-207-,,0,0,0,,there is but one path left for you.
+Dialogue: 50,0:02:11.47,0:02:15.44,Main-207-,,0,0,0,,[ENERU]\NHm. Death... So long.
+Dialogue: 50,0:02:17.74,0:02:20.75,Thoughts-207-,,0,0,0,,[NAMI]\NThere's no way I can\Npossibly beat this guy!
+Dialogue: 50,0:02:21.65,0:02:25.49,Thoughts-207-,,0,0,0,,But I'm not gonna stay on\Nthis ship, that's for sure.
+Dialogue: 50,0:02:25.49,0:02:27.57,Thoughts-207-,,0,0,0,,I have no regrets!
+Dialogue: 50,0:02:27.57,0:02:30.70,Main-207-,,0,0,0,,[ENERU]\NYes. I know what you're thinking.
+Dialogue: 50,0:02:30.70,0:02:36.58,Main-207-,,0,0,0,,And by now I'm sure you realize you\Nwon't be leaving this ark safely.
+Dialogue: 50,0:02:36.58,0:02:41.30,Main-207-,,0,0,0,,That is... unless you're pinning\Nyour hopes on those two rats,
+Dialogue: 50,0:02:41.55,0:02:43.80,Main-207-,,0,0,0,,who've just snuck on board.
+Dialogue: 50,0:02:43.80,0:02:45.13,Main-207-,,0,0,0,,– [gasps]\N– [ENERU laughs]
+Dialogue: 50,0:02:56.97,0:02:59.81,Main-207-,,0,0,0,,[USOPP]\NLemme off this crazy thing!
+Dialogue: 50,0:02:59.81,0:03:01.18,Main-207-,,0,0,0,,Sanji, listen!
+Dialogue: 50,0:03:01.18,0:03:04.10,Main-207-,,0,0,0,,If we go any higher, we won't\Nbe able to get down!
+Dialogue: 50,0:03:04.10,0:03:06.31,Main-207-,,0,0,0,,Not to mention the fact\Nthat God is on board!
+Dialogue: 50,0:03:06.31,0:03:07.90,Main-207-,,0,0,0,,Or had you forgotten?
+Dialogue: 50,0:03:07.90,0:03:11.15,Main-207-,,0,0,0,,[SANJI grunts]\NWe're already here, stupid!
+Dialogue: 50,0:03:11.30,0:03:12.63,Main-207-,,0,0,0,,So just deal with it!
+Dialogue: 50,0:03:12.69,0:03:14.76,Main-207-,,0,0,0,,[USOPP]\NBut what are we gonna do, Sanji?
+Dialogue: 50,0:03:14.76,0:03:18.22,Main-207-,,0,0,0,,Look at the size of this thing!\NI've seen smaller mountains!
+Dialogue: 50,0:03:18.22,0:03:20.43,Main-207-,,0,0,0,,There could be hundreds\Nof guys on board!
+Dialogue: 50,0:03:20.43,0:03:22.31,Main-207-,,0,0,0,,We can't fight them all!
+Dialogue: 50,0:03:22.31,0:03:26.81,Main-207-,,0,0,0,,Besides. If God or those\NPriests are here...
+Dialogue: 50,0:03:26.81,0:03:29.28,Main-207-,,0,0,0,,Oh, just get over it already!
+Dialogue: 50,0:03:29.28,0:03:32.61,Main-207-,,0,0,0,,You're the one who's always\Nprepared for this kinda stuff!
+Dialogue: 50,0:03:32.61,0:03:34.61,Main-207-,,0,0,0,,You got all the cool equipment!
+Dialogue: 50,0:03:34.61,0:03:38.41,Main-207-,,0,0,0,,Well, this? Not what I had\Nin mind when I made 'em!
+Dialogue: 50,0:03:39.68,0:03:43.10,Main-207-,,0,0,0,,[SANJI]\NUgh. Well, the bad\Nguys've got that Mantra ability.
+Dialogue: 50,0:03:43.10,0:03:44.45,Main-207-,,0,0,0,,They can predict our moves!
+Dialogue: 50,0:03:44.45,0:03:46.61,Main-207-,,0,0,0,,No point in trying to be sneaky!
+Dialogue: 50,0:03:46.61,0:03:50.40,Main-207-,,0,0,0,,In fact, I'd bet my favorite carving\Nknife they already know we're here!
+Dialogue: 50,0:03:50.40,0:03:54.05,Main-207-,,0,0,0,,They know we're here?\NSo what are we supposed to do?
+Dialogue: 50,0:03:54.05,0:03:56.63,Main-207-,,0,0,0,,[SANJI]\NStop freakin' out for starters.
+Dialogue: 50,0:03:56.63,0:04:00.34,Main-207-,,0,0,0,,Once we're safely inside, we'll\Nsplit up and head for the main deck.
+Dialogue: 50,0:04:00.34,0:04:02.20,Main-207-,,0,0,0,,Nami's got to be up there.
+Dialogue: 50,0:04:02.20,0:04:05.47,Main-207-,,0,0,0,,Hold on! Did you say split up?
+Dialogue: 50,0:04:05.47,0:04:08.43,Main-207-,,0,0,0,,Are you out of your mind?!\NWhy would we do that?
+Dialogue: 50,0:04:08.43,0:04:11.22,Main-207-,,0,0,0,,We have no idea how many\Nbad guys are on board!
+Dialogue: 50,0:04:11.22,0:04:13.64,Main-207-,,0,0,0,,Just getting up here was\Ndangerous enough!
+Dialogue: 50,0:04:13.69,0:04:15.03,Main-207-,,0,0,0,,You dumbass!
+Dialogue: 50,0:04:16.69,0:04:19.82,Main-207-,,0,0,0,,[SANJI]\NIf we don't split up,\Nwe could both die.
+Dialogue: 50,0:04:20.94,0:04:21.79,Main-207-,,0,0,0,,[gulps]\NBoth die?
+Dialogue: 50,0:04:21.79,0:04:24.42,Main-207-,,0,0,0,,I don't suppose you'd\Ncare to elaborate.
+Dialogue: 50,0:04:25.16,0:04:27.65,Main-207-,,0,0,0,,Wait a minute. You're not gonna...
+Dialogue: 50,0:04:27.65,0:04:31.53,Main-207-,,0,0,0,,You mean, to save Nami...
+Dialogue: 50,0:04:31.53,0:04:34.79,Main-207-,,0,0,0,,[SANJI]\NUsopp. Listen to me.
+Dialogue: 50,0:04:34.79,0:04:38.08,Main-207-,,0,0,0,,If it'll save Nami, I'll\Ngladly sacrifice your life.
+Dialogue: 50,0:04:38.08,0:04:40.29,Main-207-,,0,0,0,,You jerk, why I oughta...!
+Dialogue: 50,0:04:40.29,0:04:42.88,Main-207-,,0,0,0,,All right then! I'm coming, Nami!
+Dialogue: 50,0:04:42.88,0:04:44.81,Main-207-,,0,0,0,,I'm not done yellin' at you!
+Dialogue: 50,0:04:44.81,0:04:47.06,Main-207-,,0,0,0,,{\an8}[SANJI]\NHold on, Nami-swan!
+Dialogue: 50,0:04:47.06,0:04:52.32,Main-207-,,0,0,0,,[USOPP]\NWait, Sanji!\NHold on! Please! Buddy! Pal!
+Dialogue: 50,0:04:53.35,0:04:56.93,Main-207-,,0,0,0,,[ENERU laughs]
+Dialogue: 50,0:04:57.19,0:05:00.20,Main-207-,,0,0,0,,[ENERU]\NIt seems they're quite\Nserious about your rescue.
+Dialogue: 50,0:05:00.65,0:05:03.02,Main-207-,,0,0,0,,Fools to the bitter end.
+Dialogue: 50,0:05:04.12,0:05:05.12,Thoughts-207-,,0,0,0,,[NAMI]\NWho can it be?
+Dialogue: 50,0:05:05.57,0:05:08.07,Thoughts-207-,,0,0,0,,No one besides Luffy can still move.
+Dialogue: 50,0:05:08.07,0:05:11.03,Thoughts-207-,,0,0,0,,Besides, how could they even\Nget on board the ark?
+Dialogue: 50,0:05:15.95,0:05:17.45,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:05:17.45,0:05:19.08,Main-207-,,0,0,0,,[NAMI shouts]
+Dialogue: 50,0:05:23.13,0:05:28.51,Main-207-,,0,0,0,,{\q2}Though help may have arrived,\Nit doesn't mean you've been saved yet.
+Dialogue: 50,0:05:28.60,0:05:31.69,Main-207-,,0,0,0,,Nor am I obligated to wait for them.
+Dialogue: 50,0:05:32.60,0:05:36.11,Thoughts-207-,,0,0,0,,[NAMI]\NAll I can do is jump overboard\Nand hope for the best.
+Dialogue: 50,0:05:36.11,0:05:38.99,Thoughts-207-,,0,0,0,,If I stay here, I'm dead for sure.
+Dialogue: 50,0:05:39.75,0:05:43.21,Thoughts-207-,,0,0,0,,I'm up against lightning.\NWhat else can I do?
+Dialogue: 50,0:05:49.63,0:05:51.13,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:05:56.50,0:05:58.00,Main-207-,,0,0,0,,What's all this?
+Dialogue: 50,0:06:09.94,0:06:13.11,Main-207-,,0,0,0,,[USOPP]\NThere's no one here!\NBut this ship is huge!
+Dialogue: 50,0:06:13.11,0:06:15.86,Main-207-,,0,0,0,,Does it run without\Nanyone operating it?
+Dialogue: 50,0:06:15.86,0:06:17.95,Main-207-,,0,0,0,,And how does it fly, anyway?
+Dialogue: 50,0:06:17.95,0:06:20.74,Main-207-,,0,0,0,,I've never heard of\Na flying ship before!
+Dialogue: 50,0:06:20.74,0:06:22.64,Main-207-,,0,0,0,,Just the thought of being\Nup in the air like this
+Dialogue: 50,0:06:22.64,0:06:26.15,Main-207-,,0,0,0,,makes my knees all wobbly! I feel sick!
+Dialogue: 50,0:06:26.15,0:06:28.44,Main-207-,,0,0,0,,I wonder what the power\Nsource for this thing is?
+Dialogue: 50,0:06:28.44,0:06:32.44,Main-207-,,0,0,0,,Oh, what do I care, as long as\Nit doesn't decide to fall!
+Dialogue: 50,0:06:32.44,0:06:34.03,Main-207-,,0,0,0,,Wait! I just realized!
+Dialogue: 50,0:06:34.03,0:06:37.70,Main-207-,,0,0,0,,{\q2}Even if Nami is on the upper deck,\Nwe're way too high up now to jump off!
+Dialogue: 50,0:06:37.70,0:06:39.79,Main-207-,,0,0,0,,What the hell are we gonna do?
+Dialogue: 50,0:07:04.22,0:07:07.86,Thoughts-207-,,0,0,0,,The sky. It keeps getting darker.
+Dialogue: 50,0:07:07.86,0:07:09.82,Thoughts-207-,,0,0,0,,And take it up with him.
+Dialogue: 50,0:07:14.57,0:07:17.70,Main-207-,,0,0,0,,[CITIZENS yelling]
+Dialogue: 50,0:07:18.88,0:07:20.96,Main-207-,,0,0,0,,[CITIZEN A]\NOnto the boats! Don't get left behind!
+Dialogue: 50,0:07:21.63,0:07:23.38,Main-207-,,0,0,0,,[CITIZEN B]\NHurry to the White Sea!
+Dialogue: 50,0:07:23.38,0:07:25.38,Main-207-,,0,0,0,,We're running out of time!
+Dialogue: 50,0:07:26.54,0:07:29.51,Main-207-,,0,0,0,,Look at it. It's terrifying!
+Dialogue: 50,0:07:29.51,0:07:32.38,Main-207-,,0,0,0,,This is really it!\NThe end of the world!
+Dialogue: 50,0:07:33.91,0:07:37.12,Main-207-,,0,0,0,,[SHANDORIAN A]\NLeave the village? But Chief.
+Dialogue: 50,0:07:37.12,0:07:38.47,Main-207-,,0,0,0,,What about the warriors?
+Dialogue: 50,0:07:38.73,0:07:40.52,Main-207-,,0,0,0,,They're still not back from Upper Yard!
+Dialogue: 50,0:07:41.83,0:07:43.75,Main-207-,,0,0,0,,[SHANDORIAN CHIEFTAIN]\NThere is no need to wait.
+Dialogue: 50,0:07:43.75,0:07:45.89,Main-207-,,0,0,0,,[SHANDORIANS gasp]
+Dialogue: 50,0:07:45.89,0:07:46.93,Main-207-,,0,0,0,,But Chief...
+Dialogue: 50,0:07:46.93,0:07:48.86,Main-207-,,0,0,0,,We have no choice.
+Dialogue: 50,0:07:48.86,0:07:54.28,Main-207-,,0,0,0,,The warriors aren't children,\Nthey can avoid the dangers they face.
+Dialogue: 50,0:07:54.58,0:07:56.21,Main-207-,,0,0,0,,Have faith in them.
+Dialogue: 50,0:07:58.31,0:08:03.01,Main-207-,,0,0,0,,Eneru will destroy everything.\NWe know that.
+Dialogue: 50,0:08:03.01,0:08:06.09,Main-207-,,0,0,0,,Just as he did to his homeland, Birka.
+Dialogue: 50,0:08:06.09,0:08:11.68,Main-207-,,0,0,0,,So too shall he do here.\NWe must escape.
+Dialogue: 50,0:08:11.68,0:08:14.78,Main-207-,,0,0,0,,Now. We must prepare the ships!
+Dialogue: 50,0:08:14.78,0:08:18.49,Main-207-,,0,0,0,,Our first task is to save the\Nlives of the villagers here!
+Dialogue: 50,0:08:18.49,0:08:21.87,Main-207-,,0,0,0,,[SHANDORIANS murmur]
+Dialogue: 50,0:08:27.04,0:08:30.12,Thoughts-207-,,0,0,0,,[SHANDORIAN CHIEFTAIN]\NEverything is coming to an end.
+Dialogue: 50,0:08:30.12,0:08:32.96,Thoughts-207-,,0,0,0,,Wyper. Let it go.
+Dialogue: 50,0:08:32.96,0:08:35.46,Thoughts-207-,,0,0,0,,You've done everything you could.
+Dialogue: 50,0:08:38.37,0:08:40.67,Flashbacks-207-,,0,0,0,,[CONIS]\NDid you come from the Blue Sea World?
+Dialogue: 50,0:08:40.88,0:08:42.09,Flashbacks-207-,,0,0,0,,[LUFFY]\NIf that's what you call it.
+Dialogue: 50,0:08:42.09,0:08:44.43,Flashbacks-207-,,0,0,0,,We sailed up a river\Nof clouds to get here.
+Dialogue: 50,0:08:44.43,0:08:47.31,Thoughts-207-,,0,0,0,,Speaking of "here",\Nis this is your home?
+Dialogue: 50,0:08:47.31,0:08:50.61,Thoughts-207-,,0,0,0,,[CONIS]\NEverything is happening in this\Nforest right in front of me.
+Dialogue: 50,0:08:50.61,0:08:52.81,Thoughts-207-,,0,0,0,,And I have no way to\Nknow what's going on!
+Dialogue: 50,0:08:55.15,0:08:58.19,Thoughts-207-,,0,0,0,,[CONIS]\NAll I can do is wait!
+Dialogue: 50,0:08:58.19,0:08:59.95,Thoughts-207-,,0,0,0,,[SUU]\NSuu?
+Dialogue: 50,0:08:59.95,0:09:03.62,Thoughts-207-,,0,0,0,,[CONIS]\NEveryone. I hope you're all safe!
+Dialogue: 50,0:09:12.62,0:09:15.08,Main-207-,,0,0,0,,[sobs]
+Dialogue: 50,0:09:15.08,0:09:17.25,Main-207-,,0,0,0,,[AISA]\NHorsey-Bird! Horsey-Bird!
+Dialogue: 50,0:09:17.25,0:09:20.46,Main-207-,,0,0,0,,I'm sorry! You were\Ntrying to protect me!
+Dialogue: 50,0:09:22.25,0:09:27.21,Main-207-,,0,0,0,,[LUFFY]\NAisa! Aisa!
+Dialogue: 50,0:09:27.21,0:09:28.64,Main-207-,,0,0,0,,Aisa!
+Dialogue: 50,0:09:28.64,0:09:29.91,Main-207-,,0,0,0,,Luffy? Are you alive?
+Dialogue: 50,0:09:29.91,0:09:36.04,Main-207-,,0,0,0,,[LUFFY]\NOver here! This way! Aisa!
+Dialogue: 50,0:09:36.04,0:09:38.84,Main-207-,,0,0,0,,– [gasps]\N– [LUFFY] Aisa!
+Dialogue: 50,0:09:38.84,0:09:40.44,Main-207-,,0,0,0,,Hey! Help me out!
+Dialogue: 50,0:09:40.44,0:09:42.90,Main-207-,,0,0,0,,How did you land like that?
+Dialogue: 50,0:09:44.02,0:09:45.23,Main-207-,,0,0,0,,[LUFFY grunts]
+Dialogue: 50,0:09:46.06,0:09:52.07,Main-207-,,0,0,0,,[grunting continues]
+Dialogue: 50,0:09:52.07,0:09:54.15,Main-207-,,0,0,0,,All right. Dammit!
+Dialogue: 50,0:09:54.91,0:09:56.90,Main-207-,,0,0,0,,I can't get this golden ball off!
+Dialogue: 50,0:09:56.90,0:09:59.07,Main-207-,,0,0,0,,[AISA]\NHey, watch your mouth!
+Dialogue: 50,0:09:59.07,0:10:02.32,Main-207-,,0,0,0,,[LUFFY]\NLet's just get back to that\Nbeanstalk where Robin was!
+Dialogue: 50,0:10:02.32,0:10:04.58,Main-207-,,0,0,0,,I won't let Eneru get away with this!
+Dialogue: 50,0:10:04.63,0:10:05.46,Main-207-,,0,0,0,,Okay!
+Dialogue: 50,0:10:06.37,0:10:09.87,Main-207-,,0,0,0,,Nice try, jerk, but it takes\Na lot more to stop me!
+Dialogue: 50,0:10:09.87,0:10:13.50,Main-207-,,0,0,0,,Your ark's toast! And I know\Njust where to find you!
+Dialogue: 50,0:10:31.28,0:10:36.37,Main-207-,,0,0,0,,Congratulations, young lady,\Nthat was rather amusing!
+Dialogue: 50,0:10:38.79,0:10:40.25,Main-207-,,0,0,0,,I did it.
+Dialogue: 50,0:10:40.25,0:10:44.30,Main-207-,,0,0,0,,[ENERU]\NSuch clever toys you\Nhave down on the Blue Sea.
+Dialogue: 50,0:10:44.30,0:10:45.55,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:10:46.79,0:10:49.13,Main-207-,,0,0,0,,{\fad(150,150)}[NAMI]\NThunder Ball!
+Dialogue: 50,0:10:51.63,0:10:53.55,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:10:55.55,0:10:58.29,Main-207-,,0,0,0,,[ENERU]\NCreating a path for\Nthe lightning to follow.
+Dialogue: 50,0:10:58.29,0:11:00.04,Main-207-,,0,0,0,,A clever tactic.
+Dialogue: 50,0:11:00.04,0:11:04.26,Main-207-,,0,0,0,,You're obviously well-acquainted\Nwith weather phenomena.
+Dialogue: 50,0:11:04.26,0:11:05.55,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:11:05.69,0:11:08.02,Thoughts-207-,,0,0,0,,[NAMI]\NBut, it's not enough!
+Dialogue: 50,0:11:08.09,0:11:10.51,Main-207-,,0,0,0,,[ENERU laughs]
+Dialogue: 50,0:11:10.51,0:11:13.04,Main-207-,,0,0,0,,You realize, of course, it's futile.
+Dialogue: 50,0:11:13.04,0:11:17.87,Main-207-,,0,0,0,,All I need do is raise the voltage\Nand your trick won't work. Will it?
+Dialogue: 50,0:11:19.00,0:11:23.55,Main-207-,,0,0,0,,Now, I'm a very busy man. Begone!
+Dialogue: 50,0:11:23.55,0:11:24.72,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:11:24.72,0:11:27.18,Thoughts-207-,,0,0,0,,[NAMI]\NCan't dodge this one!
+Dialogue: 50,0:11:27.18,0:11:30.73,Main-207-,,0,0,0,,{\fad(150,150)}Why don't you begone? Exploding Star!
+Dialogue: 50,0:11:32.48,0:11:33.69,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:11:41.78,0:11:43.95,Main-207-,,0,0,0,,[USOPP]\NOops. I'm sorry.
+Dialogue: 50,0:11:44.81,0:11:45.79,Main-207-,,0,0,0,,Usopp?
+Dialogue: 50,0:11:45.79,0:11:49.17,Main-207-,,0,0,0,,[ENERU]\NI know you. From the ship.
+Dialogue: 50,0:11:51.73,0:11:53.57,Main-207-,,0,0,0,,[USOPP]\NHey! Where's Sanji?
+Dialogue: 50,0:11:53.57,0:11:56.03,Main-207-,,0,0,0,,[NAMI]\NSanji? He's here too?
+Dialogue: 50,0:11:56.03,0:11:58.16,Main-207-,,0,0,0,,[USOPP]\NYou mean he's not up here yet?!
+Dialogue: 50,0:11:58.16,0:11:59.74,Main-207-,,0,0,0,,[NAMI]\NWha...?
+Dialogue: 50,0:12:04.33,0:12:05.87,Main-207-,,0,0,0,,I see...
+Dialogue: 50,0:12:05.87,0:12:07.08,Main-207-,,0,0,0,,Later!
+Dialogue: 50,0:12:07.08,0:12:08.71,Main-207-,,0,0,0,,[NAMI]\NPansy!
+Dialogue: 50,0:12:08.71,0:12:13.72,Main-207-,,0,0,0,,[USOPP whimpers]
+Dialogue: 50,0:12:16.68,0:12:21.06,Thoughts-207-,,0,0,0,,[USOPP]\NBe a man, Usopp.\NWhat are you running for?
+Dialogue: 50,0:12:21.06,0:12:23.27,Main-207-,,0,0,0,,Bring it on, God!
+Dialogue: 50,0:12:23.27,0:12:25.64,Main-207-,,0,0,0,,[USOPP yelps]
+Dialogue: 50,0:12:26.90,0:12:28.40,Main-207-,,0,0,0,,[USOPP gasps]
+Dialogue: 50,0:12:30.27,0:12:31.40,Main-207-,,0,0,0,,Usopp!
+Dialogue: 50,0:12:31.57,0:12:32.78,Main-207-,,0,0,0,,[grunts]
+Dialogue: 50,0:12:34.53,0:12:35.32,Main-207-,,0,0,0,,[USOPP]\NNami!
+Dialogue: 50,0:12:35.61,0:12:38.45,Main-207-,,0,0,0,,Yeah, what? Tell me\Nwhat to do, I'm on it!
+Dialogue: 50,0:12:38.45,0:12:39.41,Main-207-,,0,0,0,,Please save me.
+Dialogue: 50,0:12:39.41,0:12:40.91,Main-207-,,0,0,0,,Like hell!
+Dialogue: 50,0:12:40.91,0:12:43.70,Main-207-,,0,0,0,,I thought you came here to\Nsave me, you spineless chicken!
+Dialogue: 50,0:12:43.87,0:12:47.20,Main-207-,,0,0,0,,Yeah, um. I'm not really sure\Nwhat's going on anymore.
+Dialogue: 50,0:12:47.20,0:12:49.25,Main-207-,,0,0,0,,Then what are you doing here?
+Dialogue: 50,0:12:49.28,0:12:49.98,Main-207-,,0,0,0,,Well...
+Dialogue: 50,0:12:49.98,0:12:51.90,Main-207-,,0,0,0,,Well, what? Get your rear in\Ngear and save me, right now!
+Dialogue: 50,0:12:54.30,0:12:57.68,Main-207-,,0,0,0,,How do I do that exactly?\NWe are fighting God.
+Dialogue: 50,0:12:57.68,0:12:58.51,Main-207-,,0,0,0,,Oh, yeah!
+Dialogue: 50,0:12:58.51,0:13:00.05,Main-207-,,0,0,0,,[BOTH chuckle]
+Dialogue: 50,0:13:00.05,0:13:02.60,Main-207-,,0,0,0,,[BOTH scream]
+Dialogue: 50,0:13:07.47,0:13:09.35,Main-207-,,0,0,0,,By the way, Nami, about that hat.
+Dialogue: 50,0:13:09.35,0:13:11.10,Main-207-,,0,0,0,,Yeah, it's Luffy's.
+Dialogue: 50,0:13:11.25,0:13:14.67,Main-207-,,0,0,0,,He was here a little while ago,\Nbut Eneru threw him overboard!
+Dialogue: 50,0:13:14.67,0:13:17.26,Main-207-,,0,0,0,,But he's not dead, I'm sure of it.
+Dialogue: 50,0:13:17.26,0:13:18.63,Main-207-,,0,0,0,,[USOPP]\NThe ark's gaining altitude!
+Dialogue: 50,0:13:18.63,0:13:20.47,Main-207-,,0,0,0,,We can't count on Luffy to save us!
+Dialogue: 50,0:13:20.47,0:13:21.51,Main-207-,,0,0,0,,[NAMI]\NRight.
+Dialogue: 50,0:13:21.51,0:13:25.05,Main-207-,,0,0,0,,[USOPP]\NWe gotta do this ourselves,\N'cause I'm not a fan of dying!
+Dialogue: 50,0:13:25.05,0:13:26.84,Main-207-,,0,0,0,,[NAMI]\NI'm with you there!
+Dialogue: 50,0:13:28.05,0:13:29.63,Main-207-,,0,0,0,,{\an8}[grunts]
+Dialogue: 50,0:13:28.07,0:13:29.16,Main-207-,,0,0,0,,Huh?
+Dialogue: 50,0:13:34.39,0:13:36.67,Main-207-,,0,0,0,,Here. Come hide behind\Nthis tube thingy!
+Dialogue: 50,0:13:36.67,0:13:38.71,Main-207-,,0,0,0,,I'm bettin' it's pretty important.
+Dialogue: 50,0:13:38.71,0:13:40.84,Main-207-,,0,0,0,,So he might not use his big attacks!
+Dialogue: 50,0:13:42.38,0:13:43.88,Main-207-,,0,0,0,,Usopp! Look over there!
+Dialogue: 50,0:13:43.88,0:13:46.28,Main-207-,,0,0,0,,[USOPP]\NHuh? Ah! A Waver!
+Dialogue: 50,0:13:46.28,0:13:48.66,Main-207-,,0,0,0,,[NAMI]\NWe'll have to jump off on that!
+Dialogue: 50,0:13:48.66,0:13:50.99,Main-207-,,0,0,0,,Jump from this height?! Are you nuts?
+Dialogue: 50,0:13:50.99,0:13:52.54,Main-207-,,0,0,0,,[NAMI]\NNo, look!
+Dialogue: 50,0:13:52.54,0:13:55.25,Main-207-,,0,0,0,,There's a patch of Island Cloud\Nin the middle of the forest!
+Dialogue: 50,0:13:55.25,0:13:58.21,Main-207-,,0,0,0,,If we can reach that,\Nwe just might make it!
+Dialogue: 50,0:13:58.21,0:13:59.79,Main-207-,,0,0,0,,[gasps]\NOf course!
+Dialogue: 50,0:14:01.67,0:14:03.21,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:14:03.21,0:14:04.42,Main-207-,,0,0,0,,[USOPP]\NDammit!
+Dialogue: 50,0:14:07.05,0:14:08.68,Main-207-,,0,0,0,,[USOPP grunts]
+Dialogue: 50,0:14:15.09,0:14:18.34,Main-207-,,0,0,0,,I'll go try to create\Na diversion! Get it ready!
+Dialogue: 50,0:14:18.34,0:14:19.22,Main-207-,,0,0,0,,[NAMI]\NRight!
+Dialogue: 50,0:14:20.21,0:14:21.38,Main-207-,,0,0,0,,[USOPP warbles]\NTake this, God!
+Dialogue: 50,0:14:22.26,0:14:24.59,Main-207-,,0,0,0,,{\fad(150,150)}Behold! Usopp Spell!
+Dialogue: 50,0:14:26.43,0:14:30.52,Main-207-,,0,0,0,,[USOPP]\NA splinter embeds itself\Ndeep under your fingernail!
+Dialogue: 50,0:14:30.64,0:14:33.94,Main-207-,,0,0,0,,[NAMI]\NUgh! That hurts just thinking about it!
+Dialogue: 50,0:14:33.94,0:14:37.32,Main-207-,,0,0,0,,[USOPP]\NCover your ears, you\Nidiot, this stuff can kill you!
+Dialogue: 50,0:14:38.70,0:14:42.00,Main-207-,,0,0,0,,[USOPP]\NA piece of paper... cuts across\Nthe skin of your knuckles!
+Dialogue: 50,0:14:45.53,0:14:49.49,Main-207-,,0,0,0,,Five canker sores! Inflaming your gums!
+Dialogue: 50,0:14:50.67,0:14:51.93,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:14:54.16,0:14:55.21,Main-207-,,0,0,0,,Usopp, no!
+Dialogue: 50,0:14:58.72,0:15:00.43,Thoughts-207-,,0,0,0,,[NAMI]\NGotta get this thing running.
+Dialogue: 50,0:15:00.43,0:15:03.02,Thoughts-207-,,0,0,0,,We're only gonna get\None chance to escape!
+Dialogue: 50,0:15:04.04,0:15:05.12,Main-207-,,0,0,0,,[USOPP groans]
+Dialogue: 50,0:15:06.29,0:15:07.75,Thoughts-207-,,0,0,0,,[NAMI]\NHang on...
+Dialogue: 50,0:15:15.06,0:15:16.52,Thoughts-207-,,0,0,0,,[NAMI]\NLooks good.
+Dialogue: 50,0:15:16.52,0:15:18.48,Thoughts-207-,,0,0,0,,The Island Cloud is directly\Nbelow that beanstalk!
+Dialogue: 50,0:15:18.97,0:15:20.59,Main-207-,,0,0,0,,I'm ready, let's get...
+Dialogue: 50,0:15:32.22,0:15:35.52,Main-207-,,0,0,0,,[ENERU]\NThough you may\Ndesperately want to run away...
+Dialogue: 50,0:15:35.52,0:15:38.81,Main-207-,,0,0,0,,...facing me, it will\Nnot be that simple.
+Dialogue: 50,0:15:38.81,0:15:40.98,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:15:40.98,0:15:43.57,Main-207-,,0,0,0,,But please, do try it again.
+Dialogue: 50,0:15:43.57,0:15:47.40,Main-207-,,0,0,0,,I always enjoy a deadly game of tag.
+Dialogue: 50,0:15:47.40,0:15:51.28,Main-207-,,0,0,0,,[ENERU laughs]
+Dialogue: 50,0:15:58.69,0:16:00.31,Main-207-,,0,0,0,,Usopp, grab my hand!
+Dialogue: 50,0:16:00.46,0:16:02.17,Main-207-,,0,0,0,,[grunts]
+Dialogue: 50,0:16:02.17,0:16:03.63,Main-207-,,0,0,0,,Come on!
+Dialogue: 50,0:16:07.67,0:16:08.97,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:16:15.06,0:16:18.48,Main-207-,,0,0,0,,For you, there is no hope of salvation.
+Dialogue: 50,0:16:32.37,0:16:33.95,Main-207-,,0,0,0,,Get going.
+Dialogue: 50,0:16:33.95,0:16:34.66,Main-207-,,0,0,0,,{\fad(150,150)}El...
+Dialogue: 50,0:16:34.66,0:16:36.12,Main-207-,,0,0,0,,Sanji, run!
+Dialogue: 50,0:16:36.52,0:16:37.81,Main-207-,,0,0,0,,[USOPP]\NGun it, Nami!
+Dialogue: 50,0:16:40.19,0:16:41.73,Main-207-,,0,0,0,,{\fad(150,150)}[ENERU]\N...Thor!
+Dialogue: 50,0:16:47.84,0:16:50.22,Main-207-,,0,0,0,,[NAMI]\NUsopp, wait! Let off the gas!
+Dialogue: 50,0:16:50.22,0:16:51.39,Main-207-,,0,0,0,,What about Sanji?
+Dialogue: 50,0:16:51.39,0:16:53.60,Main-207-,,0,0,0,,[USOPP]\NDon't stop! We've gotta escape!
+Dialogue: 50,0:16:53.60,0:16:57.52,Main-207-,,0,0,0,,Now stop making my plan\Nsound bad! And keep going!
+Dialogue: 50,0:17:08.85,0:17:12.94,Main-207-,,0,0,0,,[ENERU laughs]\NSo they jumped.
+Dialogue: 50,0:17:12.94,0:17:16.49,Main-207-,,0,0,0,,Do they still not understand\Nthe range of my powers?
+Dialogue: 50,0:17:16.56,0:17:19.35,Main-207-,,0,0,0,,They haven't escaped me\Nin the slightest.
+Dialogue: 50,0:17:20.08,0:17:21.37,Main-207-,,0,0,0,,Hm?
+Dialogue: 50,0:17:21.37,0:17:23.33,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:17:24.94,0:17:26.82,Main-207-,,0,0,0,,[SANJI]\NHey, God.
+Dialogue: 50,0:17:26.82,0:17:29.70,Main-207-,,0,0,0,,There's something I wanted to tell you.
+Dialogue: 50,0:17:29.70,0:17:32.70,Main-207-,,0,0,0,,[SANJI]\NOh... But first...
+Dialogue: 50,0:17:34.19,0:17:37.03,Main-207-,,0,0,0,,...I... should thank you.
+Dialogue: 50,0:17:41.20,0:17:45.75,Main-207-,,0,0,0,,I was looking...\Nfor a light. 'preciate it.
+Dialogue: 50,0:17:47.58,0:17:50.57,Main-207-,,0,0,0,,Right. Do you have a point?
+Dialogue: 50,0:17:50.57,0:17:56.12,Main-207-,,0,0,0,,Yeah, get ready to cry, bastard.
+Dialogue: 50,0:18:07.25,0:18:08.46,Main-207-,,0,0,0,,[ENERU]\NHm.
+Dialogue: 50,0:18:09.93,0:18:11.18,Main-207-,,0,0,0,,[ENERU]\NHm?
+Dialogue: 50,0:18:15.93,0:18:16.97,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:18:30.44,0:18:34.40,Flashbacks-207-,,0,0,0,,Get ready to cry, bastard.
+Dialogue: 50,0:18:34.59,0:18:36.64,Main-207-,,0,0,0,,[ENERU]\NDamn you!
+Dialogue: 50,0:18:38.13,0:18:40.34,Main-207-,,0,0,0,,[ENERU]\NYou did something below deck!
+Dialogue: 50,0:18:40.34,0:18:42.51,Main-207-,,0,0,0,,What have you done to my ark?!
+Dialogue: 50,0:18:42.93,0:18:45.43,Main-207-,,0,0,0,,[explosion]
+Dialogue: 50,0:18:46.06,0:18:47.31,Main-207-,,0,0,0,,You fool!
+Dialogue: 50,0:18:47.60,0:18:48.97,Main-207-,,0,0,0,,You wretched fool!
+Dialogue: 50,0:18:50.48,0:18:53.15,Main-207-,,0,0,0,,The gears have gone awry.
+Dialogue: 50,0:18:53.15,0:18:54.32,Main-207-,,0,0,0,,I must fix them.
+Dialogue: 50,0:19:17.09,0:19:19.10,Main-207-,,0,0,0,,Don't you worry.
+Dialogue: 50,0:19:19.10,0:19:21.39,Main-207-,,0,0,0,,Nami fell safely into\Nsome island clouds.
+Dialogue: 50,0:19:35.04,0:19:37.87,Main-207-,,0,0,0,,No!
+Dialogue: 50,0:19:37.87,0:19:39.75,Main-207-,,0,0,0,,Oh, no! We're gonna crash!
+Dialogue: 50,0:19:39.75,0:19:41.55,Main-207-,,0,0,0,,We're gonna crash\Nand then we're gonna die!
+Dialogue: 50,0:19:41.55,0:19:44.34,Main-207-,,0,0,0,,[USOPP yelling]
+Dialogue: 50,0:19:55.80,0:19:57.76,Main-207-,,0,0,0,,[NAMI]\NUsopp! Sanji!
+Dialogue: 50,0:19:58.34,0:19:59.93,Main-207-,,0,0,0,,[USOPP]\NNami, is that you?
+Dialogue: 50,0:19:59.93,0:20:01.56,Main-207-,,0,0,0,,Sounds like you\Nmade it down, all right.
+Dialogue: 50,0:20:01.56,0:20:02.89,Main-207-,,0,0,0,,What a relief!
+Dialogue: 50,0:20:02.87,0:20:04.12,Main-207-,,0,0,0,,{\an8}Sanji!
+Dialogue: 50,0:20:04.06,0:20:05.81,Main-207-,,0,0,0,,Sanji, are you okay?
+Dialogue: 50,0:20:05.46,0:20:07.38,Main-207-,,0,0,0,,{\an8}Oh, you got burnt to a crisp for us.
+Dialogue: 50,0:20:07.38,0:20:11.71,Main-207-,,0,0,0,,I'm so sorry! I promise I'll\Nmake it up to you somehow!
+Dialogue: 50,0:20:11.71,0:20:14.09,Main-207-,,0,0,0,,[USOPP]\NI can't breathe! I can't breathe!
+Dialogue: 50,0:20:14.09,0:20:17.22,Main-207-,,0,0,0,,Nami, hurry! Hurry up and\Npull me out! I can't breathe!
+Dialogue: 50,0:20:17.22,0:20:19.85,Main-207-,,0,0,0,,[NAMI]\NOh, sorry. All right.
+Dialogue: 50,0:20:19.85,0:20:21.97,Main-207-,,0,0,0,,Let's get the heck outta here!
+Dialogue: 50,0:20:21.97,0:20:24.48,Main-207-,,0,0,0,,[grunting]
+Dialogue: 50,0:20:43.39,0:20:46.98,Main-207-,,0,0,0,,This vessel is not\Nso easily brought down.
+Dialogue: 50,0:20:47.36,0:20:50.61,Main-207-,,0,0,0,,I am fully acquainted\Nwith the ark's drive circuits.
+Dialogue: 50,0:20:53.24,0:20:55.99,Main-207-,,0,0,0,,We may lack electricity,\Nbut a backup system
+Dialogue: 50,0:20:55.99,0:21:01.37,Main-207-,,0,0,0,,{\q2}harnesses the wind power of 200 Jet\NDials I gathered in my homeland of Birka.
+Dialogue: 50,0:21:03.91,0:21:07.91,Main-207-,,0,0,0,,They will keep this ship\Naloft for quite some time.
+Dialogue: 50,0:21:08.66,0:21:12.00,Main-207-,,0,0,0,,No matter what you feeble beings try...
+Dialogue: 50,0:21:22.92,0:21:27.38,Main-207-,,0,0,0,,This land and all its pathetic\Ninhabitants will perish.
+Dialogue: 50,0:21:30.21,0:21:32.55,Main-207-,,0,0,0,,[NAMI]\N'Kay guys, check out that huge vine.
+Dialogue: 50,0:21:33.06,0:21:35.69,Main-207-,,0,0,0,,If it's the same one I saw\Nwhen I was down in the ruins,
+Dialogue: 50,0:21:35.69,0:21:39.19,Main-207-,,0,0,0,,then it stands to reason we're on\Nthe Island Clouds right above them.
+Dialogue: 50,0:21:39.26,0:21:41.55,Main-207-,,0,0,0,,[USOPP]\NRuins? Oh, The City of Gold!
+Dialogue: 50,0:21:41.55,0:21:42.68,Main-207-,,0,0,0,,It's real?
+Dialogue: 50,0:21:42.68,0:21:44.18,Main-207-,,0,0,0,,It's real.
+Dialogue: 50,0:21:44.18,0:21:47.00,Main-207-,,0,0,0,,But Eneru took all the gold\Nthat was there for himself.
+Dialogue: 50,0:21:47.00,0:21:49.16,Main-207-,,0,0,0,,{\an8}If the ruins are beneath us,\NZoro and the others
+Dialogue: 50,0:21:49.90,0:21:51.11,Main-207-,,0,0,0,,{\an8}should be down there.
+Dialogue: 50,0:21:52.33,0:21:54.46,Main-207-,,0,0,0,,I may not know the lay of the land...
+Dialogue: 50,0:21:55.87,0:21:58.92,Main-207-,,0,0,0,,But I do know one thing:\Nstaying here is dangerous.
+Dialogue: 50,0:22:01.04,0:22:02.46,Main-207-,,0,0,0,,You got that right.
+Dialogue: 50,0:22:02.63,0:22:04.85,Main-207-,,0,0,0,,Hop on! Let's find everyone\Nand get off this island.
+Dialogue: 50,0:22:05.38,0:22:06.59,Main-207-,,0,0,0,,That's a plan!
+Dialogue: 50,0:22:08.14,0:22:12.31,Main-207-,,0,0,0,,There are no safe\Nplaces left in Skypiea.
+Dialogue: 50,0:22:12.80,0:22:14.26,Main-207-,,0,0,0,,[LUFFY panting]
+Dialogue: 50,0:22:21.65,0:22:24.49,Main-207-,,0,0,0,,[AISA grunting]
+Dialogue: 50,0:22:24.49,0:22:28.49,Main-207-,,0,0,0,,[LUFFY grunting]
+Dialogue: 50,0:22:29.66,0:22:31.71,Main-207-,,0,0,0,,[AISA yells]\NLuffy! Look out!
+Dialogue: 50,0:22:32.04,0:22:34.63,Main-207-,,0,0,0,,[LUFFY]\NHuh?
+Dialogue: 50,0:22:34.63,0:22:39.38,Main-207-,,0,0,0,,[LUFFY yelling]
+Dialogue: 50,0:22:39.38,0:22:41.34,Main-207-,,0,0,0,,[LUFFY]\NSo fast!
+Dialogue: 50,0:22:41.34,0:22:43.22,Main-207-,,0,0,0,,No, wait! Luffy!
+Dialogue: 50,0:22:43.22,0:22:46.26,Main-207-,,0,0,0,,That's the wrong way! Go left! Left!
+Dialogue: 50,0:22:47.39,0:22:50.85,Main-207-,,0,0,0,,[LUFFY]\NThere's no way I can turn that sharp!
+Dialogue: 50,0:22:50.85,0:22:52.85,Main-207-,,0,0,0,,{\fad(150,150)}Gum-Gum...
+Dialogue: 50,0:22:52.85,0:22:53.98,Main-207-,,0,0,0,,{\fad(150,150)}...Hook!
+Dialogue: 50,0:22:55.02,0:22:57.31,Main-207-,,0,0,0,,[LUFFY laughs]
+Dialogue: 50,0:22:58.19,0:23:01.78,Main-207-,,0,0,0,,[LUFFY yelling]
+Dialogue: 50,0:23:02.03,0:23:04.82,Main-207-,,0,0,0,,Stop destroying my homeland!
+Dialogue: 50,0:23:05.41,0:23:07.62,Main-207-,,0,0,0,,Giant Jack is over that-a-way!
+Dialogue: 50,0:23:08.07,0:23:09.33,Main-207-,,0,0,0,,[LUFFY]\NI know, but... [crash]
+Dialogue: 50,0:23:18.35,0:23:19.15,Main-207-,,0,0,0,,[LUFFY]\NOh, man.
+Dialogue: 50,0:23:19.15,0:23:20.94,Main-207-,,0,0,0,,Robin and the others are gone.
+Dialogue: 50,0:23:22.26,0:23:23.97,Main-207-,,0,0,0,,Zoro and Chopper.
+Dialogue: 50,0:23:26.22,0:23:29.52,Main-207-,,0,0,0,,I'm guessing they\Nmust have climbed up already.
+Dialogue: 50,0:23:29.52,0:23:31.60,Main-207-,,0,0,0,,Yeah, Robin must have helped them.
+Dialogue: 50,0:23:31.60,0:23:32.69,Main-207-,,0,0,0,,Let's go.
+Dialogue: 50,0:23:35.57,0:23:36.73,Main-207-,,0,0,0,,Hey, Aisa.
+Dialogue: 50,0:23:42.86,0:23:46.95,Main-207-,,0,0,0,,[AISA]\NWill the sky islands\Nreally be destroyed?
+Dialogue: 50,0:23:46.95,0:23:49.70,Main-207-,,0,0,0,,[crying]
+Dialogue: 50,0:24:07.59,0:24:08.96,Thoughts-207-,,0,0,0,,[AISA]\NWyper and the others.
+Dialogue: 50,0:24:08.96,0:24:10.42,Thoughts-207-,,0,0,0,,They're right through here!
+Dialogue: 50,0:24:10.42,0:24:14.01,Thoughts-207-,,0,0,0,,[LUFFY yelling]
+Dialogue: 50,0:24:17.98,0:24:20.86,Thoughts-207-,,0,0,0,,[ROBIN]\NI suspect the ship is\Nmoving toward the Grand Belfry.
+Dialogue: 50,0:24:21.61,0:24:24.23,Thoughts-207-,,0,0,0,,Wonder what happened to\NMiss Navigator and the boys.
+Dialogue: 50,0:24:24.23,0:24:27.32,Thoughts-207-,,0,0,0,,If they're on that ship,\Nit could mean they're...
+Dialogue: 50,0:24:31.28,0:24:32.70,Main-207-,,0,0,0,,[LUFFY]\NWe're through!
+Dialogue: 50,0:24:36.29,0:24:38.16,Main-207-,,0,0,0,,[AISA yelling]
+Dialogue: 50,0:24:38.16,0:24:39.58,Main-207-,,0,0,0,,[AISA]\NLuffy, down there!
+Dialogue: 50,0:24:39.58,0:24:41.88,Main-207-,,0,0,0,,Stop! Stop!
+Dialogue: 50,0:24:41.88,0:24:43.11,Main-207-,,0,0,0,,[LUFFY]\NRobin!
+Dialogue: 50,0:24:43.42,0:24:45.21,Main-207-,,0,0,0,,[AISA]\NWhat're you doing?
+Dialogue: 50,0:24:45.21,0:24:46.84,Main-207-,,0,0,0,,[LUFFY]\NLook after these two for me!
+Dialogue: 50,0:24:46.90,0:24:48.70,Main-207-,,0,0,0,,[AISA screams]
+Dialogue: 50,0:24:49.61,0:24:51.32,Main-207-,,0,0,0,,[LUFFY grunts]
+Dialogue: 50,0:24:52.70,0:24:55.70,Main-207-,,0,0,0,,[AISA screams]
+Dialogue: 50,0:24:57.79,0:24:59.53,Main-207-,,0,0,0,,[LUFFY]\NWhoa-whoa-whoa-whoa-whoa!
+Dialogue: 50,0:24:59.53,0:25:00.53,Main-207-,,0,0,0,,Stop!
+Dialogue: 50,0:25:02.23,0:25:03.52,Main-207-,,0,0,0,,Luffy!
+Dialogue: 50,0:25:03.61,0:25:04.78,Main-207-,,0,0,0,,[AISA screams]
+Dialogue: 50,0:25:04.78,0:25:07.03,Main-207-,,0,0,0,,You grew extra hands!
+Dialogue: 50,0:25:07.03,0:25:09.37,Main-207-,,0,0,0,,[ROBIN]\NWhat have you got on your arm?
+Dialogue: 50,0:25:09.37,0:25:10.75,Main-207-,,0,0,0,,[LUFFY]\NRobin!
+Dialogue: 50,0:25:10.75,0:25:13.76,Main-207-,,0,0,0,,The golden bell is at the\Ntop of this vine, right?
+Dialogue: 50,0:25:13.76,0:25:16.92,Main-207-,,0,0,0,,And Eneru is trying to get\Nhis hands on it, isn't he?
+Dialogue: 50,0:25:16.92,0:25:18.46,Main-207-,,0,0,0,,That's right.
+Dialogue: 50,0:25:18.46,0:25:22.47,Main-207-,,0,0,0,,{\an8}If the Grand Belfry exists,\Nthen the bell would be there.
+Dialogue: 50,0:25:21.96,0:25:22.83,Main-207-,,0,0,0,,But he's already...
+Dialogue: 50,0:25:23.47,0:25:24.47,Main-207-,,0,0,0,,[LUFFY]\NGood.
+Dialogue: 50,0:25:24.47,0:25:26.14,Main-207-,,0,0,0,,[AISA yelling]
+Dialogue: 50,0:25:26.46,0:25:27.42,Main-207-,,0,0,0,,[ROBIN]\NLuffy!
+Dialogue: 50,0:25:28.57,0:25:29.90,Main-207-,,0,0,0,,So, young lady.
+Dialogue: 50,0:25:30.57,0:25:32.36,Main-207-,,0,0,0,,Have you seen our navigator?
+Dialogue: 50,0:25:32.36,0:25:33.78,Main-207-,,0,0,0,,A woman with orange hair?
+Dialogue: 50,0:25:34.01,0:25:35.85,Main-207-,,0,0,0,,You mean Nami? She's on the ship.
+Dialogue: 50,0:25:38.06,0:25:38.76,Main-207-,,0,0,0,,[AISA]\NHuh...
+Dialogue: 50,0:25:38.76,0:25:41.10,Main-207-,,0,0,0,,I only hear one voice\Ncoming from the sky.
+Dialogue: 50,0:25:47.40,0:25:48.61,Main-207-,,0,0,0,,[NAMI]\NThere they are!
+Dialogue: 50,0:25:52.74,0:25:54.28,Main-207-,,0,0,0,,[USOPP]\NWhoa! Robin!
+Dialogue: 50,0:25:54.53,0:25:56.41,Main-207-,,0,0,0,,Miss Navigator. With Long Nose.
+Dialogue: 50,0:25:56.41,0:25:57.50,Main-207-,,0,0,0,,And the Cook too.
+Dialogue: 50,0:25:57.50,0:25:59.54,Main-207-,,0,0,0,,[AISA laughing]
+Dialogue: 50,0:25:59.70,0:26:01.00,Main-207-,,0,0,0,,[NAMI]\NAisa!
+Dialogue: 50,0:26:01.79,0:26:03.83,Main-207-,,0,0,0,,Thank goodness! You all right?
+Dialogue: 50,0:26:03.83,0:26:05.59,Main-207-,,0,0,0,,Nami!
+Dialogue: 50,0:26:05.93,0:26:06.89,Main-207-,,0,0,0,,[USOPP]\NHuh?
+Dialogue: 50,0:26:07.17,0:26:08.92,Main-207-,,0,0,0,,Zoro! Chopper!
+Dialogue: 50,0:26:08.92,0:26:10.55,Main-207-,,0,0,0,,Weird Old Guy!
+Dialogue: 50,0:26:10.55,0:26:12.63,Main-207-,,0,0,0,,And a guerilla!
+Dialogue: 50,0:26:12.64,0:26:16.29,Main-207-,,0,0,0,,Oh, oh, oh! Everyone's been taken down!
+Dialogue: 50,0:26:16.29,0:26:18.71,Main-207-,,0,0,0,,Oh! If only I had been here!
+Dialogue: 50,0:26:18.71,0:26:20.17,Main-207-,,0,0,0,,[NAMI]\NWait, Aisa, where's Luffy?
+Dialogue: 50,0:26:20.17,0:26:21.63,Main-207-,,0,0,0,,Wasn't he with you?
+Dialogue: 50,0:26:21.63,0:26:24.51,Main-207-,,0,0,0,,Luffy climbed up\Nthe vine to rescue you.
+Dialogue: 50,0:26:24.51,0:26:26.80,Main-207-,,0,0,0,,But since everyone's here,\NLuffy has to face Eneru
+Dialogue: 50,0:26:27.06,0:26:29.23,Main-207-,,0,0,0,,by himself!
+Dialogue: 50,0:26:29.23,0:26:31.06,Main-207-,,0,0,0,,We missed him, didn't we?
+Dialogue: 50,0:26:31.06,0:26:32.27,Main-207-,,0,0,0,,Just now.
+Dialogue: 50,0:26:32.27,0:26:34.69,Main-207-,,0,0,0,,I tried to stop him,\Nbut he wouldn't listen.
+Dialogue: 50,0:26:34.69,0:26:36.57,Main-207-,,0,0,0,,Dammit, Luffy.
+Dialogue: 50,0:26:36.57,0:26:38.54,Main-207-,,0,0,0,,He knows we're running short on time.
+Dialogue: 50,0:26:38.62,0:26:39.99,Main-207-,,0,0,0,,We gotta go now!
+Dialogue: 50,0:26:40.87,0:26:44.75,Main-207-,,0,0,0,,Go on without me. I'll take\Nthe waver and find him.
+Dialogue: 50,0:26:44.75,0:26:46.76,Main-207-,,0,0,0,,Just try to get to the Merry somehow!
+Dialogue: 50,0:26:51.59,0:26:53.59,Main-207-,,0,0,0,,[LUFFY]\NAh, man!
+Dialogue: 50,0:26:53.59,0:26:56.68,Main-207-,,0,0,0,,That ship is movin' fast!
+Dialogue: 50,0:26:56.68,0:26:59.89,Main-207-,,0,0,0,,Eneru!
+Dialogue: 50,0:27:02.26,0:27:03.85,Main-207-,,0,0,0,,[SHANDORIAN B]\NQuickly! Get on the ships!
+Dialogue: 50,0:27:03.85,0:27:05.93,Main-207-,,0,0,0,,The whole sky is turning black!
+Dialogue: 50,0:27:05.93,0:27:11.94,Main-207-,,0,0,0,,[CROWD yelling]
+Dialogue: 50,0:27:12.32,0:27:13.49,Main-207-,,0,0,0,,[CHIEFTAIN]\NWhat's wrong?
+Dialogue: 50,0:27:13.49,0:27:15.24,Main-207-,,0,0,0,,We need to flee at once.
+Dialogue: 50,0:27:15.53,0:27:17.91,Main-207-,,0,0,0,,My daughter Aisa. She still hasn't...
+Dialogue: 50,0:27:17.91,0:27:20.95,Main-207-,,0,0,0,,Ah. She still hasn't returned.
+Dialogue: 50,0:27:20.95,0:27:23.25,Main-207-,,0,0,0,,Aisa is a bright child.
+Dialogue: 50,0:27:23.25,0:27:27.28,Main-207-,,0,0,0,,We must have faith that she is with\Nsome warriors and will be protected.
+Dialogue: 50,0:27:31.03,0:27:34.83,Main-207-,,0,0,0,,[ENERU]\NHmph. The thunderclouds\Nare gushing out nicely now.
+Dialogue: 50,0:27:44.31,0:27:46.52,Main-207-,,0,0,0,,[WHITE BERET A]\NHurry! Hurry up!
+Dialogue: 50,0:27:46.89,0:27:51.10,Main-207-,,0,0,0,,[WHITE BERET B]\NCaptain! If we don't use the boats at\Nthe dock, we'll never fit everyone in!
+Dialogue: 50,0:27:51.10,0:27:53.23,Main-207-,,0,0,0,,They'd have to sail all the way around!
+Dialogue: 50,0:27:53.23,0:27:54.65,Main-207-,,0,0,0,,You men!
+Dialogue: 50,0:27:54.65,0:27:56.98,Main-207-,,0,0,0,,Use dials to create rivers\Ninside the island at once!
+Dialogue: 50,0:27:58.46,0:28:00.30,Main-207-,,0,0,0,,[MCKINLEY]\NHow many of the islanders are left?
+Dialogue: 50,0:28:00.30,0:28:02.18,Main-207-,,0,0,0,,[WHITE BERET B]\NAlmost half of them!
+Dialogue: 50,0:28:02.18,0:28:04.51,Main-207-,,0,0,0,,People only, no more baggage!
+Dialogue: 50,0:28:04.51,0:28:07.51,Main-207-,,0,0,0,,And get everybody\Nout to sea right away!
+Dialogue: 50,0:28:07.75,0:28:08.92,Main-207-,,0,0,0,,[WHITE BERET B]\NYes, sir!
+Dialogue: 50,0:28:17.59,0:28:18.59,Main-207-,,0,0,0,,Hold it!
+Dialogue: 50,0:28:18.71,0:28:23.34,Main-207-,,0,0,0,,Nobody's leaving until everyone pays\Nthe 2 billion Extol departure fee!
+Dialogue: 50,0:28:23.34,0:28:24.46,Main-207-,,0,0,0,,Amazon, hurry!
+Dialogue: 50,0:28:24.46,0:28:26.60,Main-207-,,0,0,0,,You can still escape with us!
+Dialogue: 50,0:28:26.60,0:28:27.48,Main-207-,,0,0,0,,[AMAZON]\NHuh?
+Dialogue: 50,0:28:27.48,0:28:29.31,Main-207-,,0,0,0,,[MAN A]\NHurry to Cloud End!
+Dialogue: 50,0:28:29.31,0:28:30.23,Main-207-,,0,0,0,,[AMAZON]\NHuh?
+Dialogue: 50,0:28:30.23,0:28:34.53,Main-207-,,0,0,0,,[MAN A]\NThe sky islands...\Nare about to be destroyed!
+Dialogue: 50,0:28:36.74,0:28:38.70,Main-207-,,0,0,0,,Oh, my.
+Dialogue: 50,0:28:55.05,0:28:56.76,Main-207-,,0,0,0,,The wind has stopped.
+Dialogue: 50,0:28:55.35,0:28:58.94,Main-207-,,0,0,0,,{\an8}[thunder rumbling]
+Dialogue: 50,0:29:19.07,0:29:21.24,Main-207-,,0,0,0,,[MAN B]\NRun! Run!
+Dialogue: 50,0:29:31.76,0:29:32.85,Main-207-,,0,0,0,,[ENERU]\NNow, then.
+Dialogue: 50,0:29:34.52,0:29:36.81,Main-207-,,0,0,0,,Let us begin the festivities.
+Dialogue: 50,0:29:38.98,0:29:40.90,Main-207-,,0,0,0,,The time for endings has come.
+Dialogue: 50,0:29:48.93,0:29:50.64,Main-207-,,0,0,0,,{\fad(150,150)}Mamaragan.
+Dialogue: 50,0:30:00.86,0:30:02.66,Main-207-,,0,0,0,,[MAN B]\NGet away from the island!
+Dialogue: 50,0:30:02.92,0:30:05.55,Main-207-,,0,0,0,,[MAN C]\NRun! Don't look back!
+Dialogue: 50,0:30:04.83,0:30:06.00,Main-207-,,0,0,0,,{\an8}[yelling]
+Dialogue: 50,0:30:05.95,0:30:08.41,Main-207-,,0,0,0,,[MAN D]\NThe lightning keeps getting bigger!
+Dialogue: 50,0:30:08.51,0:30:10.80,Main-207-,,0,0,0,,[MAN E]\NThe boats at the\Ndocks have been destroyed!
+Dialogue: 50,0:30:10.80,0:30:12.68,Main-207-,,0,0,0,,[WHITE BERET B]\NTo the western end of the beach!
+Dialogue: 50,0:30:13.29,0:30:14.75,Main-207-,,0,0,0,,Quickly! There are still boats there!
+Dialogue: 50,0:30:14.75,0:30:16.13,Main-207-,,0,0,0,,Run to the west!
+Dialogue: 50,0:30:16.43,0:30:17.77,Main-207-,,0,0,0,,[MCKINLEY]\NMove, people!
+Dialogue: 50,0:30:17.77,0:30:19.35,Main-207-,,0,0,0,,Leave your belongings!
+Dialogue: 50,0:30:29.22,0:30:30.10,Main-207-,,0,0,0,,[SHANDORIAN A]\NChief!
+Dialogue: 50,0:30:30.10,0:30:31.39,Main-207-,,0,0,0,,We need to get you on a boat!
+Dialogue: 50,0:30:33.60,0:30:36.40,Thoughts-207-,,0,0,0,,[CHIEFTAIN]\NGreat warrior Kalgara.
+Dialogue: 50,0:30:37.82,0:30:39.44,Thoughts-207-,,0,0,0,,I beg you.
+Dialogue: 50,0:30:39.44,0:30:40.86,Thoughts-207-,,0,0,0,,Protect us all.
+Dialogue: 50,0:30:56.31,0:30:58.64,Main-207-,,0,0,0,,Man, those lightning bolts are huge!
+Dialogue: 50,0:30:59.09,0:31:02.17,Main-207-,,0,0,0,,We're gonna end up\Nsky dust if we stay here!
+Dialogue: 50,0:31:02.19,0:31:04.82,Main-207-,,0,0,0,,[engine revving]
+Dialogue: 50,0:31:04.82,0:31:06.57,Main-207-,,0,0,0,,[NAMI]\NGuys! Go now!
+Dialogue: 50,0:31:06.57,0:31:09.15,Main-207-,,0,0,0,,Once I find Luffy,\Nwe'll be right behind you!
+Dialogue: 50,0:31:09.15,0:31:11.03,Main-207-,,0,0,0,,Uh, yeah, right! I gotcha!
+Dialogue: 50,0:31:17.56,0:31:18.77,Main-207-,,0,0,0,,[USOPP]\NHurry, Robin!
+Dialogue: 50,0:31:19.40,0:31:22.03,Main-207-,,0,0,0,,We gotta find a way to\Ncarry these guys to the ship!
+Dialogue: 50,0:31:22.03,0:31:23.24,Main-207-,,0,0,0,,Wyper!
+Dialogue: 50,0:31:28.78,0:31:29.82,Main-207-,,0,0,0,,[ZORO coughs]
+Dialogue: 50,0:31:31.62,0:31:32.79,Main-207-,,0,0,0,,Swordsman!
+Dialogue: 50,0:31:32.87,0:31:34.22,Main-207-,,0,0,0,,[GAN FALL groans]
+Dialogue: 50,0:31:34.37,0:31:35.46,Main-207-,,0,0,0,,Weird Old Guy!
+Dialogue: 50,0:31:35.71,0:31:37.47,Main-207-,,0,0,0,,Oh, good, you're awake now!
+Dialogue: 50,0:31:37.47,0:31:38.80,Main-207-,,0,0,0,,There's not a moment to lose!
+Dialogue: 50,0:31:38.80,0:31:40.80,Main-207-,,0,0,0,,D'you think you can walk yet?
+Dialogue: 50,0:31:40.80,0:31:43.64,Main-207-,,0,0,0,,[GAN FALL]\NSo... Eneru has begun.
+Dialogue: 50,0:31:49.86,0:31:51.45,Main-207-,,0,0,0,,We must all hurry now.
+Dialogue: 50,0:31:52.01,0:31:54.60,Main-207-,,0,0,0,,There is truly nothing\Nmore we can do here.
+Dialogue: 50,0:31:58.56,0:32:00.06,Main-207-,,0,0,0,,Wyper.
+Dialogue: 50,0:32:04.16,0:32:05.70,Thoughts-207-,,0,0,0,,[NAMI]\NWe have to get out of here!
+Dialogue: 50,0:32:05.70,0:32:08.66,Thoughts-207-,,0,0,0,,Not even Luffy can handle\Nan enemy who can fly!
+Dialogue: 50,0:32:08.66,0:32:11.58,Thoughts-207-,,0,0,0,,I have to get to him before\Nthis island is obliterated!
+Dialogue: 50,0:32:15.96,0:32:19.46,Main-207-,,0,0,0,,[ENERU laughing]
+Dialogue: 50,0:32:22.18,0:32:23.59,Main-207-,,0,0,0,,Magnificent!
+Dialogue: 50,0:32:23.59,0:32:25.60,Main-207-,,0,0,0,,[LUFFY yelling]
+Dialogue: 50,0:32:25.60,0:32:30.06,Main-207-,,0,0,0,,{\q2}You better not think for a second that I'm\Ngonna let you get away with this, Eneru!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:01:58.14,0:02:03.98,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(729,732)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(687,729,\1a&H00&)\t(5108,5150,\1a&HFF&)\pos(720,800)}Rescue on the Front\NLine of Love
+Dialogue: 1,0:01:58.14,0:02:03.98,Episode-Title-207-,,0,0,0,,{\blur0.5\fad(729,732)\c&HE7E6E6&\bord0\4a&HFF&\pos(720,800)}Rescue on the Front\NLine of Love
+Dialogue: 222,0:21:47.74,0:21:51.58,Captions-207-,,0,0,0,,{\an5\fad(1651,0)\pos(698,933)\fscx85\fscy85\fnFOT-TsukuARdGothic Std E-Strp\fsp-2\b0\bord0\c&H0D0C11&\blur0.8}Ruins of Shandora
+Dialogue: 1,0:21:49.87,0:21:50.37,Captions-207-,,0,0,0,,{\an5\pos(1099,265)\fscx45\fscy45\fnFOT-TsukuARdGothic Std E-Strp\fsp-2\b0\bord0\c&H0D0C11&\blur0.8}Current Location
+Dialogue: 1,0:21:50.62,0:21:51.08,Captions-207-,,0,0,0,,{\an5\pos(1099,265)\fscx45\fscy45\fnFOT-TsukuARdGothic Std E-Strp\fsp-2\b0\bord0\c&H0D0C11&\blur0.8}Current Location
+Dialogue: 1,0:21:51.37,0:21:51.58,Captions-207-,,0,0,0,,{\an5\pos(1099,265)\fscx45\fscy45\fnFOT-TsukuARdGothic Std E-Strp\fsp-2\b0\bord0\c&H0D0C11&\blur0.8}Current Location
+Dialogue: 1,0:27:00.64,0:27:06.40,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFEFEFF&\blur1.3\an5\pos(720,575)\fad(480,0)}Shandian Village\NHidden in the Clouds
+Dialogue: 1,0:27:00.64,0:27:06.40,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFEFEFF&\blur1.3\an5\pos(720,575)\fad(480,0)}Shandian Village\NHidden in the Clouds
+Dialogue: 0,0:27:00.64,0:27:06.40,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord3\fsp2\fscx90\fscy90\c&H212220&\1a&HFF&\blur1.3\an5\pos(720,575)\3c&H212220&\fad(480,0)\t(438,480,\1a&H00&)}Shandian Village\NHidden in the Clouds
+Dialogue: 1,0:27:38.22,0:27:43.85,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFEFF&\blur1.3\an5\pos(720,500)\fad(479,0)}Angel Island\NSkypiea
+Dialogue: 1,0:27:38.22,0:27:43.85,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFEFF&\blur1.3\an5\pos(720,500)\fad(479,0)}Angel Island\NSkypiea
+Dialogue: 0,0:27:38.22,0:27:43.85,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx90\fscy90\c&H2A2626&\1a&HFF&\blur1.3\an5\pos(720,500)\3c&H2A2626&\fad(479,0)\t(437,479,\1a&H00&)}Angel Island\NSkypiea
+Dialogue: 1,0:28:27.06,0:28:31.98,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFE&\blur1.3\an5\pos(720,485)\fad(479,0)}Heaven's Gate\NWhite Sea
+Dialogue: 1,0:28:27.06,0:28:31.98,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFFFFFE&\blur1.3\an5\pos(720,485)\fad(479,0)}Heaven's Gate\NWhite Sea
+Dialogue: 0,0:28:27.06,0:28:31.98,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx90\fscy90\c&H2B2A2A&\1a&HFF&\blur1.3\an5\pos(720,485)\3c&H2B2A2A&\fad(479,0)\t(437,479,\1a&H00&)}Heaven's Gate\NWhite Sea
+Dialogue: 1,0:30:00.45,0:30:03.36,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFEFEFF&\blur1.3\an5\pos(720,475)\fad(474,0)}Angel Island\NWhite-White Sea
+Dialogue: 1,0:30:00.45,0:30:03.36,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord0\fsp2\fscx90\fscy90\c&HFEFEFF&\blur1.3\an5\pos(720,475)\fad(474,0)}Angel Island\NWhite-White Sea
+Dialogue: 0,0:30:00.45,0:30:03.36,Captions-207-,,0,0,0,,{\fnFOT-Greco Std DB Strp\bord3.5\fsp2\fscx90\fscy90\c&H1F1D1C&\1a&HFF&\blur1.3\an5\pos(720,475)\3c&H1F1D1C&\fad(474,0)\t(432,474,\1a&H00&)}Angel Island\NWhite-White Sea
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:46.23,0:00:50.41,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Video Editing
+Dialogue: 0,0:00:46.23,0:00:50.41,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}fedew\NZenef
+Dialogue: 0,0:00:51.78,0:00:55.70,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Graphics
+Dialogue: 0,0:00:51.78,0:00:55.70,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}Datenshi
+Dialogue: 0,0:00:56.79,0:01:01.04,Episode-Credits-207-,,0,0,0,,{\pos(540,579)\fscx100\fscy100\bord3}Quality Control
+Dialogue: 0,0:00:56.79,0:01:01.04,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(583.02,619.65)}Gab\NGalaxy 9000\NGol D. Rocks\NPepperjack\NScolines\NWestfal
+Dialogue: 0,0:01:01.04,0:01:07.80,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Karaoke
+Dialogue: 0,0:01:01.04,0:01:07.80,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}KaitouYahiko
+Dialogue: 0,0:01:07.80,0:01:11.80,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Soundtracking
+Dialogue: 0,0:01:07.80,0:01:11.80,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}Halee
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,119)\bord3}Timing
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,159.65)}NateTheBird
+Dialogue: 0,0:01:27.44,0:01:31.49,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord3\pos(24,113)}Closed Captioning
+Dialogue: 0,0:01:27.44,0:01:31.49,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(67.02,153.65)}NateTheBird
+Dialogue: 0,0:01:33.57,0:01:37.04,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\bord3\pos(964,111.4)}Translation
+Dialogue: 0,0:01:33.57,0:01:37.04,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(1007.02,152.05)}Cee Pulse\NFunimation\NPamkinPinguin
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx100\fscy100\pos(86.67,269)\bord3}Typesetting
+Dialogue: 0,0:01:23.81,0:01:27.44,Episode-Credits-207-,,0,0,0,,{\fscx120\fscy120\pos(129.69,309.65)}Gab
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Dialogue: 0,0:00:17.33,0:00:20.54,OnePaceLyrics,,0,0,0,,Did you know there's an awesome treasure at the end of this sea?!
+Dialogue: 0,0:00:20.54,0:00:23.34,OnePaceLyrics,,0,0,0,,And whoever gets it becomes King of the Pirates!
+Dialogue: 0,0:00:23.34,0:00:24.96,OnePaceLyrics,,0,0,0,,Isn't that exciting?!
+Dialogue: 0,0:00:24.96,0:00:28.01,OnePaceLyrics,,0,0,0,,Cool new adventures are waiting out there!
+Dialogue: 0,0:00:30.40,0:00:38.06,OnePaceLyrics,,0,0,0,,BON VOYAGE! Light the ember of courage and let the fire grow
+Dialogue: 0,0:00:38.06,0:00:45.66,OnePaceLyrics,,0,0,0,,I caught a glimpse at what's beyond the horizon
+Dialogue: 0,0:00:45.78,0:00:48.21,OnePaceLyrics,,0,0,0,,Back when we first started
+Dialogue: 0,0:00:48.21,0:00:53.43,OnePaceLyrics,,0,0,0,,we had separate ideas about where we would soon go
+Dialogue: 0,0:00:53.74,0:00:55.38,OnePaceLyrics,,0,0,0,,Things have changed now,
+Dialogue: 0,0:00:55.38,0:01:00.44,OnePaceLyrics,,0,0,0,,when we look towards our dreams we all share one telescope
+Dialogue: 0,0:01:00.73,0:01:05.68,OnePaceLyrics,,0,0,0,,When you find that your heart's been led astray
+Dialogue: 0,0:01:05.68,0:01:09.98,OnePaceLyrics,,0,0,0,,time to calibrate your compasses
+Dialogue: 0,0:01:09.98,0:01:13.01,OnePaceLyrics,,0,0,0,,Set a new course, turn the tables now
+Dialogue: 0,0:01:13.01,0:01:20.30,OnePaceLyrics,,0,0,0,,BON VOYAGE! Shed your previous baggage, forget the past
+Dialogue: 0,0:01:20.30,0:01:27.14,OnePaceLyrics,,0,0,0,,Smiles can weather a storm, we know that better than anyone
+Dialogue: 0,0:01:27.14,0:01:29.08,OnePaceLyrics,,0,0,0,,Don't you fret,
+Dialogue: 0,0:01:29.08,0:01:34.90,OnePaceLyrics,,0,0,0,,tears shed along the way to your dreams are not in vain
+Dialogue: 0,0:01:34.90,0:01:41.10,OnePaceLyrics,,0,0,0,,You know that you're all PRECIOUS IN MY LIFE
+Dialogue: 0,0:01:42.06,0:01:49.21,OnePaceLyrics,,0,0,0,,I caught a glimpse at what's beyond the horizon
+Dialogue: 0,0:32:33.03,0:32:38.55,OnePaceLyrics,,0,0,0,,When you're lost and alone, call out and lead me to your side
+Dialogue: 0,0:32:38.77,0:32:43.98,OnePaceLyrics,,0,0,0,,As you wander far from home, you search the sky and never hide
+Dialogue: 0,0:32:43.98,0:32:46.77,OnePaceLyrics,,0,0,0,,You are so much like the moon
+Dialogue: 0,0:32:46.77,0:32:51.42,OnePaceLyrics,,0,0,0,,Calmer than a star, your twinkling's lost
+Dialogue: 0,0:32:54.87,0:33:03.82,OnePaceLyrics,,0,0,0,,A deep reflection shines, you slowly leave, fading, and what's the cost?
+Dialogue: 0,0:33:03.88,0:33:09.06,OnePaceLyrics,,0,0,0,,Stay as you are, don't lose your way
+Dialogue: 0,0:33:09.06,0:33:17.36,OnePaceLyrics,,0,0,0,,Let my words guide you, and look ahead until the day!
+Dialogue: 0,0:33:18.00,0:33:24.26,OnePaceLyrics,,0,0,0,,Don't give up on your dreams, through endless nights they come to you
+Dialogue: 0,0:33:24.26,0:33:29.87,OnePaceLyrics,,0,0,0,,If you stop, you'll never see them shining through!
+Dialogue: 0,0:33:31.11,0:33:35.64,OnePaceLyrics,,0,0,0,,Will you return? Maybe not... Will you learn? I hope you do
+Dialogue: 0,0:33:35.64,0:33:42.03,OnePaceLyrics,,0,0,0,,Please put your past to rest, and live your life anew.
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;2
+Data: 3,_aegi_folddata,e1;1;2
+Data: 4,_aegi_folddata,e0;1;3
+Data: 5,_aegi_folddata,e1;1;3
+Data: 6,_aegi_folddata,e0;1;4
+Data: 7,_aegi_folddata,e1;1;4

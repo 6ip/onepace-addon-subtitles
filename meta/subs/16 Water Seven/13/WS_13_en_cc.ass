@@ -1,0 +1,475 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 0
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main-207+,Impress BT Pace,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
+Style: Flashbacks-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Thoughts-207+,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.2,3.8,2,300,300,27,1
+Style: Credits-207+,FOT-Greco Std DB Strp,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
+Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Episode-Title-207+,M+ 1c,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,15,15,360,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=0}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.02,Default,chptr,0,0,0,,{Opening}
+Comment: 0,0:01:50.09,0:01:50.11,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:00:26.26,0:00:26.28,Default,Merged OP,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:02:32.51,0:02:42.50,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=1}========================CHAPTERS AND OPENINGS=====================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=2}===============================DIALOGUE============================
+Dialogue: 100,0:01:55.26,0:01:57.26,Main-207+,Kokoro,0,0,0,,Franky! Hold on!
+Dialogue: 100,0:01:58.56,0:01:59.68,Main-207+,Kokoro,0,0,0,,For what?
+Dialogue: 100,0:02:00.22,0:02:02.39,Main-207+,Kokoro,0,0,0,,For your pants, you silly boy!
+Dialogue: 100,0:02:02.39,0:02:05.10,Main-207+,Kokoro,0,0,0,,I swear, you'd think after\Nall that attention you got
+Dialogue: 100,0:02:05.10,0:02:06.02,Main-207+,Kokoro,0,0,0,,last time you went out
+Dialogue: 100,0:02:06.02,0:02:08.94,Main-207+,Kokoro,0,0,0,,dressed like that, you'd be\Nwise enough to not do it again.
+Dialogue: 100,0:02:09.86,0:02:12.57,Main-207+,Franky,0,0,0,,[FRANKY] Geez. I'm just goin'\Nout to get a few things.
+Dialogue: 100,0:02:12.57,0:02:14.70,Main-207+,Kokoro,0,0,0,,[KOKORO] Now, that you're dressed,\Nyou can skedaddle!
+Dialogue: 100,0:02:14.70,0:02:17.78,Main-207+,Kokoro,0,0,0,,Thanks. I can't believe\Nshe's makin' a big dinner
+Dialogue: 100,0:02:17.78,0:02:21.04,Main-207+,Kokoro,0,0,0,,just cause the stupid judge\Nis finally sayin' Tom's not guilty.
+Dialogue: 100,0:02:21.04,0:02:22.83,Main-207+,Kokoro,0,0,0,,He never was in the first place.
+Dialogue: 100,0:02:24.21,0:02:25.08,Main-207+,Kokoro,0,0,0,,Alright.
+Dialogue: 100,0:02:26.83,0:02:31.76,Main-207+,Kokoro,0,0,0,,Rise and shine!\NTom! Iceburg! Get up!
+Dialogue: 100,0:02:31.76,0:02:33.72,Main-207+,Kokoro,0,0,0,,Today's judgment day!
+Dialogue: 100,0:02:33.72,0:02:35.51,Main-207+,Kokoro,0,0,0,,Don't wanna sleep\Nthrough your big trial!
+Dialogue: 100,0:02:38.14,0:02:39.60,Main-207+,Man,0,0,0,,[MAN] Let's get down to the harbor!
+Dialogue: 100,0:02:39.60,0:02:42.35,Main-207+,Man 1,0,0,0,,They're gonna hand down Tom's sentence!
+Dialogue: 100,0:02:49.86,0:02:52.40,Main-207+,Marine,0,0,0,,[MARINE] The spectators are\Nboarding the ship in droves.
+Dialogue: 100,0:02:52.74,0:02:54.24,Main-207+,Marine,0,0,0,,The people are really interested.
+Dialogue: 100,0:02:54.24,0:02:56.07,Main-207+,Judge,0,0,0,,Seems like it'll be a big trial.
+Dialogue: 100,0:02:56.07,0:02:59.41,Main-207+,Judge,0,0,0,,Have you had a chance to see\Nthe sea train yet, your honor?
+Dialogue: 100,0:02:59.41,0:03:04.33,Main-207+,Judge,0,0,0,,[JUDGE] I have indeed. Quite impressive.\NA true feat of ingenuity.
+Dialogue: 100,0:03:04.33,0:03:06.42,Main-207+,Judge,0,0,0,,He fulfilled his end of the bargain.
+Dialogue: 100,0:03:06.42,0:03:08.46,Main-207+,Judge,0,0,0,,I'm certain the people will rejoice
+Dialogue: 100,0:03:08.46,0:03:10.96,Main-207+,Judge,0,0,0,,to see their hero go free.
+Dialogue: 100,0:03:10.96,0:03:12.00,Main-207+,Man,0,0,0,,[MAN] Is Tom here yet?
+Dialogue: 100,0:03:12.00,0:03:13.63,Main-207+,Man 2,0,0,0,,I wish it would start already.
+Dialogue: 100,0:03:14.13,0:03:16.76,Main-207+,Man 2,0,0,0,,Come on! We gotta hurry\Nbefore all the seats are taken!
+Dialogue: 100,0:03:16.76,0:03:18.76,Main-207+,Man 2,0,0,0,,I know, I can't wait to see\Nthe look on his face
+Dialogue: 100,0:03:18.76,0:03:20.35,Main-207+,Man 2,0,0,0,,when the judge lets him off!
+Dialogue: 100,0:03:20.35,0:03:25.14,Main-207+,Man 2,0,0,0,,What a trip! Wow, can't believe\Nit's been fourteen years.
+Dialogue: 100,0:03:34.57,0:03:36.20,Main-207+,Man,0,0,0,,The ship's under attack!
+Dialogue: 100,0:03:45.83,0:03:47.92,Main-207+,Townspeople,0,0,0,,Get away from it!
+Dialogue: 100,0:03:47.92,0:03:48.71,Main-207+,Townspeople,0,0,0,,Run! Hurry!
+Dialogue: 100,0:03:48.71,0:03:51.29,Main-207+,Townspeople,0,0,0,,What the?!\NIs this a pirate raid?!
+Dialogue: 100,0:03:53.84,0:03:57.22,Main-207+,Man,0,0,0,,But how? Where is this\Nattack even coming from?
+Dialogue: 100,0:03:57.22,0:04:00.18,Main-207+,Woman,0,0,0,,Hey, look over there!
+Dialogue: 100,0:04:00.18,0:04:02.56,Main-207+,Woman,0,0,0,,[WOMAN] What? Some kind of fleet!
+Dialogue: 100,0:04:09.02,0:04:10.52,Main-207+,Man,0,0,0,,[MAN] Those look like battleships!
+Dialogue: 100,0:04:10.52,0:04:12.56,Main-207+,Man,0,0,0,,Those pirates are attacking us!
+Dialogue: 100,0:04:14.15,0:04:17.24,Main-207+,Man,0,0,0,,There's so many of them!\NAre they all working together?
+Dialogue: 100,0:04:20.78,0:04:22.16,Main-207+,Townspeople,0,0,0,,Everybody! Run!
+Dialogue: 100,0:04:22.16,0:04:23.37,Main-207+,Townspeople,0,0,0,,Get outta the harbor!
+Dialogue: 100,0:04:23.37,0:04:24.54,Main-207+,Townspeople,0,0,0,,Hurry!
+Dialogue: 100,0:04:24.54,0:04:26.41,Main-207+,Townspeople,0,0,0,,It's not safe near the water!
+Dialogue: 100,0:04:26.41,0:04:29.12,Main-207+,Woman,0,0,0,,[WOMAN] My baby! Where's my baby?!
+Dialogue: 100,0:04:38.80,0:04:40.63,Main-207+,Franky,0,0,0,,What's happening?
+Dialogue: 100,0:04:42.68,0:04:48.68,Main-207+,Franky,0,0,0,,Who the hell? Who's doing this?!\NWho took my ships?
+Dialogue: 100,0:04:48.68,0:04:50.60,Main-207+,Iceberg,0,0,0,,Tom! We're in trouble!
+Dialogue: 100,0:04:51.94,0:04:54.19,Main-207+,Iceberg,0,0,0,,[ICEBURG] Franky's ships are\Nattacking the harbor!
+Dialogue: 100,0:04:54.19,0:04:57.57,Main-207+,Iceberg,0,0,0,,It's not him. I saw him earlier.\NHe wouldn't do such a thing!
+Dialogue: 100,0:04:57.57,0:05:01.24,Main-207+,Iceberg,0,0,0,,I know that! Look, I'm positive\Nit's not Franky doing it.
+Dialogue: 100,0:05:01.24,0:05:03.62,Main-207+,Iceberg,0,0,0,,This is a whole other\Nkind of trouble we're in!
+Dialogue: 100,0:05:03.62,0:05:05.41,Main-207+,Tom,0,0,0,,[TOM] Let's put a stop to it!
+Dialogue: 100,0:05:05.95,0:05:06.66,Main-207+,Tom,0,0,0,,Right!
+Dialogue: 100,0:05:07.29,0:05:10.71,Thoughts-207+,Tom,0,0,0,,Pirates? Or worse, the Government.
+Dialogue: 100,0:05:13.00,0:05:14.58,Main-207+,Tom,0,0,0,,[MAN] Evacuate!
+Dialogue: 100,0:05:14.58,0:05:16.46,Main-207+,Tom,0,0,0,,Hurry! Into the city!
+Dialogue: 100,0:05:17.84,0:05:19.72,Main-207+,Woman,0,0,0,,Get away from the harbor!
+Dialogue: 100,0:05:19.72,0:05:21.38,Main-207+,Woman,0,0,0,,[WOMAN] My father's still inside!
+Dialogue: 100,0:05:24.30,0:05:26.85,Thoughts-207+,Franky,0,0,0,,[FRANKY] Bastards! They're gonna pay!
+Dialogue: 100,0:05:29.27,0:05:31.39,Thoughts-207+,Franky,0,0,0,,Who the hell is it, huh?!
+Dialogue: 100,0:05:31.98,0:05:34.86,Thoughts-207+,Franky,0,0,0,,Who the hell is screwing\Naround with my ships?!
+Dialogue: 100,0:05:40.90,0:05:44.70,Main-207+,Marine,0,0,0,,[MARINE] Please, come with us your honor!\NThe ship can't take much more!
+Dialogue: 100,0:05:44.70,0:05:46.74,Main-207+,Judge,0,0,0,,[JUDGE] Who does that fleet belong to?
+Dialogue: 100,0:05:49.66,0:05:52.21,Main-207+,Informant,0,0,0,,[INFORMANT] The raid on the Judicial Ship\Nwas a success sir.
+Dialogue: 100,0:05:52.21,0:05:56.46,Main-207+,Spandam,0,0,0,,[SPANDAM] Excellent. Now, I want you to\Nproceed to step two immediately.
+Dialogue: 100,0:05:56.46,0:05:59.09,Main-207+,Spandam,0,0,0,,We must ensure that justice is served.
+Dialogue: 100,0:05:59.09,0:05:59.96,Main-207+,Informant,0,0,0,,[INFORMANT] Yes, sir!
+Dialogue: 100,0:06:03.55,0:06:09.26,Main-207+,Judge,0,0,0,,Now, let's begin your impending\Ntrial in earnest. Shall we, Tom?
+Dialogue: 100,0:06:15.60,0:06:17.90,Main-207+,Chohobuin1,0,0,0,,It looks like it's about to go down.
+Dialogue: 100,0:06:17.90,0:06:20.44,Main-207+,Chohobuin1,0,0,0,,Alright! Let's get back\Nto Scrap Heap Island.
+Dialogue: 100,0:06:20.44,0:06:21.19,Main-207+,Chohobuin2,0,0,0,,Right!
+Dialogue: 100,0:06:25.24,0:06:28.03,Main-207+,Man,0,0,0,,[MAN] Hey. The fleet is\Nstarting to turn around!
+Dialogue: 100,0:06:28.03,0:06:29.20,Main-207+,Tom,0,0,0,,Hold on.
+Dialogue: 100,0:06:29.20,0:06:32.41,Main-207+,Tom,0,0,0,,I'm pretty sure I've seen\Nthose ships somewhere before!
+Dialogue: 100,0:06:34.00,0:06:36.33,Main-207+,Iceberg,0,0,0,,Tom, look!\NThey're heading this way!
+Dialogue: 100,0:06:36.88,0:06:39.34,Main-207+,Iceberg,0,0,0,,They're getting closer!\NI think that we can catch 'em!
+Dialogue: 100,0:06:39.92,0:06:41.92,Main-207+,Iceberg,0,0,0,,I can't imagine what\Nthe hell they were thinkin'
+Dialogue: 100,0:06:41.92,0:06:43.55,Main-207+,Iceberg,0,0,0,,pullin' a stunt like that!
+Dialogue: 100,0:06:46.55,0:06:49.10,Main-207+,Iceberg,0,0,0,,[INFORMANT] I see two men\Napproaching from the island!
+Dialogue: 100,0:06:49.10,0:06:53.14,Main-207+,Iceberg,0,0,0,,That's Tom. Right!\NLet's abandon this ship!
+Dialogue: 100,0:07:00.86,0:07:03.94,Main-207+,Iceberg,0,0,0,,What the?!\NNot a soul on this thing!
+Dialogue: 100,0:07:03.94,0:07:06.32,Main-207+,Iceberg,0,0,0,,Same here! I don't see anybody!
+Dialogue: 100,0:07:07.20,0:07:09.37,Thoughts-207+,Iceberg,0,0,0,,[ICEBURG] What the hell is going on here?
+Dialogue: 100,0:07:11.62,0:07:13.00,Main-207+,Iceberg,0,0,0,,More of Franky's ships?
+Dialogue: 100,0:07:13.00,0:07:15.21,Main-207+,Franky,0,0,0,,Iceburg! Watch out!
+Dialogue: 100,0:07:30.51,0:07:33.77,Main-207+,Franky,0,0,0,,Dammit! My Battle Frankies!\NThey're destroyed!
+Dialogue: 100,0:07:42.40,0:07:47.07,Main-207+,Franky,0,0,0,,Tom! Iceburg! Hey!\NCan you hear me?!
+Dialogue: 100,0:07:47.07,0:07:50.24,Main-207+,Franky,0,0,0,,Are you okay?! What\Nin the hell happened here?!
+Dialogue: 100,0:07:54.79,0:07:58.46,Main-207+,Franky,0,0,0,,Tell me what's going on. Hey! Ice...
+Dialogue: 100,0:08:01.42,0:08:03.84,Main-207+,Iceberg,0,0,0,,You stupid ass!
+Dialogue: 100,0:08:09.26,0:08:13.60,Main-207+,Iceberg,0,0,0,,It's your fault this happened.\NIt was that intelligence agent.
+Dialogue: 100,0:08:13.60,0:08:16.81,Main-207+,Iceberg,0,0,0,,He used your damn battleships\Nto attack people at the harbor.
+Dialogue: 100,0:08:17.48,0:08:20.56,Main-207+,Iceberg,0,0,0,,No I-I didn't hurt anybody.
+Dialogue: 100,0:08:21.36,0:08:26.15,Main-207+,Iceberg,0,0,0,,I told you this would happen.\NBut you don't listen.
+Dialogue: 100,0:08:26.15,0:08:27.49,Flashbacks-207+,Iceberg,0,0,0,,{\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&\t(231,510,1,\c&HFFFFFF&\3c&H525252&\4c&H000000&)}Listen, Franky!
+Dialogue: 100,0:08:27.49,0:08:29.40,Flashbacks-207+,Iceberg,0,0,0,,{\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&\t(21,300,1,\c&HFFFFFF&\3c&H525252&\4c&H000000&)}If you killed a Sea King with this ship,
+Dialogue: 100,0:08:29.40,0:08:31.28,Flashbacks-207+,Iceberg,0,0,0,,then it's a dangerous weapon.
+Dialogue: 100,0:08:31.28,0:08:32.74,Flashbacks-207+,Iceberg,0,0,0,,You're making it\Neasier for somebody
+Dialogue: 100,0:08:32.74,0:08:35.16,Flashbacks-207+,Iceberg,0,0,0,,who wants to use it\Nlike one, you idiot!
+Dialogue: 100,0:08:35.16,0:08:38.83,Main-207+,Iceberg,0,0,0,,My ships did this.\NThey hurt Tom!
+Dialogue: 100,0:08:39.79,0:08:45.50,Main-207+,Iceberg,0,0,0,,Look. We have the ability to create\Npowerful things, weapons.
+Dialogue: 100,0:08:45.50,0:08:47.84,Main-207+,Iceberg,0,0,0,,Even if you weren't trying to.
+Dialogue: 100,0:08:48.47,0:08:51.38,Main-207+,Iceberg,0,0,0,,Weapons are made to hurt people.
+Dialogue: 100,0:08:51.89,0:08:55.89,Main-207+,Iceberg,0,0,0,,Whether you want them to or not,\Nthey can hurt your friends.
+Dialogue: 100,0:08:56.47,0:08:58.56,Main-207+,Iceberg,0,0,0,,That's what\Nthe government did to us.
+Dialogue: 100,0:08:58.56,0:09:01.40,Main-207+,Iceberg,0,0,0,,They used your creations\Nto hurt a lot of people.
+Dialogue: 100,0:09:01.40,0:09:03.10,Main-207+,Iceberg,0,0,0,,People we care about!
+Dialogue: 100,0:09:03.10,0:09:05.32,Main-207+,Iceberg,0,0,0,,And now they're gonna\Nput the blame on us.
+Dialogue: 100,0:09:05.32,0:09:07.11,Main-207+,Iceberg,0,0,0,,They want to back\NTom into a corner
+Dialogue: 100,0:09:07.11,0:09:09.07,Main-207+,Iceberg,0,0,0,,so they can get those blueprints.
+Dialogue: 100,0:09:09.07,0:09:13.91,Main-207+,Iceberg,0,0,0,,After all this, you still think your\Nhands don't have blood on them?!
+Dialogue: 100,0:09:13.91,0:09:18.58,Main-207+,Iceberg,0,0,0,,If Tom gets taken away.\NIf he hangs for this.
+Dialogue: 100,0:09:18.58,0:09:23.58,Main-207+,Iceberg,0,0,0,,I swear on my life.\NI will never forgive you!
+Dialogue: 100,0:09:28.63,0:09:29.72,Main-207+,Iceberg,0,0,0,,Never! You unders...
+Dialogue: 100,0:09:29.72,0:09:30.97,Main-207+,Iceberg,0,0,0,,[TOM] Stop it!
+Dialogue: 100,0:09:31.84,0:09:32.80,Main-207+,Iceberg,0,0,0,,[ICEBURG] Tom!
+Dialogue: 100,0:09:32.80,0:09:35.97,Main-207+,Tom,0,0,0,,[TOM] It's not his fault,\Ndon't blame him.
+Dialogue: 100,0:09:36.43,0:09:38.10,Main-207+,Tom,0,0,0,,He didn't do this.
+Dialogue: 100,0:09:38.10,0:09:40.85,Main-207+,Tom,0,0,0,,[ICEBURG] You still believe that, after\Neverything that happened?!
+Dialogue: 100,0:09:41.48,0:09:42.44,Main-207+,Tom,0,0,0,,Oh, no...
+Dialogue: 100,0:09:44.02,0:09:47.11,Main-207+,Tom,0,0,0,,This is... This is one\Nof the special harpoons I made!
+Dialogue: 100,0:09:47.11,0:09:49.98,Main-207+,Tom,0,0,0,,Once it pierces its target,\Nyou can't pull it out!
+Dialogue: 100,0:09:50.74,0:09:51.99,Main-207+,Tom,0,0,0,,I'm so sorry!
+Dialogue: 100,0:09:53.49,0:09:55.03,Main-207+,Tom,0,0,0,,Haha. Don't apologize!
+Dialogue: 100,0:09:55.03,0:09:56.95,Main-207+,Tom,0,0,0,,It's barely even a scratch! Heh.
+Dialogue: 100,0:09:56.95,0:09:59.20,Main-207+,Man,0,0,0,,Over there! We found them!
+Dialogue: 100,0:09:59.20,0:10:00.75,Main-207+,Man,0,0,0,,Tom's been injured!
+Dialogue: 100,0:10:00.75,0:10:02.66,Main-207+,Man,0,0,0,,Wait, why is he hurt?
+Dialogue: 100,0:10:02.66,0:10:04.37,Main-207+,Man,0,0,0,,[MAN] Weren't they the\Nones behind the attack?
+Dialogue: 100,0:10:04.37,0:10:06.42,Main-207+,Man,0,0,0,,It doesn't make any sense!
+Dialogue: 100,0:10:06.42,0:10:08.88,Main-207+,Iceberg,0,0,0,,[ICEBURG] The townspeople, they're here.
+Dialogue: 100,0:10:11.22,0:10:12.34,Main-207+,Spandam,0,0,0,,Now then.
+Dialogue: 100,0:10:12.34,0:10:16.43,Main-207+,Spandam,0,0,0,,I believe this is the part\Nwhere you come along quietly.
+Dialogue: 100,0:10:16.43,0:10:18.06,Main-207+,Spandam,0,0,0,,Damn you, Spanda!
+Dialogue: 100,0:10:18.06,0:10:20.77,Main-207+,Spandam,0,0,0,,Spandam, you fool.
+Dialogue: 100,0:10:20.77,0:10:23.27,Main-207+,Spandam,0,0,0,,Now let's get going, you criminals.
+Dialogue: 100,0:10:24.52,0:10:27.31,Main-207+,Spandam,0,0,0,,[SPANDAM] These are the\Nculprits behind the attack!
+Dialogue: 100,0:10:27.61,0:10:29.11,Main-207+,Spandam,0,0,0,,Rest easy, everyone!
+Dialogue: 100,0:10:29.11,0:10:33.15,Main-207+,Spandam,0,0,0,,We, the men of CP5, have\Ndestroyed their attack ships.
+Dialogue: 100,0:10:34.32,0:10:36.28,Main-207+,Spandam,0,0,0,,They'll cause no more trouble.
+Dialogue: 100,0:10:36.57,0:10:38.03,Main-207+,Man,0,0,0,,[MAN] I'm sure the judge would\Nhave acquitted him
+Dialogue: 100,0:10:38.03,0:10:39.74,Main-207+,Man,0,0,0,,of those old charges today.
+Dialogue: 100,0:10:39.74,0:10:42.00,Main-207+,Man,0,0,0,,If so, then why did he\Ndo something like that?
+Dialogue: 100,0:10:42.00,0:10:43.71,Main-207+,Man,0,0,0,,He was friends\Nwith the King of the Pirates.
+Dialogue: 100,0:10:43.71,0:10:45.21,Main-207+,Man,0,0,0,,Who knows what he's capable of?
+Dialogue: 100,0:10:45.21,0:10:47.96,Main-207+,Judge,0,0,0,,Pleased to meet you, your honor.
+Dialogue: 100,0:10:47.96,0:10:50.46,Main-207+,Judge,0,0,0,,My name is Spandam.\NI'm with CP5.
+Dialogue: 100,0:10:50.46,0:10:53.34,Main-207+,Judge,0,0,0,,[JUDGE] A pleasure.\NAnd thanks, you saved us.
+Dialogue: 100,0:10:53.63,0:10:55.72,Main-207+,Judge,0,0,0,,We can take over\Nthe investigation from here,
+Dialogue: 100,0:10:55.72,0:10:56.76,Main-207+,Judge,0,0,0,,if you don't mind.
+Dialogue: 100,0:10:56.76,0:10:59.14,Main-207+,Spandam,0,0,0,,We'll give them a full interrogation.
+Dialogue: 100,0:10:59.85,0:11:02.77,Thoughts-207+,Spandam,0,0,0,,[SPANDAM] Just try talking\Nyour way out of this one.
+Dialogue: 100,0:11:02.77,0:11:05.94,Thoughts-207+,Spandam,0,0,0,,The trust they had in you\Nhas been shattered.
+Dialogue: 100,0:11:05.94,0:11:09.61,Thoughts-207+,Spandam,0,0,0,,Soon, those blueprints\Nfor the ancient weapon will be mine!
+Dialogue: 100,0:11:10.17,0:11:12.40,Main-207+,Spandam,0,0,0,,{\an1\q2\pos(597.5,1053)}– Gerro, gerro!\N– How could this happen?
+Dialogue: 100,0:11:16.07,0:11:20.08,Main-207+,Judge,0,0,0,,[JUDGE] First off, about the Sea Train.\NMagnificent work.
+Dialogue: 100,0:11:20.08,0:11:23.45,Main-207+,Judge,0,0,0,,With its help, Water Seven will\Ncontinue to grow and flourish.
+Dialogue: 100,0:11:23.45,0:11:26.83,Main-207+,Judge,0,0,0,,For that, on the previous charge\Nof building Gold Roger's ship,
+Dialogue: 100,0:11:26.83,0:11:29.92,Main-207+,Judge,0,0,0,,your acquittal today had pretty\Nmuch already been decided.
+Dialogue: 100,0:11:29.92,0:11:32.34,Main-207+,Judge,0,0,0,,Knowing that,\Nwhy in the world would you commit
+Dialogue: 100,0:11:32.34,0:11:34.96,Main-207+,Judge,0,0,0,,such a heinous crime\Nand erase that opportunity?
+Dialogue: 100,0:11:34.96,0:11:36.18,Main-207+,Judge,0,0,0,,Please, explain yourself.
+Dialogue: 100,0:11:36.18,0:11:37.18,Main-207+,Franky,0,0,0,,[FRANKY] That's a lie!
+Dialogue: 100,0:11:37.18,0:11:40.18,Main-207+,Franky,0,0,0,,It wasn't Tom or any of us\Nthat attacked the Judicial Ship!
+Dialogue: 100,0:11:40.18,0:11:41.64,Main-207+,Franky,0,0,0,,It was that idiot, Spandam!
+Dialogue: 100,0:11:41.64,0:11:43.35,Main-207+,Franky,0,0,0,,He's the one responsible!
+Dialogue: 100,0:11:50.73,0:11:51.48,Main-207+,Man,0,0,0,,Sure it was!
+Dialogue: 100,0:11:51.48,0:11:53.23,Main-207+,Man,0,0,0,,[MAN] He's not serious, is he?
+Dialogue: 100,0:11:53.23,0:11:55.53,Main-207+,Man,0,0,0,,What kind of crap is he trying to pull?
+Dialogue: 100,0:11:55.53,0:11:59.74,Main-207+,Man,0,0,0,,Why would a government agency\Nlike CP5 attack a Judicial Ship?
+Dialogue: 100,0:11:59.74,0:12:00.70,Main-207+,Man,0,0,0,,There's no way!
+Dialogue: 100,0:12:00.70,0:12:02.78,Main-207+,Man,0,0,0,,You're gonna have to come\Nup with a better lie
+Dialogue: 100,0:12:02.78,0:12:04.83,Main-207+,Man,0,0,0,,than that, Mr. Apprentice.
+Dialogue: 100,0:12:05.91,0:12:07.96,Main-207+,Man,0,0,0,,Hahahah! Your name\Nis Cutty Flam, correct?
+Dialogue: 100,0:12:08.29,0:12:10.50,Main-207+,Man,0,0,0,,I believe that was the name\Nwe took down from you
+Dialogue: 100,0:12:10.50,0:12:11.79,Main-207+,Man,0,0,0,,when we caught you red handed
+Dialogue: 100,0:12:11.79,0:12:14.30,Main-207+,Man,0,0,0,,on board one of those\Ntreacherous raid ships.
+Dialogue: 100,0:12:14.30,0:12:16.13,Main-207+,Man,0,0,0,,And correct me if I'm mistaken,
+Dialogue: 100,0:12:16.13,0:12:17.97,Main-207+,Man,0,0,0,,but weren't those\Nvery same raid ships
+Dialogue: 100,0:12:17.97,0:12:20.30,Main-207+,Man,0,0,0,,all made by your company?
+Dialogue: 100,0:12:24.31,0:12:26.93,Main-207+,Tom,0,0,0,,Ships that would do\Nsuch a horrible thing.
+Dialogue: 100,0:12:31.10,0:12:34.32,Main-207+,Tom,0,0,0,,Something so awful,
+Dialogue: 100,0:12:34.32,0:12:37.03,Main-207+,Tom,0,0,0,,are no longer my ships!
+Dialogue: 100,0:12:46.08,0:12:48.29,Main-207+,Marine,0,0,0,,Tom tore off his chains!\NHe's on a rampage!
+Dialogue: 100,0:12:48.29,0:12:49.75,Main-207+,Marine,0,0,0,,[MARINE] Take aim!
+Dialogue: 100,0:12:53.34,0:12:57.01,Main-207+,Tom,0,0,0,,He just hit him.\NTom has never hit Franky before.
+Dialogue: 100,0:12:57.92,0:12:59.68,Main-207+,Franky,0,0,0,,[FRANKY] What'd you do that for?!
+Dialogue: 100,0:13:02.18,0:13:04.35,Main-207+,Tom,0,0,0,,They are no longer your ships, huh?
+Dialogue: 100,0:13:05.39,0:13:07.64,Main-207+,Tom,0,0,0,,Don't you ever say that again!
+Dialogue: 100,0:13:08.64,0:13:12.15,Main-207+,Tom,0,0,0,,What's wrong with saying that?!\NI wish I'd never made them!
+Dialogue: 100,0:13:13.10,0:13:14.61,Main-207+,Tom,0,0,0,,If those ships didn't exist,
+Dialogue: 100,0:13:14.61,0:13:16.15,Main-207+,Tom,0,0,0,,then nobody would\Nhave gotten hurt!
+Dialogue: 100,0:13:18.28,0:13:22.66,Main-207+,Tom,0,0,0,,When a ship is built,\Nno matter what type
+Dialogue: 100,0:13:24.74,0:13:27.08,Main-207+,Tom,0,0,0,,it's neither good nor evil.
+Dialogue: 100,0:13:28.12,0:13:29.79,Main-207+,Tom,0,0,0,,I don't care what kind of ships
+Dialogue: 100,0:13:29.79,0:13:32.21,Main-207+,Tom,0,0,0,,you choose to make\Nfor the rest of your life.
+Dialogue: 100,0:13:32.21,0:13:36.21,Main-207+,Tom,0,0,0,,Remember, even if the ships\Nyou build hurt someone,
+Dialogue: 100,0:13:36.21,0:13:38.09,Main-207+,Tom,0,0,0,,even if they destroy the world.
+Dialogue: 100,0:13:38.09,0:13:39.55,Main-207+,Tom,0,0,0,,Even if no one else does,
+Dialogue: 100,0:13:39.55,0:13:42.34,Main-207+,Tom,0,0,0,,their creator must love\Nthem unconditionally.
+Dialogue: 100,0:13:42.34,0:13:45.01,Main-207+,Tom,0,0,0,,The one who made them\Nmust never deny them!
+Dialogue: 100,0:13:45.01,0:13:47.51,Main-207+,Tom,0,0,0,,Don't place the blame on the ships!
+Dialogue: 100,0:13:47.51,0:13:49.72,Main-207+,Tom,0,0,0,,You must be proud.
+Dialogue: 100,0:13:49.72,0:13:52.10,Main-207+,Tom,0,0,0,,Of every ship you've ever created!
+Dialogue: 100,0:14:11.62,0:14:13.29,Main-207+,Tom,0,0,0,,Iceburg.
+Dialogue: 100,0:14:13.29,0:14:14.83,Main-207+,Tom,0,0,0,,Franky.
+Dialogue: 100,0:14:14.83,0:14:16.00,Main-207+,Tom,0,0,0,,Whatever happens,
+Dialogue: 100,0:14:16.00,0:14:18.42,Main-207+,Tom,0,0,0,,don't interfere with what\NI'm about to do.
+Dialogue: 100,0:14:18.84,0:14:20.46,Main-207+,Tom,0,0,0,,No matter what.
+Dialogue: 100,0:14:22.01,0:14:24.43,Thoughts-207+,Tom,0,0,0,,[TOM] It's the World Government\Nwho pinned this crime on us,
+Dialogue: 100,0:14:24.43,0:14:27.47,Thoughts-207+,Tom,0,0,0,,and it's the World Government\Nwho will be the ones to judge it.
+Dialogue: 100,0:14:27.47,0:14:30.26,Thoughts-207+,Tom,0,0,0,,There's no way for us to be\Ncleared of these charges.
+Dialogue: 100,0:14:30.97,0:14:32.18,Thoughts-207+,Tom,0,0,0,,It's over.
+Dialogue: 100,0:14:32.85,0:14:35.85,Thoughts-207+,Tom,0,0,0,,It must be tough for you to see\Nyour innocent ships being used
+Dialogue: 100,0:14:35.85,0:14:38.15,Thoughts-207+,Tom,0,0,0,,for something as horrible as this.
+Dialogue: 100,0:14:38.15,0:14:41.57,Thoughts-207+,Tom,0,0,0,,I bet you really wanna hit\Nthat guy, don't you, Franky?
+Dialogue: 100,0:14:51.54,0:14:52.58,Main-207+,Man,0,0,0,,What are you doing?!
+Dialogue: 100,0:14:52.58,0:14:55.08,Main-207+,Man,0,0,0,,[MAN] He's going crazy again!
+Dialogue: 100,0:14:55.08,0:14:55.58,Main-207+,Man,0,0,0,,Gerro!
+Dialogue: 100,0:14:55.58,0:14:56.54,Main-207+,Kokoro,0,0,0,,[KOKORO] What is he doing?!
+Dialogue: 100,0:14:56.54,0:14:57.92,Main-207+,Tom,0,0,0,,Stop it, please!
+Dialogue: 100,0:14:57.92,0:15:00.21,Main-207+,Tom,0,0,0,,You're making things worse\Nthan they already are!
+Dialogue: 100,0:15:01.67,0:15:04.84,Main-207+,Tom,0,0,0,,[TOM] Can you even comprehend the pain
+Dialogue: 100,0:15:04.84,0:15:06.97,Main-207+,Tom,0,0,0,,that you've put that boy through?!
+Dialogue: 100,0:15:06.97,0:15:08.34,Main-207+,Tom,0,0,0,,Fire!
+Dialogue: 100,0:15:12.35,0:15:13.68,Main-207+,Man,0,0,0,,[MAN] They shot him!
+Dialogue: 100,0:15:20.32,0:15:22.28,Main-207+,Tom,0,0,0,,Tom, no!
+Dialogue: 100,0:15:28.41,0:15:29.03,Main-207+,Tom,0,0,0,,[TOM] Tranquillizers, huh?
+Dialogue: 100,0:15:30.95,0:15:34.37,Main-207+,Franky,0,0,0,,Not so tough now, are you?!\NServes you right, fishman!
+Dialogue: 100,0:15:35.12,0:15:37.58,Main-207+,Franky,0,0,0,,[FRANKY] Tom! Wait!\NWhy are you doing this?!
+Dialogue: 100,0:15:37.58,0:15:39.54,Main-207+,Franky,0,0,0,,What are you standing around for?
+Dialogue: 100,0:15:39.54,0:15:41.38,Main-207+,Franky,0,0,0,,Get over there and apprehend them!
+Dialogue: 100,0:15:41.38,0:15:43.21,Main-207+,Franky,0,0,0,,We're going to take Tom\Nand every last one
+Dialogue: 100,0:15:43.21,0:15:45.88,Main-207+,Franky,0,0,0,,of his villainous workers\Ndown to Enies Lobby!
+Dialogue: 100,0:15:45.88,0:15:48.89,Main-207+,Franky,0,0,0,,Who would have thought that Tom\Ncould be such a dangerous guy?
+Dialogue: 100,0:15:48.89,0:15:51.22,Main-207+,Man,0,0,0,,What the hell was he thinking?
+Dialogue: 100,0:15:51.22,0:15:52.81,Main-207+,Man,0,0,0,,[MAN] Just what you'd you expect from
+Dialogue: 100,0:15:52.81,0:15:55.64,Main-207+,Man,0,0,0,,a man who sold his soul to pirates!
+Dialogue: 100,0:15:55.64,0:15:57.06,Main-207+,Man,0,0,0,,He made those battleships and
+Dialogue: 100,0:15:57.06,0:15:59.40,Main-207+,Man,0,0,0,,waited around for a chance\Nlike this to use them!
+Dialogue: 100,0:15:59.40,0:16:01.69,Main-207+,Tom,0,0,0,,How dare you talk about him\Nlike that, you bastards!
+Dialogue: 100,0:16:01.69,0:16:03.11,Main-207+,Tom,0,0,0,,[TOM] Stop it.
+Dialogue: 100,0:16:04.03,0:16:05.32,Main-207+,Tom,0,0,0,,It's all right.
+Dialogue: 100,0:16:05.32,0:16:06.44,Main-207+,Tom,0,0,0,,But, Tom!
+Dialogue: 100,0:16:06.44,0:16:08.20,Main-207+,Tom,0,0,0,,I'd like to confess.
+Dialogue: 100,0:16:09.16,0:16:13.03,Main-207+,Tom,0,0,0,,The raid on the Judicial\NShip was led by me.
+Dialogue: 100,0:16:14.08,0:16:16.58,Main-207+,Tom,0,0,0,,That's not true!\NWhy would you say that?!
+Dialogue: 100,0:16:16.58,0:16:18.62,Main-207+,Tom,0,0,0,,But I have a request.
+Dialogue: 100,0:16:18.62,0:16:20.67,Main-207+,Tom,0,0,0,,Save your breath, fishman!
+Dialogue: 100,0:16:20.67,0:16:22.08,Main-207+,Tom,0,0,0,,Nobody gives a damn about your...!
+Dialogue: 100,0:16:22.08,0:16:23.67,Main-207+,Judge,0,0,0,,[JUDGE] Shut your mouth, CP5!
+Dialogue: 100,0:16:25.13,0:16:27.01,Main-207+,Judge,0,0,0,,So, what is this request?
+Dialogue: 100,0:16:27.01,0:16:30.01,Main-207+,Tom,0,0,0,,If building the sea train\Nwas supposed to be considered
+Dialogue: 100,0:16:30.01,0:16:32.30,Main-207+,Tom,0,0,0,,a pardon for one charge against me.
+Dialogue: 100,0:16:32.30,0:16:35.72,Main-207+,Tom,0,0,0,,Then I'd like to be pardoned\Nfor today's charges.
+Dialogue: 100,0:16:36.72,0:16:38.31,Main-207+,Judge,0,0,0,,Even if that request is granted,
+Dialogue: 100,0:16:38.31,0:16:41.23,Main-207+,Judge,0,0,0,,you'll be right back to where\Nyou were to begin with.
+Dialogue: 100,0:16:41.23,0:16:44.15,Main-207+,Judge,0,0,0,,With a charge of building a ship\Nfor the King of the Pirates,
+Dialogue: 100,0:16:44.15,0:16:46.44,Main-207+,Judge,0,0,0,,which will result\Nin the maximum penalty.
+Dialogue: 100,0:16:46.44,0:16:47.53,Main-207+,Tom,0,0,0,,Sounds good.
+Dialogue: 100,0:16:47.53,0:16:49.11,Main-207+,Tom,0,0,0,,I like that better, anyway.
+Dialogue: 100,0:16:49.11,0:16:52.82,Main-207+,Tom,0,0,0,,Giving a hand to that Roger guy\Nis something I'll never forget.
+Dialogue: 100,0:16:52.82,0:16:56.50,Main-207+,Tom,0,0,0,,In fact, it's something\NI take great pride in!
+Dialogue: 100,0:16:58.41,0:17:00.00,Main-207+,Man,0,0,0,,[MAN] He's proud of that?
+Dialogue: 100,0:17:00.00,0:17:01.92,Main-207+,Woman,0,0,0,,[WOMAN] I can't believe he'd\Nmake such a bold claim
+Dialogue: 100,0:17:01.92,0:17:03.63,Main-207+,Woman,0,0,0,,about something so despicable!
+Dialogue: 100,0:17:03.63,0:17:04.88,Main-207+,Man,0,0,0,,[MAN] Traitor!
+Dialogue: 100,0:17:04.88,0:17:05.71,Main-207+,Man,0,0,0,,Evil Fishman!
+Dialogue: 100,0:17:05.71,0:17:07.13,Main-207+,Man,0,0,0,,You'll regret that!
+Dialogue: 100,0:17:07.13,0:17:09.84,Main-207+,Man,0,0,0,,Why, Tom? Tell me!
+Dialogue: 100,0:17:09.84,0:17:11.80,Main-207+,Tom,0,0,0,,It's for the best.
+Dialogue: 100,0:17:11.80,0:17:14.93,Main-207+,Tom,0,0,0,,Now listen, don't\Nblame yourself for this.
+Dialogue: 100,0:17:15.43,0:17:17.56,Main-207+,Tom,0,0,0,,I never thought the World\NGovernment would go
+Dialogue: 100,0:17:17.56,0:17:20.10,Main-207+,Tom,0,0,0,,to such extremes\Nto get the blueprints.
+Dialogue: 100,0:17:20.73,0:17:23.98,Main-207+,Tom,0,0,0,,And the situation with Roger\Nonly makes the matter worse.
+Dialogue: 100,0:17:23.98,0:17:25.90,Main-207+,Tom,0,0,0,,Even so, it doesn't have to be this way!
+Dialogue: 100,0:17:25.90,0:17:27.40,Main-207+,Tom,0,0,0,,[TOM] No, it's fine.
+Dialogue: 100,0:17:27.40,0:17:28.82,Main-207+,Tom,0,0,0,,Look around you.
+Dialogue: 100,0:17:28.82,0:17:32.11,Main-207+,Tom,0,0,0,,Even if I'm charged\Nwith a crime from 14 years ago,
+Dialogue: 100,0:17:32.11,0:17:33.49,Main-207+,Tom,0,0,0,,nothing else about this town
+Dialogue: 100,0:17:33.49,0:17:35.95,Main-207+,Tom,0,0,0,,is the same now\Nas it was back then.
+Dialogue: 100,0:17:35.95,0:17:38.24,Main-207+,Tom,0,0,0,,This island is alive and strong!
+Dialogue: 100,0:17:38.62,0:17:40.12,Main-207+,Tom,0,0,0,,This is only the beginning.
+Dialogue: 100,0:17:40.50,0:17:43.62,Main-207+,Tom,0,0,0,,No matter what ends up\Nhappening to me,
+Dialogue: 100,0:17:43.62,0:17:46.67,Main-207+,Tom,0,0,0,,I was still able to help this town.
+Dialogue: 100,0:17:47.59,0:17:53.76,Main-207+,Tom,0,0,0,,My dream has finally begun to run.
+Dialogue: 100,0:17:55.60,0:17:57.35,Main-207+,Tom,0,0,0,,[FRANKY] Tom! Don't! Please!
+Dialogue: 100,0:17:59.02,0:18:00.73,Main-207+,Tom,0,0,0,,Tom, no!
+Dialogue: 100,0:18:06.69,0:18:10.78,Thoughts-207+,Tom,0,0,0,,[TOM] Iceburg, Franky take care of\Nthe blueprints.
+Dialogue: 100,0:18:12.28,0:18:17.45,Thoughts-207+,Tom,0,0,0,,Kokoro, Yokozuna thank you\Nfor everything.
+Dialogue: 100,0:18:22.00,0:18:24.25,Main-207+,Tom,0,0,0,,The tranquilizers finally kicked in!
+Dialogue: 100,0:18:24.25,0:18:26.42,Main-207+,Tom,0,0,0,,Capture those three\Nfor the Judicial Ship attack!
+Dialogue: 100,0:18:26.42,0:18:27.63,Main-207+,Marines,0,0,0,,{\q2}[MARINES]\N– Yes, sir!\N– Yes, sir!
+Dialogue: 100,0:18:28.88,0:18:29.96,Main-207+,Judge,0,0,0,,[JUDGE] Hold it!
+Dialogue: 100,0:18:31.05,0:18:33.55,Main-207+,Judge,0,0,0,,I'm amending the charges.
+Dialogue: 100,0:18:33.55,0:18:35.89,Main-207+,Judge,0,0,0,,For the crime of designing\Nand building a ship
+Dialogue: 100,0:18:35.89,0:18:38.18,Main-207+,Judge,0,0,0,,for Gold Roger,\Nthe King of the Pirates.
+Dialogue: 100,0:18:38.18,0:18:40.39,Main-207+,Judge,0,0,0,,Tom and Tom alone\Nwill be apprehended
+Dialogue: 100,0:18:40.39,0:18:42.27,Main-207+,Judge,0,0,0,,and taken to Enies Lobby.
+Dialogue: 100,0:18:42.56,0:18:43.77,Main-207+,Judge,0,0,0,,That is all.
+Dialogue: 100,0:18:47.06,0:18:49.90,Main-207+,Spandam,0,0,0,,What in the hell got into\Nthat old geezer's head?
+Dialogue: 100,0:18:49.90,0:18:52.44,Main-207+,Spandam,0,0,0,,Whatever, I don't need his lackeys.
+Dialogue: 100,0:18:52.44,0:18:55.03,Main-207+,Kokoro,0,0,0,,Release those two apprentices!
+Dialogue: 100,0:19:00.91,0:19:03.12,Main-207+,Kokoro,0,0,0,,[KOKORO] Tom can't be saved from this.
+Dialogue: 100,0:19:04.08,0:19:06.21,Main-207+,Kokoro,0,0,0,,It's the government we're up against.
+Dialogue: 100,0:19:06.21,0:19:09.17,Main-207+,Kokoro,0,0,0,,There's nothing we\Ncan do! Endure it.
+Dialogue: 100,0:19:09.17,0:19:11.92,Main-207+,Kokoro,0,0,0,,Tom traded his life for yours!
+Dialogue: 100,0:19:11.92,0:19:14.51,Main-207+,Kokoro,0,0,0,,If you make them your enemy,\Nyou won't be able to win,
+Dialogue: 100,0:19:14.51,0:19:17.14,Main-207+,Kokoro,0,0,0,,no matter how many lives\Nyou have to give!
+Dialogue: 100,0:19:17.93,0:19:21.51,Main-207+,Kokoro,0,0,0,,Enies Lobby is the government's\Npersonal judicial island.
+Dialogue: 100,0:19:21.51,0:19:23.52,Main-207+,Kokoro,0,0,0,,Not one single person who's been
+Dialogue: 100,0:19:23.52,0:19:27.19,Main-207+,Kokoro,0,0,0,,sent to that dreadful place\Nhas ever been seen again!
+Dialogue: 100,0:19:28.02,0:19:30.36,Main-207+,Marine,0,0,0,,[MARINE] The sea train is ready for departure,\Nsir!
+Dialogue: 100,0:19:30.36,0:19:31.90,Main-207+,Marine,0,0,0,,We can leave anytime you like!
+Dialogue: 100,0:19:31.90,0:19:33.15,Main-207+,Marine,0,0,0,,Very good!
+Dialogue: 100,0:19:33.15,0:19:34.36,Main-207+,Franky,0,0,0,,Kokoro.
+Dialogue: 100,0:19:35.57,0:19:38.66,Main-207+,Franky,0,0,0,,Let's get moving, men!\NLoad up the prisoner!
+Dialogue: 100,0:19:38.66,0:19:39.87,Main-207+,Franky,0,0,0,,[FRANKY] I can't...
+Dialogue: 100,0:19:40.87,0:19:44.79,Main-207+,Spandam,0,0,0,,[SPANDAM] This bloated fishman is\Ngoing for a little train ride!
+Dialogue: 100,0:19:44.79,0:19:46.37,Main-207+,Spandam,0,0,0,,Endure this!
+Dialogue: 100,0:19:48.75,0:19:49.58,Main-207+,Marine,0,0,0,,[MARINE] Hey!
+Dialogue: 100,0:19:56.47,0:19:58.72,Main-207+,Man,0,0,0,,Stop it!
+Dialogue: 100,0:20:04.39,0:20:07.14,Main-207+,Man,0,0,0,,[MAN] Whoa! He really\Nmessed up his face!
+Dialogue: 100,0:20:07.14,0:20:10.31,Main-207+,Man,0,0,0,,Now Tom's apprentice\Nis the one on a rampage!
+Dialogue: 100,0:20:10.31,0:20:11.36,Main-207+,Man,0,0,0,,No! Stop!
+Dialogue: 100,0:20:11.36,0:20:12.23,Main-207+,Marine,0,0,0,,Gerro, gerro, gerro!
+Dialogue: 100,0:20:12.23,0:20:13.32,Main-207+,Marine,0,0,0,,Capture that criminal!
+Dialogue: 100,0:20:13.73,0:20:16.24,Main-207+,Marine,0,0,0,,The rest of you, take Tom to the train!
+Dialogue: 100,0:20:16.24,0:20:18.15,Main-207+,Marine,0,0,0,,That's not gonna happen!
+Dialogue: 100,0:20:18.15,0:20:19.91,Main-207+,Franky,0,0,0,,Nobody's taking him anywhere!
+Dialogue: 100,0:20:19.91,0:20:21.62,Main-207+,Franky,0,0,0,,[CP5] Fire at will!
+Dialogue: 100,0:20:23.16,0:20:25.29,Main-207+,Franky,0,0,0,,Tom's staying right here!
+Dialogue: 100,0:20:27.91,0:20:29.00,Main-207+,Kokoro,0,0,0,,Are you okay?!
+Dialogue: 100,0:20:29.00,0:20:29.96,Main-207+,Franky,0,0,0,,[MARINE] After him!
+Dialogue: 100,0:20:31.25,0:20:33.21,Main-207+,Iceberg,0,0,0,,[ICEBURG] Hurry! Get out of here!
+Dialogue: 100,0:20:33.21,0:20:34.04,Main-207+,Cp5,0,0,0,,[CP5] Fire!
+Dialogue: 100,0:20:46.14,0:20:47.73,Main-207+,Spandam,0,0,0,,[SPANDAM] Dammit! He got away!
+Dialogue: 100,0:20:47.73,0:20:51.19,Main-207+,Spandam,0,0,0,,I'll get that Cutty Flam brat\Nif it's the last thing I do!
+Dialogue: 100,0:20:51.19,0:20:53.56,Main-207+,Spandam,0,0,0,,That little criminal will\Npay for what he's done!
+Dialogue: 100,0:20:53.56,0:20:54.94,Main-207+,Spandam,0,0,0,,Mark my words.
+Dialogue: 100,0:20:54.94,0:20:57.82,Main-207+,Spandam,0,0,0,,Once this case is over, I'll\Nhave him sent to the gallows!
+Dialogue: 100,0:20:58.86,0:20:59.53,Main-207+,Spandam,0,0,0,,[ATTENDANT] Spandam! He's here!
+Dialogue: 100,0:20:59.53,0:21:00.57,Main-207+,Spandam,0,0,0,,[SPANDAM] What now?!
+Dialogue: 100,0:21:00.57,0:21:02.99,Main-207+,Spandam,0,0,0,,[ATTENDANT] It's-It's Cutty\NFlam, sir!
+Dialogue: 100,0:21:02.99,0:21:03.95,Main-207+,Spandam,0,0,0,,What?! Where?
+Dialogue: 100,0:21:03.95,0:21:05.74,Main-207+,Subordinate,0,0,0,,Standing out on the tracks ahead of us!
+Dialogue: 100,0:21:06.24,0:21:09.08,Main-207+,Subordinate,0,0,0,,And it appears that he's\Nholding some sort of weapon!
+Dialogue: 100,0:21:13.75,0:21:15.59,Main-207+,Franky,0,0,0,,[FRANKY] Stay right there, Yokozuna.
+Dialogue: 100,0:21:15.59,0:21:16.42,Main-207+,Franky,0,0,0,,Gerro, gerro.
+Dialogue: 100,0:21:17.51,0:21:19.26,Main-207+,Franky,0,0,0,,He's out of his mind!
+Dialogue: 100,0:21:19.26,0:21:20.59,Main-207+,Franky,0,0,0,,What should we do, sir?
+Dialogue: 100,0:21:21.34,0:21:23.14,Main-207+,Franky,0,0,0,,Are you out of your mind, too?!
+Dialogue: 100,0:21:23.14,0:21:24.35,Main-207+,Franky,0,0,0,,We keep on going!
+Dialogue: 100,0:21:24.35,0:21:26.22,Main-207+,Franky,0,0,0,,That's what he wants\Nus to do, right?
+Dialogue: 100,0:21:26.22,0:21:27.77,Main-207+,Franky,0,0,0,,Don't worry about him!
+Dialogue: 100,0:21:27.77,0:21:29.81,Main-207+,Franky,0,0,0,,Right! Y-Yes, sir!
+Dialogue: 100,0:21:31.77,0:21:34.15,Main-207+,Franky,0,0,0,,All right, Puffing Tom.\NThat's far enough!
+Dialogue: 100,0:21:36.61,0:21:38.40,Main-207+,Franky,0,0,0,,What do you think you're doing?
+Dialogue: 100,0:21:38.40,0:21:40.36,Main-207+,Franky,0,0,0,,Where are you taking your creator?
+Dialogue: 100,0:21:50.79,0:21:51.66,Main-207+,Franky,0,0,0,,Gerro, gerro, gerro!
+Dialogue: 100,0:21:51.66,0:21:52.46,Main-207+,Franky,0,0,0,,I won't let you pass!
+Dialogue: 100,0:22:01.92,0:22:04.80,Main-207+,Franky,0,0,0,,Give me Tom back!
+Dialogue: 100,0:22:05.89,0:22:07.10,Main-207+,Franky,0,0,0,,{\t(2910,3760,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}You hear me?
+Dialogue: 100,0:22:07.10,0:22:07.51,Main-207+,Franky,0,0,0,,You hear me?!\NStop now, sea train!
+Dialogue: 100,0:22:07.51,0:22:08.68,Main-207+,Franky,0,0,0,,{\t(2910,3760,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}Stop now, C.J.!
+Dialogue: 100,0:22:13.60,0:22:14.40,Flashbacks-207+,Tom,0,0,0,,I see!
+Dialogue: 100,0:22:14.40,0:22:16.73,Flashbacks-207+,Tom,0,0,0,,So your parents just\Nabandoned you, huh?
+Dialogue: 100,0:22:16.73,0:22:18.02,Flashbacks-207+,Tom,0,0,0,,That's terrible!
+Dialogue: 100,0:22:18.65,0:22:20.36,Flashbacks-207+,Franky,0,0,0,,Hey! Stop laughing at me!
+Dialogue: 100,0:22:20.36,0:22:22.78,Flashbacks-207+,Tom,0,0,0,,Fine then.\NCome stay with me.
+Dialogue: 100,0:22:23.20,0:22:24.11,Thoughts-207+,Franky,0,0,0,,Tom.
+Dialogue: 100,0:22:24.70,0:22:27.24,Thoughts-207+,Franky,0,0,0,,I don't want to build ships anymore.
+Dialogue: 100,0:22:29.24,0:22:33.29,Thoughts-207+,Franky,0,0,0,,I can't love ships that hurt\Nthe people I care so much about!
+Dialogue: 100,0:22:33.29,0:22:34.71,Thoughts-207+,Franky,0,0,0,,I won't do it!
+Dialogue: 100,0:22:35.38,0:22:40.71,Thoughts-207+,Franky,0,0,0,,But even so, my goal in life\Nis to be just like you!
+Dialogue: 100,0:22:50.60,0:22:51.93,Thoughts-207+,Franky,0,0,0,,Come back!
+Dialogue: 100,0:22:52.60,0:22:54.98,Thoughts-207+,Franky,0,0,0,,Come back and teach\Nme once again!
+Dialogue: 100,0:23:03.70,0:23:07.82,Thoughts-207+,Franky,0,0,0,,Cause someday I want\Nto build my own dream ship!
+Dialogue: 100,0:23:11.33,0:23:15.58,Thoughts-207+,Franky,0,0,0,,A ship that will proudly\Nsail bravely over
+Dialogue: 100,0:23:15.58,0:23:20.42,Thoughts-207+,Franky,0,0,0,,uncharted waters all the way\Nto the ends of the world!
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=3}===============================DIALOGUE============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=4}============================SIGNS AND TITLE=========================
+Dialogue: 0,0:02:09.03,0:02:14.41,Episode-Title-207+,,0,0,0,,{\blur0.8\fad(700,0)\3c&H403B3B&\c&H403B3B&\bord3\fscx120\fscy120\1a&HFF&\t(655,700,\1a&H00&)}Mr. Tom
+Dialogue: 0,0:02:09.03,0:02:14.41,Episode-Title-207+,,0,0,0,,{\blur0.8\fad(700,0)\3c&H403B3B&\c&HE5E5E6&\bord0\fscx120\fscy120}Mr. Tom
+Dialogue: 1,0:01:50.17,0:01:54.93,Episode-Title-207+,,0,0,0,,{\blur0.9\fad(400,0)\fnFOT-Greco Std DB Strp\3c&H1B1718&\c&H1B1718&\1a&HFF&\fscx120\fscy120\t(355,400,\1a&H00&)}The Day of the Verdict
+Dialogue: 2,0:01:50.17,0:01:54.93,Episode-Title-207+,,0,0,0,,{\bord0\blur0.9\fad(400,0)\fnFOT-Greco Std DB Strp\c&HFFFFFF&\4a&HFF&\fscx120\fscy120}The Day of the Verdict
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=5}============================SIGNS AND TITLE=========================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=6}===============================CREDITS==============================
+Dialogue: 0,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord4\c&H000000&}Video Editing
+Dialogue: 1,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.5\bord0\4a&HFF&}Video Editing
+Dialogue: 2,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(722,635)\blur0.6\bord0\4a&HFF&}Video Editing
+Dialogue: 0,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Galaxy 9000
+Dialogue: 1,0:00:26.26,0:00:31.82,Credits-207+,,0,0,0,,{\pos(777,693)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Galaxy 9000
+Dialogue: 0,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord4\c&H000000&}Graphics
+Dialogue: 1,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.5\bord0\4a&HFF&}Graphics
+Dialogue: 2,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(788,672)\blur0.6\bord0\4a&HFF&}Graphics
+Dialogue: 0,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Datenshi
+Dialogue: 1,0:00:32.53,0:00:36.98,Credits-207+,,0,0,0,,{\pos(843,730)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Datenshi
+Dialogue: 0,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord4\c&H000000&}Karaoke
+Dialogue: 1,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.5\bord0\4a&HFF&}Karaoke
+Dialogue: 2,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(783,617)\blur0.6\bord0\4a&HFF&}Karaoke
+Dialogue: 0,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord4\fscx130\fscy130\c&H000000&}KaitouYahiko
+Dialogue: 1,0:00:37.10,0:00:40.98,Credits-207+,,0,0,0,,{\pos(838,678)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}KaitouYahiko
+Dialogue: 0,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord4\c&H000000&}Quality Control
+Dialogue: 1,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.5\bord0\4a&HFF&}Quality Control
+Dialogue: 2,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(786,650)\blur0.6\bord0\4a&HFF&}Quality Control
+Dialogue: 0,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord4\fscx130\fscy130\c&H000000&}Pepperjack\NZenef\NNateTheBird
+Dialogue: 1,0:00:42.48,0:00:47.11,Credits-207+,,0,0,0,,{\pos(841,708)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}Pepperjack\NZenef\NNateTheBird
+Dialogue: 0,0:00:55.08,0:01:02.42,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord3.7\c&H000000&}Soundtracking                    Halee
+Dialogue: 1,0:00:55.08,0:01:02.42,Credits-207+,,0,0,0,,{\pos(474,163)\blur0.5\bord0\4a&HFF&}Soundtracking                    Halee
+Dialogue: 0,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord3.9\fscx95\fscy95\c&H000000&}Timing
+Dialogue: 1,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.5\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 2,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(788,629)\blur0.6\bord0\fscx95\fscy95\4a&HFF&}Timing
+Dialogue: 0,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord3.9\fscx130\fscy130\c&H000000&}NateTheBird
+Dialogue: 1,0:01:02.42,0:01:06.44,Credits-207+,,0,0,0,,{\pos(843,684)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}NateTheBird
+Dialogue: 0,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\blur0.5\bord4\c&H000000&\pos(788,691)}Closed Captioning
+Dialogue: 1,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\blur0.5\bord0\4a&HFF&\pos(788,691)}Closed Captioning
+Dialogue: 2,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\blur0.6\bord0\4a&HFF&\pos(788,691)}Closed Captioning
+Dialogue: 0,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\blur0.5\bord4\fscx130\fscy130\c&H000000&\pos(843,749)}NateTheBird
+Dialogue: 1,0:01:35.12,0:01:38.79,Credits-207+,,0,0,0,,{\blur0.5\bord0\fscx130\fscy130\4a&HFF&\pos(843,749)}NateTheBird
+Dialogue: 0,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord4\fscx95\c&H000000&}Translation
+Dialogue: 1,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.5\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 2,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(782,609)\blur0.6\bord0\fscx95\4a&HFF&}Translation
+Dialogue: 0,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord4\fscx130\fscy130\c&H000000&}arch1t3cht\NGaijin
+Dialogue: 1,0:01:38.93,0:01:43.10,Credits-207+,,0,0,0,,{\pos(837,667)\blur0.5\bord0\fscx130\fscy130\4a&HFF&}arch1t3cht\NGaijin
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=7}===============================CREDITS==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=8}============================= OPENING KARAOKE ==============================
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,,{=9}============================= OPENING KARAOKE ==============================
+
+
+[Aegisub Extradata]
+Data: 0,_aegi_folddata,e0;1;1
+Data: 1,_aegi_folddata,e1;1;1
+Data: 2,_aegi_folddata,e0;1;3
+Data: 3,_aegi_folddata,e1;1;3
+Data: 4,_aegi_folddata,e0;1;5
+Data: 5,_aegi_folddata,e1;1;5
+Data: 6,_aegi_folddata,e0;1;7
+Data: 7,_aegi_folddata,e1;1;7
+Data: 8,_aegi_folddata,e0;1;8
+Data: 9,_aegi_folddata,e1;1;8
