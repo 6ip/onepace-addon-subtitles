@@ -17,6 +17,13 @@ POS_TAG   = re.compile(r"\\(?:pos|move)\(\s*([-+]?[\d.]+)\s*,\s*([-+]?[\d.]+)")
 MPV_WARN  = re.compile(r"mpv\.?io", re.I)
 TIME      = re.compile(r"^(\d+):(\d\d):(\d\d)\.(\d\d)$")
 
+TAG_BLOCK     = re.compile(r"\{[^}]*\}")
+TEMPLATE_CODE = re.compile(r"(^\s*(code|template|mixin|once)\b)|(\$[a-z]+)|(!.*!)", re.I)
+TILED         = re.compile(r"\\(?:pos|move|clip|iclip|org)\b|\{\s*=\s*\d+\s*\}", re.I)
+SONG_STYLE    = re.compile(r"karaoke|romaji|lyric|translation", re.I)
+NOT_SONG      = re.compile(
+    r"kanji|credit|caption|sign|note|title|main|default|staff|furigana", re.I)
+
 HIDE_TAGS = r"{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}"
 WARN_TEXT = r'One Pace Addon\NEnable "Style ASS subtitles" in the settings!'
 
@@ -155,15 +162,68 @@ def _servable_styles(src):
     return out
 
 
+def _promotable(src, servable):
+    """Comment lines that are a whole song line nothing draws, by (start, style, text).
+
+    Upstream writes the lyric as a Comment for the karaoke templater and ships only
+    the per-character Dialogue it generated, which we drop as effector bulk. The
+    Comment survives with the words intact, inert in every player."""
+    dialogue, song = [], []
+    section = None
+    for line in src.splitlines():
+        s = line.strip()
+        if s.startswith("[") and s.endswith("]"):
+            section = s.lower()
+            continue
+        if section != "[events]":
+            continue
+        f = s.split(",", 9)
+        if len(f) < 10:
+            continue
+        start, end = _ms(f[1]), _ms(f[2])
+        if start is None or end is None or end <= start:
+            continue
+        style, name, text = f[3].strip(), f[4], f[9]
+        visible = TAG_BLOCK.sub("", text).replace("\\N", " ").replace("\\h", " ").strip()
+        if s.startswith("Dialogue:"):
+            # only what survives the filter counts: the templater's per-character
+            # Dialogue covers the whole song and is dropped a moment later
+            cat = _classify(name.strip().lower(), f[8].strip().lower(), text)
+            if cat == "k-tag" and servable.get(style.lower()):
+                cat = None
+            if visible and not cat:
+                dialogue.append((start, end))
+        elif s.startswith("Comment:"):
+            if not visible or DRAWING.search(text):
+                continue
+            if TEMPLATE_CODE.search(text) or TEMPLATE_CODE.search(name):
+                continue
+            # \pos on a lyric means the templater split it into per-syllable tiles
+            if TILED.search(text):
+                continue
+            if SONG_STYLE.search(style) and not NOT_SONG.search(style):
+                song.append((start, end, style, text))
+
+    keep = set()
+    for start, end, style, text in song:
+        if any(b > start and a < end for a, b in dialogue):
+            continue
+        keep.add((start, style, text.rstrip()))
+    return keep
+
+
 def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     """Return (text, font_families, stats). Drops animation bulk, keeps typesetting."""
     head, events, styles = [], [], []
     aligns, section = {}, None
     play_x, play_y = 1920, 1080
     op_start_ms = ed_start_ms = None
-    stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None, "lyrics": 0}
+    stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None, "lyrics": 0,
+             "promoted": 0}
     rewritten = 0
     servable = _servable_styles(src)
+    promote = _promotable(src, servable)
+    seen_promoted = set()
     kara_times = []
 
     for raw in src.splitlines(True):
@@ -188,12 +248,20 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
                 events.append(raw)
                 continue
             name, effect, text = f[4].strip().lower(), f[8].strip().lower(), f[9]
+            promoted_here = False
             if s.startswith("Comment:"):
                 style_l = f[3].strip().lower()
                 if name == "op" and op_start_ms is None:
                     op_start_ms = _ms(f[1])
                 elif (name in ED_NAMES or "ending" in style_l) and ed_start_ms is None:
                     ed_start_ms = _ms(f[1])
+                key = (_ms(f[1]), f[3].strip(), text.rstrip())
+                if key in promote and key not in seen_promoted:
+                    seen_promoted.add(key)
+                    f[0] = "Dialogue:" + f[0].split(":", 1)[1]
+                    raw = ",".join(f)
+                    s = raw.strip()
+                    promoted_here = True
             cat = _classify(name, effect, text)
             if cat == "k-tag" and servable.get(f[3].strip().lower()):
                 cat = None                      # we can serve its font, so it renders
@@ -202,6 +270,8 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
                 stats["dropped"][cat] = stats["dropped"].get(cat, 0) + 1
                 stats["bytes"][cat] = stats["bytes"].get(cat, 0) + len(raw.encode("utf-8"))
                 continue
+            if promoted_here:
+                stats["promoted"] += 1
             if MPV_WARN.search(text):
                 m = re.match(r"\{[^}]*\}", text)
                 block = m.group(0) if m else ""

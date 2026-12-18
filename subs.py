@@ -164,6 +164,7 @@ def main():
     subtitles_dict = {}
     all_font_urls = set()
     missing_fonts = {}
+    promoted = {}
     
     ass_files = [item for item in tree_data.get("tree", []) if item.get("path", "").endswith(".ass")]
     print(f"[+] Found {len(ass_files)} .ass files to process. Starting conversion...")
@@ -302,6 +303,8 @@ def main():
                     ass_out, _, st = build_ass(ass_text, op_dialogues, ed_dialogues)
                     for fam in st.get("fonts_missing", ()):
                         missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
+                    if st.get("promoted"):
+                        promoted[ass_filename] = st["promoted"]
 
                     with open(local_ass_path, "w", encoding="utf-8") as f:
                         f.write(ass_out)
@@ -428,6 +431,8 @@ def main():
                     ass_out, _, st = build_ass(ass_text)  # OP/ED already baked in
                     for fam in st.get("fonts_missing", ()):
                         missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
+                    if st.get("promoted"):
+                        promoted[ass_filename] = st["promoted"]
                     with open(local_ass_path, "w", encoding="utf-8") as f:
                         f.write(ass_out)
                     local_hashes[fpath] = file_sha
@@ -477,6 +482,12 @@ def main():
     with open(HASHES_FILE, "w", encoding="utf-8") as f:
         json.dump(local_hashes, f, indent=4)
     
+    if promoted:
+        print(f"\n[+] Promoted {sum(promoted.values())} song line(s) upstream left as "
+              f"comments, in {len(promoted)} track(s):")
+        for name, n in sorted(promoted.items(), key=lambda kv: -kv[1])[:10]:
+            print(f"      {name:34} {n} line(s)")
+
     if missing_fonts:
         print(f"\n[!] {len(missing_fonts)} font famil(ies) not published upstream; "
               f"the baseline covers them:")

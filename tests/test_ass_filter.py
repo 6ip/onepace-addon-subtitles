@@ -298,3 +298,125 @@ def test_kept_karaoke_suppresses_the_template_lyrics():
         assert "Template lyric" not in out
     finally:
         fonts._INDEX.clear(); fonts._INDEX.update(saved)
+
+
+# --- promoting the song lines upstream left as comments -----------------
+
+PROMO_HEAD = HEAD.replace(
+    "Style: Unused,Azuki",
+    "Style: Translation,Duality,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,"
+    "0,0,0,0,100,100,0,0,1,3,0,2,10,10,20,1\n"
+    "Style: Kanji,Duality,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,"
+    "0,0,0,0,100,100,0,0,1,3,0,8,10,10,20,1\n"
+    "Style: OP13-Credits,Duality,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,"
+    "0,0,0,0,100,100,0,0,1,3,0,7,10,10,20,1\n"
+    "Style: Unused,Azuki")
+
+
+def promo(events, index=("main/Other/Common Fonts/Duality.ttf",)):
+    from src.convert import fonts
+    saved = dict(fonts._INDEX)
+    fonts.build_index([{"path": p} for p in index])
+    try:
+        return filter_ass(PROMO_HEAD + "".join(events))
+    finally:
+        fonts._INDEX.clear(); fonts._INDEX.update(saved)
+
+
+def test_a_song_comment_is_promoted():
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
+        "{\\k34}Ha{\\k11}shi{\\k48}ri{\\k16}da{\\k10}se\n",
+    ])
+    assert st["promoted"] == 1
+    assert "Dialogue: 0,0:03:12.14,0:03:15.14,Karaoke" in out
+    assert "Comment: 0,0:03:12.14" not in out
+
+
+def test_a_tiled_song_comment_is_left_alone():
+    # \pos means the templater split the line into per-syllable fragments
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
+        "{\\pos(940,20)}ALL\n",
+    ])
+    assert st["promoted"] == 0
+    assert "Comment: 0,0:03:12.14" in out
+
+
+def test_a_line_reference_is_left_alone():
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,{=97}OF\n",
+    ])
+    assert st["promoted"] == 0
+
+
+def test_furigana_markup_is_never_promoted():
+    # the Kanji track carries the templater's own furigana syntax
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Kanji,,0,0,0,karaoke,"
+        "{\\k34}\u8d70\uff5c\u306f{\\k48}#\uff5c\u3057\n",
+    ])
+    assert st["promoted"] == 0
+
+
+def test_another_groups_credits_are_never_promoted():
+    out, _, st = promo([
+        "Comment: 0,0:00:25.37,0:00:30.41,OP13-Credits,,0,0,0,,Translation  Yibis Gaijin\n",
+    ])
+    assert st["promoted"] == 0
+    assert "Dialogue: 0,0:00:25.37" not in out
+
+
+def test_a_song_comment_under_real_dialogue_is_left_alone():
+    out, _, st = promo([
+        "Dialogue: 0,0:03:12.00,0:03:16.00,Main,,0,0,0,,Already on screen\n",
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,{\\k34}Ha\n",
+    ])
+    assert st["promoted"] == 0
+
+
+def test_the_templaters_own_dialogue_does_not_block_promotion():
+    # the per-character fx covers the whole song but is dropped a moment later
+    out, _, st = promo([
+        "Dialogue: 0,0:03:12.00,0:03:16.00,Karaoke,,0,0,0,fx,"
+        "{\\pos(100,20)\\t(0,100,\\fscx120)}H\n",
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
+        "{\\k34}Hashiridase\n",
+    ])
+    assert st["promoted"] == 1
+    assert "Hashiridase" in out
+
+
+def test_a_repeated_song_comment_is_promoted_once():
+    # concatenated Final Subs repeat whole sections
+    line = ("Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
+            "{\\k34}Hashiridase\n")
+    out, _, st = promo([line, line])
+    assert st["promoted"] == 1
+    assert out.count("Dialogue: 0,0:03:12.14") == 1
+
+
+def test_promotion_is_skipped_when_the_font_is_unservable():
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,{\\k34}Ha\n",
+    ], index=("main/Other/Common Fonts/Something Else.ttf",))
+    assert st["promoted"] == 0
+    assert "Dialogue: 0,0:03:12.14" not in out
+
+
+def test_a_promoted_line_suppresses_the_template_lyrics():
+    from src.convert import fonts
+    saved = dict(fonts._INDEX)
+    fonts.build_index([{"path": "main/Other/Common Fonts/Duality.ttf"}])
+    try:
+        src = (PROMO_HEAD
+               + "Comment: 0,0:03:10.00,0:03:10.00,Main,op,0,0,0,,\n"
+               + "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
+                 "{\\k34}Hashiridase\n")
+        out, _, st = filter_ass(src, op_dialogues=[{"text": "Template lyric",
+                                                   "start": 0, "end": 2000}])
+        assert st["promoted"] == 1
+        assert st["lyrics"] == 0
+        assert "Template lyric" not in out
+    finally:
+        fonts._INDEX.clear(); fonts._INDEX.update(saved)
