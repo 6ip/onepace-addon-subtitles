@@ -20,6 +20,7 @@ Video Position: 45061
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Open Sans Semibold,81,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,3.825,0,2,0,0,63,1
+Style: Karaoke,Duality,105,&H009E375F,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,8,15,15,15,1
 Style: Title,Agency FB,95,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.75,0,1,3,0,2,15,15,15,1
 Style: Kanji,Duality,105,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,8,15,15,180,1
 Style: Credits,FOT-Greco Std B,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,95,100,1.5,0,1,3.3,0,7,15,15,15,1
@@ -40,6 +41,31 @@ Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
 Dialogue: 0,0:00:00.00,0:00:10.00,OP Normal2,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:00:00.90,0:00:03.16,Karaoke,,0,0,0,,{\k17}{\k111}One {\k98}Dream
+Comment: 0,0:00:03.16,0:00:05.06,Karaoke,,0,0,0,,{\k16}{\k112}One {\k58}Wish
+Comment: 0,0:00:05.06,0:00:06.88,Karaoke,,0,0,0,,{\k34}{\k9}Ka{\k9}na{\k32}e{\k27}ta{\k29}i {\k12}na{\k31}ra
+Comment: 0,0:00:06.88,0:00:09.95,Karaoke,,0,0,0,,{\k11}{\k32}O{\k28}ver {\k23}The {\k213}Top
+Comment: 0,0:00:25.89,0:00:29.52,Karaoke,,0,0,0,,{\k22}{\k12}Mi{\k16}ta{\k14}ko{\k31}to {\k15}mo {\k20}nai {\k19}se{\k25}kai{\k32} {\k30}me{\k28}za{\k99}shi
+Comment: 0,0:00:30.45,0:00:33.82,Karaoke,,0,0,0,,{\k19}{\k16}A{\k13}ra{\k15}bu{\k25}ru {\k16}na{\k26}mi{\k15}ka{\k27}ze{\k30} {\k27}ko{\k45}e{\k63}te
+Comment: 0,0:00:34.57,0:00:36.75,Karaoke,,0,0,0,,{\k18}{\k12}Tsu{\k11}ki{\k13}su{\k21}su{\k15}ma{\k23}na{\k31}kya {\k28}DA{\k15}ME {\k31}sa
+Comment: 0,0:00:36.75,0:00:39.43,Karaoke,,0,0,0,,{\k27}{\k10}I{\k21}chi{\k19}ban {\k23}no{\k13}ri {\k39}shi{\k45}tai{\k14}n {\k57}da
+Comment: 0,0:00:39.43,0:00:41.82,Karaoke,,0,0,0,,{\k7}{\k34}Shin{\k30}pai {\k24}to{\k18}ka {\k25}a{\k16}to{\k27}ma{\k24}wa{\k34}shi
+Comment: 0,0:00:41.82,0:00:46.29,Karaoke,,0,0,0,,{\k16}{\k21}Dou{\k13}se {\k32}shou{\k13}bu {\k26}I{\k20}CHI{\k29}KA {\k26}BA{\k29}CHI{\k222}KA
+Comment: 0,0:00:47.78,0:00:52.24,Karaoke,,0,0,0,,{\k21}{\k34}A{\k28}i{\k44}te {\k38}ga {\k30}DE{\k28}KA{\k28}KU {\k31}mi{\k28}e{\k45}ta{\k91}ra
+Comment: 0,0:00:52.24,0:00:56.99,Karaoke,,0,0,0,,{\k31}{\k31}KO{\k30}KO{\k42}RO {\k33}ga {\k37}chi{\k31}ji{\k25}n{\k31}de{\k20}ru {\k45}shou{\k119}ko
+Comment: 0,0:00:57.55,0:00:59.87,Karaoke,,0,0,0,,{\k28}{\k15}Ni{\k13}ge{\k14}ru {\k23}nan{\k15}te {\k12}CHO{\k13}I{\k14}SU {\k33}wa {\k29}na{\k23}i
+Comment: 0,0:00:59.87,0:01:02.16,Karaoke,,0,0,0,,{\k21}{\k16}I{\k20}ppo {\k32}so{\k18}ba {\k24}he {\k16}chi{\k18}ka{\k10}zu{\k28}kun {\k26}da
+Comment: 0,0:01:02.14,0:01:04.46,Karaoke,,0,0,0,,{\k24}{\k14}NA{\k11}MA{\k14}I{\k27}KI {\k17}tte {\k30}ho{\k11}me{\k31}ko{\k28}to{\k26}ba?
+Comment: 0,0:01:04.46,0:01:05.95,Karaoke,,0,0,0,,{\k16}{\k14}KI{\k12}TSU{\k14}I {\k20}to{\k10}ki {\k13}ho{\k50}do
+Comment: 0,0:01:05.95,0:01:09.01,Karaoke,,0,0,0,,{\k22}{\k15}Wa{\k16}ra{\k10}t{\k14}to{\k229}ke
+Comment: 0,0:01:10.22,0:01:12.71,Karaoke,,0,0,0,,{\k15}{\k31}A{\k32}ta{\k11}ra{\k48}shii {\k15}Ho{\k39}ri{\k24}#{\k34}zon
+Comment: 0,0:01:12.71,0:01:14.82,Karaoke,,0,0,0,,{\k10}Ho{\k15}ra {\k13}su{\k16}su{\k11}n{\k16}de {\k44}ki{\k47}ta {\k24}bu{\k15}n
+Comment: 0,0:01:14.84,0:01:19.96,Karaoke,,0,0,0,,{\k13}{\k55}Ma{\k20}bu{\k31}shi{\k18}sa {\k40}to {\k28}nan{\k27}i{\k36}do {\k27}ga {\k22}jou{\k58}sho{\k137}u
+Comment: 0,0:01:19.96,0:01:24.59,Karaoke,,0,0,0,,{\k39}{\k42}Yu{\k38}me{\k25}u{\k35}tsu{\k31}tsu {\k53}de {\k34}o{\k38}ko{\k42}se {\k26}Hur{\k12}ri{\k59}cane
+Comment: 0,0:01:24.59,0:01:28.96,Karaoke,,0,0,0,,{\k9}{\k77}Saa! {\k27}CHAA{\k17}TO {\k23}ka{\k30}ki{\k31}mi{\k17}da{\k246}se
+Comment: 0,0:01:29.21,0:01:33.49,Karaoke,,0,0,0,,{\k9}{\k115}One {\k115}Dream {\k120}One {\k69}Wish
+Comment: 0,0:01:33.49,0:01:38.36,Karaoke,,0,0,0,,{\k11}{\k18}Yu{\k12}me {\k27}wa {\k25}ni{\k31}ge{\k14}na{\k30}i{\k15}... {\k27}ze{\k30}n{\k25}bu {\k114}Knock {\k108}out
+Comment: 0,0:01:38.36,0:01:40.31,Karaoke,,0,0,0,,{\k5}{\k42}O{\k34}ver {\k38}The {\k76}Top
 Comment: 0,0:00:00.90,0:00:00.90,Kanji,,0,0,0,,
 Comment: 0,0:01:19.96,0:01:24.70,Translation,,0,0,0,,
 Comment: 0,0:00:05.06,0:00:06.88,Translation,,0,0,0,,To make it come true

@@ -138,6 +138,23 @@ def _lyric_lines(dialogues, offset_ms, style_name):
     return out
 
 
+def _servable_styles(src):
+    """Style -> True when its font is published upstream. Per-syllable karaoke is
+    positioned for one specific face, so a substituted font renders it overlapping."""
+    out, section = {}, None
+    for line in src.splitlines():
+        s = line.strip()
+        if s.startswith("[") and s.endswith("]"):
+            section = s.lower()
+        elif section == "[v4+ styles]" and s.startswith("Style:"):
+            parts = s.split(":", 1)[1].split(",")
+            if len(parts) > 7:
+                bold = parts[7].strip() not in ("0", "")
+                out[parts[0].strip().lower()] = bool(
+                    fonts.resolve(parts[1].strip(), bold, False))
+    return out
+
+
 def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     """Return (text, font_families, stats). Drops animation bulk, keeps typesetting."""
     head, events, styles = [], [], []
@@ -146,6 +163,8 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
     op_start_ms = ed_start_ms = None
     stats = {"dropped": {}, "bytes": {}, "warning": None, "slot": None, "lyrics": 0}
     rewritten = 0
+    servable = _servable_styles(src)
+    kara_times = []
 
     for raw in src.splitlines(True):
         s = raw.strip()
@@ -176,6 +195,9 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
                 elif (name in ED_NAMES or "ending" in style_l) and ed_start_ms is None:
                     ed_start_ms = _ms(f[1])
             cat = _classify(name, effect, text)
+            if cat == "k-tag" and servable.get(f[3].strip().lower()):
+                cat = None                      # we can serve its font, so it renders
+                kara_times.append(_ms(f[1]))
             if cat:
                 stats["dropped"][cat] = stats["dropped"].get(cat, 0) + 1
                 stats["bytes"][cat] = stats["bytes"].get(cat, 0) + len(raw.encode("utf-8"))
@@ -229,10 +251,16 @@ def filter_ass(src, op_dialogues=None, ed_dialogues=None):
                       % (pick, HIDE_TAGS, WARN_TEXT))
         stats["warning"] = "injected"
 
+    def _own_karaoke(start):
+        # a theme that kept its own karaoke must not also get template lyrics
+        return start is not None and any(
+            start - 5000 <= k <= start + 180000 for k in kara_times)
+
+    stats["karaoke"] = len(kara_times)
     lyrics = []
-    if op_dialogues and op_start_ms is not None:
+    if op_dialogues and op_start_ms is not None and not _own_karaoke(op_start_ms):
         lyrics += _lyric_lines(op_dialogues, op_start_ms, LYRICS_STYLE)
-    if ed_dialogues and ed_start_ms is not None:
+    if ed_dialogues and ed_start_ms is not None and not _own_karaoke(ed_start_ms):
         lyrics += _lyric_lines(ed_dialogues, ed_start_ms, LYRICS_STYLE)
     if lyrics:
         size = max(26, int(round(62 * (play_y or 1080) / 1080.0)))

@@ -43,11 +43,12 @@ def test_drops_the_bulk_keeps_dialogue():
         "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,{\\p1}m 0 0 l 9 9\n",
     ])
     assert "Real line" in out
-    assert "{\\k25}ka" not in out
     assert "Effector junk" not in out
     assert "Layer junk" not in out
     assert "m 0 0 l 9 9" not in out
-    assert st["dropped"] == {"k-tag": 1, "effector": 1, "effect-layer": 1, "drawing": 1}
+    assert st["dropped"]["effector"] == 1
+    assert st["dropped"]["effect-layer"] == 1
+    assert st["dropped"]["drawing"] == 1
 
 
 def test_prunes_unused_styles_and_their_fonts():
@@ -247,3 +248,53 @@ def test_a_repeated_section_header_is_not_emitted_twice():
     assert sum(1 for l in out.splitlines() if l.startswith("Style: Main,")) == 1
     assert sum(1 for l in out.splitlines()
                if l.startswith("Dialogue:") and l.endswith("Only")) == 1
+
+
+def _with_font_index(entries):
+    """Point the shared font index at a known set, and restore it afterwards."""
+    from src.convert import fonts
+    saved = dict(fonts._INDEX)
+    fonts._INDEX.clear()
+    fonts.build_index([{"type": "blob", "path": e, "sha": "x"} for e in entries])
+    return fonts, saved
+
+
+def test_karaoke_is_kept_when_its_font_is_published():
+    fonts, saved = _with_font_index(["main/Other/Common Fonts/Duality.ttf"])
+    try:
+        out, _, st = run([
+            "Dialogue: 0,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,{\\k25}ka\n",
+        ])
+        assert "{\\k25}ka" in out
+        assert "k-tag" not in st["dropped"]
+        assert st["karaoke"] == 1
+    finally:
+        fonts._INDEX.clear(); fonts._INDEX.update(saved)
+
+
+def test_karaoke_is_dropped_when_its_font_is_missing():
+    fonts, saved = _with_font_index(["main/Other/Common Fonts/Something Else.ttf"])
+    try:
+        out, _, st = run([
+            "Dialogue: 0,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,{\\k25}ka\n",
+        ])
+        assert "{\\k25}ka" not in out
+        assert st["dropped"]["k-tag"] == 1
+        assert st["karaoke"] == 0
+    finally:
+        fonts._INDEX.clear(); fonts._INDEX.update(saved)
+
+
+def test_kept_karaoke_suppresses_the_template_lyrics():
+    fonts, saved = _with_font_index(["main/Other/Common Fonts/Duality.ttf"])
+    try:
+        src = (HEAD
+               + "Comment: 0,0:01:00.00,0:01:00.00,Main,op,0,0,0,,\n"
+               + "Dialogue: 0,0:01:01.00,0:01:03.00,Karaoke,,0,0,0,,{\\k25}ka\n")
+        out, _, st = filter_ass(src, op_dialogues=[{"text": "Template lyric",
+                                                   "start": 0, "end": 2000}])
+        assert st["karaoke"] == 1
+        assert st["lyrics"] == 0
+        assert "Template lyric" not in out
+    finally:
+        fonts._INDEX.clear(); fonts._INDEX.update(saved)

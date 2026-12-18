@@ -33,12 +33,36 @@ Style: NDTHat,OP_Skull,34,&H000098FF,&H000000FF,&H00000000,&H00000000,0,0,0,0,10
 Style: NDTHat2,OP_Skull,34,&H000D1BC6,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,7,30,10,50,1
 Style: NDTBoard,OP_Skull,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,30,100,0,0,1,1.5,0,7,75,10,45,1
 Style: NDTText,Nina,30,&H00000000,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,110,100,20,1
+Style: Karaoke,Duality,60,&H00CFBDA0,&H000000FF,&H0038190A,&H0038190A,0,0,0,0,100,100,0,0,1,3,0,8,5,5,10,1
 Style: OnePaceAddon,Duality,31,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,21,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
 Dialogue: 0,0:00:00.00,0:00:10.00,Recuerdo,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Comment: 0,0:01:45.46,0:01:50.70,Karaoke,,0,0,0,karaoke,{\k10}{\k12}A{\k19}me {\k37}a{\k26}ga{\k35}ri {\k15}no {\k55}so{\k17}ra {\k78}wo{\k101} {\k22}a{\k15}o{\k36}gu {\k22}ta{\k25}bi
+Comment: 0,0:01:50.70,0:01:56.20,Karaoke,,0,0,0,karaoke,{\k19}{\k19}Na{\k14}ki{\k26}mu{\k29}shi {\k48}da{\k21}tta {\k47}ko{\k22}ro {\k80}no{\k97} {\k20}bo{\k17}ku {\k35}wo {\k21}o{\k21}mo{\k15}u
+Comment: 0,0:01:56.20,0:02:03.94,Karaoke,,0,0,0,karaoke,{\k26}{\k16}Da{\k34}re{\k15}ka {\k42}no {\k30}se{\k45}na{\k26}ka {\k75}wo{\k103} {\k17}ga{\k11}mu{\k47}sha{\k17}ra {\k41}ni {\k16}o{\k20}i{\k97}ka{\k38}ke{\k58}ta
+Comment: 0,0:02:04.01,0:02:06.91,Karaoke,,0,0,0,karaoke,{\k27}{\k23}"Tsu{\k19}yo{\k36}ku {\k36}na{\k29}ri{\k34}ta{\k66}i" {\k21}tte
+Comment: 0,0:02:06.91,0:02:12.12,Karaoke,,0,0,0,karaoke,{\k15}{\k16}I{\k16}ma {\k37}wa {\k16}ka{\k50}ze {\k34}ni {\k33}ki{\k22}e{\k79}ta {\k36}"a{\k31}ri{\k35}ga{\k34}to{\k64}u"
+Comment: 0,0:02:12.28,0:02:17.29,Karaoke,,0,0,0,karaoke,{\k20}{\k18}Bo{\k14}ku {\k31}wa {\k28}tsu{\k45}yo{\k31}ku {\k36}na{\k21}re{\k47}te{\k32}i{\k33}ru {\k34}no {\k33}ka{\k78}na?
+Comment: 0,0:02:17.49,0:02:22.96,Karaoke,,0,0,0,karaoke,{\k37}{\k17}Ko{\k18}ta{\k31}e {\k20}wa {\k50}ma{\k32}da {\k26}de{\k31}so{\k45}u {\k34}ni {\k35}na{\k32}i {\k32}ka{\k26}ra {\k81}sa
+Comment: 0,0:02:23.09,0:02:28.47,Karaoke,,0,0,0,karaoke,{\k18}{\k30}Ya{\k39}ppa{\k29}ri {\k35}ma{\k66}da {\k36}a{\k32}ru{\k32}i{\k99}te{\k8}i{\k21}ku {\k94}yo
+Comment: 0,0:02:28.63,0:02:31.10,Karaoke,,0,0,0,karaoke,{\k19}{\k113}Saa {\k27}yu{\k89}kou
+Comment: 0,0:02:31.10,0:02:34.31,Karaoke,,0,0,0,karaoke,{\k25}{\k17}Ta{\k16}chi{\k34}do{\k33}ma{\k35}ru {\k31}ko{\k51}to {\k16}na{\k63}ku
+Comment: 0,0:02:34.31,0:02:39.54,Karaoke,,0,0,0,karaoke,{\k42}{\k31}Na{\k36}ga{\k31}re{\k34}ru {\k32}to{\k38}ki {\k33}ni {\k32}ma{\k24}ke{\k46}na{\k31}i {\k70}yo{\k21}u{\k23}ni
+Comment: 0,0:02:39.54,0:02:45.18,Karaoke,,0,0,0,karaoke,{\k22}{\k97}Nan{\k30}do {\k75}mo{\k28} {\k21}ta{\k16}chi{\k37}mu{\k35}ka{\k28}i {\k33}tsu{\k55}zu{\k28}ke{\k56}you
+Comment: 0,0:02:45.18,0:02:50.82,Karaoke,,0,0,0,karaoke,{\k31}{\k37}Ta{\k21}i{\k41}se{\k42}tsu {\k18}na {\k46}mo{\k16}no {\k10}u{\k42}shi{\k24}na{\k41}i{\k31}ta{\k37}ku{\k26}na{\k24}i {\k22}ka{\k54}ra
+Comment: 0,0:02:50.82,0:02:55.93,Karaoke,,0,0,0,karaoke,{\k11}{\k30}Bo{\k34}ku {\k66}no {\k33}na{\k35}ka {\k67}ni {\k35}na{\k34}ga{\k32}re{\k35}ru {\k31}ko{\k34}e {\k34}wa
+Comment: 0,0:02:55.93,0:03:01.33,Karaoke,,0,0,0,karaoke,{\k29}{\k41}Zu{\k32}t{\k65}to {\k36}zu{\k36}t{\k71}to {\k29}bo{\k36}ku {\k20}wo {\k39}sa{\k34}sa{\k22}e{\k32}te{\k17}ru
+Comment: 0,0:03:01.33,0:03:06.47,Karaoke,,0,0,0,karaoke,{\k38}{\k26}I{\k34}TA{\k30}ZU{\k43}RA {\k24}na {\k37}a{\k30}me {\k39}ga {\k30}ja{\k37}ma {\k37}su{\k35}ru {\k26}ke{\k47}do
+Comment: 0,0:03:06.47,0:03:11.41,Karaoke,,0,0,0,karaoke,{\k29}{\k33}Ni{\k34}ge{\k21}da{\k73}sa{\k45}na{\k29}i {\k68}ka{\k161}ra
+Comment: 0,0:03:14.51,0:03:16.85,Karaoke,,0,0,0,karaoke,{\k14}{\k112}Saa {\k28}yu{\k82}kou
+Comment: 0,0:03:16.85,0:03:20.15,Karaoke,,0,0,0,karaoke,{\k32}{\k22}Ta{\k15}chi{\k31}do{\k38}ma{\k30}ru {\k33}ko{\k52}to {\k16}na{\k59}ku
+Comment: 0,0:03:20.15,0:03:25.42,Karaoke,,0,0,0,karaoke,{\k42}{\k34}Na{\k35}ga{\k38}re{\k25}ru {\k25}to{\k48}ki {\k30}ni {\k36}ma{\k23}ke{\k43}na{\k31}i {\k70}yo{\k21}u{\k28}ni
+Comment: 0,0:03:25.42,0:03:31.06,Karaoke,,0,0,0,karaoke,{\k17}{\k99}Nan{\k25}do {\k79}mo{\k34} {\k15}ta{\k18}chi{\k32}mu{\k35}ka{\k29}i {\k32}tsu{\k54}zu{\k25}ke{\k69}you
+Comment: 0,0:03:31.06,0:03:36.43,Karaoke,,0,0,0,karaoke,{\k33}{\k39}Ta{\k13}i{\k41}se{\k36}tsu {\k23}na {\k47}mo{\k19}no {\k7}u{\k39}shi{\k34}na{\k35}i{\k30}ta{\k36}ku{\k25}na{\k19}i {\k27}ka{\k33}ra
+Comment: 0,0:03:36.43,0:03:42.14,Karaoke,,0,0,0,karaoke,{\k26}{\k41}Shi{\k31}n{\k25}ji{\k33}ta {\k46}so{\k25}no {\k39}sa{\k31}ki {\k35}he {\k237}to...
 Comment: 0,0:01:43.46,0:01:45.46,DefaultLow,,0,0,0,,
 Comment: 0,0:01:45.46,0:01:50.70,Translation,,0,0,0,karaoke,Cada vez que miro hacia el cielo tras la lluvia,
 Comment: 0,0:01:50.70,0:01:56.20,Translation,,0,0,0,karaoke,me acuerdo de la época en la que no era más que un bebé llorón.

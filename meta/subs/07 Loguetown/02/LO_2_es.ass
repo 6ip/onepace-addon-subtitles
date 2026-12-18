@@ -47,12 +47,12 @@ Style: Credits-480p,FOT-Greco Std B,19,&H00FFFFFF,&H000000FF,&H00000000,&H000000
 Style: WeAreKara,Geek a byte,32,&H009BBCFF,&H008DD2E7,&H00000000,&H00000000,0,0,0,0,100,100,0.5,0,1,1.33333,0,8,5,5,7,1
 Style: WeAreTrad,WoodlandLtITC TT,30,&H008DD2E7,&H008DD2E7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,10,10,14,1
 Style: Shichiubkai-Collaboration,FOT-Greco Std B,25,&H00DBAB46,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.4,0,2,10,10,10,1
-Style: OnePaceAddon,Duality,24,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,16,1
+Style: OnePaceAddon,Duality,24,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,16,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Dialogue: 0,0:00:00.00,0:00:10.00,OP Normal2,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:00:00.00,0:00:10.00,WeAreKara,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:00:02.88,0:00:04.88,Credits-480p,,90,0,60,,{\an7\fad(600,200)\fs35}Edición de video{\r}\NFeeso
 Dialogue: 0,0:00:04.88,0:00:06.88,Credits-480p,,90,0,60,,{\an7\fad(600,200)\fs35\u0}Tiempos{\r\u0}\NKaitouYahiko\Nlucasgirau
 Dialogue: 0,0:00:06.88,0:00:10.88,Credits-480p,,90,0,60,,{\an7\fad(600,600)\fs35}Control de calidad{\r}\NBastia\NFeeso\NGalaxy 9000\NPepperjack\NSewil
@@ -83,18 +83,31 @@ Dialogue: 160,0:00:30.48,0:00:33.61,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 161,0:00:30.51,0:00:33.78,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(430.585938,34.190789,430.585938,39,0,300)\1c&H8DD2E7&}a
 Dialogue: 162,0:00:30.53,0:00:34.05,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(457.8125,36.256254,457.8125,39,0,300)\1c&H8DD2E7&}tsu
 Dialogue: 163,0:00:30.55,0:00:34.35,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(492.117188,40.559667,492.117188,39,0,300)\1c&H8DD2E7&}me
+Dialogue: 101,0:00:30.58,0:00:30.72,WeAreKara,,0,0,0,,{\an2\pos(140.804688,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr-0.987179\bord3\be2)\t(70,140,\frx0\fry0\fr1.974359\bord2\be1)}a
 Dialogue: 51,0:00:30.72,0:00:35.76,WeAreKara,,0,0,0,,{\an2\pos(140.804688,39)\fad(0,300)\fr1.974359\be1\1c&HDD821B&}a
+Dialogue: 102,0:00:30.72,0:00:30.84,WeAreKara,,0,0,0,,{\an2\pos(158.0625,39)\kf12\be1\1c&H9BBCFF&\t(60,108,\1c&HDD821B&)\t(0,60,\frx-30\fry-10\fr-0.692308\bord3\be2)\t(60,120,\frx0\fry0\fr1.384615\bord2\be1)}ri
 Dialogue: 52,0:00:30.84,0:00:35.78,WeAreKara,,0,0,0,,{\an2\pos(158.0625,39)\fad(0,300)\fr1.384615\be1\1c&HDD821B&}ri
+Dialogue: 103,0:00:30.84,0:00:30.95,WeAreKara,,0,0,0,,{\an2\pos(188.101563,39)\kf11\be1\1c&H9BBCFF&\t(55,99,\1c&HDD821B&)\t(0,55,\frx-30\fry-10\fr-0.49359\bord3\be2)\t(55,110,\frx0\fry0\fr0.987179\bord2\be1)}tta
 Dialogue: 53,0:00:30.95,0:00:35.80,WeAreKara,,0,0,0,,{\an2\pos(188.101563,39)\fad(0,300)\fr0.987179\be1\1c&HDD821B&}tta
+Dialogue: 104,0:00:30.95,0:00:31.12,WeAreKara,,0,0,0,,{\an2\pos(220.570313,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr-0.544872\bord3\be2)\t(85,170,\frx0\fry0\fr1.089744\bord2\be1)}ke
 Dialogue: 54,0:00:31.12,0:00:35.82,WeAreKara,,0,0,0,,{\an2\pos(220.570313,39)\fad(0,300)\fr1.089744\be1\1c&HDD821B&}ke
+Dialogue: 105,0:00:31.12,0:00:31.68,WeAreKara,,0,0,0,,{\an2\pos(244.734375,39)\kf56\be1\1c&H9BBCFF&\t(280,504,\1c&HDD821B&)\t(0,280,\frx-30\fry-10\fr-0.576923\bord3\be2)\t(280,560,\frx0\fry0\fr1.153846\bord2\be1)}no
 Dialogue: 55,0:00:31.68,0:00:35.85,WeAreKara,,0,0,0,,{\an2\pos(244.734375,39)\fad(0,300)\fr1.153846\be1\1c&HDD821B&}no
+Dialogue: 106,0:00:31.68,0:00:31.99,WeAreKara,,0,0,0,,{\an2\pos(281.8125,39)\kf31\be1\1c&H9BBCFF&\t(155,279,\1c&HDD821B&)\t(0,155,\frx-30\fry-10\fr-0.192308\bord3\be2)\t(155,310,\frx0\fry0\fr0.384615\bord2\be1)}yu
 Dialogue: 56,0:00:31.99,0:00:35.87,WeAreKara,,0,0,0,,{\an2\pos(281.8125,39)\fad(0,300)\fr0.384615\be1\1c&HDD821B&}yu
+Dialogue: 107,0:00:31.99,0:00:32.20,WeAreKara,,0,0,0,,{\an2\pos(309.695313,39)\kf21\be1\1c&H9BBCFF&\t(105,189,\1c&HDD821B&)\t(0,105,\frx-30\fry-10\fr0.134615\bord3\be2)\t(105,210,\frx0\fry0\fr-0.269231\bord2\be1)}me
 Dialogue: 57,0:00:32.20,0:00:35.89,WeAreKara,,0,0,0,,{\an2\pos(309.695313,39)\fad(0,300)\fr-0.269231\be1\1c&HDD821B&}me
+Dialogue: 108,0:00:32.20,0:00:33.46,WeAreKara,,0,0,0,,{\an2\pos(349.734375,39)\kf126\be1\1c&H9BBCFF&\t(630,1134,\1c&HDD821B&)\t(0,630,\frx-30\fry-10\fr0.576923\bord3\be2)\t(630,1260,\frx0\fry0\fr-1.153846\bord2\be1)}wo
 Dialogue: 58,0:00:33.46,0:00:35.92,WeAreKara,,0,0,0,,{\an2\pos(349.734375,39)\fad(0,300)\fr-1.153846\be1\1c&HDD821B&}wo
+Dialogue: 109,0:00:33.46,0:00:33.61,WeAreKara,,0,0,0,,{\an2\pos(389.382813,39)\kf15\be1\1c&H9BBCFF&\t(75,135,\1c&HDD821B&)\t(0,75,\frx-30\fry-10\fr0.480769\bord3\be2)\t(75,150,\frx0\fry0\fr-0.961538\bord2\be1)}ka
 Dialogue: 59,0:00:33.61,0:00:35.94,WeAreKara,,0,0,0,,{\an2\pos(389.382813,39)\fad(0,300)\fr-0.961538\be1\1c&HDD821B&}ka
+Dialogue: 110,0:00:33.61,0:00:33.78,WeAreKara,,0,0,0,,{\an2\pos(413.328125,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr0.762821\bord3\be2)\t(85,170,\frx0\fry0\fr-1.525641\bord2\be1)}ki
 Dialogue: 60,0:00:33.78,0:00:35.96,WeAreKara,,0,0,0,,{\an2\pos(413.328125,39)\fad(0,300)\fr-1.525641\be1\1c&HDD821B&}ki
+Dialogue: 111,0:00:33.78,0:00:34.05,WeAreKara,,0,0,0,,{\an2\pos(430.585938,39)\kf27\be1\1c&H9BBCFF&\t(135,243,\1c&HDD821B&)\t(0,135,\frx-30\fry-10\fr1.557692\bord3\be2)\t(135,270,\frx0\fry0\fr-3.115385\bord2\be1)}a
 Dialogue: 61,0:00:34.05,0:00:35.99,WeAreKara,,0,0,0,,{\an2\pos(430.585938,39)\fad(0,300)\fr-3.115385\be1\1c&HDD821B&}a
+Dialogue: 112,0:00:34.05,0:00:34.35,WeAreKara,,0,0,0,,{\an2\pos(457.8125,39)\kf30\be1\1c&H9BBCFF&\t(150,270,\1c&HDD821B&)\t(0,150,\frx-30\fry-10\fr2.115385\bord3\be2)\t(150,300,\frx0\fry0\fr-4.230769\bord2\be1)}tsu
 Dialogue: 62,0:00:34.35,0:00:36.01,WeAreKara,,0,0,0,,{\an2\pos(457.8125,39)\fad(0,300)\fr-4.230769\be1\1c&HDD821B&}tsu
+Dialogue: 113,0:00:34.35,0:00:35.74,WeAreKara,,0,0,0,,{\an2\pos(492.117188,39)\kf139\be1\1c&H9BBCFF&\t(695,1251,\1c&HDD821B&)\t(0,695,\frx-30\fry-10\fr2.5\bord3\be2)\t(695,1390,\frx0\fry0\fr-5\bord2\be1)}me
 Dialogue: 63,0:00:35.74,0:00:36.03,WeAreKara,,0,0,0,,{\an2\pos(492.117188,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}me
 Dialogue: 0,0:00:35.78,0:00:41.86,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}partimos en busca de aquello que deseamos.
 Dialogue: 151,0:00:35.78,0:00:36.08,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(102.539063,37.211025,102.539063,39,0,300)\1c&H8DD2E7&}sa
@@ -111,19 +124,33 @@ Dialogue: 161,0:00:35.99,0:00:38.78,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 162,0:00:36.01,0:00:39.14,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(462.59375,40.795658,462.59375,39,0,300)\1c&H8DD2E7&}ku
 Dialogue: 163,0:00:36.03,0:00:39.48,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(500.03125,43.875807,500.03125,39,0,300)\1c&H8DD2E7&}no
 Dialogue: 164,0:00:36.05,0:00:39.82,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(537.460938,42.63601,537.460938,39,0,300)\1c&H8DD2E7&}sa
+Dialogue: 101,0:00:36.08,0:00:36.34,WeAreKara,,0,0,0,,{\an2\pos(102.539063,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr-1.857143\bord3\be2)\t(130,260,\frx0\fry0\fr3.714286\bord2\be1)}sa
 Dialogue: 51,0:00:36.34,0:00:41.56,WeAreKara,,0,0,0,,{\an2\pos(102.539063,39)\fad(0,300)\fr3.714286\be1\1c&HDD821B&}sa
+Dialogue: 102,0:00:36.34,0:00:36.49,WeAreKara,,0,0,0,,{\an2\pos(130.15625,39)\kf15\be1\1c&H9BBCFF&\t(75,135,\1c&HDD821B&)\t(0,75,\frx-30\fry-10\fr-0.892857\bord3\be2)\t(75,150,\frx0\fry0\fr1.785714\bord2\be1)}ga
 Dialogue: 52,0:00:36.49,0:00:41.58,WeAreKara,,0,0,0,,{\an2\pos(130.15625,39)\fad(0,300)\fr1.785714\be1\1c&HDD821B&}ga
+Dialogue: 103,0:00:36.49,0:00:36.66,WeAreKara,,0,0,0,,{\an2\pos(160.179688,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr-0.809524\bord3\be2)\t(85,170,\frx0\fry0\fr1.619048\bord2\be1)}shi
 Dialogue: 53,0:00:36.66,0:00:41.60,WeAreKara,,0,0,0,,{\an2\pos(160.179688,39)\fad(0,300)\fr1.619048\be1\1c&HDD821B&}shi
+Dialogue: 104,0:00:36.66,0:00:36.92,WeAreKara,,0,0,0,,{\an2\pos(201.8125,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr-0.928571\bord3\be2)\t(130,260,\frx0\fry0\fr1.857143\bord2\be1)}mo
 Dialogue: 54,0:00:36.92,0:00:41.62,WeAreKara,,0,0,0,,{\an2\pos(201.8125,39)\fad(0,300)\fr1.857143\be1\1c&HDD821B&}mo
+Dialogue: 105,0:00:36.92,0:00:37.08,WeAreKara,,0,0,0,,{\an2\pos(227.359375,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr-0.380952\bord3\be2)\t(80,160,\frx0\fry0\fr0.761905\bord2\be1)}no
 Dialogue: 55,0:00:37.08,0:00:41.64,WeAreKara,,0,0,0,,{\an2\pos(227.359375,39)\fad(0,300)\fr0.761905\be1\1c&HDD821B&}no
+Dialogue: 106,0:00:37.08,0:00:37.36,WeAreKara,,0,0,0,,{\an2\pos(264.796875,39)\kf28\be1\1c&H9BBCFF&\t(140,252,\1c&HDD821B&)\t(0,140,\frx-30\fry-10\fr-0.333333\bord3\be2)\t(140,280,\frx0\fry0\fr0.666667\bord2\be1)}wo
 Dialogue: 56,0:00:37.36,0:00:41.66,WeAreKara,,0,0,0,,{\an2\pos(264.796875,39)\fad(0,300)\fr0.666667\be1\1c&HDD821B&}wo
+Dialogue: 107,0:00:37.36,0:00:37.74,WeAreKara,,0,0,0,,{\an2\pos(304.117188,39)\kf38\be1\1c&H9BBCFF&\t(190,342,\1c&HDD821B&)\t(0,190,\frx-30\fry-10\fr0\bord3\be2)\t(190,380,\frx0\fry0\fr-0\bord2\be1)}sa
 Dialogue: 57,0:00:37.74,0:00:41.68,WeAreKara,,0,0,0,,{\an2\pos(304.117188,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}sa
+Dialogue: 108,0:00:37.74,0:00:37.91,WeAreKara,,0,0,0,,{\an2\pos(331.734375,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr0.202381\bord3\be2)\t(85,170,\frx0\fry0\fr-0.404762\bord2\be1)}ga
 Dialogue: 58,0:00:37.91,0:00:41.71,WeAreKara,,0,0,0,,{\an2\pos(331.734375,39)\fad(0,300)\fr-0.404762\be1\1c&HDD821B&}ga
+Dialogue: 109,0:00:37.91,0:00:38.42,WeAreKara,,0,0,0,,{\an2\pos(361.757813,39)\kf51\be1\1c&H9BBCFF&\t(255,459,\1c&HDD821B&)\t(0,255,\frx-30\fry-10\fr0.714286\bord3\be2)\t(255,510,\frx0\fry0\fr-1.428571\bord2\be1)}shi
 Dialogue: 59,0:00:38.42,0:00:41.73,WeAreKara,,0,0,0,,{\an2\pos(361.757813,39)\fad(0,300)\fr-1.428571\be1\1c&HDD821B&}shi
+Dialogue: 110,0:00:38.42,0:00:38.78,WeAreKara,,0,0,0,,{\an2\pos(399.96875,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr1.071429\bord3\be2)\t(180,360,\frx0\fry0\fr-2.142857\bord2\be1)}ni
 Dialogue: 60,0:00:38.78,0:00:41.75,WeAreKara,,0,0,0,,{\an2\pos(399.96875,39)\fad(0,300)\fr-2.142857\be1\1c&HDD821B&}ni
+Dialogue: 111,0:00:38.78,0:00:39.14,WeAreKara,,0,0,0,,{\an2\pos(435.421875,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr1.428571\bord3\be2)\t(180,360,\frx0\fry0\fr-2.857143\bord2\be1)}yu
 Dialogue: 61,0:00:39.14,0:00:41.77,WeAreKara,,0,0,0,,{\an2\pos(435.421875,39)\fad(0,300)\fr-2.857143\be1\1c&HDD821B&}yu
+Dialogue: 112,0:00:39.14,0:00:39.48,WeAreKara,,0,0,0,,{\an2\pos(462.59375,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr1.785714\bord3\be2)\t(170,340,\frx0\fry0\fr-3.571429\bord2\be1)}ku
 Dialogue: 62,0:00:39.48,0:00:41.79,WeAreKara,,0,0,0,,{\an2\pos(462.59375,39)\fad(0,300)\fr-3.571429\be1\1c&HDD821B&}ku
+Dialogue: 113,0:00:39.48,0:00:39.82,WeAreKara,,0,0,0,,{\an2\pos(500.03125,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr2.142857\bord3\be2)\t(170,340,\frx0\fry0\fr-4.285714\bord2\be1)}no
 Dialogue: 63,0:00:39.82,0:00:41.81,WeAreKara,,0,0,0,,{\an2\pos(500.03125,39)\fad(0,300)\fr-4.285714\be1\1c&HDD821B&}no
+Dialogue: 114,0:00:39.82,0:00:41.54,WeAreKara,,0,0,0,,{\an2\pos(537.460938,39)\kf172\be1\1c&H9BBCFF&\t(860,1548,\1c&HDD821B&)\t(0,860,\frx-30\fry-10\fr2.5\bord3\be2)\t(860,1720,\frx0\fry0\fr-5\bord2\be1)}sa
 Dialogue: 64,0:00:41.54,0:00:41.83,WeAreKara,,0,0,0,,{\an2\pos(537.460938,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}sa
 Dialogue: 1,0:00:47.80,0:00:53.11,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}Objetos como una brújula sólo nos retrasan,
 Dialogue: 151,0:00:47.80,0:00:48.10,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(146.15625,43.999848,146.15625,39,0,300)\1c&H8DD2E7&}ra
@@ -138,17 +165,29 @@ Dialogue: 159,0:00:48.00,0:00:51.53,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 160,0:00:48.02,0:00:51.67,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(434.539063,40.460164,434.539063,39,0,300)\1c&H8DD2E7&}no
 Dialogue: 161,0:00:48.05,0:00:51.99,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(471.882813,35.850962,471.882813,39,0,300)\1c&H8DD2E7&}mo
 Dialogue: 162,0:00:48.07,0:00:52.33,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(496.742188,34.141738,496.742188,39,0,300)\1c&H8DD2E7&}to
+Dialogue: 101,0:00:48.10,0:00:48.29,WeAreKara,,0,0,0,,{\an2\pos(146.15625,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr-1.319444\bord3\be2)\t(95,190,\frx0\fry0\fr2.638889\bord2\be1)}ra
 Dialogue: 51,0:00:48.29,0:00:52.81,WeAreKara,,0,0,0,,{\an2\pos(146.15625,39)\fad(0,300)\fr2.638889\be1\1c&HDD821B&}ra
+Dialogue: 102,0:00:48.29,0:00:48.66,WeAreKara,,0,0,0,,{\an2\pos(183.484375,39)\kf37\be1\1c&H9BBCFF&\t(185,333,\1c&HDD821B&)\t(0,185,\frx-30\fry-10\fr-1.666667\bord3\be2)\t(185,370,\frx0\fry0\fr3.333333\bord2\be1)}shin
 Dialogue: 52,0:00:48.66,0:00:52.83,WeAreKara,,0,0,0,,{\an2\pos(183.484375,39)\fad(0,300)\fr3.333333\be1\1c&HDD821B&}shin
+Dialogue: 103,0:00:48.66,0:00:49.17,WeAreKara,,0,0,0,,{\an2\pos(227.242188,39)\kf51\be1\1c&H9BBCFF&\t(255,459,\1c&HDD821B&)\t(0,255,\frx-30\fry-10\fr-1.25\bord3\be2)\t(255,510,\frx0\fry0\fr2.5\bord2\be1)}ban
 Dialogue: 53,0:00:49.17,0:00:52.86,WeAreKara,,0,0,0,,{\an2\pos(227.242188,39)\fad(0,300)\fr2.5\be1\1c&HDD821B&}ban
+Dialogue: 104,0:00:49.17,0:00:49.51,WeAreKara,,0,0,0,,{\an2\pos(281.109375,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr-0.833333\bord3\be2)\t(170,340,\frx0\fry0\fr1.666667\bord2\be1)}nan
 Dialogue: 54,0:00:49.51,0:00:52.88,WeAreKara,,0,0,0,,{\an2\pos(281.109375,39)\fad(0,300)\fr1.666667\be1\1c&HDD821B&}nan
+Dialogue: 105,0:00:49.51,0:00:49.81,WeAreKara,,0,0,0,,{\an2\pos(314.65625,39)\kf30\be1\1c&H9BBCFF&\t(150,270,\1c&HDD821B&)\t(0,150,\frx-30\fry-10\fr-0.416667\bord3\be2)\t(150,300,\frx0\fry0\fr0.833333\bord2\be1)}te
 Dialogue: 55,0:00:49.81,0:00:52.91,WeAreKara,,0,0,0,,{\an2\pos(314.65625,39)\fad(0,300)\fr0.833333\be1\1c&HDD821B&}te
+Dialogue: 106,0:00:49.81,0:00:50.92,WeAreKara,,0,0,0,,{\an2\pos(338.445313,39)\kf111\be1\1c&H9BBCFF&\t(555,999,\1c&HDD821B&)\t(0,555,\frx-30\fry-10\fr0\bord3\be2)\t(555,1110,\frx0\fry0\fr-0\bord2\be1)}
 Dialogue: 56,0:00:50.92,0:00:52.93,WeAreKara,,0,0,0,,{\an2\pos(338.445313,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}
+Dialogue: 107,0:00:50.92,0:00:51.31,WeAreKara,,0,0,0,,{\an2\pos(357.695313,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr0.416667\bord3\be2)\t(195,390,\frx0\fry0\fr-0.833333\bord2\be1)}juu
 Dialogue: 57,0:00:51.31,0:00:52.96,WeAreKara,,0,0,0,,{\an2\pos(357.695313,39)\fad(0,300)\fr-0.833333\be1\1c&HDD821B&}juu
+Dialogue: 108,0:00:51.31,0:00:51.53,WeAreKara,,0,0,0,,{\an2\pos(390.734375,39)\kf22\be1\1c&H9BBCFF&\t(110,198,\1c&HDD821B&)\t(0,110,\frx-30\fry-10\fr0.611111\bord3\be2)\t(110,220,\frx0\fry0\fr-1.222222\bord2\be1)}ta
 Dialogue: 58,0:00:51.53,0:00:52.98,WeAreKara,,0,0,0,,{\an2\pos(390.734375,39)\fad(0,300)\fr-1.222222\be1\1c&HDD821B&}ta
+Dialogue: 109,0:00:51.53,0:00:51.67,WeAreKara,,0,0,0,,{\an2\pos(407.695313,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr0.583333\bord3\be2)\t(70,140,\frx0\fry0\fr-1.166667\bord2\be1)}i
 Dialogue: 59,0:00:51.67,0:00:53.01,WeAreKara,,0,0,0,,{\an2\pos(407.695313,39)\fad(0,300)\fr-1.166667\be1\1c&HDD821B&}i
+Dialogue: 110,0:00:51.67,0:00:51.99,WeAreKara,,0,0,0,,{\an2\pos(434.539063,39)\kf32\be1\1c&H9BBCFF&\t(160,288,\1c&HDD821B&)\t(0,160,\frx-30\fry-10\fr1.666667\bord3\be2)\t(160,320,\frx0\fry0\fr-3.333333\bord2\be1)}no
 Dialogue: 60,0:00:51.99,0:00:53.03,WeAreKara,,0,0,0,,{\an2\pos(434.539063,39)\fad(0,300)\fr-3.333333\be1\1c&HDD821B&}no
+Dialogue: 111,0:00:51.99,0:00:52.33,WeAreKara,,0,0,0,,{\an2\pos(471.882813,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr2.083333\bord3\be2)\t(170,340,\frx0\fry0\fr-4.166667\bord2\be1)}mo
 Dialogue: 61,0:00:52.33,0:00:53.06,WeAreKara,,0,0,0,,{\an2\pos(471.882813,39)\fad(0,300)\fr-4.166667\be1\1c&HDD821B&}mo
+Dialogue: 112,0:00:52.33,0:00:52.80,WeAreKara,,0,0,0,,{\an2\pos(496.742188,39)\kf47\be1\1c&H9BBCFF&\t(235,423,\1c&HDD821B&)\t(0,235,\frx-30\fry-10\fr2.5\bord3\be2)\t(235,470,\frx0\fry0\fr-5\bord2\be1)}to
 Dialogue: 62,0:00:52.80,0:00:53.08,WeAreKara,,0,0,0,,{\an2\pos(496.742188,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}to
 Dialogue: 0,0:00:53.47,0:00:58.73,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}llenos de entusiasmo, tomamos el timón.
 Dialogue: 151,0:00:53.47,0:00:53.77,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(114.71875,42.204814,114.71875,39,0,300)\1c&H8DD2E7&}ne
@@ -167,21 +206,37 @@ Dialogue: 163,0:00:53.69,0:00:57.36,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 164,0:00:53.71,0:00:57.55,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(449.335938,34.110392,449.335938,39,0,300)\1c&H8DD2E7&}ru
 Dialogue: 165,0:00:53.73,0:00:57.75,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(486.773438,37.144651,486.773438,39,0,300)\1c&H8DD2E7&}no
 Dialogue: 166,0:00:53.75,0:00:57.83,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(524.203125,41.822164,524.203125,39,0,300)\1c&H8DD2E7&}sa
+Dialogue: 101,0:00:53.77,0:00:54.02,WeAreKara,,0,0,0,,{\an2\pos(114.71875,39)\kf25\be1\1c&H9BBCFF&\t(125,225,\1c&HDD821B&)\t(0,125,\frx-30\fry-10\fr-1.822917\bord3\be2)\t(125,250,\frx0\fry0\fr3.645833\bord2\be1)}ne
 Dialogue: 51,0:00:54.02,0:00:58.43,WeAreKara,,0,0,0,,{\an2\pos(114.71875,39)\fad(0,300)\fr3.645833\be1\1c&HDD821B&}ne
+Dialogue: 102,0:00:54.02,0:00:54.19,WeAreKara,,0,0,0,,{\an2\pos(147.226563,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr-1.0625\bord3\be2)\t(85,170,\frx0\fry0\fr2.125\bord2\be1)}tsu
 Dialogue: 52,0:00:54.19,0:00:58.44,WeAreKara,,0,0,0,,{\an2\pos(147.226563,39)\fad(0,300)\fr2.125\be1\1c&HDD821B&}tsu
+Dialogue: 103,0:00:54.19,0:00:54.36,WeAreKara,,0,0,0,,{\an2\pos(189.101563,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr-0.885417\bord3\be2)\t(85,170,\frx0\fry0\fr1.770833\bord2\be1)}ni
 Dialogue: 53,0:00:54.36,0:00:58.46,WeAreKara,,0,0,0,,{\an2\pos(189.101563,39)\fad(0,300)\fr1.770833\be1\1c&HDD821B&}ni
+Dialogue: 104,0:00:54.36,0:00:54.53,WeAreKara,,0,0,0,,{\an2\pos(218.226563,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr-0.708333\bord3\be2)\t(85,170,\frx0\fry0\fr1.416667\bord2\be1)}u
 Dialogue: 54,0:00:54.53,0:00:58.48,WeAreKara,,0,0,0,,{\an2\pos(218.226563,39)\fad(0,300)\fr1.416667\be1\1c&HDD821B&}u
+Dialogue: 105,0:00:54.53,0:00:54.74,WeAreKara,,0,0,0,,{\an2\pos(239.390625,39)\kf21\be1\1c&H9BBCFF&\t(105,189,\1c&HDD821B&)\t(0,105,\frx-30\fry-10\fr-0.65625\bord3\be2)\t(105,210,\frx0\fry0\fr1.3125\bord2\be1)}ka
 Dialogue: 55,0:00:54.74,0:00:58.50,WeAreKara,,0,0,0,,{\an2\pos(239.390625,39)\fad(0,300)\fr1.3125\be1\1c&HDD821B&}ka
+Dialogue: 106,0:00:54.74,0:00:55.23,WeAreKara,,0,0,0,,{\an2\pos(267.234375,39)\kf49\be1\1c&H9BBCFF&\t(245,441,\1c&HDD821B&)\t(0,245,\frx-30\fry-10\fr-0.625\bord3\be2)\t(245,490,\frx0\fry0\fr1.25\bord2\be1)}sa
 Dialogue: 56,0:00:55.23,0:00:58.52,WeAreKara,,0,0,0,,{\an2\pos(267.234375,39)\fad(0,300)\fr1.25\be1\1c&HDD821B&}sa
+Dialogue: 107,0:00:55.23,0:00:55.62,WeAreKara,,0,0,0,,{\an2\pos(293.28125,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr-0.3125\bord3\be2)\t(195,390,\frx0\fry0\fr0.625\bord2\be1)}re
 Dialogue: 57,0:00:55.62,0:00:58.54,WeAreKara,,0,0,0,,{\an2\pos(293.28125,39)\fad(0,300)\fr0.625\be1\1c&HDD821B&}re
+Dialogue: 108,0:00:55.62,0:00:55.99,WeAreKara,,0,0,0,,{\an2\pos(317.367188,39)\kf37\be1\1c&H9BBCFF&\t(185,333,\1c&HDD821B&)\t(0,185,\frx-30\fry-10\fr0\bord3\be2)\t(185,370,\frx0\fry0\fr-0\bord2\be1)}
 Dialogue: 58,0:00:55.99,0:00:58.56,WeAreKara,,0,0,0,,{\an2\pos(317.367188,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}
+Dialogue: 109,0:00:55.99,0:00:56.28,WeAreKara,,0,0,0,,{\an2\pos(331.453125,39)\kf29\be1\1c&H9BBCFF&\t(145,261,\1c&HDD821B&)\t(0,145,\frx-30\fry-10\fr0.302083\bord3\be2)\t(145,290,\frx0\fry0\fr-0.604167\bord2\be1)}ka
 Dialogue: 59,0:00:56.28,0:00:58.58,WeAreKara,,0,0,0,,{\an2\pos(331.453125,39)\fad(0,300)\fr-0.604167\be1\1c&HDD821B&}ka
+Dialogue: 110,0:00:56.28,0:00:56.67,WeAreKara,,0,0,0,,{\an2\pos(353.804688,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr0.625\bord3\be2)\t(195,390,\frx0\fry0\fr-1.25\bord2\be1)}ji
 Dialogue: 60,0:00:56.67,0:00:58.59,WeAreKara,,0,0,0,,{\an2\pos(353.804688,39)\fad(0,300)\fr-1.25\be1\1c&HDD821B&}ji
+Dialogue: 111,0:00:56.67,0:00:57.02,WeAreKara,,0,0,0,,{\an2\pos(387.632813,39)\kf35\be1\1c&H9BBCFF&\t(175,315,\1c&HDD821B&)\t(0,175,\frx-30\fry-10\fr0.9375\bord3\be2)\t(175,350,\frx0\fry0\fr-1.875\bord2\be1)}wo
 Dialogue: 61,0:00:57.02,0:00:58.61,WeAreKara,,0,0,0,,{\an2\pos(387.632813,39)\fad(0,300)\fr-1.875\be1\1c&HDD821B&}wo
+Dialogue: 112,0:00:57.02,0:00:57.36,WeAreKara,,0,0,0,,{\an2\pos(413.195313,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr1.25\bord3\be2)\t(170,340,\frx0\fry0\fr-2.5\bord2\be1)}
 Dialogue: 62,0:00:57.36,0:00:58.63,WeAreKara,,0,0,0,,{\an2\pos(413.195313,39)\fad(0,300)\fr-2.5\be1\1c&HDD821B&}
+Dialogue: 113,0:00:57.36,0:00:57.55,WeAreKara,,0,0,0,,{\an2\pos(424.382813,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr0.989583\bord3\be2)\t(95,190,\frx0\fry0\fr-1.979167\bord2\be1)}to
 Dialogue: 63,0:00:57.55,0:00:58.65,WeAreKara,,0,0,0,,{\an2\pos(424.382813,39)\fad(0,300)\fr-1.979167\be1\1c&HDD821B&}to
+Dialogue: 114,0:00:57.55,0:00:57.75,WeAreKara,,0,0,0,,{\an2\pos(449.335938,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr1.25\bord3\be2)\t(100,200,\frx0\fry0\fr-2.5\bord2\be1)}ru
 Dialogue: 64,0:00:57.75,0:00:58.67,WeAreKara,,0,0,0,,{\an2\pos(449.335938,39)\fad(0,300)\fr-2.5\be1\1c&HDD821B&}ru
+Dialogue: 115,0:00:57.75,0:00:57.83,WeAreKara,,0,0,0,,{\an2\pos(486.773438,39)\kf8\be1\1c&H9BBCFF&\t(40,72,\1c&HDD821B&)\t(0,40,\frx-30\fry-10\fr0.583333\bord3\be2)\t(40,80,\frx0\fry0\fr-1.166667\bord2\be1)}no
 Dialogue: 65,0:00:57.83,0:00:58.69,WeAreKara,,0,0,0,,{\an2\pos(486.773438,39)\fad(0,300)\fr-1.166667\be1\1c&HDD821B&}no
+Dialogue: 116,0:00:57.83,0:00:58.43,WeAreKara,,0,0,0,,{\an2\pos(524.203125,39)\kf60\be1\1c&H9BBCFF&\t(300,540,\1c&HDD821B&)\t(0,300,\frx-30\fry-10\fr2.5\bord3\be2)\t(300,600,\frx0\fry0\fr-5\bord2\be1)}sa
 Dialogue: 66,0:00:58.43,0:00:58.71,WeAreKara,,0,0,0,,{\an2\pos(524.203125,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}sa
 Dialogue: 1,0:00:59.18,0:01:04.79,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}¡Incluso un polvoriento mapa del tesoro,
 Dialogue: 151,0:00:59.18,0:00:59.48,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(114.21875,43.740014,114.21875,39,0,300)\1c&H8DD2E7&}ho
@@ -199,20 +254,35 @@ Dialogue: 162,0:00:59.40,0:01:02.74,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 163,0:00:59.42,0:01:03.04,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(457.5,35.381305,457.5,39,0,300)\1c&H8DD2E7&}chi
 Dialogue: 164,0:00:59.44,0:01:03.44,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(485.5625,34.001811,485.5625,39,0,300)\1c&H8DD2E7&}zu
 Dialogue: 165,0:00:59.46,0:01:03.63,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(523.539063,36.162408,523.539063,39,0,300)\1c&H8DD2E7&}mo
+Dialogue: 101,0:00:59.48,0:00:59.66,WeAreKara,,0,0,0,,{\an2\pos(114.21875,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr-1.3\bord3\be2)\t(90,180,\frx0\fry0\fr2.6\bord2\be1)}ho
 Dialogue: 51,0:00:59.66,0:01:04.49,WeAreKara,,0,0,0,,{\an2\pos(114.21875,39)\fad(0,300)\fr2.6\be1\1c&HDD821B&}ho
+Dialogue: 102,0:00:59.66,0:00:59.84,WeAreKara,,0,0,0,,{\an2\pos(137.132813,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr-1.1\bord3\be2)\t(90,180,\frx0\fry0\fr2.2\bord2\be1)}ko
 Dialogue: 52,0:00:59.84,0:01:04.51,WeAreKara,,0,0,0,,{\an2\pos(137.132813,39)\fad(0,300)\fr2.2\be1\1c&HDD821B&}ko
+Dialogue: 103,0:00:59.84,0:01:00.03,WeAreKara,,0,0,0,,{\an2\pos(158.476563,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr-0.95\bord3\be2)\t(95,190,\frx0\fry0\fr1.9\bord2\be1)}ri
 Dialogue: 53,0:01:00.03,0:01:04.53,WeAreKara,,0,0,0,,{\an2\pos(158.476563,39)\fad(0,300)\fr1.9\be1\1c&HDD821B&}ri
+Dialogue: 104,0:01:00.03,0:01:00.23,WeAreKara,,0,0,0,,{\an2\pos(194.21875,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr-0.777778\bord3\be2)\t(100,200,\frx0\fry0\fr1.555556\bord2\be1)}ka
 Dialogue: 54,0:01:00.23,0:01:04.55,WeAreKara,,0,0,0,,{\an2\pos(194.21875,39)\fad(0,300)\fr1.555556\be1\1c&HDD821B&}ka
+Dialogue: 105,0:01:00.23,0:01:00.57,WeAreKara,,0,0,0,,{\an2\pos(221.421875,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr-0.833333\bord3\be2)\t(170,340,\frx0\fry0\fr1.666667\bord2\be1)}bu
 Dialogue: 55,0:01:00.57,0:01:04.57,WeAreKara,,0,0,0,,{\an2\pos(221.421875,39)\fad(0,300)\fr1.666667\be1\1c&HDD821B&}bu
+Dialogue: 106,0:01:00.57,0:01:00.92,WeAreKara,,0,0,0,,{\an2\pos(252.921875,39)\kf35\be1\1c&H9BBCFF&\t(175,315,\1c&HDD821B&)\t(0,175,\frx-30\fry-10\fr-0.5\bord3\be2)\t(175,350,\frx0\fry0\fr1\bord2\be1)}tte
 Dialogue: 56,0:01:00.92,0:01:04.59,WeAreKara,,0,0,0,,{\an2\pos(252.921875,39)\fad(0,300)\fr1\be1\1c&HDD821B&}tte
+Dialogue: 107,0:01:00.92,0:01:01.10,WeAreKara,,0,0,0,,{\an2\pos(285.09375,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr-0.1\bord3\be2)\t(90,180,\frx0\fry0\fr0.2\bord2\be1)}ta
 Dialogue: 57,0:01:01.10,0:01:04.61,WeAreKara,,0,0,0,,{\an2\pos(285.09375,39)\fad(0,300)\fr0.2\be1\1c&HDD821B&}ta
+Dialogue: 108,0:01:01.10,0:01:02.02,WeAreKara,,0,0,0,,{\an2\pos(310.679688,39)\kf92\be1\1c&H9BBCFF&\t(460,828,\1c&HDD821B&)\t(0,460,\frx-30\fry-10\fr0.166667\bord3\be2)\t(460,920,\frx0\fry0\fr-0.333333\bord2\be1)}
 Dialogue: 58,0:01:02.02,0:01:04.63,WeAreKara,,0,0,0,,{\an2\pos(310.679688,39)\fad(0,300)\fr-0.333333\be1\1c&HDD821B&}
+Dialogue: 109,0:01:02.02,0:01:02.18,WeAreKara,,0,0,0,,{\an2\pos(324.46875,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr0.266667\bord3\be2)\t(80,160,\frx0\fry0\fr-0.533333\bord2\be1)}ta
 Dialogue: 59,0:01:02.18,0:01:04.65,WeAreKara,,0,0,0,,{\an2\pos(324.46875,39)\fad(0,300)\fr-0.533333\be1\1c&HDD821B&}ta
+Dialogue: 110,0:01:02.18,0:01:02.35,WeAreKara,,0,0,0,,{\an2\pos(352.34375,39)\kf17\be1\1c&H9BBCFF&\t(85,153,\1c&HDD821B&)\t(0,85,\frx-30\fry-10\fr0.472222\bord3\be2)\t(85,170,\frx0\fry0\fr-0.944444\bord2\be1)}ka
 Dialogue: 60,0:01:02.35,0:01:04.67,WeAreKara,,0,0,0,,{\an2\pos(352.34375,39)\fad(0,300)\fr-0.944444\be1\1c&HDD821B&}ka
+Dialogue: 111,0:01:02.35,0:01:02.74,WeAreKara,,0,0,0,,{\an2\pos(380.515625,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr1.166667\bord3\be2)\t(195,390,\frx0\fry0\fr-2.333333\bord2\be1)}ra
 Dialogue: 61,0:01:02.74,0:01:04.69,WeAreKara,,0,0,0,,{\an2\pos(380.515625,39)\fad(0,300)\fr-2.333333\be1\1c&HDD821B&}ra
+Dialogue: 112,0:01:02.74,0:01:03.04,WeAreKara,,0,0,0,,{\an2\pos(418.273438,39)\kf30\be1\1c&H9BBCFF&\t(150,270,\1c&HDD821B&)\t(0,150,\frx-30\fry-10\fr1.5\bord3\be2)\t(150,300,\frx0\fry0\fr-3\bord2\be1)}no
 Dialogue: 62,0:01:03.04,0:01:04.71,WeAreKara,,0,0,0,,{\an2\pos(418.273438,39)\fad(0,300)\fr-3\be1\1c&HDD821B&}no
+Dialogue: 113,0:01:03.04,0:01:03.44,WeAreKara,,0,0,0,,{\an2\pos(457.5,39)\kf40\be1\1c&H9BBCFF&\t(200,360,\1c&HDD821B&)\t(0,200,\frx-30\fry-10\fr1.833333\bord3\be2)\t(200,400,\frx0\fry0\fr-3.666667\bord2\be1)}chi
 Dialogue: 63,0:01:03.44,0:01:04.73,WeAreKara,,0,0,0,,{\an2\pos(457.5,39)\fad(0,300)\fr-3.666667\be1\1c&HDD821B&}chi
+Dialogue: 114,0:01:03.44,0:01:03.63,WeAreKara,,0,0,0,,{\an2\pos(485.5625,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr1.372222\bord3\be2)\t(95,190,\frx0\fry0\fr-2.744444\bord2\be1)}zu
 Dialogue: 64,0:01:03.63,0:01:04.75,WeAreKara,,0,0,0,,{\an2\pos(485.5625,39)\fad(0,300)\fr-2.744444\be1\1c&HDD821B&}zu
+Dialogue: 115,0:01:03.63,0:01:04.48,WeAreKara,,0,0,0,,{\an2\pos(523.539063,39)\kf85\be1\1c&H9BBCFF&\t(425,765,\1c&HDD821B&)\t(0,425,\frx-30\fry-10\fr2.5\bord3\be2)\t(425,850,\frx0\fry0\fr-5\bord2\be1)}mo
 Dialogue: 65,0:01:04.48,0:01:04.77,WeAreKara,,0,0,0,,{\an2\pos(523.539063,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}mo
 Dialogue: 0,0:01:04.52,0:01:10.39,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}no será una leyenda si lo comprobamos!
 Dialogue: 151,0:01:04.52,0:01:04.82,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(110,40.956008,110,39,0,300)\1c&H8DD2E7&}ta
@@ -229,19 +299,33 @@ Dialogue: 161,0:01:04.73,0:01:08.40,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 162,0:01:04.75,0:01:08.77,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(484.203125,35.505802,484.203125,39,0,300)\1c&H8DD2E7&}ja
 Dialogue: 163,0:01:04.77,0:01:09.12,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(522.96875,34.118188,522.96875,39,0,300)\1c&H8DD2E7&}na
 Dialogue: 164,0:01:04.79,0:01:09.46,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(540.617188,35.111804,540.617188,39,0,300)\1c&H8DD2E7&}i
+Dialogue: 101,0:01:04.82,0:01:04.96,WeAreKara,,0,0,0,,{\an2\pos(110,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr-1\bord3\be2)\t(70,140,\frx0\fry0\fr2\bord2\be1)}ta
 Dialogue: 51,0:01:04.96,0:01:10.09,WeAreKara,,0,0,0,,{\an2\pos(110,39)\fad(0,300)\fr2\be1\1c&HDD821B&}ta
+Dialogue: 102,0:01:04.96,0:01:05.21,WeAreKara,,0,0,0,,{\an2\pos(139.953125,39)\kf25\be1\1c&H9BBCFF&\t(125,225,\1c&HDD821B&)\t(0,125,\frx-30\fry-10\fr-1.488095\bord3\be2)\t(125,250,\frx0\fry0\fr2.97619\bord2\be1)}shi
 Dialogue: 52,0:01:05.21,0:01:10.11,WeAreKara,,0,0,0,,{\an2\pos(139.953125,39)\fad(0,300)\fr2.97619\be1\1c&HDD821B&}shi
+Dialogue: 103,0:01:05.21,0:01:05.57,WeAreKara,,0,0,0,,{\an2\pos(170.203125,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr-1.428571\bord3\be2)\t(180,360,\frx0\fry0\fr2.857143\bord2\be1)}ka
 Dialogue: 53,0:01:05.57,0:01:10.13,WeAreKara,,0,0,0,,{\an2\pos(170.203125,39)\fad(0,300)\fr2.857143\be1\1c&HDD821B&}ka
+Dialogue: 104,0:01:05.57,0:01:05.90,WeAreKara,,0,0,0,,{\an2\pos(198.765625,39)\kf33\be1\1c&H9BBCFF&\t(165,297,\1c&HDD821B&)\t(0,165,\frx-30\fry-10\fr-1.071429\bord3\be2)\t(165,330,\frx0\fry0\fr2.142857\bord2\be1)}me
 Dialogue: 54,0:01:05.90,0:01:10.15,WeAreKara,,0,0,0,,{\an2\pos(198.765625,39)\fad(0,300)\fr2.142857\be1\1c&HDD821B&}me
+Dialogue: 105,0:01:05.90,0:01:06.33,WeAreKara,,0,0,0,,{\an2\pos(227.03125,39)\kf43\be1\1c&H9BBCFF&\t(215,387,\1c&HDD821B&)\t(0,215,\frx-30\fry-10\fr-0.714286\bord3\be2)\t(215,430,\frx0\fry0\fr1.428571\bord2\be1)}ta
 Dialogue: 55,0:01:06.33,0:01:10.17,WeAreKara,,0,0,0,,{\an2\pos(227.03125,39)\fad(0,300)\fr1.428571\be1\1c&HDD821B&}ta
+Dialogue: 106,0:01:06.33,0:01:06.66,WeAreKara,,0,0,0,,{\an2\pos(264.492188,39)\kf33\be1\1c&H9BBCFF&\t(165,297,\1c&HDD821B&)\t(0,165,\frx-30\fry-10\fr-0.357143\bord3\be2)\t(165,330,\frx0\fry0\fr0.714286\bord2\be1)}no
 Dialogue: 56,0:01:06.66,0:01:10.19,WeAreKara,,0,0,0,,{\an2\pos(264.492188,39)\fad(0,300)\fr0.714286\be1\1c&HDD821B&}no
+Dialogue: 107,0:01:06.66,0:01:07.20,WeAreKara,,0,0,0,,{\an2\pos(302.640625,39)\kf54\be1\1c&H9BBCFF&\t(270,486,\1c&HDD821B&)\t(0,270,\frx-30\fry-10\fr0\bord3\be2)\t(270,540,\frx0\fry0\fr-0\bord2\be1)}na
 Dialogue: 57,0:01:07.20,0:01:10.21,WeAreKara,,0,0,0,,{\an2\pos(302.640625,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}na
+Dialogue: 108,0:01:07.20,0:01:07.73,WeAreKara,,0,0,0,,{\an2\pos(331.203125,39)\kf53\be1\1c&H9BBCFF&\t(265,477,\1c&HDD821B&)\t(0,265,\frx-30\fry-10\fr0.357143\bord3\be2)\t(265,530,\frx0\fry0\fr-0.714286\bord2\be1)}ra
 Dialogue: 58,0:01:07.73,0:01:10.24,WeAreKara,,0,0,0,,{\an2\pos(331.203125,39)\fad(0,300)\fr-0.714286\be1\1c&HDD821B&}ra
+Dialogue: 109,0:01:07.73,0:01:08.00,WeAreKara,,0,0,0,,{\an2\pos(376.710938,39)\kf27\be1\1c&H9BBCFF&\t(135,243,\1c&HDD821B&)\t(0,135,\frx-30\fry-10\fr0.642857\bord3\be2)\t(135,270,\frx0\fry0\fr-1.285714\bord2\be1)}den
 Dialogue: 59,0:01:08.00,0:01:10.26,WeAreKara,,0,0,0,,{\an2\pos(376.710938,39)\fad(0,300)\fr-1.285714\be1\1c&HDD821B&}den
+Dialogue: 110,0:01:08.00,0:01:08.40,WeAreKara,,0,0,0,,{\an2\pos(408.296875,39)\kf40\be1\1c&H9BBCFF&\t(200,360,\1c&HDD821B&)\t(0,200,\frx-30\fry-10\fr1.071429\bord3\be2)\t(200,400,\frx0\fry0\fr-2.142857\bord2\be1)}se
 Dialogue: 60,0:01:08.40,0:01:10.28,WeAreKara,,0,0,0,,{\an2\pos(408.296875,39)\fad(0,300)\fr-2.142857\be1\1c&HDD821B&}se
+Dialogue: 111,0:01:08.40,0:01:08.77,WeAreKara,,0,0,0,,{\an2\pos(440.085938,39)\kf37\be1\1c&H9BBCFF&\t(185,333,\1c&HDD821B&)\t(0,185,\frx-30\fry-10\fr1.428571\bord3\be2)\t(185,370,\frx0\fry0\fr-2.857143\bord2\be1)}tsu
 Dialogue: 61,0:01:08.77,0:01:10.30,WeAreKara,,0,0,0,,{\an2\pos(440.085938,39)\fad(0,300)\fr-2.857143\be1\1c&HDD821B&}tsu
+Dialogue: 112,0:01:08.77,0:01:09.12,WeAreKara,,0,0,0,,{\an2\pos(484.203125,39)\kf35\be1\1c&H9BBCFF&\t(175,315,\1c&HDD821B&)\t(0,175,\frx-30\fry-10\fr1.785714\bord3\be2)\t(175,350,\frx0\fry0\fr-3.571429\bord2\be1)}ja
 Dialogue: 62,0:01:09.12,0:01:10.32,WeAreKara,,0,0,0,,{\an2\pos(484.203125,39)\fad(0,300)\fr-3.571429\be1\1c&HDD821B&}ja
+Dialogue: 113,0:01:09.12,0:01:09.46,WeAreKara,,0,0,0,,{\an2\pos(522.96875,39)\kf34\be1\1c&H9BBCFF&\t(170,306,\1c&HDD821B&)\t(0,170,\frx-30\fry-10\fr2.142857\bord3\be2)\t(170,340,\frx0\fry0\fr-4.285714\bord2\be1)}na
 Dialogue: 63,0:01:09.46,0:01:10.34,WeAreKara,,0,0,0,,{\an2\pos(522.96875,39)\fad(0,300)\fr-4.285714\be1\1c&HDD821B&}na
+Dialogue: 114,0:01:09.46,0:01:10.57,WeAreKara,,0,0,0,,{\an2\pos(540.617188,39)\kf111\be1\1c&H9BBCFF&\t(555,999,\1c&HDD821B&)\t(0,555,\frx-30\fry-10\fr2.5\bord3\be2)\t(555,1110,\frx0\fry0\fr-5\bord2\be1)}i
 Dialogue: 1,0:01:11.28,0:01:17.40,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}En tus propias tempestades...
 Dialogue: 151,0:01:11.28,0:01:11.58,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(126.328125,43.979555,126.328125,39,0,300)\1c&H8DD2E7&}ko
 Dialogue: 152,0:01:11.30,0:01:12.00,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(146.078125,43.10534,146.078125,39,0,300)\1c&H8DD2E7&}ji
@@ -257,19 +341,33 @@ Dialogue: 161,0:01:11.49,0:01:15.54,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 162,0:01:11.51,0:01:16.10,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(449.148438,35.825429,449.148438,39,0,300)\1c&H8DD2E7&}re
 Dialogue: 163,0:01:11.53,0:01:16.30,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(475.523438,34.092262,475.523438,39,0,300)\1c&H8DD2E7&}ka
 Dialogue: 164,0:01:11.55,0:01:16.50,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(513.28125,35.502484,513.28125,39,0,300)\1c&H8DD2E7&}no
+Dialogue: 101,0:01:11.58,0:01:12.00,WeAreKara,,0,0,0,,{\an2\pos(126.328125,39)\kf42\be1\1c&H9BBCFF&\t(210,378,\1c&HDD821B&)\t(0,210,\frx-30\fry-10\fr-2.142857\bord3\be2)\t(210,420,\frx0\fry0\fr4.285714\bord2\be1)}ko
 Dialogue: 51,0:01:12.00,0:01:17.15,WeAreKara,,0,0,0,,{\an2\pos(126.328125,39)\fad(0,300)\fr4.285714\be1\1c&HDD821B&}ko
+Dialogue: 102,0:01:12.00,0:01:12.40,WeAreKara,,0,0,0,,{\an2\pos(146.078125,39)\kf40\be1\1c&H9BBCFF&\t(200,360,\1c&HDD821B&)\t(0,200,\frx-30\fry-10\fr-1.785714\bord3\be2)\t(200,400,\frx0\fry0\fr3.571429\bord2\be1)}ji
 Dialogue: 52,0:01:12.40,0:01:17.17,WeAreKara,,0,0,0,,{\an2\pos(146.078125,39)\fad(0,300)\fr3.571429\be1\1c&HDD821B&}ji
+Dialogue: 103,0:01:12.40,0:01:12.93,WeAreKara,,0,0,0,,{\an2\pos(161.421875,39)\kf53\be1\1c&H9BBCFF&\t(265,477,\1c&HDD821B&)\t(0,265,\frx-30\fry-10\fr-1.428571\bord3\be2)\t(265,530,\frx0\fry0\fr2.857143\bord2\be1)}n
 Dialogue: 53,0:01:12.93,0:01:17.19,WeAreKara,,0,0,0,,{\an2\pos(161.421875,39)\fad(0,300)\fr2.857143\be1\1c&HDD821B&}n
+Dialogue: 104,0:01:12.93,0:01:13.29,WeAreKara,,0,0,0,,{\an2\pos(192.289063,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr-1.071429\bord3\be2)\t(180,360,\frx0\fry0\fr2.142857\bord2\be1)}te
 Dialogue: 54,0:01:13.29,0:01:17.21,WeAreKara,,0,0,0,,{\an2\pos(192.289063,39)\fad(0,300)\fr2.142857\be1\1c&HDD821B&}te
+Dialogue: 105,0:01:13.29,0:01:13.62,WeAreKara,,0,0,0,,{\an2\pos(214.140625,39)\kf33\be1\1c&H9BBCFF&\t(165,297,\1c&HDD821B&)\t(0,165,\frx-30\fry-10\fr-0.714286\bord3\be2)\t(165,330,\frx0\fry0\fr1.428571\bord2\be1)}ki
 Dialogue: 55,0:01:13.62,0:01:17.23,WeAreKara,,0,0,0,,{\an2\pos(214.140625,39)\fad(0,300)\fr1.428571\be1\1c&HDD821B&}ki
+Dialogue: 106,0:01:13.62,0:01:14.28,WeAreKara,,0,0,0,,{\an2\pos(250.273438,39)\kf66\be1\1c&H9BBCFF&\t(330,594,\1c&HDD821B&)\t(0,330,\frx-30\fry-10\fr-0.357143\bord3\be2)\t(330,660,\frx0\fry0\fr0.714286\bord2\be1)}na
 Dialogue: 56,0:01:14.28,0:01:17.25,WeAreKara,,0,0,0,,{\an2\pos(250.273438,39)\fad(0,300)\fr0.714286\be1\1c&HDD821B&}na
+Dialogue: 107,0:01:14.28,0:01:14.64,WeAreKara,,0,0,0,,{\an2\pos(283.945313,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr0\bord3\be2)\t(180,360,\frx0\fry0\fr-0\bord2\be1)}a
 Dialogue: 57,0:01:14.64,0:01:17.27,WeAreKara,,0,0,0,,{\an2\pos(283.945313,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}a
+Dialogue: 108,0:01:14.64,0:01:14.76,WeAreKara,,0,0,0,,{\an2\pos(305.429688,39)\kf12\be1\1c&H9BBCFF&\t(60,108,\1c&HDD821B&)\t(0,60,\frx-30\fry-10\fr0.142857\bord3\be2)\t(60,120,\frx0\fry0\fr-0.285714\bord2\be1)}ra
 Dialogue: 58,0:01:14.76,0:01:17.30,WeAreKara,,0,0,0,,{\an2\pos(305.429688,39)\fad(0,300)\fr-0.285714\be1\1c&HDD821B&}ra
+Dialogue: 109,0:01:14.76,0:01:14.94,WeAreKara,,0,0,0,,{\an2\pos(335.679688,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr0.428571\bord3\be2)\t(90,180,\frx0\fry0\fr-0.857143\bord2\be1)}shi
 Dialogue: 59,0:01:14.94,0:01:17.32,WeAreKara,,0,0,0,,{\an2\pos(335.679688,39)\fad(0,300)\fr-0.857143\be1\1c&HDD821B&}shi
+Dialogue: 110,0:01:14.94,0:01:15.54,WeAreKara,,0,0,0,,{\an2\pos(380.007813,39)\kf60\be1\1c&H9BBCFF&\t(300,540,\1c&HDD821B&)\t(0,300,\frx-30\fry-10\fr1.071429\bord3\be2)\t(300,600,\frx0\fry0\fr-2.142857\bord2\be1)}wa
 Dialogue: 60,0:01:15.54,0:01:17.34,WeAreKara,,0,0,0,,{\an2\pos(380.007813,39)\fad(0,300)\fr-2.142857\be1\1c&HDD821B&}wa
+Dialogue: 111,0:01:15.54,0:01:16.10,WeAreKara,,0,0,0,,{\an2\pos(422.515625,39)\kf56\be1\1c&H9BBCFF&\t(280,504,\1c&HDD821B&)\t(0,280,\frx-30\fry-10\fr1.428571\bord3\be2)\t(280,560,\frx0\fry0\fr-2.857143\bord2\be1)}da
 Dialogue: 61,0:01:16.10,0:01:17.36,WeAreKara,,0,0,0,,{\an2\pos(422.515625,39)\fad(0,300)\fr-2.857143\be1\1c&HDD821B&}da
+Dialogue: 112,0:01:16.10,0:01:16.30,WeAreKara,,0,0,0,,{\an2\pos(449.148438,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr1.190476\bord3\be2)\t(100,200,\frx0\fry0\fr-2.380952\bord2\be1)}re
 Dialogue: 62,0:01:16.30,0:01:17.38,WeAreKara,,0,0,0,,{\an2\pos(449.148438,39)\fad(0,300)\fr-2.380952\be1\1c&HDD821B&}re
+Dialogue: 113,0:01:16.30,0:01:16.50,WeAreKara,,0,0,0,,{\an2\pos(475.523438,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr1.428571\bord3\be2)\t(100,200,\frx0\fry0\fr-2.857143\bord2\be1)}ka
 Dialogue: 63,0:01:16.50,0:01:17.40,WeAreKara,,0,0,0,,{\an2\pos(475.523438,39)\fad(0,300)\fr-2.857143\be1\1c&HDD821B&}ka
+Dialogue: 114,0:01:16.50,0:01:17.14,WeAreKara,,0,0,0,,{\an2\pos(513.28125,39)\kf64\be1\1c&H9BBCFF&\t(320,576,\1c&HDD821B&)\t(0,320,\frx-30\fry-10\fr2.5\bord3\be2)\t(320,640,\frx0\fry0\fr-5\bord2\be1)}no
 Dialogue: 151,0:01:17.08,0:01:17.38,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(216.726563,43.227473,216.726563,39,0,300)\1c&H8DD2E7&}bi
 Dialogue: 0,0:01:17.12,0:01:22.58,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}...súbete al biorritmo de alguien.
 Dialogue: 152,0:01:17.12,0:01:18.04,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(230.734375,41.989053,230.734375,39,0,300)\1c&H8DD2E7&}o
@@ -279,12 +377,19 @@ Dialogue: 154,0:01:17.20,0:01:19.06,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 155,0:01:17.25,0:01:19.86,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(342.296875,35.205376,342.296875,39,0,300)\1c&H8DD2E7&}no
 Dialogue: 156,0:01:17.29,0:01:20.15,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(374.945313,38.965369,374.945313,39,0,300)\1c&H8DD2E7&}kka
 Dialogue: 157,0:01:17.33,0:01:20.78,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(414.101563,43.255776,414.101563,39,0,300)\1c&H8DD2E7&}tte
+Dialogue: 101,0:01:17.38,0:01:18.04,WeAreKara,,0,0,0,,{\an2\pos(216.726563,39)\kf66\be1\1c&H9BBCFF&\t(330,594,\1c&HDD821B&)\t(0,330,\frx-30\fry-10\fr-1.785714\bord3\be2)\t(330,660,\frx0\fry0\fr3.571429\bord2\be1)}bi
 Dialogue: 51,0:01:18.04,0:01:22.46,WeAreKara,,0,0,0,,{\an2\pos(216.726563,39)\fad(0,300)\fr3.571429\be1\1c&HDD821B&}bi
+Dialogue: 102,0:01:18.04,0:01:18.80,WeAreKara,,0,0,0,,{\an2\pos(230.734375,39)\kf76\be1\1c&H9BBCFF&\t(380,684,\1c&HDD821B&)\t(0,380,\frx-30\fry-10\fr-1.071429\bord3\be2)\t(380,760,\frx0\fry0\fr2.142857\bord2\be1)}o
 Dialogue: 52,0:01:18.80,0:01:22.50,WeAreKara,,0,0,0,,{\an2\pos(230.734375,39)\fad(0,300)\fr2.142857\be1\1c&HDD821B&}o
+Dialogue: 103,0:01:18.80,0:01:19.06,WeAreKara,,0,0,0,,{\an2\pos(255.179688,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr-0.309524\bord3\be2)\t(130,260,\frx0\fry0\fr0.619048\bord2\be1)}rhy
 Dialogue: 53,0:01:19.06,0:01:22.54,WeAreKara,,0,0,0,,{\an2\pos(255.179688,39)\fad(0,300)\fr0.619048\be1\1c&HDD821B&}rhy
+Dialogue: 104,0:01:19.06,0:01:19.86,WeAreKara,,0,0,0,,{\an2\pos(296.726563,39)\kf80\be1\1c&H9BBCFF&\t(400,720,\1c&HDD821B&)\t(0,400,\frx-30\fry-10\fr0.357143\bord3\be2)\t(400,800,\frx0\fry0\fr-0.714286\bord2\be1)}thm
 Dialogue: 54,0:01:19.86,0:01:22.58,WeAreKara,,0,0,0,,{\an2\pos(296.726563,39)\fad(0,300)\fr-0.714286\be1\1c&HDD821B&}thm
+Dialogue: 105,0:01:19.86,0:01:20.15,WeAreKara,,0,0,0,,{\an2\pos(342.296875,39)\kf29\be1\1c&H9BBCFF&\t(145,261,\1c&HDD821B&)\t(0,145,\frx-30\fry-10\fr1.035714\bord3\be2)\t(145,290,\frx0\fry0\fr-2.071429\bord2\be1)}no
 Dialogue: 55,0:01:20.15,0:01:22.63,WeAreKara,,0,0,0,,{\an2\pos(342.296875,39)\fad(0,300)\fr-2.071429\be1\1c&HDD821B&}no
+Dialogue: 106,0:01:20.15,0:01:20.78,WeAreKara,,0,0,0,,{\an2\pos(374.945313,39)\kf63\be1\1c&H9BBCFF&\t(315,567,\1c&HDD821B&)\t(0,315,\frx-30\fry-10\fr1.785714\bord3\be2)\t(315,630,\frx0\fry0\fr-3.571429\bord2\be1)}kka
 Dialogue: 56,0:01:20.78,0:01:22.67,WeAreKara,,0,0,0,,{\an2\pos(374.945313,39)\fad(0,300)\fr-3.571429\be1\1c&HDD821B&}kka
+Dialogue: 107,0:01:20.78,0:01:22.47,WeAreKara,,0,0,0,,{\an2\pos(414.101563,39)\kf169\be1\1c&H9BBCFF&\t(845,1521,\1c&HDD821B&)\t(0,845,\frx-30\fry-10\fr2.5\bord3\be2)\t(845,1690,\frx0\fry0\fr-5\bord2\be1)}tte
 Dialogue: 1,0:01:22.37,0:01:24.66,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}¡Está bien pensar en ellos!
 Dialogue: 151,0:01:22.37,0:01:22.67,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(229.023438,34.482129,229.023438,39,0,300)\1c&H8DD2E7&}o
 Dialogue: 152,0:01:22.40,0:01:22.83,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(247.492188,35.995889,247.492188,39,0,300)\1c&H8DD2E7&}mo
@@ -295,13 +400,21 @@ Dialogue: 155,0:01:22.52,0:01:23.21,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 156,0:01:22.55,0:01:23.37,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(340.65625,43.875412,340.65625,39,0,300)\1c&H8DD2E7&}se
 Dialogue: 157,0:01:22.59,0:01:23.59,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(377.851563,40.823551,377.851563,39,0,300)\1c&H8DD2E7&}ba
 Dialogue: 158,0:01:22.63,0:01:23.72,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(409.429688,36.809914,409.429688,39,0,300)\1c&H8DD2E7&}ii
+Dialogue: 101,0:01:22.67,0:01:22.83,WeAreKara,,0,0,0,,{\an2\pos(229.023438,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr-1\bord3\be2)\t(80,160,\frx0\fry0\fr2\bord2\be1)}o
 Dialogue: 51,0:01:22.83,0:01:24.36,WeAreKara,,0,0,0,,{\an2\pos(229.023438,39)\fad(0,300)\fr2\be1\1c&HDD821B&}o
+Dialogue: 102,0:01:22.83,0:01:22.96,WeAreKara,,0,0,0,,{\an2\pos(247.492188,39)\kf13\be1\1c&H9BBCFF&\t(65,117,\1c&HDD821B&)\t(0,65,\frx-30\fry-10\fr-0.541667\bord3\be2)\t(65,130,\frx0\fry0\fr1.083333\bord2\be1)}mo
 Dialogue: 52,0:01:22.96,0:01:24.39,WeAreKara,,0,0,0,,{\an2\pos(247.492188,39)\fad(0,300)\fr1.083333\be1\1c&HDD821B&}mo
+Dialogue: 103,0:01:22.96,0:01:23.02,WeAreKara,,0,0,0,,{\an2\pos(264.335938,39)\kf6\be1\1c&H9BBCFF&\t(30,54,\1c&HDD821B&)\t(0,30,\frx-30\fry-10\fr-0.125\bord3\be2)\t(30,60,\frx0\fry0\fr0.25\bord2\be1)}i
 Dialogue: 53,0:01:23.02,0:01:24.43,WeAreKara,,0,0,0,,{\an2\pos(264.335938,39)\fad(0,300)\fr0.25\be1\1c&HDD821B&}i
+Dialogue: 104,0:01:23.02,0:01:23.21,WeAreKara,,0,0,0,,{\an2\pos(292.742188,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr0\bord3\be2)\t(95,190,\frx0\fry0\fr-0\bord2\be1)}su
 Dialogue: 54,0:01:23.21,0:01:24.47,WeAreKara,,0,0,0,,{\an2\pos(292.742188,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}su
+Dialogue: 105,0:01:23.21,0:01:23.37,WeAreKara,,0,0,0,,{\an2\pos(317.4375,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr0.333333\bord3\be2)\t(80,160,\frx0\fry0\fr-0.666667\bord2\be1)}go
 Dialogue: 55,0:01:23.37,0:01:24.51,WeAreKara,,0,0,0,,{\an2\pos(317.4375,39)\fad(0,300)\fr-0.666667\be1\1c&HDD821B&}go
+Dialogue: 106,0:01:23.37,0:01:23.59,WeAreKara,,0,0,0,,{\an2\pos(340.65625,39)\kf22\be1\1c&H9BBCFF&\t(110,198,\1c&HDD821B&)\t(0,110,\frx-30\fry-10\fr0.916667\bord3\be2)\t(110,220,\frx0\fry0\fr-1.833333\bord2\be1)}se
 Dialogue: 56,0:01:23.59,0:01:24.54,WeAreKara,,0,0,0,,{\an2\pos(340.65625,39)\fad(0,300)\fr-1.833333\be1\1c&HDD821B&}se
+Dialogue: 107,0:01:23.59,0:01:23.72,WeAreKara,,0,0,0,,{\an2\pos(377.851563,39)\kf13\be1\1c&H9BBCFF&\t(65,117,\1c&HDD821B&)\t(0,65,\frx-30\fry-10\fr0.8125\bord3\be2)\t(65,130,\frx0\fry0\fr-1.625\bord2\be1)}ba
 Dialogue: 57,0:01:23.72,0:01:24.58,WeAreKara,,0,0,0,,{\an2\pos(377.851563,39)\fad(0,300)\fr-1.625\be1\1c&HDD821B&}ba
+Dialogue: 108,0:01:23.72,0:01:24.36,WeAreKara,,0,0,0,,{\an2\pos(409.429688,39)\kf64\be1\1c&H9BBCFF&\t(320,576,\1c&HDD821B&)\t(0,320,\frx-30\fry-10\fr2.5\bord3\be2)\t(320,640,\frx0\fry0\fr-5\bord2\be1)}ii
 Dialogue: 58,0:01:24.36,0:01:24.62,WeAreKara,,0,0,0,,{\an2\pos(409.429688,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}ii
 Dialogue: 0,0:01:25.96,0:01:31.85,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}Reuniendo todos nuestros sueños,
 Dialogue: 151,0:01:25.96,0:01:26.26,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(140.804688,34.070138,140.804688,39,0,300)\1c&H8DD2E7&}a
@@ -317,18 +430,31 @@ Dialogue: 160,0:01:26.16,0:01:29.31,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 161,0:01:26.19,0:01:29.51,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(430.585938,36.891952,430.585938,39,0,300)\1c&H8DD2E7&}a
 Dialogue: 162,0:01:26.21,0:01:29.77,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(457.8125,40.370098,457.8125,39,0,300)\1c&H8DD2E7&}tsu
 Dialogue: 163,0:01:26.23,0:01:30.08,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(492.117188,43.61473,492.117188,39,0,300)\1c&H8DD2E7&}me
+Dialogue: 101,0:01:26.26,0:01:26.39,WeAreKara,,0,0,0,,{\an2\pos(140.804688,39)\kf13\be1\1c&H9BBCFF&\t(65,117,\1c&HDD821B&)\t(0,65,\frx-30\fry-10\fr-0.916667\bord3\be2)\t(65,130,\frx0\fry0\fr1.833333\bord2\be1)}a
 Dialogue: 51,0:01:26.39,0:01:31.55,WeAreKara,,0,0,0,,{\an2\pos(140.804688,39)\fad(0,300)\fr1.833333\be1\1c&HDD821B&}a
+Dialogue: 102,0:01:26.39,0:01:26.53,WeAreKara,,0,0,0,,{\an2\pos(158.0625,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr-0.807692\bord3\be2)\t(70,140,\frx0\fry0\fr1.615385\bord2\be1)}ri
 Dialogue: 52,0:01:26.53,0:01:31.57,WeAreKara,,0,0,0,,{\an2\pos(158.0625,39)\fad(0,300)\fr1.615385\be1\1c&HDD821B&}ri
+Dialogue: 103,0:01:26.53,0:01:26.66,WeAreKara,,0,0,0,,{\an2\pos(188.101563,39)\kf13\be1\1c&H9BBCFF&\t(65,117,\1c&HDD821B&)\t(0,65,\frx-30\fry-10\fr-0.583333\bord3\be2)\t(65,130,\frx0\fry0\fr1.166667\bord2\be1)}tta
 Dialogue: 53,0:01:26.66,0:01:31.59,WeAreKara,,0,0,0,,{\an2\pos(188.101563,39)\fad(0,300)\fr1.166667\be1\1c&HDD821B&}tta
+Dialogue: 104,0:01:26.66,0:01:26.87,WeAreKara,,0,0,0,,{\an2\pos(220.570313,39)\kf21\be1\1c&H9BBCFF&\t(105,189,\1c&HDD821B&)\t(0,105,\frx-30\fry-10\fr-0.673077\bord3\be2)\t(105,210,\frx0\fry0\fr1.346154\bord2\be1)}ke
 Dialogue: 54,0:01:26.87,0:01:31.61,WeAreKara,,0,0,0,,{\an2\pos(220.570313,39)\fad(0,300)\fr1.346154\be1\1c&HDD821B&}ke
+Dialogue: 105,0:01:26.87,0:01:27.36,WeAreKara,,0,0,0,,{\an2\pos(244.734375,39)\kf49\be1\1c&H9BBCFF&\t(245,441,\1c&HDD821B&)\t(0,245,\frx-30\fry-10\fr-0.576923\bord3\be2)\t(245,490,\frx0\fry0\fr1.153846\bord2\be1)}no
 Dialogue: 55,0:01:27.36,0:01:31.64,WeAreKara,,0,0,0,,{\an2\pos(244.734375,39)\fad(0,300)\fr1.153846\be1\1c&HDD821B&}no
+Dialogue: 106,0:01:27.36,0:01:27.72,WeAreKara,,0,0,0,,{\an2\pos(281.8125,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr-0.192308\bord3\be2)\t(180,360,\frx0\fry0\fr0.384615\bord2\be1)}yu
 Dialogue: 56,0:01:27.72,0:01:31.66,WeAreKara,,0,0,0,,{\an2\pos(281.8125,39)\fad(0,300)\fr0.384615\be1\1c&HDD821B&}yu
+Dialogue: 107,0:01:27.72,0:01:27.94,WeAreKara,,0,0,0,,{\an2\pos(309.695313,39)\kf22\be1\1c&H9BBCFF&\t(110,198,\1c&HDD821B&)\t(0,110,\frx-30\fry-10\fr0.141026\bord3\be2)\t(110,220,\frx0\fry0\fr-0.282051\bord2\be1)}me
 Dialogue: 57,0:01:27.94,0:01:31.68,WeAreKara,,0,0,0,,{\an2\pos(309.695313,39)\fad(0,300)\fr-0.282051\be1\1c&HDD821B&}me
+Dialogue: 108,0:01:27.94,0:01:29.16,WeAreKara,,0,0,0,,{\an2\pos(349.734375,39)\kf122\be1\1c&H9BBCFF&\t(610,1098,\1c&HDD821B&)\t(0,610,\frx-30\fry-10\fr0.576923\bord3\be2)\t(610,1220,\frx0\fry0\fr-1.153846\bord2\be1)}wo
 Dialogue: 58,0:01:29.16,0:01:31.71,WeAreKara,,0,0,0,,{\an2\pos(349.734375,39)\fad(0,300)\fr-1.153846\be1\1c&HDD821B&}wo
+Dialogue: 109,0:01:29.16,0:01:29.31,WeAreKara,,0,0,0,,{\an2\pos(389.382813,39)\kf15\be1\1c&H9BBCFF&\t(75,135,\1c&HDD821B&)\t(0,75,\frx-30\fry-10\fr0.480769\bord3\be2)\t(75,150,\frx0\fry0\fr-0.961538\bord2\be1)}ka
 Dialogue: 59,0:01:29.31,0:01:31.73,WeAreKara,,0,0,0,,{\an2\pos(389.382813,39)\fad(0,300)\fr-0.961538\be1\1c&HDD821B&}ka
+Dialogue: 110,0:01:29.31,0:01:29.51,WeAreKara,,0,0,0,,{\an2\pos(413.328125,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr0.897436\bord3\be2)\t(100,200,\frx0\fry0\fr-1.794872\bord2\be1)}ki
 Dialogue: 60,0:01:29.51,0:01:31.75,WeAreKara,,0,0,0,,{\an2\pos(413.328125,39)\fad(0,300)\fr-1.794872\be1\1c&HDD821B&}ki
+Dialogue: 111,0:01:29.51,0:01:29.77,WeAreKara,,0,0,0,,{\an2\pos(430.585938,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr1.5\bord3\be2)\t(130,260,\frx0\fry0\fr-3\bord2\be1)}a
 Dialogue: 61,0:01:29.77,0:01:31.78,WeAreKara,,0,0,0,,{\an2\pos(430.585938,39)\fad(0,300)\fr-3\be1\1c&HDD821B&}a
+Dialogue: 112,0:01:29.77,0:01:30.08,WeAreKara,,0,0,0,,{\an2\pos(457.8125,39)\kf31\be1\1c&H9BBCFF&\t(155,279,\1c&HDD821B&)\t(0,155,\frx-30\fry-10\fr2.115385\bord3\be2)\t(155,310,\frx0\fry0\fr-4.230769\bord2\be1)}tsu
 Dialogue: 62,0:01:30.08,0:01:31.80,WeAreKara,,0,0,0,,{\an2\pos(457.8125,39)\fad(0,300)\fr-4.230769\be1\1c&HDD821B&}tsu
+Dialogue: 113,0:01:30.08,0:01:31.56,WeAreKara,,0,0,0,,{\an2\pos(492.117188,39)\kf148\be1\1c&H9BBCFF&\t(740,1332,\1c&HDD821B&)\t(0,740,\frx-30\fry-10\fr2.5\bord3\be2)\t(740,1480,\frx0\fry0\fr-5\bord2\be1)}me
 Dialogue: 1,0:01:31.51,0:01:37.38,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}partimos en busca de aquello que deseamos.
 Dialogue: 151,0:01:31.51,0:01:31.81,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(102.539063,35.206013,102.539063,39,0,300)\1c&H8DD2E7&}sa
 Dialogue: 152,0:01:31.53,0:01:32.01,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(130.15625,34.000468,130.15625,39,0,300)\1c&H8DD2E7&}ga
@@ -345,19 +471,33 @@ Dialogue: 161,0:01:31.72,0:01:34.43,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 162,0:01:31.74,0:01:34.85,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(462.59375,42.798646,462.59375,39,0,300)\1c&H8DD2E7&}ku
 Dialogue: 163,0:01:31.76,0:01:35.21,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(500.03125,43.815893,500.03125,39,0,300)\1c&H8DD2E7&}no
 Dialogue: 164,0:01:31.78,0:01:35.51,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(537.460938,40.566556,537.460938,39,0,300)\1c&H8DD2E7&}sa
+Dialogue: 101,0:01:31.81,0:01:32.01,WeAreKara,,0,0,0,,{\an2\pos(102.539063,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr-1.428571\bord3\be2)\t(100,200,\frx0\fry0\fr2.857143\bord2\be1)}sa
 Dialogue: 51,0:01:32.01,0:01:37.08,WeAreKara,,0,0,0,,{\an2\pos(102.539063,39)\fad(0,300)\fr2.857143\be1\1c&HDD821B&}sa
+Dialogue: 102,0:01:32.01,0:01:32.12,WeAreKara,,0,0,0,,{\an2\pos(130.15625,39)\kf11\be1\1c&H9BBCFF&\t(55,99,\1c&HDD821B&)\t(0,55,\frx-30\fry-10\fr-0.654762\bord3\be2)\t(55,110,\frx0\fry0\fr1.309524\bord2\be1)}ga
 Dialogue: 52,0:01:32.12,0:01:37.10,WeAreKara,,0,0,0,,{\an2\pos(130.15625,39)\fad(0,300)\fr1.309524\be1\1c&HDD821B&}ga
+Dialogue: 103,0:01:32.12,0:01:32.38,WeAreKara,,0,0,0,,{\an2\pos(160.179688,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr-1.238095\bord3\be2)\t(130,260,\frx0\fry0\fr2.47619\bord2\be1)}shi
 Dialogue: 53,0:01:32.38,0:01:37.12,WeAreKara,,0,0,0,,{\an2\pos(160.179688,39)\fad(0,300)\fr2.47619\be1\1c&HDD821B&}shi
+Dialogue: 104,0:01:32.38,0:01:32.59,WeAreKara,,0,0,0,,{\an2\pos(201.8125,39)\kf21\be1\1c&H9BBCFF&\t(105,189,\1c&HDD821B&)\t(0,105,\frx-30\fry-10\fr-0.75\bord3\be2)\t(105,210,\frx0\fry0\fr1.5\bord2\be1)}mo
 Dialogue: 54,0:01:32.59,0:01:37.14,WeAreKara,,0,0,0,,{\an2\pos(201.8125,39)\fad(0,300)\fr1.5\be1\1c&HDD821B&}mo
+Dialogue: 105,0:01:32.59,0:01:32.77,WeAreKara,,0,0,0,,{\an2\pos(227.359375,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr-0.428571\bord3\be2)\t(90,180,\frx0\fry0\fr0.857143\bord2\be1)}no
 Dialogue: 55,0:01:32.77,0:01:37.16,WeAreKara,,0,0,0,,{\an2\pos(227.359375,39)\fad(0,300)\fr0.857143\be1\1c&HDD821B&}no
+Dialogue: 106,0:01:32.77,0:01:33.07,WeAreKara,,0,0,0,,{\an2\pos(264.796875,39)\kf30\be1\1c&H9BBCFF&\t(150,270,\1c&HDD821B&)\t(0,150,\frx-30\fry-10\fr-0.357143\bord3\be2)\t(150,300,\frx0\fry0\fr0.714286\bord2\be1)}wo
 Dialogue: 56,0:01:33.07,0:01:37.18,WeAreKara,,0,0,0,,{\an2\pos(264.796875,39)\fad(0,300)\fr0.714286\be1\1c&HDD821B&}wo
+Dialogue: 107,0:01:33.07,0:01:33.45,WeAreKara,,0,0,0,,{\an2\pos(304.117188,39)\kf38\be1\1c&H9BBCFF&\t(190,342,\1c&HDD821B&)\t(0,190,\frx-30\fry-10\fr0\bord3\be2)\t(190,380,\frx0\fry0\fr-0\bord2\be1)}sa
 Dialogue: 57,0:01:33.45,0:01:37.20,WeAreKara,,0,0,0,,{\an2\pos(304.117188,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}sa
+Dialogue: 108,0:01:33.45,0:01:33.59,WeAreKara,,0,0,0,,{\an2\pos(331.734375,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr0.166667\bord3\be2)\t(70,140,\frx0\fry0\fr-0.333333\bord2\be1)}ga
 Dialogue: 58,0:01:33.59,0:01:37.23,WeAreKara,,0,0,0,,{\an2\pos(331.734375,39)\fad(0,300)\fr-0.333333\be1\1c&HDD821B&}ga
+Dialogue: 109,0:01:33.59,0:01:34.15,WeAreKara,,0,0,0,,{\an2\pos(361.757813,39)\kf56\be1\1c&H9BBCFF&\t(280,504,\1c&HDD821B&)\t(0,280,\frx-30\fry-10\fr0.714286\bord3\be2)\t(280,560,\frx0\fry0\fr-1.428571\bord2\be1)}shi
 Dialogue: 59,0:01:34.15,0:01:37.25,WeAreKara,,0,0,0,,{\an2\pos(361.757813,39)\fad(0,300)\fr-1.428571\be1\1c&HDD821B&}shi
+Dialogue: 110,0:01:34.15,0:01:34.43,WeAreKara,,0,0,0,,{\an2\pos(399.96875,39)\kf28\be1\1c&H9BBCFF&\t(140,252,\1c&HDD821B&)\t(0,140,\frx-30\fry-10\fr1\bord3\be2)\t(140,280,\frx0\fry0\fr-2\bord2\be1)}ni
 Dialogue: 60,0:01:34.43,0:01:37.27,WeAreKara,,0,0,0,,{\an2\pos(399.96875,39)\fad(0,300)\fr-2\be1\1c&HDD821B&}ni
+Dialogue: 111,0:01:34.43,0:01:34.85,WeAreKara,,0,0,0,,{\an2\pos(435.421875,39)\kf42\be1\1c&H9BBCFF&\t(210,378,\1c&HDD821B&)\t(0,210,\frx-30\fry-10\fr1.428571\bord3\be2)\t(210,420,\frx0\fry0\fr-2.857143\bord2\be1)}yu
 Dialogue: 61,0:01:34.85,0:01:37.29,WeAreKara,,0,0,0,,{\an2\pos(435.421875,39)\fad(0,300)\fr-2.857143\be1\1c&HDD821B&}yu
+Dialogue: 112,0:01:34.85,0:01:35.21,WeAreKara,,0,0,0,,{\an2\pos(462.59375,39)\kf36\be1\1c&H9BBCFF&\t(180,324,\1c&HDD821B&)\t(0,180,\frx-30\fry-10\fr1.785714\bord3\be2)\t(180,360,\frx0\fry0\fr-3.571429\bord2\be1)}ku
 Dialogue: 62,0:01:35.21,0:01:37.31,WeAreKara,,0,0,0,,{\an2\pos(462.59375,39)\fad(0,300)\fr-3.571429\be1\1c&HDD821B&}ku
+Dialogue: 113,0:01:35.21,0:01:35.51,WeAreKara,,0,0,0,,{\an2\pos(500.03125,39)\kf30\be1\1c&H9BBCFF&\t(150,270,\1c&HDD821B&)\t(0,150,\frx-30\fry-10\fr2.142857\bord3\be2)\t(150,300,\frx0\fry0\fr-4.285714\bord2\be1)}no
 Dialogue: 63,0:01:35.51,0:01:37.33,WeAreKara,,0,0,0,,{\an2\pos(500.03125,39)\fad(0,300)\fr-4.285714\be1\1c&HDD821B&}no
+Dialogue: 114,0:01:35.51,0:01:37.08,WeAreKara,,0,0,0,,{\an2\pos(537.460938,39)\kf157\be1\1c&H9BBCFF&\t(785,1413,\1c&HDD821B&)\t(0,785,\frx-30\fry-10\fr2.5\bord3\be2)\t(785,1570,\frx0\fry0\fr-5\bord2\be1)}sa
 Dialogue: 64,0:01:37.08,0:01:37.35,WeAreKara,,0,0,0,,{\an2\pos(537.460938,39)\fad(0,300)\fr-5\be1\1c&HDD821B&}sa
 Dialogue: 0,0:01:37.22,0:01:40.94,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}Con una moneda en el bolsillo, dime:
 Dialogue: 151,0:01:37.22,0:01:37.52,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(197.375,37.354065,197.375,39,0,300)\1c&H8DD2E7&}po
@@ -370,18 +510,28 @@ Dialogue: 157,0:01:37.40,0:01:39.84,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 158,0:01:37.43,0:01:40.30,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(384.164063,43.355939,384.164063,39,0,300)\1c&H8DD2E7&}so
 Dialogue: 159,0:01:37.46,0:01:40.57,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(407.609375,41.146961,407.609375,39,0,300)\1c&H8DD2E7&}re
 Dialogue: 160,0:01:37.49,0:01:40.71,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(442.882813,36.692716,442.882813,39,0,300)\1c&H8DD2E7&}to
+Dialogue: 101,0:01:37.52,0:01:37.70,WeAreKara,,0,0,0,,{\an2\pos(197.375,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr-1.2\bord3\be2)\t(90,180,\frx0\fry0\fr2.4\bord2\be1)}po
 Dialogue: 51,0:01:37.70,0:01:40.90,WeAreKara,,0,0,0,,{\an2\pos(197.375,39)\fad(0,300)\fr2.4\be1\1c&HDD821B&}po
+Dialogue: 102,0:01:37.70,0:01:38.02,WeAreKara,,0,0,0,,{\an2\pos(226.859375,39)\kf32\be1\1c&H9BBCFF&\t(160,288,\1c&HDD821B&)\t(0,160,\frx-30\fry-10\fr-1.5\bord3\be2)\t(160,320,\frx0\fry0\fr3\bord2\be1)}cke
 Dialogue: 52,0:01:38.02,0:01:40.93,WeAreKara,,0,0,0,,{\an2\pos(226.859375,39)\fad(0,300)\fr3\be1\1c&HDD821B&}cke
+Dialogue: 103,0:01:38.02,0:01:38.62,WeAreKara,,0,0,0,,{\an2\pos(251.289063,39)\kf60\be1\1c&H9BBCFF&\t(300,540,\1c&HDD821B&)\t(0,300,\frx-30\fry-10\fr-1\bord3\be2)\t(300,600,\frx0\fry0\fr2\bord2\be1)}t
 Dialogue: 53,0:01:38.62,0:01:40.96,WeAreKara,,0,0,0,,{\an2\pos(251.289063,39)\fad(0,300)\fr2\be1\1c&HDD821B&}t
+Dialogue: 104,0:01:38.62,0:01:39.16,WeAreKara,,0,0,0,,{\an2\pos(281.351563,39)\kf54\be1\1c&H9BBCFF&\t(270,486,\1c&HDD821B&)\t(0,270,\frx-30\fry-10\fr-0.5\bord3\be2)\t(270,540,\frx0\fry0\fr1\bord2\be1)}no
 Dialogue: 54,0:01:39.16,0:01:40.99,WeAreKara,,0,0,0,,{\an2\pos(281.351563,39)\fad(0,300)\fr1\be1\1c&HDD821B&}no
+Dialogue: 105,0:01:39.16,0:01:39.45,WeAreKara,,0,0,0,,{\an2\pos(315.570313,39)\kf29\be1\1c&H9BBCFF&\t(145,261,\1c&HDD821B&)\t(0,145,\frx-30\fry-10\fr0\bord3\be2)\t(145,290,\frx0\fry0\fr-0\bord2\be1)}co
 Dialogue: 55,0:01:39.45,0:01:41.02,WeAreKara,,0,0,0,,{\an2\pos(315.570313,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}co
+Dialogue: 106,0:01:39.45,0:01:39.84,WeAreKara,,0,0,0,,{\an2\pos(336.367188,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr0.5\bord3\be2)\t(195,390,\frx0\fry0\fr-1\bord2\be1)}in
 Dialogue: 56,0:01:39.84,0:01:41.05,WeAreKara,,0,0,0,,{\an2\pos(336.367188,39)\fad(0,300)\fr-1\be1\1c&HDD821B&}in
+Dialogue: 107,0:01:39.84,0:01:40.30,WeAreKara,,0,0,0,,{\an2\pos(353.914063,39)\kf46\be1\1c&H9BBCFF&\t(230,414,\1c&HDD821B&)\t(0,230,\frx-30\fry-10\fr1\bord3\be2)\t(230,460,\frx0\fry0\fr-2\bord2\be1)\fnShowcard Gothic},
 Dialogue: 57,0:01:40.30,0:01:41.08,WeAreKara,,0,0,0,,{\an2\pos(353.914063,39)\fad(0,300)\fr-2\be1\1c&HDD821B&\fnShowcard Gothic},
+Dialogue: 108,0:01:40.30,0:01:40.57,WeAreKara,,0,0,0,,{\an2\pos(384.164063,39)\kf27\be1\1c&H9BBCFF&\t(135,243,\1c&HDD821B&)\t(0,135,\frx-30\fry-10\fr1.35\bord3\be2)\t(135,270,\frx0\fry0\fr-2.7\bord2\be1)}so
 Dialogue: 58,0:01:40.57,0:01:41.11,WeAreKara,,0,0,0,,{\an2\pos(384.164063,39)\fad(0,300)\fr-2.7\be1\1c&HDD821B&}so
+Dialogue: 109,0:01:40.57,0:01:40.71,WeAreKara,,0,0,0,,{\an2\pos(407.609375,39)\kf14\be1\1c&H9BBCFF&\t(70,126,\1c&HDD821B&)\t(0,70,\frx-30\fry-10\fr0.933333\bord3\be2)\t(70,140,\frx0\fry0\fr-1.866667\bord2\be1)}re
 Dialogue: 151,0:01:40.60,0:01:40.90,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(189.40625,40.870621,189.40625,39,0,300)\1c&H8DD2E7&}you
 Dialogue: 152,0:01:40.63,0:01:41.05,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(242.851563,43.888217,242.851563,39,0,300)\1c&H8DD2E7&}wan
 Dialogue: 153,0:01:40.67,0:01:41.31,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(280.773438,40.790131,280.773438,39,0,300)\1c&H8DD2E7&}na
 Dialogue: 59,0:01:40.71,0:01:41.14,WeAreKara,,0,0,0,,{\an2\pos(407.609375,39)\fad(0,300)\fr-1.866667\be1\1c&HDD821B&}re
+Dialogue: 110,0:01:40.71,0:01:40.89,WeAreKara,,0,0,0,,{\an2\pos(442.882813,39)\kf18\be1\1c&H9BBCFF&\t(90,162,\1c&HDD821B&)\t(0,90,\frx-30\fry-10\fr1.5\bord3\be2)\t(90,180,\frx0\fry0\fr-3\bord2\be1)}to
 Dialogue: 154,0:01:40.71,0:01:41.51,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(318.6875,36.068699,318.6875,39,0,300)\1c&H8DD2E7&}be
 Dialogue: 1,0:01:40.73,0:01:43.56,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}¿quieres ser mi amigo?
 Dialogue: 155,0:01:40.75,0:01:41.77,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(357.328125,34.011301,357.328125,39,0,300)\1c&H8DD2E7&}my
@@ -389,13 +539,21 @@ Dialogue: 156,0:01:40.78,0:01:42.08,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 157,0:01:40.82,0:01:42.47,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(434.578125,41.479416,434.578125,39,0,300)\1c&H8DD2E7&}end
 Dialogue: 158,0:01:40.86,0:01:43.02,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(461.5,43.701762,461.5,39,0,300)\1c&H8DD2E7&\fnShowcard Gothic}?
 Dialogue: 60,0:01:40.89,0:01:41.17,WeAreKara,,0,0,0,,{\an2\pos(442.882813,39)\fad(0,300)\fr-3\be1\1c&HDD821B&}to
+Dialogue: 101,0:01:40.90,0:01:41.05,WeAreKara,,0,0,0,,{\an2\pos(189.40625,39)\kf15\be1\1c&H9BBCFF&\t(75,135,\1c&HDD821B&)\t(0,75,\frx-30\fry-10\fr-0.9375\bord3\be2)\t(75,150,\frx0\fry0\fr1.875\bord2\be1)}you
 Dialogue: 51,0:01:41.05,0:01:43.26,WeAreKara,,0,0,0,,{\an2\pos(189.40625,39)\fad(0,300)\fr1.875\be1\1c&HDD821B&}you
+Dialogue: 102,0:01:41.05,0:01:41.31,WeAreKara,,0,0,0,,{\an2\pos(242.851563,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr-1.083333\bord3\be2)\t(130,260,\frx0\fry0\fr2.166667\bord2\be1)}wan
 Dialogue: 52,0:01:41.31,0:01:43.29,WeAreKara,,0,0,0,,{\an2\pos(242.851563,39)\fad(0,300)\fr2.166667\be1\1c&HDD821B&}wan
+Dialogue: 103,0:01:41.31,0:01:41.51,WeAreKara,,0,0,0,,{\an2\pos(280.773438,39)\kf20\be1\1c&H9BBCFF&\t(100,180,\1c&HDD821B&)\t(0,100,\frx-30\fry-10\fr-0.416667\bord3\be2)\t(100,200,\frx0\fry0\fr0.833333\bord2\be1)}na
 Dialogue: 53,0:01:41.51,0:01:43.33,WeAreKara,,0,0,0,,{\an2\pos(280.773438,39)\fad(0,300)\fr0.833333\be1\1c&HDD821B&}na
+Dialogue: 104,0:01:41.51,0:01:41.77,WeAreKara,,0,0,0,,{\an2\pos(318.6875,39)\kf26\be1\1c&H9BBCFF&\t(130,234,\1c&HDD821B&)\t(0,130,\frx-30\fry-10\fr0\bord3\be2)\t(130,260,\frx0\fry0\fr-0\bord2\be1)}be
 Dialogue: 54,0:01:41.77,0:01:43.37,WeAreKara,,0,0,0,,{\an2\pos(318.6875,39)\fad(0,300)\fr-0\be1\1c&HDD821B&}be
+Dialogue: 105,0:01:41.77,0:01:42.08,WeAreKara,,0,0,0,,{\an2\pos(357.328125,39)\kf31\be1\1c&H9BBCFF&\t(155,279,\1c&HDD821B&)\t(0,155,\frx-30\fry-10\fr0.625\bord3\be2)\t(155,310,\frx0\fry0\fr-1.25\bord2\be1)}my
 Dialogue: 55,0:01:42.08,0:01:43.41,WeAreKara,,0,0,0,,{\an2\pos(357.328125,39)\fad(0,300)\fr-1.25\be1\1c&HDD821B&}my
+Dialogue: 106,0:01:42.08,0:01:42.47,WeAreKara,,0,0,0,,{\an2\pos(399.640625,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr1.25\bord3\be2)\t(195,390,\frx0\fry0\fr-2.5\bord2\be1)}fri
 Dialogue: 56,0:01:42.47,0:01:43.44,WeAreKara,,0,0,0,,{\an2\pos(399.640625,39)\fad(0,300)\fr-2.5\be1\1c&HDD821B&}fri
+Dialogue: 107,0:01:42.47,0:01:43.02,WeAreKara,,0,0,0,,{\an2\pos(434.578125,39)\kf55\be1\1c&H9BBCFF&\t(275,495,\1c&HDD821B&)\t(0,275,\frx-30\fry-10\fr1.875\bord3\be2)\t(275,550,\frx0\fry0\fr-3.75\bord2\be1)}end
 Dialogue: 57,0:01:43.02,0:01:43.48,WeAreKara,,0,0,0,,{\an2\pos(434.578125,39)\fad(0,300)\fr-3.75\be1\1c&HDD821B&}end
+Dialogue: 108,0:01:43.02,0:01:43.27,WeAreKara,,0,0,0,,{\an2\pos(461.5,39)\kf25\be1\1c&H9BBCFF&\t(125,225,\1c&HDD821B&)\t(0,125,\frx-30\fry-10\fr2.083333\bord3\be2)\t(125,250,\frx0\fry0\fr-4.166667\bord2\be1)\fnShowcard Gothic}?
 Dialogue: 58,0:01:43.27,0:01:43.52,WeAreKara,,0,0,0,,{\an2\pos(461.5,39)\fad(0,300)\fr-4.166667\be1\1c&HDD821B&\fnShowcard Gothic}?
 Dialogue: 0,0:01:43.52,0:01:48.58,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}¡Estamos, estamos en una travesía!
 Dialogue: 151,0:01:43.52,0:01:43.82,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(150.921875,37.162652,150.921875,39,0,300)\1c&H8DD2E7&}we
@@ -407,21 +565,33 @@ Dialogue: 156,0:01:43.68,0:01:46.33,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(
 Dialogue: 157,0:01:43.72,0:01:46.49,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(389.335938,36.971217,389.335938,39,0,300)\1c&H8DD2E7&}the
 Dialogue: 158,0:01:43.75,0:01:46.65,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(454.40625,43.798215,454.40625,39,0,300)\1c&H8DD2E7&}cruise
 Dialogue: 159,0:01:43.78,0:01:48.05,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(496.351563,42.436396,496.351563,39,0,300)\1c&H8DD2E7&\fnShowcard Gothic\fnShowcard Gothic}!
+Dialogue: 101,0:01:43.82,0:01:44.32,WeAreKara,,0,0,0,,{\an2\pos(150.921875,39)\kf50\be1\1c&H9BBCFF&\t(250,450,\1c&HDD821B&)\t(0,250,\frx-30\fry-10\fr-1.944444\bord3\be2)\t(250,500,\frx0\fry0\fr3.888889\bord2\be1)}we
 Dialogue: 51,0:01:44.32,0:01:48.28,WeAreKara,,0,0,0,,{\an2\pos(150.921875,39)\fad(0,300)\fr3.888889\be1\1c&HDD821B&}we
+Dialogue: 102,0:01:44.32,0:01:45.10,WeAreKara,,0,0,0,,{\an2\pos(196.976563,39)\kf78\be1\1c&H9BBCFF&\t(390,702,\1c&HDD821B&)\t(0,390,\frx-30\fry-10\fr-1.388889\bord3\be2)\t(390,780,\frx0\fry0\fr2.777778\bord2\be1)}are
 Dialogue: 52,0:01:45.10,0:01:48.31,WeAreKara,,0,0,0,,{\an2\pos(196.976563,39)\fad(0,300)\fr2.777778\be1\1c&HDD821B&}are
+Dialogue: 103,0:01:45.10,0:01:45.29,WeAreKara,,0,0,0,,{\an2\pos(223.960938,39)\kf19\be1\1c&H9BBCFF&\t(95,171,\1c&HDD821B&)\t(0,95,\frx-30\fry-10\fr-0.527778\bord3\be2)\t(95,190,\frx0\fry0\fr1.055556\bord2\be1)\fnShowcard Gothic},
 Dialogue: 53,0:01:45.29,0:01:48.34,WeAreKara,,0,0,0,,{\an2\pos(223.960938,39)\fad(0,300)\fr1.055556\be1\1c&HDD821B&\fnShowcard Gothic},
+Dialogue: 104,0:01:45.29,0:01:45.78,WeAreKara,,0,0,0,,{\an2\pos(257.625,39)\kf49\be1\1c&H9BBCFF&\t(245,441,\1c&HDD821B&)\t(0,245,\frx-30\fry-10\fr-0.277778\bord3\be2)\t(245,490,\frx0\fry0\fr0.555556\bord2\be1)}we
 Dialogue: 54,0:01:45.78,0:01:48.38,WeAreKara,,0,0,0,,{\an2\pos(257.625,39)\fad(0,300)\fr0.555556\be1\1c&HDD821B&}we
+Dialogue: 105,0:01:45.78,0:01:46.33,WeAreKara,,0,0,0,,{\an2\pos(303.679688,39)\kf55\be1\1c&H9BBCFF&\t(275,495,\1c&HDD821B&)\t(0,275,\frx-30\fry-10\fr0.277778\bord3\be2)\t(275,550,\frx0\fry0\fr-0.555556\bord2\be1)}are
 Dialogue: 55,0:01:46.33,0:01:48.41,WeAreKara,,0,0,0,,{\an2\pos(303.679688,39)\fad(0,300)\fr-0.555556\be1\1c&HDD821B&}are
+Dialogue: 106,0:01:46.33,0:01:46.49,WeAreKara,,0,0,0,,{\an2\pos(347.039063,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr0.444444\bord3\be2)\t(80,160,\frx0\fry0\fr-0.888889\bord2\be1)}on
 Dialogue: 56,0:01:46.49,0:01:48.44,WeAreKara,,0,0,0,,{\an2\pos(347.039063,39)\fad(0,300)\fr-0.888889\be1\1c&HDD821B&}on
+Dialogue: 107,0:01:46.49,0:01:46.65,WeAreKara,,0,0,0,,{\an2\pos(389.335938,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr0.740741\bord3\be2)\t(80,160,\frx0\fry0\fr-1.481481\bord2\be1)}the
 Dialogue: 57,0:01:46.65,0:01:48.48,WeAreKara,,0,0,0,,{\an2\pos(389.335938,39)\fad(0,300)\fr-1.481481\be1\1c&HDD821B&}the
+Dialogue: 108,0:01:46.65,0:01:48.05,WeAreKara,,0,0,0,,{\an2\pos(454.40625,39)\kf140\be1\1c&H9BBCFF&\t(700,1260,\1c&HDD821B&)\t(0,700,\frx-30\fry-10\fr1.944444\bord3\be2)\t(700,1400,\frx0\fry0\fr-3.888889\bord2\be1)}cruise
 Dialogue: 58,0:01:48.05,0:01:48.51,WeAreKara,,0,0,0,,{\an2\pos(454.40625,39)\fad(0,300)\fr-3.888889\be1\1c&HDD821B&}cruise
+Dialogue: 109,0:01:48.05,0:01:48.28,WeAreKara,,0,0,0,,{\an2\pos(496.351563,39)\kf23\be1\1c&H9BBCFF&\t(115,207,\1c&HDD821B&)\t(0,115,\frx-30\fry-10\fr1.916667\bord3\be2)\t(115,230,\frx0\fry0\fr-3.833333\bord2\be1)\fnShowcard Gothic\fnShowcard Gothic}!
 Dialogue: 59,0:01:48.28,0:01:48.54,WeAreKara,,0,0,0,,{\an2\pos(496.351563,39)\fad(0,300)\fr-3.833333\be1\1c&HDD821B&\fnShowcard Gothic\fnShowcard Gothic}!
 Dialogue: 1,0:01:48.77,0:01:50.09,WeAreTrad,,0,0,0,,{\fad(300,300)\be1}¡Estamos!
 Dialogue: 151,0:01:48.77,0:01:49.07,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(287.117188,41.044871,287.117188,39,0,300)\1c&H8DD2E7&}we
 Dialogue: 152,0:01:48.87,0:01:49.46,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(333.171875,35.46807,333.171875,39,0,300)\1c&H8DD2E7&}are
 Dialogue: 153,0:01:48.97,0:01:49.73,WeAreKara,,0,0,0,,{\an2\fad(300,0)\be1\move(360.15625,34.015979,360.15625,39,0,300)\1c&H8DD2E7&\fnShowcard Gothic}!
+Dialogue: 101,0:01:49.07,0:01:49.46,WeAreKara,,0,0,0,,{\an2\pos(287.117188,39)\kf39\be1\1c&H9BBCFF&\t(195,351,\1c&HDD821B&)\t(0,195,\frx-30\fry-10\fr-0.833333\bord3\be2)\t(195,390,\frx0\fry0\fr1.666667\bord2\be1)}we
 Dialogue: 51,0:01:49.46,0:01:49.89,WeAreKara,,0,0,0,,{\an2\pos(287.117188,39)\fad(0,300)\fr1.666667\be1\1c&HDD821B&}we
+Dialogue: 102,0:01:49.46,0:01:49.73,WeAreKara,,0,0,0,,{\an2\pos(333.171875,39)\kf27\be1\1c&H9BBCFF&\t(135,243,\1c&HDD821B&)\t(0,135,\frx-30\fry-10\fr0.75\bord3\be2)\t(135,270,\frx0\fry0\fr-1.5\bord2\be1)}are
 Dialogue: 52,0:01:49.73,0:01:49.99,WeAreKara,,0,0,0,,{\an2\pos(333.171875,39)\fad(0,300)\fr-1.5\be1\1c&HDD821B&}are
+Dialogue: 103,0:01:49.73,0:01:49.89,WeAreKara,,0,0,0,,{\an2\pos(360.15625,39)\kf16\be1\1c&H9BBCFF&\t(80,144,\1c&HDD821B&)\t(0,80,\frx-30\fry-10\fr1.333333\bord3\be2)\t(80,160,\frx0\fry0\fr-2.666667\bord2\be1)\fnShowcard Gothic}!
 Dialogue: 53,0:01:49.89,0:01:50.09,WeAreKara,,0,0,0,,{\an2\pos(360.15625,39)\fad(0,300)\fr-2.666667\be1\1c&HDD821B&\fnShowcard Gothic}!
 Dialogue: 0,0:01:50.33,0:01:53.46,Title-480p,,0,0,0,,{\fad(460,0)}Paralelismos
 Dialogue: 0,0:01:56.97,0:01:58.06,OP Normal2,,0,0,0,,{\be0.5}¡Capitán Smoker!
