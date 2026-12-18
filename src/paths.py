@@ -34,7 +34,7 @@ EXTERNAL_INDEX = os.path.join(EXTERNAL_DIR, "index.json")
 EXTERNAL_STATE = os.path.join(BASE_DIR, "meta", "external.json")
 
 # Bump when the converter changes: forces one full rebuild so old files cannot stay stale.
-CONVERTER_VERSION = 10
+CONVERTER_VERSION = 12
 
 CONFIG_URL = "https://raw.githubusercontent.com/6ip/onepace-streams/refs/heads/main/config.json"
 

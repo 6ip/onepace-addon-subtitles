@@ -18,7 +18,9 @@ MPV_WARN  = re.compile(r"mpv\.?io", re.I)
 TIME      = re.compile(r"^(\d+):(\d\d):(\d\d)\.(\d\d)$")
 
 TAG_BLOCK     = re.compile(r"\{[^}]*\}")
-TEMPLATE_CODE = re.compile(r"(^\s*(code|template|mixin|once)\b)|(\$[a-z]+)|(!.*!)", re.I)
+TEMPLATE_CODE = re.compile(r"(^\s*(code|template|mixin|once)\b)|(\$[a-z]+)", re.I)
+# the templater declares itself in Effect; a lyric there says only karaoke or kara
+TEMPLATE_EFFECT = re.compile(r"code|template|mixin|once|retime|fx", re.I)
 TILED         = re.compile(r"\\(?:pos|move|clip|iclip|org)\b|\{\s*=\s*\d+\s*\}", re.I)
 SONG_STYLE    = re.compile(r"karaoke|romaji|lyric|translation", re.I)
 NOT_SONG      = re.compile(
@@ -198,16 +200,23 @@ def _promotable(src, servable):
                 continue
             if TEMPLATE_CODE.search(text) or TEMPLATE_CODE.search(name):
                 continue
+            if TEMPLATE_EFFECT.search(f[8]):
+                continue
             # \pos on a lyric means the templater split it into per-syllable tiles
             if TILED.search(text):
                 continue
             if SONG_STYLE.search(style) and not NOT_SONG.search(style):
                 song.append((start, end, style, text))
 
-    keep = set()
-    for start, end, style, text in song:
+    keep, taken = set(), []
+    for start, end, style, text in sorted(song):
         if any(b > start and a < end for a, b in dialogue):
             continue
+        words = TAG_BLOCK.sub("", text).replace("\\N", " ").strip()
+        # one lyric is written once per colour layer; drawing them all stacks copies
+        if any(w == words and b > start and a < end for a, b, w in taken):
+            continue
+        taken.append((start, end, words))
         keep.add((start, style, text.rstrip()))
     return keep
 

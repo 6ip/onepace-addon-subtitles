@@ -396,6 +396,25 @@ def test_a_repeated_song_comment_is_promoted_once():
     assert out.count("Dialogue: 0,0:03:12.14") == 1
 
 
+def test_colour_layers_of_one_lyric_are_promoted_once():
+    out, _, st = promo([
+        "Comment: 0,0:02:13.14,0:02:23.83,Translation,,0,0,0,karaoke,grow much stronger\n",
+        "Comment: 0,0:02:14.02,0:02:23.83,Translation Dark,,0,0,0,karaoke,grow much stronger\n",
+        "Comment: 0,0:02:15.02,0:02:23.83,Translation Red,,0,0,0,karaoke,grow much stronger\n",
+    ])
+    assert st["promoted"] == 1
+    assert out.count("grow much stronger") == 3
+    assert out.count("Dialogue: 0,0:02:13.14") == 1
+
+
+def test_a_refrain_sung_twice_is_promoted_twice():
+    out, _, st = promo([
+        "Comment: 0,0:02:13.14,0:02:15.00,Translation,,0,0,0,karaoke,sail on\n",
+        "Comment: 0,0:03:40.00,0:03:42.00,Translation,,0,0,0,karaoke,sail on\n",
+    ])
+    assert st["promoted"] == 2
+
+
 def test_promotion_is_skipped_when_the_font_is_unservable():
     out, _, st = promo([
         "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,{\\k34}Ha\n",
@@ -420,3 +439,24 @@ def test_a_promoted_line_suppresses_the_template_lyrics():
         assert "Template lyric" not in out
     finally:
         fonts._INDEX.clear(); fonts._INDEX.update(saved)
+
+
+def test_a_templater_directive_is_never_promoted():
+    # Aegisub declares itself in Effect: code / template / mixin / once
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,code once,"
+        "{\\k34}fx12()\n",
+        "Comment: 0,0:03:16.00,0:03:18.00,Karaoke,,0,0,0,mixin syl t_actor petals,"
+        "{\\k34}spark\n",
+    ])
+    assert st["promoted"] == 0
+
+
+def test_exclamation_marks_do_not_look_like_template_code():
+    # "!...!" is the templater's inline Lua, but a lyric may hold two of them
+    out, _, st = promo([
+        "Comment: 0,0:03:12.14,0:03:15.14,Translation,,0,0,0,karaoke,"
+        "grow, grow and grow much stronger! (Yeah!)\n",
+    ])
+    assert st["promoted"] == 1
+    assert "grow much stronger! (Yeah!)" in out
