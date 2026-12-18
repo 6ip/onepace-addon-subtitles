@@ -3,7 +3,7 @@
 libass matches a font by the name in its name table, not by its filename, so an
 8.3 name (SHOWG.TTF) or an edited one (playboy_edit.ttf) is unreachable without
 this map. Needs fontTools and a local clone, so it runs here, not in CI; the
-result is committed as meta/font_names.json.
+result is committed as meta/fonts/font_names.json.
 
     python tools/build_font_names.py <path-to-one-pace-public-subtitles>
 """
@@ -16,7 +16,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.convert.fonts import FONT_EXT, _norm
-from src.paths import FONT_NAMES_FILE
+from src.paths import FONT_NAMES_FILE, LOCAL_FONTS_DIR, LOCAL_FONTS_PREFIX
 
 # 1 = family, 4 = full name, 16 = typographic family
 NAME_IDS = (1, 4, 16)
@@ -67,8 +67,16 @@ def main(root):
                 rel = os.path.relpath(full, root).replace("\\", "/")
                 # subs.py sees tree paths, which carry the repo's own main/ prefix
                 found.append((full, rel if rel.startswith("main/") else "main/" + rel))
+    upstream = len(found)
+    # our own fonts need the same treatment: a downloaded file rarely declares
+    # the family under the name we saved it as
+    for name in sorted(os.listdir(LOCAL_FONTS_DIR)) if os.path.isdir(LOCAL_FONTS_DIR) else []:
+        if name.lower().endswith(FONT_EXT):
+            found.append((os.path.join(LOCAL_FONTS_DIR, name),
+                          LOCAL_FONTS_PREFIX + name))
     found.sort(key=lambda x: x[1])
-    print("[+] %d font files under %s" % (len(found), root))
+    print("[+] %d upstream font files, %d in meta/fonts"
+          % (upstream, len(found) - upstream))
 
     names = {}
     for full, rel in found:
@@ -76,11 +84,15 @@ def main(root):
             names.setdefault(key, []).append(rel)
 
     digest = hashlib.sha1(
-        "\n".join(rel for _, rel in found).encode("utf-8")).hexdigest()
+        "\n".join(rel for _, rel in found
+                  if not rel.startswith(LOCAL_FONTS_PREFIX)).encode("utf-8")).hexdigest()
     payload = {
         "_comment": "Family name inside each font file; built by "
                     "tools/build_font_names.py. Keys are normalised.",
-        "_font_files": len(found),
+        "_font_files": sum(1 for _, rel in found
+                           if not rel.startswith(LOCAL_FONTS_PREFIX)),
+        "_local_files": sum(1 for _, rel in found
+                            if rel.startswith(LOCAL_FONTS_PREFIX)),
         "_paths_sha1": digest,
         "names": {k: sorted(set(v)) for k, v in sorted(names.items())},
     }

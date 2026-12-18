@@ -123,6 +123,11 @@ def main():
 
     print(f"[+] Indexed {fonts.build_index(tree_data.get('tree', []))} upstream fonts "
           f"by filename, {fonts.index_names()} by the name inside the file.")
+    if fonts.index_local() or fonts.index_aliases():
+        print(f"[+] {fonts.index_local()} self-hosted font(s) in meta/fonts, "
+              f"{fonts.index_aliases()} substitution(s).")
+    for miss in fonts.local_files_missing():
+        print(f"[!] {miss} is indexed but not on disk; it will 404.")
 
     print("[?] Fetching sub.properties for OP/ED mapping...")
     try:

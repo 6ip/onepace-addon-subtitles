@@ -162,3 +162,80 @@ def test_missing_map_is_not_an_error():
     finally:
         fonts.FONT_NAMES_FILE = saved
         fonts.build_index(TREE)
+
+
+# --- self-hosted fonts and substitutions --------------------------------
+
+def _with_local(files=(), aliases=None, tree=None):
+    """Run against a temporary meta/fonts and alias file, then restore."""
+    import contextlib, io as _io, json as _json, os as _os, shutil, tempfile
+
+    @contextlib.contextmanager
+    def ctx():
+        tmpdir = tempfile.mkdtemp()
+        fd, tmpalias = tempfile.mkstemp(suffix=".json")
+        saved = (fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE,
+                 dict(fonts._INDEX), dict(fonts._NAMES), dict(fonts._LOCAL),
+                 dict(fonts._ALIAS))
+        try:
+            for name in files:
+                with _io.open(_os.path.join(tmpdir, name), "wb") as fh:
+                    fh.write(b"\x00")
+            with _io.open(fd, "w", encoding="utf-8") as fh:
+                _json.dump(aliases or {}, fh)
+            fonts.LOCAL_FONTS_DIR = tmpdir
+            fonts.FONT_ALIASES_FILE = tmpalias
+            fonts.build_index(tree if tree is not None else TREE)
+            yield
+        finally:
+            (fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE,
+             idx, nms, loc, als) = saved
+            for store, old in ((fonts._INDEX, idx), (fonts._NAMES, nms),
+                               (fonts._LOCAL, loc), (fonts._ALIAS, als)):
+                store.clear()
+                store.update(old)
+            shutil.rmtree(tmpdir, ignore_errors=True)
+            _os.unlink(tmpalias)
+    return ctx()
+
+
+def test_a_local_font_resolves_when_upstream_has_none():
+    with _with_local(["Open Sans Semibold.ttf"]):
+        assert fonts.resolve("Open Sans Semibold") == "meta/fonts/Open Sans Semibold.ttf"
+
+
+def test_upstream_wins_over_a_local_copy():
+    # a local file must never shadow a font One Pace already publishes
+    with _with_local(["Impress BT Pace.ttf"]):
+        assert name(fonts.resolve("Impress BT Pace")) == "Impress_BT_Pace_Regular.ttf"
+
+
+def test_a_local_font_gets_the_pages_url():
+    with _with_local(["#44 Font.ttf"]):
+        url = fonts.url_for(fonts.resolve("#44 Font"))
+    assert url.startswith(fonts.LOCAL_FONTS_URL)
+    assert url.endswith("%2344%20Font.ttf")
+
+
+def test_an_alias_serves_a_substitute():
+    with _with_local(["Carlito.ttf"], {"Calibri": "Carlito"}):
+        assert fonts.resolve("Calibri") == "meta/fonts/Carlito.ttf"
+
+
+def test_an_alias_to_something_absent_still_fails():
+    with _with_local([], {"Calibri": "Carlito"}):
+        assert fonts.resolve("Calibri") is None
+
+
+def test_an_alias_cannot_point_at_itself():
+    with _with_local(["Carlito.ttf"], {"Carlito": "Carlito"}):
+        assert fonts.index_aliases() == 0
+
+
+def test_check_reads_local_fonts_off_disk():
+    # over HTTP they 404 until the push, so the build must not fail on them
+    with _with_local(["Open Sans Semibold.ttf"]):
+        good = fonts.url_for("meta/fonts/Open Sans Semibold.ttf")
+        gone = fonts.url_for("meta/fonts/Nope.ttf")
+        assert fonts.check([good]) == []
+        assert len(fonts.check([gone])) == 1
