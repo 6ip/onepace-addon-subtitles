@@ -1,7 +1,12 @@
 """Turn a style's font family into an upstream font URL."""
+import io
+import json
+import os
 import re
 import urllib.parse
 import urllib.request
+
+from ..paths import FONT_NAMES_FILE
 
 RAW_BASE = "https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/refs/heads/main/"
 FONT_EXT = (".ttf", ".otf", ".ttc")
@@ -16,6 +21,9 @@ BASELINE = (
 )
 
 _INDEX = {}
+# Family name as declared inside the font file. Built offline by
+# tools/build_font_names.py, because reading it means opening every font.
+_NAMES = {}
 
 _STRIP_BRACKET = re.compile(r"\[[^\]]*\]")
 _NON_ALNUM = re.compile(r"[^a-z0-9]+")
@@ -31,14 +39,45 @@ def _norm(name):
 def build_index(tree_items):
     """Index every upstream font by its normalised filename. Safe to call twice."""
     _INDEX.clear()
+    live = set()
     for item in tree_items:
         path = item.get("path", "") if isinstance(item, dict) else str(item)
         if not path.lower().endswith(FONT_EXT):
             continue
+        live.add(path)
         key = _norm(path.rsplit("/", 1)[-1])
         if key:
             _INDEX.setdefault(key, []).append(path)
+    _load_names(live)
     return len(_INDEX)
+
+
+def _load_names(live):
+    """Merge the offline name map, dropping entries whose file has moved away."""
+    _NAMES.clear()
+    try:
+        with io.open(FONT_NAMES_FILE, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except (OSError, ValueError):
+        return 0
+    stale = 0
+    for key, paths in (data.get("names") or {}).items():
+        kept = [p for p in paths if not live or p in live]
+        stale += len(paths) - len(kept)
+        if kept:
+            _NAMES[key] = kept
+    # A small tree means a test fixture, not an upstream move; only a tree the
+    # size of the one the map was built from can say an entry really went away.
+    built_from = data.get("_font_files") or 0
+    if stale and live and len(live) >= built_from / 2:
+        print("[!] %d font-name entries point at files no longer upstream; "
+              "rerun tools/build_font_names.py." % stale)
+    return len(_NAMES)
+
+
+def index_names():
+    """How many internal family names are known."""
+    return len(_NAMES)
 
 
 def resolve(family, bold=False, italic=False):
@@ -48,9 +87,6 @@ def resolve(family, bold=False, italic=False):
     key = _norm(family)
     if not key:
         return None
-    cands = [k for k in _INDEX if k == key or k.startswith(key)]
-    if not cands:
-        return None
 
     def rank(k):
         tail = k[len(key):]
@@ -58,7 +94,14 @@ def resolve(family, bold=False, italic=False):
                 0 if ("italic" in tail) == bool(italic) else 1,
                 len(tail), k)
 
-    return sorted(_INDEX[sorted(cands, key=rank)[0]])[0]
+    # The filename first: it is exact and needs no map. Then the name declared
+    # inside the file, which is what libass actually matches on - an 8.3 name
+    # like SHOWG.TTF or an edited one like playboy_edit.ttf never carries it.
+    for table in (_INDEX, _NAMES):
+        cands = [k for k in table if k == key or k.startswith(key)]
+        if cands:
+            return sorted(table[sorted(cands, key=rank)[0]])[0]
+    return None
 
 
 def url_for(path):

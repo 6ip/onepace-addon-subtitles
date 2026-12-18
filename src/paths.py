@@ -14,6 +14,9 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_JSON = os.path.join(BASE_DIR, "meta", "subtitles.json")
 OUTPUT_SUBS_DIR = os.path.join(BASE_DIR, "meta", "subs")
 HASHES_FILE = os.path.join(BASE_DIR, "hashes.json")
+# Internal family name -> upstream font path. libass matches a font by the name
+# inside the file, which an 8.3 or edited filename does not carry.
+FONT_NAMES_FILE = os.path.join(BASE_DIR, "meta", "font_names.json")
 
 # Locally kept .ass files, listed in external/index.json. They already contain
 # OP + episode + ED, and only fill gaps the subs repo does not cover.
@@ -24,7 +27,7 @@ EXTERNAL_INDEX = os.path.join(EXTERNAL_DIR, "index.json")
 EXTERNAL_STATE = os.path.join(BASE_DIR, "meta", "external.json")
 
 # Bump when the converter changes: forces one full rebuild so old files cannot stay stale.
-CONVERTER_VERSION = 5
+CONVERTER_VERSION = 6
 
 CONFIG_URL = "https://raw.githubusercontent.com/6ip/onepace-streams/refs/heads/main/config.json"
 

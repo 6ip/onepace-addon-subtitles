@@ -88,3 +88,77 @@ def test_unresolved_is_reported():
     setup()
     _, missing = fonts.urls_for([("Arabic Style", False, False)])
     assert missing == ["Arabic Style"]
+
+
+# --- the offline internal-name map ---------------------------------------
+
+def _with_names(names, tree=None):
+    """Run with a given internal-name map in place, then restore."""
+    import contextlib
+
+    @contextlib.contextmanager
+    def ctx():
+        saved_names = dict(fonts._NAMES)
+        saved_index = dict(fonts._INDEX)
+        try:
+            fonts.build_index(tree if tree is not None else TREE)
+            fonts._NAMES.clear()
+            fonts._NAMES.update(names)
+            yield
+        finally:
+            fonts._NAMES.clear()
+            fonts._NAMES.update(saved_names)
+            fonts._INDEX.clear()
+            fonts._INDEX.update(saved_index)
+    return ctx()
+
+
+def test_internal_name_resolves_an_8_3_filename():
+    # SHOWG.TTF carries no hint of the family it declares.
+    tree = TREE + [{"path": "main/Other/Spanish Fonts/SHOWG.TTF"}]
+    with _with_names({"showcardgothic": ["main/Other/Spanish Fonts/SHOWG.TTF"]}, tree):
+        assert name(fonts.resolve("Showcard Gothic")) == "SHOWG.TTF"
+
+
+def test_filename_still_wins_over_the_name_map():
+    # The filename index is exact; the map must not override it.
+    with _with_names({"impressbtpace": ["main/Other/Common Fonts/Duality.ttf"]}):
+        assert name(fonts.resolve("Impress BT Pace")) == "Impress_BT_Pace_Regular.ttf"
+
+
+def test_name_map_does_not_invent_a_font():
+    with _with_names({"showcardgothic": ["main/Other/Spanish Fonts/SHOWG.TTF"]}):
+        assert fonts.resolve("Candara") is None
+
+
+def test_a_moved_font_is_dropped_from_the_map():
+    # The map is committed, so an upstream move must not leave a dead URL behind.
+    import io, json, tempfile, os as _os
+    payload = {"names": {"gone": ["main/Other/Common Fonts/NotHere.ttf"],
+                         "duality": ["main/Other/Common Fonts/Duality.ttf"]}}
+    fd, tmp = tempfile.mkstemp(suffix=".json")
+    with io.open(fd, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh)
+    saved = fonts.FONT_NAMES_FILE
+    try:
+        fonts.FONT_NAMES_FILE = tmp
+        fonts.build_index(TREE)
+        assert "gone" not in fonts._NAMES
+        assert "duality" in fonts._NAMES
+    finally:
+        fonts.FONT_NAMES_FILE = saved
+        _os.unlink(tmp)
+        fonts.build_index(TREE)
+
+
+def test_missing_map_is_not_an_error():
+    import os as _os
+    saved = fonts.FONT_NAMES_FILE
+    try:
+        fonts.FONT_NAMES_FILE = _os.path.join(_os.path.dirname(__file__), "nope.json")
+        fonts.build_index(TREE)
+        assert fonts.index_names() == 0
+        assert name(fonts.resolve("Impress BT Pace")) == "Impress_BT_Pace_Regular.ttf"
+    finally:
+        fonts.FONT_NAMES_FILE = saved
+        fonts.build_index(TREE)

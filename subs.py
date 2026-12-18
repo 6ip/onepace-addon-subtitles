@@ -121,7 +121,8 @@ def main():
     if mirrored:
         print(f"[+] Local mirror indexed: {mirrored} blobs will be read instead of downloaded.")
 
-    print(f"[+] Indexed {fonts.build_index(tree_data.get('tree', []))} upstream fonts.")
+    print(f"[+] Indexed {fonts.build_index(tree_data.get('tree', []))} upstream fonts "
+          f"by filename, {fonts.index_names()} by the name inside the file.")
 
     print("[?] Fetching sub.properties for OP/ED mapping...")
     try:
