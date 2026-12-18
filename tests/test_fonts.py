@@ -100,16 +100,39 @@ def _with_names(names, tree=None):
     def ctx():
         saved_names = dict(fonts._NAMES)
         saved_index = dict(fonts._INDEX)
+        with _bare_local():
+            try:
+                fonts.build_index(tree if tree is not None else TREE)
+                fonts._NAMES.clear()
+                fonts._NAMES.update(names)
+                yield
+            finally:
+                fonts._NAMES.clear()
+                fonts._NAMES.update(saved_names)
+                fonts._INDEX.clear()
+                fonts._INDEX.update(saved_index)
+    return ctx()
+
+
+def _bare_local():
+    """Point the self-hosted font folder and alias file at empty temporaries."""
+    import contextlib, io as _io, os as _os, shutil, tempfile
+
+    @contextlib.contextmanager
+    def ctx():
+        tmpdir = tempfile.mkdtemp()
+        fd, tmpalias = tempfile.mkstemp(suffix=".json")
+        saved = (fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE)
         try:
-            fonts.build_index(tree if tree is not None else TREE)
-            fonts._NAMES.clear()
-            fonts._NAMES.update(names)
+            with _io.open(fd, "w", encoding="utf-8") as fh:
+                fh.write("{}")
+            fonts.LOCAL_FONTS_DIR = tmpdir
+            fonts.FONT_ALIASES_FILE = tmpalias
             yield
         finally:
-            fonts._NAMES.clear()
-            fonts._NAMES.update(saved_names)
-            fonts._INDEX.clear()
-            fonts._INDEX.update(saved_index)
+            fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE = saved
+            shutil.rmtree(tmpdir, ignore_errors=True)
+            _os.unlink(tmpalias)
     return ctx()
 
 
@@ -175,6 +198,7 @@ def _with_local(files=(), aliases=None, tree=None):
         tmpdir = tempfile.mkdtemp()
         fd, tmpalias = tempfile.mkstemp(suffix=".json")
         saved = (fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE,
+                 fonts.FONT_NAMES_FILE,
                  dict(fonts._INDEX), dict(fonts._NAMES), dict(fonts._LOCAL),
                  dict(fonts._ALIAS))
         try:
@@ -185,10 +209,13 @@ def _with_local(files=(), aliases=None, tree=None):
                 _json.dump(aliases or {}, fh)
             fonts.LOCAL_FONTS_DIR = tmpdir
             fonts.FONT_ALIASES_FILE = tmpalias
+            # the committed map names the real files and is checked first
+            fonts.FONT_NAMES_FILE = _os.path.join(tmpdir, "no-such-map.json")
             fonts.build_index(tree if tree is not None else TREE)
             yield
         finally:
             (fonts.LOCAL_FONTS_DIR, fonts.FONT_ALIASES_FILE,
+             fonts.FONT_NAMES_FILE,
              idx, nms, loc, als) = saved
             for store, old in ((fonts._INDEX, idx), (fonts._NAMES, nms),
                                (fonts._LOCAL, loc), (fonts._ALIAS, als)):

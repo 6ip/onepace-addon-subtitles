@@ -129,6 +129,7 @@ def main():
     for miss in fonts.local_files_missing():
         print(f"[!] {miss} is indexed but not on disk; it will 404.")
 
+
     print("[?] Fetching sub.properties for OP/ED mapping...")
     try:
         prop_text = source.local_text("main/sub.properties")
@@ -492,6 +493,10 @@ def main():
                 print(f"      {why}  {url}")
             raise SystemExit(1)
         print("[+] Every font URL answers 200.")
+
+    for uncited in fonts.local_files_uncited(all_font_urls):
+        print(f"[!] meta/fonts/{uncited} is not requested by any track - either it "
+              f"declares a family nothing asks for, or the name map is stale.")
 
     print(f"\n[+] Processed {len(subtitles_dict)} episodes.")
     print("[+] Subtitle files saved to meta/subs/")

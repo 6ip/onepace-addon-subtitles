@@ -1,41 +1,54 @@
 # Self-hosted fonts
 
-Fonts for families the One Pace repo does not publish. Anything dropped here is
-served from `https://6ip.github.io/onepace-addon-subtitles/meta/fonts/` and is
-offered to players alongside the subtitles that ask for it.
+Fonts for families not included in the One Pace repo. Files here are served from `https://6ip.github.io/onepace-addon-subtitles/meta/fonts/` as fallbacks for subtitle tracks.
 
-The resolver tries upstream first and only falls back to this folder, so a file
-here never shadows a font One Pace already publishes.
+The resolver checks upstream fonts first, so files here never override them.
 
 ## Naming
 
-Name the file exactly as the family appears in the `.ass`, spaces and capitals
-intact:
+Keep the original filenames, including role tags:
 
-```
-Open Sans Semibold.ttf
-#44 Font.ttf
+```text
+DFTegakiMakotoStd-W3(ED21).otf
+brush-tipTerrence-Mod(OP28).otf
+GOODDP__.TTF
 ```
 
-If a download declares a different family inside itself, rerun
-`python tools/build_font_names.py <clone>` and it will be indexed by the
-internal name as well, so either spelling resolves.
+`tools/build_font_names.py` reads the family name stored inside each font, so filenames don't need to match.
+
+Run it after adding or removing fonts:
+
+```bash
+python tools/build_font_names.py <path-to-one-pace-public-subtitles>
+```
+
+It also warns about fonts that aren't used by any track.
+
+## Subsetting
+
+`tools/subset_fonts.py` removes unused characters to reduce font sizes. It keeps Latin characters, punctuation and kana as well.
+
+```bash
+python tools/subset_fonts.py            # subset fonts
+python tools/subset_fonts.py --check    # check character coverage
+```
+
+Original fonts are kept in `meta/fonts/_full/` (gitignored), and each run uses those originals.
+
+Run it again after rebuilding subtitles, as new characters may have been added. Use `--check` to verify coverage.
 
 ## Substitutes
 
-To serve a different family in place of one nobody publishes, add it to
-`meta/fonts/font_aliases.json`:
+Add aliases to `meta/fonts/font_aliases.json`:
 
 ```json
 { "Calibri": "Carlito" }
 ```
 
-Metric-compatible substitutes (Carlito for Calibri, Caladea for Cambria) keep
-the original advance widths, so line breaks and sign positions do not shift.
+Metric-compatible fonts preserve character widths. Other alternatives may shift text slightly (e.g. Scoutie Sans for Candara).
 
-## Before adding a file
+Aliases can also point to fonts in this folder. For example, `Kozuka Gothic Pr6N B` uses `GOODDP__.TTF`, which declares itself as `Kozuka Gothic Pro B`.
 
-Check that its licence permits redistribution — this folder is published on the
-open web, so every file in it is being handed to anyone who asks. Fonts bundled
-with Windows, Office or Adobe applications are licensed for use on the machine
-they came with, not for serving.
+## Before adding a font
+
+Check that its licence allows redistribution. Fonts included with Windows, Office or Adobe products generally aren't licensed for redistribution.

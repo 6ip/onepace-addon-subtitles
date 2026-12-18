@@ -21,7 +21,7 @@ FONT_NAMES_FILE = os.path.join(BASE_DIR, "meta", "fonts", "font_names.json")
 # Pages next to the subtitles; the resolver falls back to these last.
 LOCAL_FONTS_DIR = os.path.join(BASE_DIR, "meta", "fonts")
 LOCAL_FONTS_PREFIX = "meta/fonts/"
-LOCAL_FONTS_URL = "https://6ip.github.io/onepace-addon-subtitles/meta/fonts/"
+LOCAL_FONTS_URL = "https://raw.githubusercontent.com/6ip/onepace-addon-subtitles/main/meta/fonts/"
 # Optional {"family asked for": "family to serve instead"} for substitutes.
 FONT_ALIASES_FILE = os.path.join(BASE_DIR, "meta", "fonts", "font_aliases.json")
 
@@ -34,7 +34,7 @@ EXTERNAL_INDEX = os.path.join(EXTERNAL_DIR, "index.json")
 EXTERNAL_STATE = os.path.join(BASE_DIR, "meta", "external.json")
 
 # Bump when the converter changes: forces one full rebuild so old files cannot stay stale.
-CONVERTER_VERSION = 7
+CONVERTER_VERSION = 9
 
 CONFIG_URL = "https://raw.githubusercontent.com/6ip/onepace-streams/refs/heads/main/config.json"
 

@@ -143,6 +143,22 @@ def index_aliases():
     return len(_ALIAS)
 
 
+def local_files_uncited(cited_urls):
+    """Fonts in meta/fonts that no track asked for. A file whose name and whose
+    internal name both differ from the family the .ass requests is reachable by
+    nothing, and that has to be loud rather than silent dead weight."""
+    want = set()
+    for url in cited_urls:
+        if url.startswith(LOCAL_FONTS_URL):
+            want.add(urllib.parse.unquote(url[len(LOCAL_FONTS_URL):]))
+    try:
+        on_disk = [f for f in os.listdir(LOCAL_FONTS_DIR)
+                   if f.lower().endswith(FONT_EXT)]
+    except OSError:
+        return []
+    return sorted(f for f in on_disk if f not in want)
+
+
 def local_files_missing():
     """Aliases and map entries that name a meta/fonts file which is not there."""
     missing = []
