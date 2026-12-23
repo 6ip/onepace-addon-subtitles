@@ -23,15 +23,18 @@ Style: Main,Impress BT,77,&H00FFFFFF,&H000019FF,&H00000000,&H78000000,0,0,0,0,10
 Style: Thoughts,Impress BT,77,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,3.9,3.9,2,80,80,57,1
 Style: Title,Agency FB,105,&H00FEFEFE,&H000019FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.5,0,1,2.5,0,2,10,10,175,1
 Style: Captions,Chinacat,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,7,7,7,1
+Style: Kanji,Duality,72,&H00D8933F,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,5.85,0,8,23,23,146,1
+Style: Kanji-furigana,Duality,41,&H00D8933F,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,8,23,23,180,1
+Style: Karaoke,Duality,72,&H00D8933F,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,5.85,0,8,23,23,23,1
 Style: Lyrics-OP1,Kozuka Mincho Pro H,52,&H00FFFFFF,&H00FFFFFF,&H00030303,&H00000000,0,0,0,0,110,100,1,0,1,3.25,0,2,22,22,22,1
 Style: Lyrics-ED1,Kozuka Mincho Pro H,52,&H00FFFFFF,&H00FFFFFF,&H00030303,&H00000000,0,0,0,0,110,100,1,0,1,3.25,0,2,22,22,22,1
 Style: Roger,Impress BT,74,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,3.9375,3.9375,2,180,180,57,1
-Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,32,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Dialogue: 0,0:00:00.00,0:00:10.00,Main,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
+Dialogue: 0,0:00:00.00,0:00:10.00,Karaoke,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:00:01.56,0:00:03.52,Roger,,0,0,0,,Fortune, gloire et pouvoir...
 Dialogue: 0,0:00:03.73,0:00:07.69,Roger,,0,0,0,,Le Roi des Pirates, Gold Roger,\Npossédait tout ce qu'un homme désire.
 Dialogue: 0,0:00:07.94,0:00:11.61,Roger,,0,0,0,,Ses dernières paroles précipitèrent les hommes sur les mers.
@@ -40,285 +43,285 @@ Dialogue: 0,0:00:15.57,0:00:16.62,Roger,,0,0,0,,Trouvez-le !
 Dialogue: 0,0:00:16.78,0:00:19.24,Roger,,0,0,0,,Je l'ai laissé quelque part\N dans ce monde.
 Dialogue: 0,0:00:21.66,0:00:26.08,Roger,,0,0,0,,En direction de Grand Line,\Ntous se mirent en quête de leur rêve !
 Dialogue: 0,0:00:26.42,0:00:29.80,Roger,,0,0,0,,Le monde entier connu alors\N une grande vague de piraterie !
-Dialogue: 0,0:02:03.77,0:02:06.10,Main,,0,0,0,,Espèces de pirates stupides...
-Dialogue: 0,0:02:07.56,0:02:10.85,Main,,0,0,0,,Vous pensiez aborder\Nle Vogue Merry du capitaine Usopp
-Dialogue: 0,0:02:10.98,0:02:13.86,Main,,0,0,0,,sans rencontrer de résistance ?
-Dialogue: 0,0:02:15.65,0:02:18.74,Main,,0,0,0,,Venez vous autres, à l'attaque !
-Dialogue: 0,0:02:22.87,0:02:26.90,Main,,0,0,0,,Dites, vous pourriez y mettre\Nun peu plus de conviction !
-Dialogue: 0,0:02:27.08,0:02:28.21,Main,,0,0,0,,Terminé !
-Dialogue: 0,0:02:29.96,0:02:31.88,Main,,0,0,0,,Regardez !\NVoilà notre drapeau pirate !
-Dialogue: 0,0:02:32.05,0:02:34.92,Main,,0,0,0,,Avec Usopp,\Nnous sommes quatre désormais !
-Dialogue: 0,0:02:35.10,0:02:37.09,Main,,0,0,0,,Il nous fallait notre bannière !
-Dialogue: 0,0:02:38.13,0:02:41.05,Main,,0,0,0,,C'est ça, notre bannière ?
-Dialogue: 0,0:02:41.84,0:02:43.81,Main,,0,0,0,,Oui ! Pas mal, hein ?
-Dialogue: 0,0:02:44.31,0:02:47.95,Main,,0,0,0,,Un drapeau pirate est censé faire peur,\Nje te signale.
-Dialogue: 0,0:02:48.10,0:02:50.10,Main,,0,0,0,,Il y a tout de même\Nune chose effrayante,
-Dialogue: 0,0:02:50.25,0:02:52.06,Main,,0,0,0,,c'est ton talent pour le dessin !
-Dialogue: 0,0:02:53.44,0:02:55.82,Main,,0,0,0,,Il fallait me demander !
-Dialogue: 0,0:02:56.07,0:02:59.03,Main,,0,0,0,,Je vous rappelle\Nque je suis un as du dessin !
-Dialogue: 0,0:02:59.70,0:03:00.78,Main,,0,0,0,,Un as du dessin ?
-Dialogue: 0,0:03:01.66,0:03:03.85,Main,,0,0,0,,Ça fait cinquante ans\Nque je tague des murs !
-Dialogue: 0,0:03:04.03,0:03:06.79,Main,,0,0,0,,Question dessin,\Npersonne ne m'arrive à la cheville !
-Dialogue: 0,0:03:09.79,0:03:12.92,Main,,0,0,0,,Allez, venez admirer mon chef-d'œuvre !
-Dialogue: 0,0:03:13.08,0:03:14.09,Main,,0,0,0,,Tada !
-Dialogue: 0,0:03:14.38,0:03:16.88,Main,,0,0,0,,Qui t'a dit de dessiner\Nle drapeau que tu voulais ?
-Dialogue: 0,0:03:20.51,0:03:24.18,Main,,0,0,0,,– Et voilà le travail...\N– Pas mal du tout, dis donc !
-Dialogue: 0,0:03:24.18,0:03:26.14,Main,,0,0,0,,Oui, c'est classe ! Ça me plaît !
-Dialogue: 0,0:03:26.97,0:03:29.39,Main,,0,0,0,,Voilà donc notre bannière...
-Dialogue: 0,0:03:29.56,0:03:32.56,Main,,0,0,0,,Usopp, dessine-la aussi\Nsur la grand-voile !
-Dialogue: 0,0:03:32.69,0:03:33.65,Main,,0,0,0,,Ça marche !
-Dialogue: 0,0:03:36.57,0:03:38.74,Main,,0,0,0,,C'est bon ! On est parés !
-Dialogue: 0,0:03:39.99,0:03:43.70,Main,,0,0,0,,Maintenant, le Vogue Merry\Nest prêt à partir à l'aventure !
-Dialogue: 0,0:03:45.83,0:03:47.83,Main,,0,0,0,,Raah, j'en peux plus !
-Dialogue: 0,0:03:52.92,0:03:56.17,Main,,0,0,0,,Faut vraiment aller par là ?\NLe temps se gâte, on dirait...
-Dialogue: 0,0:03:56.71,0:03:57.63,Main,,0,0,0,,Comment ?
-Dialogue: 0,0:03:57.84,0:03:58.84,Main,,0,0,0,,Un instant...
-Dialogue: 0,0:04:01.09,0:04:04.39,Main,,0,0,0,,C'est ça ! Oui !\NIl n'y a pas d'erreur !
-Dialogue: 0,0:04:04.59,0:04:07.05,Main,,0,0,0,,Tu vois quelque chose d'intéressant ?
-Dialogue: 0,0:04:07.93,0:04:09.72,Main,,0,0,0,,C'est la célèbre Île au Trésor.
-Dialogue: 0,0:04:09.89,0:04:13.06,Main,,0,0,0,,L'Île au Trésor ?\NJ'en ai déjà entendu parler !
-Dialogue: 0,0:04:13.27,0:04:16.65,Main,,0,0,0,,Oui, c'est une île célèbre\Ndans le monde de la piraterie.
-Dialogue: 0,0:04:16.81,0:04:18.57,Main,,0,0,0,,Il y a cette rumeur bizarre...
-Dialogue: 0,0:04:18.86,0:04:20.49,Main,,0,0,0,,Une rumeur bizarre ?
-Dialogue: 0,0:04:20.86,0:04:25.74,Main,,0,0,0,,Si l'on s'en approche de trop près,\Non subit la colère des dieux.
-Dialogue: 0,0:04:30.87,0:04:34.17,Main,,0,0,0,,Et si la rumeur était vraie ?\NLes dieux vont nous punir !
-Dialogue: 0,0:04:34.33,0:04:36.17,Main,,0,0,0,,Ça a l'air vachement amusant !
-Dialogue: 0,0:04:36.42,0:04:37.84,Main,,0,0,0,,Tu rigoles, là !
-Dialogue: 0,0:04:37.92,0:04:39.25,Main,,0,0,0,,Non, il a raison !
-Dialogue: 0,0:04:44.59,0:04:47.01,Main,,0,0,0,,En avant ! \NCap sur l'Île au Trésor !
-Dialogue: 0,0:05:30.22,0:05:31.85,Main,,0,0,0,,Je meurs de faim...
-Dialogue: 0,0:05:32.14,0:05:34.06,Main,,0,0,0,,Je vais piquer un somme !
-Dialogue: 0,0:05:35.73,0:05:38.65,Main,,0,0,0,,Comment arrive-t-il à dormir\Ndans un endroit pareil ?
-Dialogue: 0,0:05:38.65,0:05:40.94,Main,,0,0,0,,Il a vraiment des nerfs d'acier !
-Dialogue: 0,0:05:49.20,0:05:51.12,Main,,0,0,0,,Ça va pas ?\NArrête de me faire peur !
-Dialogue: 0,0:05:51.28,0:05:54.95,Main,,0,0,0,,Mais non ! Je me disais juste\Nqu'on pourrait danser un peu.
-Dialogue: 0,0:06:00.54,0:06:02.21,Main,,0,0,0,,Arrête ça, Luffy.
-Dialogue: 0,0:06:10.97,0:06:12.85,Main,,0,0,0,,C'est quoi, tout ça ?
-Dialogue: 0,0:06:16.52,0:06:18.73,Main,,0,0,0,,Partez d'ici !
-Dialogue: 0,0:06:19.31,0:06:20.27,Main,,0,0,0,,Qui est là ?
-Dialogue: 0,0:06:20.44,0:06:22.11,Main,,0,0,0,,Partez d'ici !
-Dialogue: 0,0:06:22.48,0:06:24.48,Main,,0,0,0,,D'où est-ce que ça peut venir ?
-Dialogue: 0,0:06:24.98,0:06:27.40,Main,,0,0,0,,Je suis le dieu protecteur de l'île !
-Dialogue: 0,0:06:27.57,0:06:30.82,Main,,0,0,0,,Rebroussez chemin immédiatement\Nsi vous tenez à la vie !
-Dialogue: 0,0:06:31.03,0:06:32.24,Main,,0,0,0,,Le dieu protecteur ?
-Dialogue: 0,0:06:32.53,0:06:34.74,Main,,0,0,0,,Vous êtes des pirates ?
-Dialogue: 0,0:06:34.91,0:06:35.58,Main,,0,0,0,,En effet.
-Dialogue: 0,0:06:35.75,0:06:37.54,Main,,0,0,0,,Je m'en doutais...
-Dialogue: 0,0:06:38.08,0:06:40.54,Main,,0,0,0,,Pourquoi un dieu\Nnous demande-t-il ça ?
-Dialogue: 0,0:06:40.88,0:06:44.17,Main,,0,0,0,,Si vous faites un pas de plus\Ndans cette forêt,
-Dialogue: 0,0:06:44.34,0:06:47.63,Main,,0,0,0,,la colère du dieu que je suis\Ns'abattra sur vous !
-Dialogue: 0,0:06:47.80,0:06:50.43,Main,,0,0,0,,Vous pensez que ça vaut le coup ?
-Dialogue: 0,0:06:50.68,0:06:52.97,Main,,0,0,0,,Pourquoi nous demander notre avis ?
-Dialogue: 0,0:06:53.10,0:06:55.77,Main,,0,0,0,,– C'est quoi, ce dieu...\N– Il est bizarre, hein ?
-Dialogue: 0,0:06:55.93,0:06:58.39,Main,,0,0,0,,Répète un peu, le Chapeau de paille !
-Dialogue: 0,0:07:05.23,0:07:07.03,Main,,0,0,0,,C'est quoi, tout ça ?
-Dialogue: 0,0:07:07.19,0:07:09.45,Main,,0,0,0,,Des anciens pirates\Nvenus ici pour trouver le trésor.
-Dialogue: 0,0:07:09.61,0:07:12.74,Main,,0,0,0,,Je les ai transformés en animaux.
-Dialogue: 0,0:07:14.20,0:07:16.74,Main,,0,0,0,,T'es vraiment un dieu alors !
-Dialogue: 0,0:07:17.12,0:07:19.37,Main,,0,0,0,,Ils sont tous super bizarres !
-Dialogue: 0,0:07:19.91,0:07:23.00,Main,,0,0,0,,– C'est quoi, ça ? Un lion ?\N– Plutôt un cochon...
-Dialogue: 0,0:07:24.63,0:07:26.46,Main,,0,0,0,,Aïe ! Aïe ! Aïe !
-Dialogue: 0,0:07:27.09,0:07:29.51,Main,,0,0,0,,Bon sang, qui es-tu, toi ?
-Dialogue: 0,0:07:29.67,0:07:32.72,Main,,0,0,0,,Je suis un homme élastique !\NJ'ai mangé un Fruit du démon !
-Dialogue: 0,0:07:32.93,0:07:35.22,Main,,0,0,0,,Un Fruit du démon ? N'importe quoi !
-Dialogue: 0,0:07:35.43,0:07:38.02,Main,,0,0,0,,J'étais pirate,\Nje connais cette légende !
-Dialogue: 0,0:07:38.22,0:07:41.02,Main,,0,0,0,,– Vous étiez pirate ?\N– Non, pas du tout !
-Dialogue: 0,0:07:41.19,0:07:45.90,Main,,0,0,0,,Tout ça, c'est du passé,\Nje n'ai aucune envie d'en parler !
-Dialogue: 0,0:07:46.07,0:07:48.48,Main,,0,0,0,,Tu débloques !\NC'est toi qui as commencé !
-Dialogue: 0,0:07:48.65,0:07:50.95,Main,,0,0,0,,Tu es vraiment un dieu ?
-Dialogue: 0,0:07:51.15,0:07:51.78,Main,,0,0,0,,Fermez-la !
-Dialogue: 0,0:07:51.95,0:07:54.66,Main,,0,0,0,,Puisque vous refusez de partir,\Nsubissez ma colère !
-Dialogue: 0,0:08:04.00,0:08:05.25,Main,,0,0,0,,Pas mal, dieu !
-Dialogue: 0,0:08:05.42,0:08:07.21,Main,,0,0,0,,Pourquoi est-ce que tu n'as rien ?
-Dialogue: 0,0:08:07.46,0:08:09.30,Main,,0,0,0,,– T'es là ?\N– Ne bouge pas !
-Dialogue: 0,0:08:09.88,0:08:11.38,Main,,0,0,0,,Reste où tu es, j'ai dit !
-Dialogue: 0,0:08:17.01,0:08:17.85,Main,,0,0,0,,Je rêve ?
-Dialogue: 0,0:08:18.10,0:08:21.68,Main,,0,0,0,,Je t'explique, dieu.\NLes armes à feu ne lui font rien !
-Dialogue: 0,0:08:21.85,0:08:23.81,Main,,0,0,0,,Par contre, j'aime pas être surpris !
-Dialogue: 0,0:08:23.98,0:08:26.19,Main,,0,0,0,,Tu es un monstre !
-Dialogue: 0,0:08:26.77,0:08:27.98,Main,,0,0,0,,Il est parti par là !
-Dialogue: 0,0:08:28.73,0:08:30.69,Main,,0,0,0,,Regarde, un pistolet...
-Dialogue: 0,0:08:35.57,0:08:37.07,Main,,0,0,0,,Où est-il passé ?
-Dialogue: 0,0:08:41.70,0:08:42.83,Main,,0,0,0,,C'est quoi, ce truc ?
-Dialogue: 0,0:08:43.00,0:08:45.25,Main,,0,0,0,,C'est vous, dieu ?
-Dialogue: 0,0:08:46.96,0:08:47.75,Main,,0,0,0,,Ça bouge !
-Dialogue: 0,0:08:58.05,0:09:00.39,Main,,0,0,0,,Relevez-moi vite ! Dépêchez-vous !
-Dialogue: 0,0:09:00.56,0:09:01.56,Main,,0,0,0,,C'est un homme !
-Dialogue: 0,0:09:01.77,0:09:03.98,Main,,0,0,0,,Marrant !\NOn dirait une brosse à récurer !
-Dialogue: 0,0:09:04.23,0:09:07.94,Main,,0,0,0,,Alors c'est ça, le dieu ?\NQuelle blague !
-Dialogue: 0,0:09:08.19,0:09:10.48,Main,,0,0,0,,La ferme ! Relevez-moi, plutôt !
-Dialogue: 0,0:09:10.73,0:09:12.49,Main,,0,0,0,,Pas la peine de crier...
-Dialogue: 0,0:09:15.11,0:09:16.95,Main,,0,0,0,,Voilà ! Ça devrait aller !
-Dialogue: 0,0:09:21.74,0:09:24.12,Main,,0,0,0,,Eh bien, quel succès !
-Dialogue: 0,0:09:24.33,0:09:26.21,Main,,0,0,0,,Donc, vous vous servez d'eux
-Dialogue: 0,0:09:26.42,0:09:29.46,Main,,0,0,0,,pour faire fuir les pirates\Nqui s'aventurent ici ?
-Dialogue: 0,0:09:29.88,0:09:33.01,Main,,0,0,0,,C'est la première fois\Nque je vois un type dans un coffre.
-Dialogue: 0,0:09:33.38,0:09:35.26,Main,,0,0,0,,T'es né comme ça ?
-Dialogue: 0,0:09:35.42,0:09:38.68,Main,,0,0,0,,Un coup de ma mère ! Étant son trésor,\Nelle m'a mis dans un coffre.
-Dialogue: 0,0:09:38.89,0:09:40.43,Main,,0,0,0,,T'es con, ou quoi ?
-Dialogue: 0,0:09:40.64,0:09:43.06,Main,,0,0,0,,Je suis coincé dans ce coffre !
-Dialogue: 0,0:09:43.27,0:09:48.10,Main,,0,0,0,,Cela fait vingt ans\Nque je vis ainsi sur cette île, seul !
-Dialogue: 0,0:09:48.65,0:09:49.81,Main,,0,0,0,,Vingt ans ?
-Dialogue: 0,0:09:57.78,0:10:00.66,Main,,0,0,0,,Vingt ans que vous êtes seul ici ?
-Dialogue: 0,0:10:00.78,0:10:04.79,Main,,0,0,0,,Voyez ma barbe, mes cheveux\Net mes sourcils bien trop épais !
-Dialogue: 0,0:10:05.08,0:10:08.29,Main,,0,0,0,,Cela fait vingt ans\Nque je n'avais pas parlé autant.
-Dialogue: 0,0:10:08.67,0:10:11.21,Main,,0,0,0,,Vous pouvez comprendre\N mon désarroi ?
-Dialogue: 0,0:10:12.09,0:10:14.51,Main,,0,0,0,,– Quel idiot !\N– Répète ça, abruti !
-Dialogue: 0,0:10:16.22,0:10:18.76,Main,,0,0,0,,Ah bah, vous étiez là...
-Dialogue: 0,0:10:18.93,0:10:22.81,Main,,0,0,0,,Malgré tout ce boucan,\Ntu viens juste de te réveiller ?
-Dialogue: 0,0:10:32.27,0:10:33.48,Main,,0,0,0,,C'est qui, lui ?
-Dialogue: 0,0:10:33.61,0:10:35.15,Main,,0,0,0,,T'es lent à la détente....
-Dialogue: 0,0:10:35.32,0:10:37.19,Main,,0,0,0,,C'est un gars dans un coffre !
-Dialogue: 0,0:10:37.40,0:10:39.45,Main,,0,0,0,,T'es né comme ça ?
-Dialogue: 0,0:10:39.61,0:10:42.91,Main,,0,0,0,,Oui ! Étant son trésor,\Nma mère m'a mis dans un coffre.
-Dialogue: 0,0:10:43.08,0:10:44.37,Main,,0,0,0,,T'es con, ou quoi ?
-Dialogue: 0,0:10:44.49,0:10:46.37,Main,,0,0,0,,Y en a marre de vos blagues !
-Dialogue: 0,0:10:46.54,0:10:48.04,Main,,0,0,0,,Zoro ! Viens m'aider !
-Dialogue: 0,0:10:48.75,0:10:49.25,Main,,0,0,0,,Aïe !
-Dialogue: 0,0:10:49.46,0:10:53.21,Main,,0,0,0,,Arrêtez de tirer !\N  Vous allez m'arracher la tête !
-Dialogue: 0,0:10:54.80,0:10:56.34,Main,,0,0,0,,T'es vraiment bien coincé !
-Dialogue: 0,0:10:56.46,0:10:57.72,Main,,0,0,0,,T'as failli me tuer !
-Dialogue: 0,0:10:57.97,0:11:00.13,Main,,0,0,0,,Depuis le temps que je suis dedans,
-Dialogue: 0,0:11:00.30,0:11:03.10,Main,,0,0,0,,ce coffre est devenu\Nune partie de moi-même !
-Dialogue: 0,0:11:03.30,0:11:06.02,Main,,0,0,0,,Si j'en sors, je serai infirme !
-Dialogue: 0,0:11:06.14,0:11:08.23,Main,,0,0,0,,Ce mec est vraiment bizarre.
-Dialogue: 0,0:11:09.19,0:11:11.73,Main,,0,0,0,,Mais au fait, qui êtes-vous ?
-Dialogue: 0,0:11:11.90,0:11:15.73,Main,,0,0,0,,Vous ne ressemblez en rien\Naux pirates qui sont venus ici.
-Dialogue: 0,0:11:16.44,0:11:17.32,Main,,0,0,0,,Je m'appelle Luffy.
-Dialogue: 0,0:11:17.82,0:11:21.07,Main,,0,0,0,,Je vais devenir Roi des Pirates\Net trouver le One Piece !
-Dialogue: 0,0:11:21.24,0:11:22.82,Main,,0,0,0,,Le One Piece ?
-Dialogue: 0,0:11:22.99,0:11:26.33,Main,,0,0,0,,Vous comptez sérieusement\Naller sur Grand Line ?
-Dialogue: 0,0:11:26.49,0:11:28.12,Main,,0,0,0,,On a même la carte !
-Dialogue: 0,0:11:28.91,0:11:30.87,Main,,0,0,0,,Ce n'est pas une croisière !
-Dialogue: 0,0:11:31.04,0:11:33.29,Main,,0,0,0,,Là-bas, c'est l'enfer ! Un cimetière !
-Dialogue: 0,0:11:33.46,0:11:37.96,Main,,0,0,0,,Par le passé, j'ai pu voir\Ndes pirates revenir de Grand Line !
-Dialogue: 0,0:11:38.46,0:11:41.84,Main,,0,0,0,,On aurait dit des morts-vivants\Nqui avaient perdu leur âme !
-Dialogue: 0,0:11:42.01,0:11:44.09,Main,,0,0,0,,J'ignore ce qui les avaient effrayés,
-Dialogue: 0,0:11:44.26,0:11:46.35,Main,,0,0,0,,ou quels monstres ils avaient vus,
-Dialogue: 0,0:11:46.51,0:11:49.23,Main,,0,0,0,,car aucun d'eux n'a voulu en parler !
-Dialogue: 0,0:11:50.35,0:11:53.40,Main,,0,0,0,,En plus, il y a tellement\Nde rumeurs sur le One Piece
-Dialogue: 0,0:11:53.56,0:11:56.02,Main,,0,0,0,,qu'on ne sait plus ce qui est vrai.
-Dialogue: 0,0:11:56.23,0:11:59.44,Main,,0,0,0,,Ça fait plus de vingt ans\Nque tous les pirates le cherchent.
-Dialogue: 0,0:11:59.61,0:12:03.82,Main,,0,0,0,,Le One Piece est vraiment une légende.
-Dialogue: 0,0:12:06.91,0:12:09.33,Main,,0,0,0,,Elle est où,\Nla route de Grand Line ?
-Dialogue: 0,0:12:09.50,0:12:12.00,Main,,0,0,0,,Toi non plus, tu sais pas ?
-Dialogue: 0,0:12:12.16,0:12:14.21,Main,,0,0,0,,Je suis nul avec les cartes !
-Dialogue: 0,0:12:14.38,0:12:16.50,Main,,0,0,0,,Ah ouais ? Bah, moi aussi...
-Dialogue: 0,0:12:17.50,0:12:19.92,Main,,0,0,0,,Et ça se dit pirates !
-Dialogue: 0,0:12:20.30,0:12:23.05,Main,,0,0,0,,En tout cas, je pense\Nque si on rejoint Grand Line,
-Dialogue: 0,0:12:23.22,0:12:26.85,Main,,0,0,0,,le plus sage sera d'amasser\Nle plus grand nombre de butins et filer.
-Dialogue: 0,0:12:27.10,0:12:29.81,Main,,0,0,0,,Avec ma chance,\Nje trouverai le One Piece !
-Dialogue: 0,0:12:30.31,0:12:32.64,Main,,0,0,0,,D'où te vient cette certitude ?
-Dialogue: 0,0:12:33.02,0:12:35.60,Main,,0,0,0,,J'en suis sûr, c'est tout !
-Dialogue: 0,0:12:35.85,0:12:37.31,Main,,0,0,0,,On verra...
-Dialogue: 0,0:12:39.44,0:12:40.90,Main,,0,0,0,,Incroyable...
-Dialogue: 0,0:12:41.69,0:12:45.57,Main,,0,0,0,,Toi et moi, on se ressemble\Ncomme deux gouttes d'eau !
-Dialogue: 0,0:12:45.78,0:12:47.57,Main,,0,0,0,,Il vous faut des lunettes, là !
-Dialogue: 0,0:12:48.03,0:12:51.37,Main,,0,0,0,,On sait qu'un jour,\Non touchera notre rêve du doigt !
-Dialogue: 0,0:12:51.54,0:12:53.83,Main,,0,0,0,,On le sait au plus profond de nous !
-Dialogue: 0,0:12:54.42,0:12:55.67,Main,,0,0,0,,Qui ça, "on" ?
-Dialogue: 0,0:12:55.83,0:12:59.09,Main,,0,0,0,,J'étais prêt à sacrifier ma vie\Npour trouver un trésor !
-Dialogue: 0,0:12:59.25,0:13:02.88,Main,,0,0,0,,Et c'est cette ferveur\Nqui a bouleversé ma vie !
-Dialogue: 0,0:13:03.01,0:13:05.93,Main,,0,0,0,,– De quoi parlez-vous ?\N– Il y a vingt ans de cela,
-Dialogue: 0,0:13:06.09,0:13:10.81,Main,,0,0,0,,quand j'étais pirate,\Nje suis venu ici avec mes camarades.
-Dialogue: 0,0:13:12.31,0:13:16.02,Main,,0,0,0,,Nous voulions trouver\Nle fameux trésor enterré sur cette île.
-Dialogue: 0,0:13:19.32,0:13:22.19,Main,,0,0,0,,200 hommes\Net un mois à rechercher ce trésor !
-Dialogue: 0,0:13:22.32,0:13:23.53,Main,,0,0,0,,Et tout ça pour quoi ?
-Dialogue: 0,0:13:23.78,0:13:27.03,Main,,0,0,0,,Un malheureux coffre vide !
-Dialogue: 0,0:13:27.32,0:13:29.28,Main,,0,0,0,,On remballe, matelots !
-Dialogue: 0,0:13:32.41,0:13:34.83,Main,,0,0,0,,Dépêche, Gaimon ! On s'en va !
-Dialogue: 0,0:13:35.21,0:13:36.17,Main,,0,0,0,,J'arrive !
-Dialogue: 0,0:13:38.79,0:13:41.84,Thoughts,,0,0,0,,Je me demande\Nsi quelqu'un a regardé là-haut ?
-Dialogue: 0,0:13:42.00,0:13:44.84,Thoughts,,0,0,0,,Vu que le capitaine\Ns'était installé juste devant...
-Dialogue: 0,0:13:47.76,0:13:49.76,Thoughts,,0,0,0,,Je vais vérifier une dernière fois !
-Dialogue: 0,0:13:55.98,0:13:58.56,Main,,0,0,0,,Je n'en croyais pas mes yeux !
-Dialogue: 0,0:13:58.73,0:14:01.73,Main,,0,0,0,,Je l'ai trouvé ! C'est ici !
-Dialogue: 0,0:14:01.94,0:14:04.19,Main,,0,0,0,,Hé, les gars !
-Dialogue: 0,0:14:14.33,0:14:16.79,Main,,0,0,0,,Je me suis retrouvé dans ce coffre.
-Dialogue: 0,0:14:18.17,0:14:21.71,Main,,0,0,0,,En me réveillant,\Nmes camarades étaient déjà repartis.
-Dialogue: 0,0:14:23.00,0:14:24.55,Main,,0,0,0,,Ils m'ont oublié !
-Dialogue: 0,0:14:25.84,0:14:30.55,Main,,0,0,0,,Minute ! Ça veut dire\Nque ce trésor est à moi !
-Dialogue: 0,0:14:31.97,0:14:33.97,Main,,0,0,0,,Je ne peux plus grimper avec ça !
-Dialogue: 0,0:14:34.14,0:14:37.31,Main,,0,0,0,,Je suis coincé ! Je peux pas sortir !
-Dialogue: 0,0:14:39.23,0:14:42.94,Main,,0,0,0,,Hé ! Revenez !
-Dialogue: 0,0:14:43.23,0:14:44.69,Main,,0,0,0,,Depuis tout ce temps,
-Dialogue: 0,0:14:44.82,0:14:49.91,Main,,0,0,0,,je n'ai jamais oublié la vision\Nde ce trésor, aussi brève fut-elle.
-Dialogue: 0,0:14:50.20,0:14:53.58,Main,,0,0,0,,D'autres pirates sont venus ici\Nchercher le trésor,
-Dialogue: 0,0:14:53.74,0:14:56.66,Main,,0,0,0,,mais avec mes animaux,\Nje leur ai fait peur.
-Dialogue: 0,0:14:57.04,0:15:02.00,Main,,0,0,0,,Cela fait vingt ans\Nque je protège mon trésor ainsi.
-Dialogue: 0,0:15:02.58,0:15:03.92,Main,,0,0,0,,Ce trésor est à moi !
-Dialogue: 0,0:15:04.75,0:15:07.13,Main,,0,0,0,,En effet ! C'est à toi !
-Dialogue: 0,0:15:07.46,0:15:11.93,Main,,0,0,0,,Compris, Gaimon.\NNous allons aller le chercher pour toi.
-Dialogue: 0,0:15:13.18,0:15:14.56,Main,,0,0,0,,– C'est vrai ?\N– Ouais !
-Dialogue: 0,0:15:14.97,0:15:15.81,Main,,0,0,0,,Mais bien sûr...
-Dialogue: 0,0:15:16.27,0:15:18.73,Main,,0,0,0,,Tu vas lui rafler son magot après ?
-Dialogue: 0,0:15:19.14,0:15:20.73,Main,,0,0,0,,Pour qui me prends-tu ?
-Dialogue: 0,0:15:20.98,0:15:23.27,Main,,0,0,0,,J'ai une conscience, figure-toi !
-Dialogue: 0,0:15:47.50,0:15:48.51,Main,,0,0,0,,C'est donc là-haut...
-Dialogue: 0,0:15:48.71,0:15:51.80,Main,,0,0,0,,Ça faisait longtemps\Nque je n'étais pas venu ici.
-Dialogue: 0,0:15:55.47,0:15:57.72,Main,,0,0,0,,Le moment que j'attendais tant\Nest arrivé !
-Dialogue: 0,0:15:57.89,0:16:00.43,Main,,0,0,0,,C'est un bon jour aujourd'hui !\NÀ toi de jouer, Chapeau de paille !
-Dialogue: 0,0:16:00.60,0:16:01.27,Main,,0,0,0,,D'accord !
-Dialogue: 0,0:16:01.27,0:16:02.60,Main,,0,0,0,,{\fad(150,150)}Gum Gum...
-Dialogue: 0,0:16:06.15,0:16:09.15,Main,,0,0,0,,{\fad(150,150)}Rocket !
-Dialogue: 0,0:16:18.33,0:16:20.12,Main,,0,0,0,,Alors, il est encore là ?
-Dialogue: 0,0:16:25.67,0:16:28.09,Main,,0,0,0,,C'est bon, j'ai le trésor !
-Dialogue: 0,0:16:28.38,0:16:30.51,Main,,0,0,0,,Le voilà !
-Dialogue: 0,0:16:32.47,0:16:35.68,Main,,0,0,0,,Il est enfin à moi !\NMon trésor ! Mon trésor !
-Dialogue: 0,0:16:36.26,0:16:39.77,Main,,0,0,0,,Vas-y, envoie !\NLance-moi mon trésor !
-Dialogue: 0,0:16:40.31,0:16:41.68,Main,,0,0,0,,– Allez, vite !\N– Non !
-Dialogue: 0,0:16:41.93,0:16:43.39,Main,,0,0,0,,Pardon ?
-Dialogue: 0,0:16:44.35,0:16:47.02,Main,,0,0,0,,Pas question ! Il est à moi !
-Dialogue: 0,0:16:47.15,0:16:50.36,Main,,0,0,0,,C'est quoi, ces bêtises ?\NArrête de blaguer !
-Dialogue: 0,0:16:55.45,0:16:58.91,Main,,0,0,0,,– Luffy, ça suffit !\N– Ce n'est pas grave...
-Dialogue: 0,0:16:59.99,0:17:02.12,Main,,0,0,0,,– Ça ne fait rien.\N– Mais non !
-Dialogue: 0,0:17:02.29,0:17:06.42,Main,,0,0,0,,Elle a raison ! C'est votre trésor !\NVous le gardez depuis vingt ans !
-Dialogue: 0,0:17:07.83,0:17:09.42,Main,,0,0,0,,Chapeau de paille...
-Dialogue: 0,0:17:10.05,0:17:12.38,Main,,0,0,0,,T'es vraiment un bon gars !
-Dialogue: 0,0:17:13.17,0:17:14.59,Main,,0,0,0,,Comment ça ?
-Dialogue: 0,0:17:15.47,0:17:19.60,Main,,0,0,0,,Je le pressentais déjà...\NJ'avais des doutes...
-Dialogue: 0,0:17:19.97,0:17:23.02,Main,,0,0,0,,J'essayais de ne pas y penser, mais...
-Dialogue: 0,0:17:24.52,0:17:26.81,Main,,0,0,0,,C'est vide, n'est-ce pas ?
-Dialogue: 0,0:17:28.65,0:17:31.40,Main,,0,0,0,,Oui, tous les coffres sont vides.
-Dialogue: 0,0:17:31.69,0:17:32.61,Main,,0,0,0,,C'est pas vrai...
-Dialogue: 0,0:17:32.73,0:17:36.86,Main,,0,0,0,,Alors tu as gardé pendant vingt ans\Nun trésor qui n'en était pas un.
-Dialogue: 0,0:17:37.03,0:17:41.70,Main,,0,0,0,,Cela arrive souvent\Navec les cartes au trésor.
-Dialogue: 0,0:17:42.08,0:17:45.08,Main,,0,0,0,,On se rend sur place\Nmais quelqu'un est déjà passé.
-Dialogue: 0,0:17:45.25,0:17:49.13,Main,,0,0,0,,Tout pirate sait\Nque ce sont les risques du métier !
-Dialogue: 0,0:17:49.42,0:17:52.09,Main,,0,0,0,,On attend toute sa vie,\Non risque sa peau
-Dialogue: 0,0:17:52.25,0:17:53.76,Main,,0,0,0,,et au final, aucun trésor !
-Dialogue: 0,0:17:53.92,0:17:56.76,Main,,0,0,0,,Nombre de pirates\Nont connu ce triste sort !
-Dialogue: 0,0:17:59.05,0:18:01.35,Main,,0,0,0,,Allez, arrête de t'en faire pour ça !
-Dialogue: 0,0:18:01.51,0:18:03.85,Main,,0,0,0,,T'as de la chance qu'on soit venus !
-Dialogue: 0,0:18:04.02,0:18:06.81,Main,,0,0,0,,Encore trente ans de plus\Net tu serais sûrement mort !
-Dialogue: 0,0:18:07.94,0:18:09.31,Main,,0,0,0,,Chapeau de paille...
-Dialogue: 0,0:18:09.56,0:18:11.32,Main,,0,0,0,,– Luffy...\N– Lui alors !
-Dialogue: 0,0:18:11.57,0:18:13.28,Main,,0,0,0,,Assez perdu de temps ici !
-Dialogue: 0,0:18:13.48,0:18:18.45,Main,,0,0,0,,Il ne reste plus que le One Piece !\NRedeviens pirate à nos côtés !
-Dialogue: 0,0:18:18.70,0:18:22.53,Main,,0,0,0,,Tu me proposes\Nde rejoindre ton équipage ?
-Dialogue: 0,0:18:23.49,0:18:28.37,Main,,0,0,0,,Dire que jusqu'ici,\Non me fuyait comme la peste !
-Dialogue: 0,0:18:29.04,0:18:32.04,Main,,0,0,0,,Ça faisait si longtemps\Nque je ne croyais plus en personne.
-Dialogue: 0,0:18:38.76,0:18:40.72,Main,,0,0,0,,Merci à vous...
-Dialogue: 0,0:18:51.77,0:18:54.65,Main,,0,0,0,,Tu veux vraiment rester ici ?
-Dialogue: 0,0:18:54.98,0:18:56.11,Main,,0,0,0,,Oui, Chapeau de paille.
-Dialogue: 0,0:18:56.28,0:19:00.11,Main,,0,0,0,,Le trésor n'existe plus,\Nmais j'ai autre chose à protéger.
-Dialogue: 0,0:19:00.49,0:19:03.03,Main,,0,0,0,,– Hein ?\N– Autre chose ?
-Dialogue: 0,0:19:04.53,0:19:08.37,Main,,0,0,0,,Je suis avec eux depuis vingt ans.\NOn a vécu plein de choses ensemble.
-Dialogue: 0,0:19:08.54,0:19:10.83,Main,,0,0,0,,Je ne peux pas les abandonner.
-Dialogue: 0,0:19:18.47,0:19:23.01,Main,,0,0,0,,Sachant qu'il n'y a plus de trésor,\Nje me sens libre désormais !
-Dialogue: 0,0:19:23.18,0:19:26.39,Main,,0,0,0,,Je vais pouvoir vivre comme je le veux.
-Dialogue: 0,0:19:26.56,0:19:29.52,Main,,0,0,0,,En fait, j'ai pris goût à ce coffre.
-Dialogue: 0,0:19:29.77,0:19:33.19,Main,,0,0,0,,Je vois ! Dommage, quand même !\NJe te trouvais rigolo !
-Dialogue: 0,0:19:33.40,0:19:35.52,Main,,0,0,0,,Tu as su te trouver de drôles d'amis.
-Dialogue: 0,0:19:36.02,0:19:38.19,Main,,0,0,0,,Mais de tous,\Nc'est toi le plus bizarre !
-Dialogue: 0,0:19:38.36,0:19:39.82,Main,,0,0,0,,Comment ?
-Dialogue: 0,0:19:49.25,0:19:52.50,Main,,0,0,0,,À un de ces jours ! Porte-toi bien !
-Dialogue: 0,0:19:52.71,0:19:54.50,Main,,0,0,0,,Au revoir !
-Dialogue: 0,0:19:57.30,0:19:58.71,Main,,0,0,0,,Chapeau de paille...
-Dialogue: 0,0:19:58.88,0:20:02.34,Main,,0,0,0,,Poursuis ton rêve\Net vis l'aventure à ma place !
-Dialogue: 0,0:20:02.80,0:20:05.35,Main,,0,0,0,,Tu vas sûrement le trouver,
-Dialogue: 0,0:20:05.76,0:20:08.85,Main,,0,0,0,,le légendaire trésor, le One Piece !
-Dialogue: 0,0:20:10.23,0:20:15.98,Main,,0,0,0,,Après cela,\Nle monde entier sera à toi !
+Dialogue: 50,0:02:03.77,0:02:06.10,Main,,0,0,0,,Espèces de pirates stupides...
+Dialogue: 50,0:02:07.56,0:02:10.85,Main,,0,0,0,,Vous pensiez aborder\Nle Vogue Merry du capitaine Usopp
+Dialogue: 50,0:02:10.98,0:02:13.86,Main,,0,0,0,,sans rencontrer de résistance ?
+Dialogue: 50,0:02:15.65,0:02:18.74,Main,,0,0,0,,Venez vous autres, à l'attaque !
+Dialogue: 50,0:02:22.87,0:02:26.90,Main,,0,0,0,,Dites, vous pourriez y mettre\Nun peu plus de conviction !
+Dialogue: 50,0:02:27.08,0:02:28.21,Main,,0,0,0,,Terminé !
+Dialogue: 50,0:02:29.96,0:02:31.88,Main,,0,0,0,,Regardez !\NVoilà notre drapeau pirate !
+Dialogue: 50,0:02:32.05,0:02:34.92,Main,,0,0,0,,Avec Usopp,\Nnous sommes quatre désormais !
+Dialogue: 50,0:02:35.10,0:02:37.09,Main,,0,0,0,,Il nous fallait notre bannière !
+Dialogue: 50,0:02:38.13,0:02:41.05,Main,,0,0,0,,C'est ça, notre bannière ?
+Dialogue: 50,0:02:41.84,0:02:43.81,Main,,0,0,0,,Oui ! Pas mal, hein ?
+Dialogue: 50,0:02:44.31,0:02:47.95,Main,,0,0,0,,Un drapeau pirate est censé faire peur,\Nje te signale.
+Dialogue: 50,0:02:48.10,0:02:50.10,Main,,0,0,0,,Il y a tout de même\Nune chose effrayante,
+Dialogue: 50,0:02:50.25,0:02:52.06,Main,,0,0,0,,c'est ton talent pour le dessin !
+Dialogue: 50,0:02:53.44,0:02:55.82,Main,,0,0,0,,Il fallait me demander !
+Dialogue: 50,0:02:56.07,0:02:59.03,Main,,0,0,0,,Je vous rappelle\Nque je suis un as du dessin !
+Dialogue: 50,0:02:59.70,0:03:00.78,Main,,0,0,0,,Un as du dessin ?
+Dialogue: 50,0:03:01.66,0:03:03.85,Main,,0,0,0,,Ça fait cinquante ans\Nque je tague des murs !
+Dialogue: 50,0:03:04.03,0:03:06.79,Main,,0,0,0,,Question dessin,\Npersonne ne m'arrive à la cheville !
+Dialogue: 50,0:03:09.79,0:03:12.92,Main,,0,0,0,,Allez, venez admirer mon chef-d'œuvre !
+Dialogue: 50,0:03:13.08,0:03:14.09,Main,,0,0,0,,Tada !
+Dialogue: 50,0:03:14.38,0:03:16.88,Main,,0,0,0,,Qui t'a dit de dessiner\Nle drapeau que tu voulais ?
+Dialogue: 50,0:03:20.51,0:03:24.18,Main,,0,0,0,,– Et voilà le travail...\N– Pas mal du tout, dis donc !
+Dialogue: 50,0:03:24.18,0:03:26.14,Main,,0,0,0,,Oui, c'est classe ! Ça me plaît !
+Dialogue: 50,0:03:26.97,0:03:29.39,Main,,0,0,0,,Voilà donc notre bannière...
+Dialogue: 50,0:03:29.56,0:03:32.56,Main,,0,0,0,,Usopp, dessine-la aussi\Nsur la grand-voile !
+Dialogue: 50,0:03:32.69,0:03:33.65,Main,,0,0,0,,Ça marche !
+Dialogue: 50,0:03:36.57,0:03:38.74,Main,,0,0,0,,C'est bon ! On est parés !
+Dialogue: 50,0:03:39.99,0:03:43.70,Main,,0,0,0,,Maintenant, le Vogue Merry\Nest prêt à partir à l'aventure !
+Dialogue: 50,0:03:45.83,0:03:47.83,Main,,0,0,0,,Raah, j'en peux plus !
+Dialogue: 50,0:03:52.92,0:03:56.17,Main,,0,0,0,,Faut vraiment aller par là ?\NLe temps se gâte, on dirait...
+Dialogue: 50,0:03:56.71,0:03:57.63,Main,,0,0,0,,Comment ?
+Dialogue: 50,0:03:57.84,0:03:58.84,Main,,0,0,0,,Un instant...
+Dialogue: 50,0:04:01.09,0:04:04.39,Main,,0,0,0,,C'est ça ! Oui !\NIl n'y a pas d'erreur !
+Dialogue: 50,0:04:04.59,0:04:07.05,Main,,0,0,0,,Tu vois quelque chose d'intéressant ?
+Dialogue: 50,0:04:07.93,0:04:09.72,Main,,0,0,0,,C'est la célèbre Île au Trésor.
+Dialogue: 50,0:04:09.89,0:04:13.06,Main,,0,0,0,,L'Île au Trésor ?\NJ'en ai déjà entendu parler !
+Dialogue: 50,0:04:13.27,0:04:16.65,Main,,0,0,0,,Oui, c'est une île célèbre\Ndans le monde de la piraterie.
+Dialogue: 50,0:04:16.81,0:04:18.57,Main,,0,0,0,,Il y a cette rumeur bizarre...
+Dialogue: 50,0:04:18.86,0:04:20.49,Main,,0,0,0,,Une rumeur bizarre ?
+Dialogue: 50,0:04:20.86,0:04:25.74,Main,,0,0,0,,Si l'on s'en approche de trop près,\Non subit la colère des dieux.
+Dialogue: 50,0:04:30.87,0:04:34.17,Main,,0,0,0,,Et si la rumeur était vraie ?\NLes dieux vont nous punir !
+Dialogue: 50,0:04:34.33,0:04:36.17,Main,,0,0,0,,Ça a l'air vachement amusant !
+Dialogue: 50,0:04:36.42,0:04:37.84,Main,,0,0,0,,Tu rigoles, là !
+Dialogue: 50,0:04:37.92,0:04:39.25,Main,,0,0,0,,Non, il a raison !
+Dialogue: 50,0:04:44.59,0:04:47.01,Main,,0,0,0,,En avant ! \NCap sur l'Île au Trésor !
+Dialogue: 50,0:05:30.22,0:05:31.85,Main,,0,0,0,,Je meurs de faim...
+Dialogue: 50,0:05:32.14,0:05:34.06,Main,,0,0,0,,Je vais piquer un somme !
+Dialogue: 50,0:05:35.73,0:05:38.65,Main,,0,0,0,,Comment arrive-t-il à dormir\Ndans un endroit pareil ?
+Dialogue: 50,0:05:38.65,0:05:40.94,Main,,0,0,0,,Il a vraiment des nerfs d'acier !
+Dialogue: 50,0:05:49.20,0:05:51.12,Main,,0,0,0,,Ça va pas ?\NArrête de me faire peur !
+Dialogue: 50,0:05:51.28,0:05:54.95,Main,,0,0,0,,Mais non ! Je me disais juste\Nqu'on pourrait danser un peu.
+Dialogue: 50,0:06:00.54,0:06:02.21,Main,,0,0,0,,Arrête ça, Luffy.
+Dialogue: 50,0:06:10.97,0:06:12.85,Main,,0,0,0,,C'est quoi, tout ça ?
+Dialogue: 50,0:06:16.52,0:06:18.73,Main,,0,0,0,,Partez d'ici !
+Dialogue: 50,0:06:19.31,0:06:20.27,Main,,0,0,0,,Qui est là ?
+Dialogue: 50,0:06:20.44,0:06:22.11,Main,,0,0,0,,Partez d'ici !
+Dialogue: 50,0:06:22.48,0:06:24.48,Main,,0,0,0,,D'où est-ce que ça peut venir ?
+Dialogue: 50,0:06:24.98,0:06:27.40,Main,,0,0,0,,Je suis le dieu protecteur de l'île !
+Dialogue: 50,0:06:27.57,0:06:30.82,Main,,0,0,0,,Rebroussez chemin immédiatement\Nsi vous tenez à la vie !
+Dialogue: 50,0:06:31.03,0:06:32.24,Main,,0,0,0,,Le dieu protecteur ?
+Dialogue: 50,0:06:32.53,0:06:34.74,Main,,0,0,0,,Vous êtes des pirates ?
+Dialogue: 50,0:06:34.91,0:06:35.58,Main,,0,0,0,,En effet.
+Dialogue: 50,0:06:35.75,0:06:37.54,Main,,0,0,0,,Je m'en doutais...
+Dialogue: 50,0:06:38.08,0:06:40.54,Main,,0,0,0,,Pourquoi un dieu\Nnous demande-t-il ça ?
+Dialogue: 50,0:06:40.88,0:06:44.17,Main,,0,0,0,,Si vous faites un pas de plus\Ndans cette forêt,
+Dialogue: 50,0:06:44.34,0:06:47.63,Main,,0,0,0,,la colère du dieu que je suis\Ns'abattra sur vous !
+Dialogue: 50,0:06:47.80,0:06:50.43,Main,,0,0,0,,Vous pensez que ça vaut le coup ?
+Dialogue: 50,0:06:50.68,0:06:52.97,Main,,0,0,0,,Pourquoi nous demander notre avis ?
+Dialogue: 50,0:06:53.10,0:06:55.77,Main,,0,0,0,,– C'est quoi, ce dieu...\N– Il est bizarre, hein ?
+Dialogue: 50,0:06:55.93,0:06:58.39,Main,,0,0,0,,Répète un peu, le Chapeau de paille !
+Dialogue: 50,0:07:05.23,0:07:07.03,Main,,0,0,0,,C'est quoi, tout ça ?
+Dialogue: 50,0:07:07.19,0:07:09.45,Main,,0,0,0,,Des anciens pirates\Nvenus ici pour trouver le trésor.
+Dialogue: 50,0:07:09.61,0:07:12.74,Main,,0,0,0,,Je les ai transformés en animaux.
+Dialogue: 50,0:07:14.20,0:07:16.74,Main,,0,0,0,,T'es vraiment un dieu alors !
+Dialogue: 50,0:07:17.12,0:07:19.37,Main,,0,0,0,,Ils sont tous super bizarres !
+Dialogue: 50,0:07:19.91,0:07:23.00,Main,,0,0,0,,– C'est quoi, ça ? Un lion ?\N– Plutôt un cochon...
+Dialogue: 50,0:07:24.63,0:07:26.46,Main,,0,0,0,,Aïe ! Aïe ! Aïe !
+Dialogue: 50,0:07:27.09,0:07:29.51,Main,,0,0,0,,Bon sang, qui es-tu, toi ?
+Dialogue: 50,0:07:29.67,0:07:32.72,Main,,0,0,0,,Je suis un homme élastique !\NJ'ai mangé un Fruit du démon !
+Dialogue: 50,0:07:32.93,0:07:35.22,Main,,0,0,0,,Un Fruit du démon ? N'importe quoi !
+Dialogue: 50,0:07:35.43,0:07:38.02,Main,,0,0,0,,J'étais pirate,\Nje connais cette légende !
+Dialogue: 50,0:07:38.22,0:07:41.02,Main,,0,0,0,,– Vous étiez pirate ?\N– Non, pas du tout !
+Dialogue: 50,0:07:41.19,0:07:45.90,Main,,0,0,0,,Tout ça, c'est du passé,\Nje n'ai aucune envie d'en parler !
+Dialogue: 50,0:07:46.07,0:07:48.48,Main,,0,0,0,,Tu débloques !\NC'est toi qui as commencé !
+Dialogue: 50,0:07:48.65,0:07:50.95,Main,,0,0,0,,Tu es vraiment un dieu ?
+Dialogue: 50,0:07:51.15,0:07:51.78,Main,,0,0,0,,Fermez-la !
+Dialogue: 50,0:07:51.95,0:07:54.66,Main,,0,0,0,,Puisque vous refusez de partir,\Nsubissez ma colère !
+Dialogue: 50,0:08:04.00,0:08:05.25,Main,,0,0,0,,Pas mal, dieu !
+Dialogue: 50,0:08:05.42,0:08:07.21,Main,,0,0,0,,Pourquoi est-ce que tu n'as rien ?
+Dialogue: 50,0:08:07.46,0:08:09.30,Main,,0,0,0,,– T'es là ?\N– Ne bouge pas !
+Dialogue: 50,0:08:09.88,0:08:11.38,Main,,0,0,0,,Reste où tu es, j'ai dit !
+Dialogue: 50,0:08:17.01,0:08:17.85,Main,,0,0,0,,Je rêve ?
+Dialogue: 50,0:08:18.10,0:08:21.68,Main,,0,0,0,,Je t'explique, dieu.\NLes armes à feu ne lui font rien !
+Dialogue: 50,0:08:21.85,0:08:23.81,Main,,0,0,0,,Par contre, j'aime pas être surpris !
+Dialogue: 50,0:08:23.98,0:08:26.19,Main,,0,0,0,,Tu es un monstre !
+Dialogue: 50,0:08:26.77,0:08:27.98,Main,,0,0,0,,Il est parti par là !
+Dialogue: 50,0:08:28.73,0:08:30.69,Main,,0,0,0,,Regarde, un pistolet...
+Dialogue: 50,0:08:35.57,0:08:37.07,Main,,0,0,0,,Où est-il passé ?
+Dialogue: 50,0:08:41.70,0:08:42.83,Main,,0,0,0,,C'est quoi, ce truc ?
+Dialogue: 50,0:08:43.00,0:08:45.25,Main,,0,0,0,,C'est vous, dieu ?
+Dialogue: 50,0:08:46.96,0:08:47.75,Main,,0,0,0,,Ça bouge !
+Dialogue: 50,0:08:58.05,0:09:00.39,Main,,0,0,0,,Relevez-moi vite ! Dépêchez-vous !
+Dialogue: 50,0:09:00.56,0:09:01.56,Main,,0,0,0,,C'est un homme !
+Dialogue: 50,0:09:01.77,0:09:03.98,Main,,0,0,0,,Marrant !\NOn dirait une brosse à récurer !
+Dialogue: 50,0:09:04.23,0:09:07.94,Main,,0,0,0,,Alors c'est ça, le dieu ?\NQuelle blague !
+Dialogue: 50,0:09:08.19,0:09:10.48,Main,,0,0,0,,La ferme ! Relevez-moi, plutôt !
+Dialogue: 50,0:09:10.73,0:09:12.49,Main,,0,0,0,,Pas la peine de crier...
+Dialogue: 50,0:09:15.11,0:09:16.95,Main,,0,0,0,,Voilà ! Ça devrait aller !
+Dialogue: 50,0:09:21.74,0:09:24.12,Main,,0,0,0,,Eh bien, quel succès !
+Dialogue: 50,0:09:24.33,0:09:26.21,Main,,0,0,0,,Donc, vous vous servez d'eux
+Dialogue: 50,0:09:26.42,0:09:29.46,Main,,0,0,0,,pour faire fuir les pirates\Nqui s'aventurent ici ?
+Dialogue: 50,0:09:29.88,0:09:33.01,Main,,0,0,0,,C'est la première fois\Nque je vois un type dans un coffre.
+Dialogue: 50,0:09:33.38,0:09:35.26,Main,,0,0,0,,T'es né comme ça ?
+Dialogue: 50,0:09:35.42,0:09:38.68,Main,,0,0,0,,Un coup de ma mère ! Étant son trésor,\Nelle m'a mis dans un coffre.
+Dialogue: 50,0:09:38.89,0:09:40.43,Main,,0,0,0,,T'es con, ou quoi ?
+Dialogue: 50,0:09:40.64,0:09:43.06,Main,,0,0,0,,Je suis coincé dans ce coffre !
+Dialogue: 50,0:09:43.27,0:09:48.10,Main,,0,0,0,,Cela fait vingt ans\Nque je vis ainsi sur cette île, seul !
+Dialogue: 50,0:09:48.65,0:09:49.81,Main,,0,0,0,,Vingt ans ?
+Dialogue: 50,0:09:57.78,0:10:00.66,Main,,0,0,0,,Vingt ans que vous êtes seul ici ?
+Dialogue: 50,0:10:00.78,0:10:04.79,Main,,0,0,0,,Voyez ma barbe, mes cheveux\Net mes sourcils bien trop épais !
+Dialogue: 50,0:10:05.08,0:10:08.29,Main,,0,0,0,,Cela fait vingt ans\Nque je n'avais pas parlé autant.
+Dialogue: 50,0:10:08.67,0:10:11.21,Main,,0,0,0,,Vous pouvez comprendre\N mon désarroi ?
+Dialogue: 50,0:10:12.09,0:10:14.51,Main,,0,0,0,,– Quel idiot !\N– Répète ça, abruti !
+Dialogue: 50,0:10:16.22,0:10:18.76,Main,,0,0,0,,Ah bah, vous étiez là...
+Dialogue: 50,0:10:18.93,0:10:22.81,Main,,0,0,0,,Malgré tout ce boucan,\Ntu viens juste de te réveiller ?
+Dialogue: 50,0:10:32.27,0:10:33.48,Main,,0,0,0,,C'est qui, lui ?
+Dialogue: 50,0:10:33.61,0:10:35.15,Main,,0,0,0,,T'es lent à la détente....
+Dialogue: 50,0:10:35.32,0:10:37.19,Main,,0,0,0,,C'est un gars dans un coffre !
+Dialogue: 50,0:10:37.40,0:10:39.45,Main,,0,0,0,,T'es né comme ça ?
+Dialogue: 50,0:10:39.61,0:10:42.91,Main,,0,0,0,,Oui ! Étant son trésor,\Nma mère m'a mis dans un coffre.
+Dialogue: 50,0:10:43.08,0:10:44.37,Main,,0,0,0,,T'es con, ou quoi ?
+Dialogue: 50,0:10:44.49,0:10:46.37,Main,,0,0,0,,Y en a marre de vos blagues !
+Dialogue: 50,0:10:46.54,0:10:48.04,Main,,0,0,0,,Zoro ! Viens m'aider !
+Dialogue: 50,0:10:48.75,0:10:49.25,Main,,0,0,0,,Aïe !
+Dialogue: 50,0:10:49.46,0:10:53.21,Main,,0,0,0,,Arrêtez de tirer !\N  Vous allez m'arracher la tête !
+Dialogue: 50,0:10:54.80,0:10:56.34,Main,,0,0,0,,T'es vraiment bien coincé !
+Dialogue: 50,0:10:56.46,0:10:57.72,Main,,0,0,0,,T'as failli me tuer !
+Dialogue: 50,0:10:57.97,0:11:00.13,Main,,0,0,0,,Depuis le temps que je suis dedans,
+Dialogue: 50,0:11:00.30,0:11:03.10,Main,,0,0,0,,ce coffre est devenu\Nune partie de moi-même !
+Dialogue: 50,0:11:03.30,0:11:06.02,Main,,0,0,0,,Si j'en sors, je serai infirme !
+Dialogue: 50,0:11:06.14,0:11:08.23,Main,,0,0,0,,Ce mec est vraiment bizarre.
+Dialogue: 50,0:11:09.19,0:11:11.73,Main,,0,0,0,,Mais au fait, qui êtes-vous ?
+Dialogue: 50,0:11:11.90,0:11:15.73,Main,,0,0,0,,Vous ne ressemblez en rien\Naux pirates qui sont venus ici.
+Dialogue: 50,0:11:16.44,0:11:17.32,Main,,0,0,0,,Je m'appelle Luffy.
+Dialogue: 50,0:11:17.82,0:11:21.07,Main,,0,0,0,,Je vais devenir Roi des Pirates\Net trouver le One Piece !
+Dialogue: 50,0:11:21.24,0:11:22.82,Main,,0,0,0,,Le One Piece ?
+Dialogue: 50,0:11:22.99,0:11:26.33,Main,,0,0,0,,Vous comptez sérieusement\Naller sur Grand Line ?
+Dialogue: 50,0:11:26.49,0:11:28.12,Main,,0,0,0,,On a même la carte !
+Dialogue: 50,0:11:28.91,0:11:30.87,Main,,0,0,0,,Ce n'est pas une croisière !
+Dialogue: 50,0:11:31.04,0:11:33.29,Main,,0,0,0,,Là-bas, c'est l'enfer ! Un cimetière !
+Dialogue: 50,0:11:33.46,0:11:37.96,Main,,0,0,0,,Par le passé, j'ai pu voir\Ndes pirates revenir de Grand Line !
+Dialogue: 50,0:11:38.46,0:11:41.84,Main,,0,0,0,,On aurait dit des morts-vivants\Nqui avaient perdu leur âme !
+Dialogue: 50,0:11:42.01,0:11:44.09,Main,,0,0,0,,J'ignore ce qui les avaient effrayés,
+Dialogue: 50,0:11:44.26,0:11:46.35,Main,,0,0,0,,ou quels monstres ils avaient vus,
+Dialogue: 50,0:11:46.51,0:11:49.23,Main,,0,0,0,,car aucun d'eux n'a voulu en parler !
+Dialogue: 50,0:11:50.35,0:11:53.40,Main,,0,0,0,,En plus, il y a tellement\Nde rumeurs sur le One Piece
+Dialogue: 50,0:11:53.56,0:11:56.02,Main,,0,0,0,,qu'on ne sait plus ce qui est vrai.
+Dialogue: 50,0:11:56.23,0:11:59.44,Main,,0,0,0,,Ça fait plus de vingt ans\Nque tous les pirates le cherchent.
+Dialogue: 50,0:11:59.61,0:12:03.82,Main,,0,0,0,,Le One Piece est vraiment une légende.
+Dialogue: 50,0:12:06.91,0:12:09.33,Main,,0,0,0,,Elle est où,\Nla route de Grand Line ?
+Dialogue: 50,0:12:09.50,0:12:12.00,Main,,0,0,0,,Toi non plus, tu sais pas ?
+Dialogue: 50,0:12:12.16,0:12:14.21,Main,,0,0,0,,Je suis nul avec les cartes !
+Dialogue: 50,0:12:14.38,0:12:16.50,Main,,0,0,0,,Ah ouais ? Bah, moi aussi...
+Dialogue: 50,0:12:17.50,0:12:19.92,Main,,0,0,0,,Et ça se dit pirates !
+Dialogue: 50,0:12:20.30,0:12:23.05,Main,,0,0,0,,En tout cas, je pense\Nque si on rejoint Grand Line,
+Dialogue: 50,0:12:23.22,0:12:26.85,Main,,0,0,0,,le plus sage sera d'amasser\Nle plus grand nombre de butins et filer.
+Dialogue: 50,0:12:27.10,0:12:29.81,Main,,0,0,0,,Avec ma chance,\Nje trouverai le One Piece !
+Dialogue: 50,0:12:30.31,0:12:32.64,Main,,0,0,0,,D'où te vient cette certitude ?
+Dialogue: 50,0:12:33.02,0:12:35.60,Main,,0,0,0,,J'en suis sûr, c'est tout !
+Dialogue: 50,0:12:35.85,0:12:37.31,Main,,0,0,0,,On verra...
+Dialogue: 50,0:12:39.44,0:12:40.90,Main,,0,0,0,,Incroyable...
+Dialogue: 50,0:12:41.69,0:12:45.57,Main,,0,0,0,,Toi et moi, on se ressemble\Ncomme deux gouttes d'eau !
+Dialogue: 50,0:12:45.78,0:12:47.57,Main,,0,0,0,,Il vous faut des lunettes, là !
+Dialogue: 50,0:12:48.03,0:12:51.37,Main,,0,0,0,,On sait qu'un jour,\Non touchera notre rêve du doigt !
+Dialogue: 50,0:12:51.54,0:12:53.83,Main,,0,0,0,,On le sait au plus profond de nous !
+Dialogue: 50,0:12:54.42,0:12:55.67,Main,,0,0,0,,Qui ça, "on" ?
+Dialogue: 50,0:12:55.83,0:12:59.09,Main,,0,0,0,,J'étais prêt à sacrifier ma vie\Npour trouver un trésor !
+Dialogue: 50,0:12:59.25,0:13:02.88,Main,,0,0,0,,Et c'est cette ferveur\Nqui a bouleversé ma vie !
+Dialogue: 50,0:13:03.01,0:13:05.93,Main,,0,0,0,,– De quoi parlez-vous ?\N– Il y a vingt ans de cela,
+Dialogue: 50,0:13:06.09,0:13:10.81,Main,,0,0,0,,quand j'étais pirate,\Nje suis venu ici avec mes camarades.
+Dialogue: 50,0:13:12.31,0:13:16.02,Main,,0,0,0,,Nous voulions trouver\Nle fameux trésor enterré sur cette île.
+Dialogue: 50,0:13:19.32,0:13:22.19,Main,,0,0,0,,200 hommes\Net un mois à rechercher ce trésor !
+Dialogue: 50,0:13:22.32,0:13:23.53,Main,,0,0,0,,Et tout ça pour quoi ?
+Dialogue: 50,0:13:23.78,0:13:27.03,Main,,0,0,0,,Un malheureux coffre vide !
+Dialogue: 50,0:13:27.32,0:13:29.28,Main,,0,0,0,,On remballe, matelots !
+Dialogue: 50,0:13:32.41,0:13:34.83,Main,,0,0,0,,Dépêche, Gaimon ! On s'en va !
+Dialogue: 50,0:13:35.21,0:13:36.17,Main,,0,0,0,,J'arrive !
+Dialogue: 50,0:13:38.79,0:13:41.84,Thoughts,,0,0,0,,Je me demande\Nsi quelqu'un a regardé là-haut ?
+Dialogue: 50,0:13:42.00,0:13:44.84,Thoughts,,0,0,0,,Vu que le capitaine\Ns'était installé juste devant...
+Dialogue: 50,0:13:47.76,0:13:49.76,Thoughts,,0,0,0,,Je vais vérifier une dernière fois !
+Dialogue: 50,0:13:55.98,0:13:58.56,Main,,0,0,0,,Je n'en croyais pas mes yeux !
+Dialogue: 50,0:13:58.73,0:14:01.73,Main,,0,0,0,,Je l'ai trouvé ! C'est ici !
+Dialogue: 50,0:14:01.94,0:14:04.19,Main,,0,0,0,,Hé, les gars !
+Dialogue: 50,0:14:14.33,0:14:16.79,Main,,0,0,0,,Je me suis retrouvé dans ce coffre.
+Dialogue: 50,0:14:18.17,0:14:21.71,Main,,0,0,0,,En me réveillant,\Nmes camarades étaient déjà repartis.
+Dialogue: 50,0:14:23.00,0:14:24.55,Main,,0,0,0,,Ils m'ont oublié !
+Dialogue: 50,0:14:25.84,0:14:30.55,Main,,0,0,0,,Minute ! Ça veut dire\Nque ce trésor est à moi !
+Dialogue: 50,0:14:31.97,0:14:33.97,Main,,0,0,0,,Je ne peux plus grimper avec ça !
+Dialogue: 50,0:14:34.14,0:14:37.31,Main,,0,0,0,,Je suis coincé ! Je peux pas sortir !
+Dialogue: 50,0:14:39.23,0:14:42.94,Main,,0,0,0,,Hé ! Revenez !
+Dialogue: 50,0:14:43.23,0:14:44.69,Main,,0,0,0,,Depuis tout ce temps,
+Dialogue: 50,0:14:44.82,0:14:49.91,Main,,0,0,0,,je n'ai jamais oublié la vision\Nde ce trésor, aussi brève fut-elle.
+Dialogue: 50,0:14:50.20,0:14:53.58,Main,,0,0,0,,D'autres pirates sont venus ici\Nchercher le trésor,
+Dialogue: 50,0:14:53.74,0:14:56.66,Main,,0,0,0,,mais avec mes animaux,\Nje leur ai fait peur.
+Dialogue: 50,0:14:57.04,0:15:02.00,Main,,0,0,0,,Cela fait vingt ans\Nque je protège mon trésor ainsi.
+Dialogue: 50,0:15:02.58,0:15:03.92,Main,,0,0,0,,Ce trésor est à moi !
+Dialogue: 50,0:15:04.75,0:15:07.13,Main,,0,0,0,,En effet ! C'est à toi !
+Dialogue: 50,0:15:07.46,0:15:11.93,Main,,0,0,0,,Compris, Gaimon.\NNous allons aller le chercher pour toi.
+Dialogue: 50,0:15:13.18,0:15:14.56,Main,,0,0,0,,– C'est vrai ?\N– Ouais !
+Dialogue: 50,0:15:14.97,0:15:15.81,Main,,0,0,0,,Mais bien sûr...
+Dialogue: 50,0:15:16.27,0:15:18.73,Main,,0,0,0,,Tu vas lui rafler son magot après ?
+Dialogue: 50,0:15:19.14,0:15:20.73,Main,,0,0,0,,Pour qui me prends-tu ?
+Dialogue: 50,0:15:20.98,0:15:23.27,Main,,0,0,0,,J'ai une conscience, figure-toi !
+Dialogue: 50,0:15:47.50,0:15:48.51,Main,,0,0,0,,C'est donc là-haut...
+Dialogue: 50,0:15:48.71,0:15:51.80,Main,,0,0,0,,Ça faisait longtemps\Nque je n'étais pas venu ici.
+Dialogue: 50,0:15:55.47,0:15:57.72,Main,,0,0,0,,Le moment que j'attendais tant\Nest arrivé !
+Dialogue: 50,0:15:57.89,0:16:00.43,Main,,0,0,0,,C'est un bon jour aujourd'hui !\NÀ toi de jouer, Chapeau de paille !
+Dialogue: 50,0:16:00.60,0:16:01.27,Main,,0,0,0,,D'accord !
+Dialogue: 50,0:16:01.27,0:16:02.60,Main,,0,0,0,,{\fad(150,150)}Gum Gum...
+Dialogue: 50,0:16:06.15,0:16:09.15,Main,,0,0,0,,{\fad(150,150)}Rocket !
+Dialogue: 50,0:16:18.33,0:16:20.12,Main,,0,0,0,,Alors, il est encore là ?
+Dialogue: 50,0:16:25.67,0:16:28.09,Main,,0,0,0,,C'est bon, j'ai le trésor !
+Dialogue: 50,0:16:28.38,0:16:30.51,Main,,0,0,0,,Le voilà !
+Dialogue: 50,0:16:32.47,0:16:35.68,Main,,0,0,0,,Il est enfin à moi !\NMon trésor ! Mon trésor !
+Dialogue: 50,0:16:36.26,0:16:39.77,Main,,0,0,0,,Vas-y, envoie !\NLance-moi mon trésor !
+Dialogue: 50,0:16:40.31,0:16:41.68,Main,,0,0,0,,– Allez, vite !\N– Non !
+Dialogue: 50,0:16:41.93,0:16:43.39,Main,,0,0,0,,Pardon ?
+Dialogue: 50,0:16:44.35,0:16:47.02,Main,,0,0,0,,Pas question ! Il est à moi !
+Dialogue: 50,0:16:47.15,0:16:50.36,Main,,0,0,0,,C'est quoi, ces bêtises ?\NArrête de blaguer !
+Dialogue: 50,0:16:55.45,0:16:58.91,Main,,0,0,0,,– Luffy, ça suffit !\N– Ce n'est pas grave...
+Dialogue: 50,0:16:59.99,0:17:02.12,Main,,0,0,0,,– Ça ne fait rien.\N– Mais non !
+Dialogue: 50,0:17:02.29,0:17:06.42,Main,,0,0,0,,Elle a raison ! C'est votre trésor !\NVous le gardez depuis vingt ans !
+Dialogue: 50,0:17:07.83,0:17:09.42,Main,,0,0,0,,Chapeau de paille...
+Dialogue: 50,0:17:10.05,0:17:12.38,Main,,0,0,0,,T'es vraiment un bon gars !
+Dialogue: 50,0:17:13.17,0:17:14.59,Main,,0,0,0,,Comment ça ?
+Dialogue: 50,0:17:15.47,0:17:19.60,Main,,0,0,0,,Je le pressentais déjà...\NJ'avais des doutes...
+Dialogue: 50,0:17:19.97,0:17:23.02,Main,,0,0,0,,J'essayais de ne pas y penser, mais...
+Dialogue: 50,0:17:24.52,0:17:26.81,Main,,0,0,0,,C'est vide, n'est-ce pas ?
+Dialogue: 50,0:17:28.65,0:17:31.40,Main,,0,0,0,,Oui, tous les coffres sont vides.
+Dialogue: 50,0:17:31.69,0:17:32.61,Main,,0,0,0,,C'est pas vrai...
+Dialogue: 50,0:17:32.73,0:17:36.86,Main,,0,0,0,,Alors tu as gardé pendant vingt ans\Nun trésor qui n'en était pas un.
+Dialogue: 50,0:17:37.03,0:17:41.70,Main,,0,0,0,,Cela arrive souvent\Navec les cartes au trésor.
+Dialogue: 50,0:17:42.08,0:17:45.08,Main,,0,0,0,,On se rend sur place\Nmais quelqu'un est déjà passé.
+Dialogue: 50,0:17:45.25,0:17:49.13,Main,,0,0,0,,Tout pirate sait\Nque ce sont les risques du métier !
+Dialogue: 50,0:17:49.42,0:17:52.09,Main,,0,0,0,,On attend toute sa vie,\Non risque sa peau
+Dialogue: 50,0:17:52.25,0:17:53.76,Main,,0,0,0,,et au final, aucun trésor !
+Dialogue: 50,0:17:53.92,0:17:56.76,Main,,0,0,0,,Nombre de pirates\Nont connu ce triste sort !
+Dialogue: 50,0:17:59.05,0:18:01.35,Main,,0,0,0,,Allez, arrête de t'en faire pour ça !
+Dialogue: 50,0:18:01.51,0:18:03.85,Main,,0,0,0,,T'as de la chance qu'on soit venus !
+Dialogue: 50,0:18:04.02,0:18:06.81,Main,,0,0,0,,Encore trente ans de plus\Net tu serais sûrement mort !
+Dialogue: 50,0:18:07.94,0:18:09.31,Main,,0,0,0,,Chapeau de paille...
+Dialogue: 50,0:18:09.56,0:18:11.32,Main,,0,0,0,,– Luffy...\N– Lui alors !
+Dialogue: 50,0:18:11.57,0:18:13.28,Main,,0,0,0,,Assez perdu de temps ici !
+Dialogue: 50,0:18:13.48,0:18:18.45,Main,,0,0,0,,Il ne reste plus que le One Piece !\NRedeviens pirate à nos côtés !
+Dialogue: 50,0:18:18.70,0:18:22.53,Main,,0,0,0,,Tu me proposes\Nde rejoindre ton équipage ?
+Dialogue: 50,0:18:23.49,0:18:28.37,Main,,0,0,0,,Dire que jusqu'ici,\Non me fuyait comme la peste !
+Dialogue: 50,0:18:29.04,0:18:32.04,Main,,0,0,0,,Ça faisait si longtemps\Nque je ne croyais plus en personne.
+Dialogue: 50,0:18:38.76,0:18:40.72,Main,,0,0,0,,Merci à vous...
+Dialogue: 50,0:18:51.77,0:18:54.65,Main,,0,0,0,,Tu veux vraiment rester ici ?
+Dialogue: 50,0:18:54.98,0:18:56.11,Main,,0,0,0,,Oui, Chapeau de paille.
+Dialogue: 50,0:18:56.28,0:19:00.11,Main,,0,0,0,,Le trésor n'existe plus,\Nmais j'ai autre chose à protéger.
+Dialogue: 50,0:19:00.49,0:19:03.03,Main,,0,0,0,,– Hein ?\N– Autre chose ?
+Dialogue: 50,0:19:04.53,0:19:08.37,Main,,0,0,0,,Je suis avec eux depuis vingt ans.\NOn a vécu plein de choses ensemble.
+Dialogue: 50,0:19:08.54,0:19:10.83,Main,,0,0,0,,Je ne peux pas les abandonner.
+Dialogue: 50,0:19:18.47,0:19:23.01,Main,,0,0,0,,Sachant qu'il n'y a plus de trésor,\Nje me sens libre désormais !
+Dialogue: 50,0:19:23.18,0:19:26.39,Main,,0,0,0,,Je vais pouvoir vivre comme je le veux.
+Dialogue: 50,0:19:26.56,0:19:29.52,Main,,0,0,0,,En fait, j'ai pris goût à ce coffre.
+Dialogue: 50,0:19:29.77,0:19:33.19,Main,,0,0,0,,Je vois ! Dommage, quand même !\NJe te trouvais rigolo !
+Dialogue: 50,0:19:33.40,0:19:35.52,Main,,0,0,0,,Tu as su te trouver de drôles d'amis.
+Dialogue: 50,0:19:36.02,0:19:38.19,Main,,0,0,0,,Mais de tous,\Nc'est toi le plus bizarre !
+Dialogue: 50,0:19:38.36,0:19:39.82,Main,,0,0,0,,Comment ?
+Dialogue: 50,0:19:49.25,0:19:52.50,Main,,0,0,0,,À un de ces jours ! Porte-toi bien !
+Dialogue: 50,0:19:52.71,0:19:54.50,Main,,0,0,0,,Au revoir !
+Dialogue: 50,0:19:57.30,0:19:58.71,Main,,0,0,0,,Chapeau de paille...
+Dialogue: 50,0:19:58.88,0:20:02.34,Main,,0,0,0,,Poursuis ton rêve\Net vis l'aventure à ma place !
+Dialogue: 50,0:20:02.80,0:20:05.35,Main,,0,0,0,,Tu vas sûrement le trouver,
+Dialogue: 50,0:20:05.76,0:20:08.85,Main,,0,0,0,,le légendaire trésor, le One Piece !
+Dialogue: 50,0:20:10.23,0:20:15.98,Main,,0,0,0,,Après cela,\Nle monde entier sera à toi !
 Dialogue: 0,0:01:50.05,0:01:54.68,Title,,0,0,0,,{\blur0.5\fad(727,0)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(686,727,\1a&H00&)\pos(725,725)}Une Faune Insolite
 Dialogue: 1,0:01:50.05,0:01:54.68,Title,,0,0,0,,{\blur0.5\fad(727,0)\c&HE7E6E6&\bord0\4a&HFF&\pos(725,725)}Une Faune Insolite
 Dialogue: 0,0:09:16.99,0:09:20.66,Captions,,0,0,0,,{\blur0.7\fad(480,0)\an2\bord4.5\fnChinacat\fscx75\fscy80\pos(720,630)\c&H000000&\3c&H000000&\1a&HFF&\t(439,480,\1a&H00&)}Gaimon - Gardien de l'Île
@@ -351,3 +354,843 @@ Dialogue: 0,0:20:57.86,0:21:03.99,Lyrics-ED1,,0,0,0,,{\fad(100,100)\be1}Je n'arr
 Dialogue: 0,0:21:04.45,0:21:11.24,Lyrics-ED1,,0,0,0,,{\fad(100,100)\be1}Si jamais le monde venait à changer,
 Dialogue: 0,0:21:11.50,0:21:18.34,Lyrics-ED1,,0,0,0,,{\fad(100,100)\be1}Ramène-moi à l’époque où je ne savais rien,
 Dialogue: 0,0:21:18.59,0:21:31.35,Lyrics-ED1,,0,0,0,,{\fad(100,100)\be1}Pour que mes souvenirs conservent leurs couleurs éclatantes.
+Dialogue: 1,0:00:29.87,0:00:30.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,58.5)\fad(300,0)}
+Dialogue: 2,0:00:30.33,0:00:30.58,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:29.91,0:00:30.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,58.5)\fad(300,0)}
+Dialogue: 2,0:00:30.33,0:00:30.66,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,80,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:29.95,0:00:30.41,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(366.75,58.5)\fad(300,0)}A
+Dialogue: 2,0:00:30.41,0:00:30.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(366.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}A
+Dialogue: 1,0:00:30.04,0:00:30.50,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(405,58.5)\fad(300,0)}ri
+Dialogue: 2,0:00:30.50,0:00:30.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(405,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ri
+Dialogue: 1,0:00:30.08,0:00:30.58,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(452.25,58.5)\fad(300,0)}tta
+Dialogue: 2,0:00:30.58,0:00:31.04,Karaoke,,0,0,0,fx,{\an5\blur0\pos(452.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tta
+Dialogue: 1,0:00:30.12,0:00:30.79,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(506.25,58.5)\fad(300,0)}ke
+Dialogue: 2,0:00:30.79,0:00:31.21,Karaoke,,0,0,0,fx,{\an5\blur0\pos(506.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ke
+Dialogue: 1,0:00:30.16,0:00:30.96,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(571.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:00:30.96,0:00:31.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(571.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:30.20,0:00:31.50,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(639,58.5)\fad(300,0)}yu
+Dialogue: 2,0:00:31.50,0:00:32.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(639,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:00:30.29,0:00:31.83,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(699.75,58.5)\fad(300,0)}me
+Dialogue: 2,0:00:31.83,0:00:32.29,Karaoke,,0,0,0,fx,{\an5\blur0\pos(699.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:00:30.33,0:00:32.04,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(778.5,58.5)\fad(300,0)}wo
+Dialogue: 2,0:00:32.04,0:00:33.25,Karaoke,,0,0,0,fx,{\an5\blur0\pos(778.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:00:30.37,0:00:33.00,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(823.5,58.5)\fad(300,0)}
+Dialogue: 2,0:00:33.00,0:00:33.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(823.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:30.41,0:00:33.29,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(850.5,58.5)\fad(300,0)}ka
+Dialogue: 2,0:00:33.29,0:00:33.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(850.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:30.46,0:00:33.46,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(900,58.5)\fad(300,0)}ki
+Dialogue: 2,0:00:33.46,0:00:33.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(900,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki
+Dialogue: 1,0:00:30.54,0:00:33.63,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(949.5,58.5)\fad(300,0)}a
+Dialogue: 2,0:00:33.63,0:00:34.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(949.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:00:30.58,0:00:33.92,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(992.25,58.5)\fad(300,0)}tsu
+Dialogue: 2,0:00:33.92,0:00:34.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(992.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:00:30.62,0:00:34.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1057.5,58.5)\fad(300,0)}me
+Dialogue: 2,0:00:34.13,0:00:35.79,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1057.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:00:35.34,0:00:35.79,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(288,58.5)\fad(300,0)}
+Dialogue: 2,0:00:35.79,0:00:36.04,Karaoke,,0,0,0,fx,{\an5\blur0\pos(288,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.38,0:00:35.79,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(288,58.5)\fad(300,0)}
+Dialogue: 2,0:00:35.79,0:00:36.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(288,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.42,0:00:35.92,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(315,58.5)\fad(300,0)}Sa
+Dialogue: 2,0:00:35.92,0:00:36.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(315,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Sa
+Dialogue: 1,0:00:35.46,0:00:36.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(364.5,58.5)\fad(300,0)}ga
+Dialogue: 2,0:00:36.13,0:00:36.50,Karaoke,,0,0,0,fx,{\an5\blur0\pos(364.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:00:35.54,0:00:36.25,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(423,58.5)\fad(300,0)}shi
+Dialogue: 2,0:00:36.25,0:00:36.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(423,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:00:35.59,0:00:36.50,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(504,58.5)\fad(300,0)}mo
+Dialogue: 2,0:00:36.50,0:00:36.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(504,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:00:35.63,0:00:36.71,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(564.75,58.5)\fad(300,0)}no
+Dialogue: 2,0:00:36.71,0:00:37.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(564.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:35.67,0:00:36.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(636.75,58.5)\fad(300,0)}wo
+Dialogue: 2,0:00:36.88,0:00:37.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(636.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:00:35.71,0:00:37.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(704.25,58.5)\fad(300,0)}sa
+Dialogue: 2,0:00:37.13,0:00:37.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(704.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:35.79,0:00:37.59,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(751.5,58.5)\fad(300,0)}ga
+Dialogue: 2,0:00:37.59,0:00:37.92,Karaoke,,0,0,0,fx,{\an5\blur0\pos(751.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:00:35.84,0:00:37.67,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(807.75,58.5)\fad(300,0)}shi
+Dialogue: 2,0:00:37.67,0:00:38.55,Karaoke,,0,0,0,fx,{\an5\blur0\pos(807.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:00:35.88,0:00:38.30,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(879.75,58.5)\fad(300,0)}ni
+Dialogue: 2,0:00:38.30,0:00:38.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(879.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni
+Dialogue: 1,0:00:35.92,0:00:38.63,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(942.75,58.5)\fad(300,0)}yu
+Dialogue: 2,0:00:38.63,0:00:39.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(942.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:00:35.96,0:00:39.01,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(996.75,58.5)\fad(300,0)}ku
+Dialogue: 2,0:00:39.01,0:00:39.59,Karaoke,,0,0,0,fx,{\an5\blur0\pos(996.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ku
+Dialogue: 1,0:00:36.04,0:00:39.34,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1066.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:00:39.34,0:00:39.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1066.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:36.09,0:00:39.59,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1129.5,58.5)\fad(300,0)}sa
+Dialogue: 2,0:00:39.59,0:00:41.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1129.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:41.26,0:00:41.72,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(589.5,58.5)\fad(300,0)}
+Dialogue: 2,0:00:41.72,0:00:41.98,Karaoke,,0,0,0,fx,{\an5\blur0\pos(589.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:41.30,0:00:41.72,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(589.5,58.5)\fad(300,0)}
+Dialogue: 2,0:00:41.72,0:00:42.12,Karaoke,,0,0,0,fx,{\an5\blur0\pos(589.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:41.34,0:00:41.84,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(641.25,58.5)\fad(300,0)}ONE
+Dialogue: 2,0:00:41.84,0:00:42.44,Karaoke,,0,0,0,fx,{\an5\blur0\pos(641.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ONE
+Dialogue: 1,0:00:41.42,0:00:42.21,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(778.5,58.5)\fad(300,0)}PIECE
+Dialogue: 2,0:00:42.21,0:00:42.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(778.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}PIECE
+Dialogue: 1,0:00:47.45,0:00:47.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(357.75,58.5)\fad(300,0)}
+Dialogue: 2,0:00:47.88,0:00:48.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(357.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.50,0:00:47.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(357.75,58.5)\fad(300,0)}
+Dialogue: 2,0:00:47.88,0:00:48.18,Karaoke,,0,0,0,fx,{\an5\blur0\pos(357.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.50,0:00:47.97,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(387,58.5)\fad(300,0)}Ra
+Dialogue: 2,0:00:47.97,0:00:48.39,Karaoke,,0,0,0,fx,{\an5\blur0\pos(387,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ra
+Dialogue: 1,0:00:47.55,0:00:48.14,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(468,58.5)\fad(300,0)}shin
+Dialogue: 2,0:00:48.14,0:00:48.72,Karaoke,,0,0,0,fx,{\an5\blur0\pos(468,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shin
+Dialogue: 1,0:00:47.65,0:00:48.47,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(542.25,58.5)\fad(300,0)}ba
+Dialogue: 2,0:00:48.47,0:00:48.93,Karaoke,,0,0,0,fx,{\an5\blur0\pos(542.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ba
+Dialogue: 1,0:00:47.69,0:00:48.68,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(580.5,58.5)\fad(300,0)}n
+Dialogue: 2,0:00:48.68,0:00:49.22,Karaoke,,0,0,0,fx,{\an5\blur0\pos(580.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}n
+Dialogue: 1,0:00:47.73,0:00:48.97,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(652.5,58.5)\fad(300,0)}nan
+Dialogue: 2,0:00:48.97,0:00:49.60,Karaoke,,0,0,0,fx,{\an5\blur0\pos(652.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}nan
+Dialogue: 1,0:00:47.78,0:00:49.35,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(713.25,58.5)\fad(300,0)}te
+Dialogue: 2,0:00:49.35,0:00:49.85,Karaoke,,0,0,0,fx,{\an5\blur0\pos(713.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:00:47.83,0:00:49.60,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(747,58.5)\fad(300,0)}
+Dialogue: 2,0:00:49.60,0:00:51.02,Karaoke,,0,0,0,fx,{\an5\blur0\pos(747,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.88,0:00:50.77,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(794.25,58.5)\fad(300,0)}jyuu
+Dialogue: 2,0:00:50.77,0:00:51.39,Karaoke,,0,0,0,fx,{\an5\blur0\pos(794.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}jyuu
+Dialogue: 1,0:00:47.92,0:00:51.14,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(868.5,58.5)\fad(300,0)}tai
+Dialogue: 2,0:00:51.14,0:00:51.73,Karaoke,,0,0,0,fx,{\an5\blur0\pos(868.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tai
+Dialogue: 1,0:00:47.97,0:00:51.48,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(936,58.5)\fad(300,0)}no
+Dialogue: 2,0:00:51.48,0:00:52.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(936,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:48.01,0:00:51.85,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1010.25,58.5)\fad(300,0)}mo
+Dialogue: 2,0:00:51.85,0:00:52.48,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1010.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:00:48.06,0:00:52.23,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1062,58.5)\fad(300,0)}to
+Dialogue: 2,0:00:52.23,0:00:52.89,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1062,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to
+Dialogue: 1,0:00:53.06,0:00:53.52,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(333,58.5)\fad(300,0)}
+Dialogue: 2,0:00:53.52,0:00:53.77,Karaoke,,0,0,0,fx,{\an5\blur0\pos(333,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.10,0:00:53.52,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(333,58.5)\fad(300,0)}
+Dialogue: 2,0:00:53.52,0:00:53.85,Karaoke,,0,0,0,fx,{\an5\blur0\pos(333,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.19,0:00:53.60,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(364.5,58.5)\fad(300,0)}Ne
+Dialogue: 2,0:00:53.60,0:00:54.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(364.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ne
+Dialogue: 1,0:00:53.23,0:00:53.85,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(427.5,58.5)\fad(300,0)}tsu
+Dialogue: 2,0:00:53.85,0:00:54.23,Karaoke,,0,0,0,fx,{\an5\blur0\pos(427.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:00:53.27,0:00:53.98,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(495,58.5)\fad(300,0)}ni
+Dialogue: 2,0:00:53.98,0:00:54.40,Karaoke,,0,0,0,fx,{\an5\blur0\pos(495,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni
+Dialogue: 1,0:00:53.31,0:00:54.15,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(546.75,58.5)\fad(300,0)}u
+Dialogue: 2,0:00:54.15,0:00:54.60,Karaoke,,0,0,0,fx,{\an5\blur0\pos(546.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}u
+Dialogue: 1,0:00:53.35,0:00:54.35,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(587.25,58.5)\fad(300,0)}ka
+Dialogue: 2,0:00:54.35,0:00:54.90,Karaoke,,0,0,0,fx,{\an5\blur0\pos(587.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:53.44,0:00:54.65,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(636.75,58.5)\fad(300,0)}sa
+Dialogue: 2,0:00:54.65,0:00:55.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(636.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:53.48,0:00:55.06,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(681.75,58.5)\fad(300,0)}re
+Dialogue: 2,0:00:55.06,0:00:55.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(681.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:00:53.52,0:00:55.31,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(717.75,58.5)\fad(300,0)}
+Dialogue: 2,0:00:55.31,0:00:55.98,Karaoke,,0,0,0,fx,{\an5\blur0\pos(717.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.56,0:00:55.73,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(744.75,58.5)\fad(300,0)}ka
+Dialogue: 2,0:00:55.73,0:00:56.40,Karaoke,,0,0,0,fx,{\an5\blur0\pos(744.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:53.60,0:00:56.15,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(787.5,58.5)\fad(300,0)}ji
+Dialogue: 2,0:00:56.15,0:00:56.73,Karaoke,,0,0,0,fx,{\an5\blur0\pos(787.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ji
+Dialogue: 1,0:00:53.69,0:00:56.48,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(848.25,58.5)\fad(300,0)}wo
+Dialogue: 2,0:00:56.48,0:00:57.44,Karaoke,,0,0,0,fx,{\an5\blur0\pos(848.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:00:53.73,0:00:57.19,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(911.25,58.5)\fad(300,0)}to
+Dialogue: 2,0:00:57.19,0:00:57.65,Karaoke,,0,0,0,fx,{\an5\blur0\pos(911.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to
+Dialogue: 1,0:00:53.77,0:00:57.40,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(956.25,58.5)\fad(300,0)}ru
+Dialogue: 2,0:00:57.40,0:00:57.82,Karaoke,,0,0,0,fx,{\an5\blur0\pos(956.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ru
+Dialogue: 1,0:00:53.81,0:00:57.57,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1021.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:00:57.57,0:00:57.94,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1021.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:53.85,0:00:57.69,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1084.5,58.5)\fad(300,0)}sa
+Dialogue: 2,0:00:57.69,0:00:58.69,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1084.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,730,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:58.82,0:00:59.28,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(299.25,58.5)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(299.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.86,0:00:59.28,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(299.25,58.5)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.61,Karaoke,,0,0,0,fx,{\an5\blur0\pos(299.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.90,0:00:59.36,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(333,58.5)\fad(300,0)}HO
+Dialogue: 2,0:00:59.36,0:00:59.86,Karaoke,,0,0,0,fx,{\an5\blur0\pos(333,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,250,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}HO
+Dialogue: 1,0:00:58.94,0:00:59.61,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(402.75,58.5)\fad(300,0)}KO
+Dialogue: 2,0:00:59.61,0:00:59.94,Karaoke,,0,0,0,fx,{\an5\blur0\pos(402.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}KO
+Dialogue: 1,0:00:59.03,0:00:59.69,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(465.75,58.5)\fad(300,0)}RI
+Dialogue: 2,0:00:59.69,0:01:00.15,Karaoke,,0,0,0,fx,{\an5\blur0\pos(465.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}RI
+Dialogue: 1,0:00:59.07,0:00:59.90,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(533.25,58.5)\fad(300,0)}ka
+Dialogue: 2,0:00:59.90,0:01:00.32,Karaoke,,0,0,0,fx,{\an5\blur0\pos(533.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:59.11,0:01:00.07,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(587.25,58.5)\fad(300,0)}bu
+Dialogue: 2,0:01:00.07,0:01:00.69,Karaoke,,0,0,0,fx,{\an5\blur0\pos(587.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}bu
+Dialogue: 1,0:00:59.15,0:01:00.44,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(641.25,58.5)\fad(300,0)}tte
+Dialogue: 2,0:01:00.44,0:01:00.99,Karaoke,,0,0,0,fx,{\an5\blur0\pos(641.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tte
+Dialogue: 1,0:00:59.19,0:01:00.74,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(686.25,58.5)\fad(300,0)}ta
+Dialogue: 2,0:01:00.74,0:01:01.28,Karaoke,,0,0,0,fx,{\an5\blur0\pos(686.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta
+Dialogue: 1,0:00:59.28,0:01:01.03,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(720,58.5)\fad(300,0)}
+Dialogue: 2,0:01:01.03,0:01:02.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,840,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:59.32,0:01:01.86,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(738,58.5)\fad(300,0)}ta
+Dialogue: 2,0:01:01.86,0:01:02.28,Karaoke,,0,0,0,fx,{\an5\blur0\pos(738,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta
+Dialogue: 1,0:00:59.36,0:01:02.03,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(785.25,58.5)\fad(300,0)}ka
+Dialogue: 2,0:01:02.03,0:01:02.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(785.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:59.40,0:01:02.20,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(834.75,58.5)\fad(300,0)}ra
+Dialogue: 2,0:01:02.20,0:01:02.78,Karaoke,,0,0,0,fx,{\an5\blur0\pos(834.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra
+Dialogue: 1,0:00:59.44,0:01:02.53,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(897.75,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:02.53,0:01:03.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(897.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:00:59.53,0:01:02.86,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(974.25,58.5)\fad(300,0)}chi
+Dialogue: 2,0:01:02.86,0:01:03.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(974.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}chi
+Dialogue: 1,0:00:59.57,0:01:03.28,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1035,58.5)\fad(300,0)}zu
+Dialogue: 2,0:01:03.28,0:01:03.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1035,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}zu
+Dialogue: 1,0:00:59.61,0:01:03.49,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1107,58.5)\fad(300,0)}mo
+Dialogue: 2,0:01:03.49,0:01:04.70,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1107,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,990,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:03.99,0:01:04.45,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(317.25,58.5)\fad(300,0)}
+Dialogue: 2,0:01:04.45,0:01:04.70,Karaoke,,0,0,0,fx,{\an5\blur0\pos(317.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.07,0:01:04.45,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(317.25,58.5)\fad(300,0)}
+Dialogue: 2,0:01:04.45,0:01:04.95,Karaoke,,0,0,0,fx,{\an5\blur0\pos(317.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.11,0:01:04.70,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(346.5,58.5)\fad(300,0)}Ta
+Dialogue: 2,0:01:04.70,0:01:05.03,Karaoke,,0,0,0,fx,{\an5\blur0\pos(346.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ta
+Dialogue: 1,0:01:04.16,0:01:04.78,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(407.25,58.5)\fad(300,0)}shi
+Dialogue: 2,0:01:04.78,0:01:05.32,Karaoke,,0,0,0,fx,{\an5\blur0\pos(407.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:01:04.20,0:01:05.07,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(470.25,58.5)\fad(300,0)}ka
+Dialogue: 2,0:01:05.07,0:01:05.66,Karaoke,,0,0,0,fx,{\an5\blur0\pos(470.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:01:04.24,0:01:05.41,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,58.5)\fad(300,0)}me
+Dialogue: 2,0:01:05.41,0:01:05.99,Karaoke,,0,0,0,fx,{\an5\blur0\pos(528.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:01:04.32,0:01:05.74,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(582.75,58.5)\fad(300,0)}ta
+Dialogue: 2,0:01:05.74,0:01:06.41,Karaoke,,0,0,0,fx,{\an5\blur0\pos(582.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta
+Dialogue: 1,0:01:04.36,0:01:06.16,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(641.25,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:06.16,0:01:06.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(641.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:04.41,0:01:06.49,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(708.75,58.5)\fad(300,0)}na
+Dialogue: 2,0:01:06.49,0:01:07.28,Karaoke,,0,0,0,fx,{\an5\blur0\pos(708.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:04.45,0:01:07.03,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(760.5,58.5)\fad(300,0)}ra
+Dialogue: 2,0:01:07.03,0:01:07.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(760.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,550,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra
+Dialogue: 1,0:01:04.49,0:01:07.58,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(834.75,58.5)\fad(300,0)}den
+Dialogue: 2,0:01:07.58,0:01:08.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(834.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}den
+Dialogue: 1,0:01:04.57,0:01:07.83,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(897.75,58.5)\fad(300,0)}se
+Dialogue: 2,0:01:07.83,0:01:08.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(897.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}se
+Dialogue: 1,0:01:04.61,0:01:08.20,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(951.75,58.5)\fad(300,0)}tsu
+Dialogue: 2,0:01:08.20,0:01:08.87,Karaoke,,0,0,0,fx,{\an5\blur0\pos(951.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:01:04.66,0:01:08.62,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1014.75,58.5)\fad(300,0)}ja
+Dialogue: 2,0:01:08.62,0:01:09.24,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1014.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ja
+Dialogue: 1,0:01:04.70,0:01:08.99,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1062,58.5)\fad(300,0)}na
+Dialogue: 2,0:01:08.99,0:01:09.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1062,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:04.74,0:01:09.20,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1104.75,58.5)\fad(300,0)}i!
+Dialogue: 2,0:01:09.20,0:01:09.95,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1104.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}i!
+Dialogue: 1,0:01:10.87,0:01:11.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(339.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.58,Karaoke,,0,0,0,fx,{\an5\blur0\pos(339.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:10.91,0:01:11.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(339.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.70,Karaoke,,0,0,0,fx,{\an5\blur0\pos(339.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:11.00,0:01:11.45,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(371.25,58.5)\fad(300,0)}Ko
+Dialogue: 2,0:01:11.45,0:01:12.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(371.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ko
+Dialogue: 1,0:01:11.04,0:01:11.83,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(416.25,58.5)\fad(300,0)}ji
+Dialogue: 2,0:01:11.83,0:01:12.46,Karaoke,,0,0,0,fx,{\an5\blur0\pos(416.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ji
+Dialogue: 1,0:01:11.08,0:01:12.21,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(447.75,58.5)\fad(300,0)}n
+Dialogue: 2,0:01:12.21,0:01:13.12,Karaoke,,0,0,0,fx,{\an5\blur0\pos(447.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,680,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}n
+Dialogue: 1,0:01:11.12,0:01:12.87,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(495,58.5)\fad(300,0)}te
+Dialogue: 2,0:01:12.87,0:01:13.25,Karaoke,,0,0,0,fx,{\an5\blur0\pos(495,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:01:11.16,0:01:13.00,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(537.75,58.5)\fad(300,0)}ki
+Dialogue: 2,0:01:13.00,0:01:13.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(537.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki
+Dialogue: 1,0:01:11.25,0:01:13.46,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(600.75,58.5)\fad(300,0)}na
+Dialogue: 2,0:01:13.46,0:01:14.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(600.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:11.29,0:01:14.17,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(652.5,58.5)\fad(300,0)}a
+Dialogue: 2,0:01:14.17,0:01:14.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(652.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:11.33,0:01:14.50,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(688.5,58.5)\fad(300,0)}ra
+Dialogue: 2,0:01:14.50,0:01:14.92,Karaoke,,0,0,0,fx,{\an5\blur0\pos(688.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra
+Dialogue: 1,0:01:11.37,0:01:14.67,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(744.75,58.5)\fad(300,0)}shi
+Dialogue: 2,0:01:14.67,0:01:15.04,Karaoke,,0,0,0,fx,{\an5\blur0\pos(744.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:01:11.41,0:01:14.79,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(825.75,58.5)\fad(300,0)}wa
+Dialogue: 2,0:01:14.79,0:01:15.67,Karaoke,,0,0,0,fx,{\an5\blur0\pos(825.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wa
+Dialogue: 1,0:01:11.50,0:01:15.42,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(895.5,58.5)\fad(300,0)}da
+Dialogue: 2,0:01:15.42,0:01:16.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(895.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}da
+Dialogue: 1,0:01:11.54,0:01:15.92,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(942.75,58.5)\fad(300,0)}re
+Dialogue: 2,0:01:15.92,0:01:16.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(942.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:01:11.58,0:01:16.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1005.75,58.5)\fad(300,0)}ka
+Dialogue: 2,0:01:16.13,0:01:16.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1005.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:01:11.62,0:01:16.29,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1073.25,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:16.29,0:01:17.04,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1073.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:16.67,0:01:17.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(454.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(454.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.71,0:01:17.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(454.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.46,Karaoke,,0,0,0,fx,{\an5\blur0\pos(454.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.75,0:01:17.21,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(490.5,58.5)\fad(300,0)}BA
+Dialogue: 2,0:01:17.21,0:01:17.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(490.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}BA
+Dialogue: 1,0:01:16.83,0:01:17.59,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(535.5,58.5)\fad(300,0)}I
+Dialogue: 2,0:01:17.59,0:01:18.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(535.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}I
+Dialogue: 1,0:01:16.88,0:01:17.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(562.5,58.5)\fad(300,0)}O
+Dialogue: 2,0:01:17.88,0:01:18.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(562.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,740,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}O
+Dialogue: 1,0:01:16.92,0:01:18.63,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(605.25,58.5)\fad(300,0)}RI
+Dialogue: 2,0:01:18.63,0:01:19.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(605.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}RI
+Dialogue: 1,0:01:16.96,0:01:18.92,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(666,58.5)\fad(300,0)}ZU
+Dialogue: 2,0:01:18.92,0:01:19.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(666,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ZU
+Dialogue: 1,0:01:17.00,0:01:19.17,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(740.25,58.5)\fad(300,0)}MU
+Dialogue: 2,0:01:19.17,0:01:19.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(740.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}MU
+Dialogue: 1,0:01:17.09,0:01:19.71,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(821.25,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:19.71,0:01:20.21,Karaoke,,0,0,0,fx,{\an5\blur0\pos(821.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:17.13,0:01:19.96,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(888.75,58.5)\fad(300,0)}kka
+Dialogue: 2,0:01:19.96,0:01:20.51,Karaoke,,0,0,0,fx,{\an5\blur0\pos(888.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}kka
+Dialogue: 1,0:01:17.17,0:01:20.25,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(940.5,58.5)\fad(300,0)}t
+Dialogue: 2,0:01:20.25,0:01:20.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(940.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}t
+Dialogue: 1,0:01:17.21,0:01:20.59,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(965.25,58.5)\fad(300,0)}te
+Dialogue: 2,0:01:20.59,0:01:22.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(965.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:01:21.84,0:01:22.30,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:22.30,0:01:22.55,Karaoke,,0,0,0,fx,{\an5\blur0\pos(528.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:21.92,0:01:22.30,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:22.30,0:01:22.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(528.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:21.97,0:01:22.38,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(544.5,58.5)\fad(300,0)}O
+Dialogue: 2,0:01:22.38,0:01:22.80,Karaoke,,0,0,0,fx,{\an5\blur0\pos(544.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}O
+Dialogue: 1,0:01:22.01,0:01:22.55,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(594,58.5)\fad(300,0)}mo
+Dialogue: 2,0:01:22.55,0:01:22.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(594,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:22.05,0:01:22.72,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(636.75,58.5)\fad(300,0)}i
+Dialogue: 2,0:01:22.72,0:01:23.05,Karaoke,,0,0,0,fx,{\an5\blur0\pos(636.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}i
+Dialogue: 1,0:01:22.09,0:01:22.80,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(681.75,58.5)\fad(300,0)}su
+Dialogue: 2,0:01:22.80,0:01:23.34,Karaoke,,0,0,0,fx,{\an5\blur0\pos(681.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}su
+Dialogue: 1,0:01:22.17,0:01:23.09,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(729,58.5)\fad(300,0)}go
+Dialogue: 2,0:01:23.09,0:01:23.51,Karaoke,,0,0,0,fx,{\an5\blur0\pos(729,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}go
+Dialogue: 1,0:01:22.22,0:01:23.26,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(774,58.5)\fad(300,0)}se
+Dialogue: 2,0:01:23.26,0:01:23.72,Karaoke,,0,0,0,fx,{\an5\blur0\pos(774,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}se
+Dialogue: 1,0:01:22.26,0:01:23.47,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(821.25,58.5)\fad(300,0)}ba
+Dialogue: 2,0:01:23.47,0:01:23.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(821.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ba
+Dialogue: 1,0:01:22.30,0:01:23.63,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(884.25,58.5)\fad(300,0)}ii!
+Dialogue: 2,0:01:23.63,0:01:24.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(884.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ii!
+Dialogue: 1,0:01:25.58,0:01:26.04,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:26.04,0:01:26.29,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.62,0:01:26.04,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,58.5)\fad(300,0)}
+Dialogue: 2,0:01:26.04,0:01:26.33,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.66,0:01:26.08,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(366.75,58.5)\fad(300,0)}A
+Dialogue: 2,0:01:26.08,0:01:26.41,Karaoke,,0,0,0,fx,{\an5\blur0\pos(366.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}A
+Dialogue: 1,0:01:25.74,0:01:26.16,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(405,58.5)\fad(300,0)}ri
+Dialogue: 2,0:01:26.16,0:01:26.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(405,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ri
+Dialogue: 1,0:01:25.79,0:01:26.29,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(452.25,58.5)\fad(300,0)}tta
+Dialogue: 2,0:01:26.29,0:01:26.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(452.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tta
+Dialogue: 1,0:01:25.83,0:01:26.49,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(506.25,58.5)\fad(300,0)}ke
+Dialogue: 2,0:01:26.49,0:01:26.91,Karaoke,,0,0,0,fx,{\an5\blur0\pos(506.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ke
+Dialogue: 1,0:01:25.87,0:01:26.66,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(571.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:26.66,0:01:27.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(571.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:25.91,0:01:27.16,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(639,58.5)\fad(300,0)}yu
+Dialogue: 2,0:01:27.16,0:01:27.79,Karaoke,,0,0,0,fx,{\an5\blur0\pos(639,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:01:25.99,0:01:27.54,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(699.75,58.5)\fad(300,0)}me
+Dialogue: 2,0:01:27.54,0:01:28.00,Karaoke,,0,0,0,fx,{\an5\blur0\pos(699.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:01:26.04,0:01:27.75,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(778.5,58.5)\fad(300,0)}wo
+Dialogue: 2,0:01:27.75,0:01:28.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(778.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:01:26.08,0:01:28.71,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(823.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:28.71,0:01:29.25,Karaoke,,0,0,0,fx,{\an5\blur0\pos(823.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:26.12,0:01:29.00,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(850.5,58.5)\fad(300,0)}ka
+Dialogue: 2,0:01:29.00,0:01:29.41,Karaoke,,0,0,0,fx,{\an5\blur0\pos(850.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:01:26.16,0:01:29.16,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(900,58.5)\fad(300,0)}ki
+Dialogue: 2,0:01:29.16,0:01:29.58,Karaoke,,0,0,0,fx,{\an5\blur0\pos(900,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki
+Dialogue: 1,0:01:26.24,0:01:29.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(949.5,58.5)\fad(300,0)}a
+Dialogue: 2,0:01:29.33,0:01:29.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(949.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:26.29,0:01:29.58,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(992.25,58.5)\fad(300,0)}tsu
+Dialogue: 2,0:01:29.58,0:01:30.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(992.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:01:26.33,0:01:29.83,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1057.5,58.5)\fad(300,0)}me
+Dialogue: 2,0:01:29.83,0:01:31.50,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1057.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:01:31.12,0:01:31.54,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(288,58.5)\fad(300,0)}
+Dialogue: 2,0:01:31.54,0:01:31.79,Karaoke,,0,0,0,fx,{\an5\blur0\pos(288,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.17,0:01:31.54,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(288,58.5)\fad(300,0)}
+Dialogue: 2,0:01:31.54,0:01:31.87,Karaoke,,0,0,0,fx,{\an5\blur0\pos(288,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.21,0:01:31.62,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(315,58.5)\fad(300,0)}Sa
+Dialogue: 2,0:01:31.62,0:01:32.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(315,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Sa
+Dialogue: 1,0:01:31.25,0:01:31.87,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(364.5,58.5)\fad(300,0)}ga
+Dialogue: 2,0:01:31.87,0:01:32.21,Karaoke,,0,0,0,fx,{\an5\blur0\pos(364.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:01:31.29,0:01:31.96,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(423,58.5)\fad(300,0)}shi
+Dialogue: 2,0:01:31.96,0:01:32.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(423,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:01:31.37,0:01:32.17,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(504,58.5)\fad(300,0)}mo
+Dialogue: 2,0:01:32.17,0:01:32.67,Karaoke,,0,0,0,fx,{\an5\blur0\pos(504,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:31.42,0:01:32.42,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(564.75,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:32.42,0:01:32.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(564.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:31.46,0:01:32.58,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(636.75,58.5)\fad(300,0)}wo
+Dialogue: 2,0:01:32.58,0:01:33.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(636.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:01:31.50,0:01:32.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(704.25,58.5)\fad(300,0)}sa
+Dialogue: 2,0:01:32.88,0:01:33.50,Karaoke,,0,0,0,fx,{\an5\blur0\pos(704.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:01:31.54,0:01:33.25,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(751.5,58.5)\fad(300,0)}ga
+Dialogue: 2,0:01:33.25,0:01:33.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(751.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:01:31.62,0:01:33.38,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(807.75,58.5)\fad(300,0)}shi
+Dialogue: 2,0:01:33.38,0:01:34.21,Karaoke,,0,0,0,fx,{\an5\blur0\pos(807.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:01:31.67,0:01:33.96,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(879.75,58.5)\fad(300,0)}ni
+Dialogue: 2,0:01:33.96,0:01:34.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(879.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni
+Dialogue: 1,0:01:31.67,0:01:34.38,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(942.75,58.5)\fad(300,0)}yu
+Dialogue: 2,0:01:34.38,0:01:34.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(942.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:01:31.75,0:01:34.71,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(996.75,58.5)\fad(300,0)}ku
+Dialogue: 2,0:01:34.71,0:01:35.30,Karaoke,,0,0,0,fx,{\an5\blur0\pos(996.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ku
+Dialogue: 1,0:01:31.79,0:01:35.04,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1066.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:35.04,0:01:35.59,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1066.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:31.87,0:01:35.34,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1129.5,58.5)\fad(300,0)}sa
+Dialogue: 2,0:01:35.34,0:01:37.36,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1129.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:01:36.80,0:01:37.31,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(499.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:37.31,0:01:37.59,Karaoke,,0,0,0,fx,{\an5\blur0\pos(499.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.84,0:01:37.31,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(499.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:37.31,0:01:37.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(499.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.88,0:01:37.36,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(533.25,58.5)\fad(300,0)}PO
+Dialogue: 2,0:01:37.36,0:01:37.80,Karaoke,,0,0,0,fx,{\an5\blur0\pos(533.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}PO
+Dialogue: 1,0:01:36.92,0:01:37.59,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(598.5,58.5)\fad(300,0)}KE
+Dialogue: 2,0:01:37.59,0:01:38.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(598.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}KE
+Dialogue: 1,0:01:37.05,0:01:37.88,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(681.75,58.5)\fad(300,0)}TTO
+Dialogue: 2,0:01:37.88,0:01:38.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(681.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,570,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}TTO
+Dialogue: 1,0:01:37.05,0:01:38.51,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(769.5,58.5)\fad(300,0)}no
+Dialogue: 2,0:01:38.51,0:01:39.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(769.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:37.09,0:01:39.01,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(846,58.5)\fad(300,0)}KO
+Dialogue: 2,0:01:39.01,0:01:39.51,Karaoke,,0,0,0,fx,{\an5\blur0\pos(846,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}KO
+Dialogue: 1,0:01:37.13,0:01:39.26,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(909,58.5)\fad(300,0)}IN
+Dialogue: 2,0:01:39.26,0:01:40.22,Karaoke,,0,0,0,fx,{\an5\blur0\pos(909,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,720,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}IN
+Dialogue: 1,0:01:39.51,0:01:39.97,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(351,58.5)\fad(300,0)}
+Dialogue: 2,0:01:39.97,0:01:40.22,Karaoke,,0,0,0,fx,{\an5\blur0\pos(351,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.55,0:01:39.97,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(351,58.5)\fad(300,0)}
+Dialogue: 2,0:01:39.97,0:01:40.47,Karaoke,,0,0,0,fx,{\an5\blur0\pos(351,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.67,0:01:40.22,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(378,58.5)\fad(300,0)}So
+Dialogue: 2,0:01:40.22,0:01:40.68,Karaoke,,0,0,0,fx,{\an5\blur0\pos(378,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}So
+Dialogue: 1,0:01:39.72,0:01:40.43,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(427.5,58.5)\fad(300,0)}re
+Dialogue: 2,0:01:40.43,0:01:40.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(427.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:01:39.76,0:01:40.63,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(470.25,58.5)\fad(300,0)}to
+Dialogue: 2,0:01:40.63,0:01:40.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(470.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to
+Dialogue: 1,0:01:39.76,0:01:40.72,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(546.75,58.5)\fad(300,0)}You
+Dialogue: 2,0:01:40.72,0:01:41.22,Karaoke,,0,0,0,fx,{\an5\blur0\pos(546.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}You
+Dialogue: 1,0:01:39.80,0:01:40.97,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(650.25,58.5)\fad(300,0)}wan
+Dialogue: 2,0:01:40.97,0:01:41.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(650.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wan
+Dialogue: 1,0:01:39.84,0:01:41.13,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(724.5,58.5)\fad(300,0)}na
+Dialogue: 2,0:01:41.13,0:01:41.55,Karaoke,,0,0,0,fx,{\an5\blur0\pos(724.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:39.97,0:01:41.30,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(789.75,58.5)\fad(300,0)}be
+Dialogue: 2,0:01:41.30,0:01:41.93,Karaoke,,0,0,0,fx,{\an5\blur0\pos(789.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be
+Dialogue: 1,0:01:39.97,0:01:41.68,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(861.75,58.5)\fad(300,0)}my
+Dialogue: 2,0:01:41.68,0:01:42.18,Karaoke,,0,0,0,fx,{\an5\blur0\pos(861.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}my
+Dialogue: 1,0:01:40.01,0:01:41.93,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(999,58.5)\fad(300,0)}Friend?
+Dialogue: 2,0:01:41.93,0:01:43.39,Karaoke,,0,0,0,fx,{\an5\blur0\pos(999,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1210,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Friend?
+Dialogue: 1,0:01:43.01,0:01:43.47,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(391.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:43.47,0:01:43.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(391.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:43.09,0:01:43.47,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(391.5,58.5)\fad(300,0)}
+Dialogue: 2,0:01:43.47,0:01:43.89,Karaoke,,0,0,0,fx,{\an5\blur0\pos(391.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:43.18,0:01:43.67,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(429.75,58.5)\fad(300,0)}We
+Dialogue: 2,0:01:43.67,0:01:44.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(429.75,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We
+Dialogue: 1,0:01:43.18,0:01:44.17,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(522,58.5)\fad(300,0)}are,
+Dialogue: 2,0:01:44.17,0:01:45.34,Karaoke,,0,0,0,fx,{\an5\blur0\pos(522,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,910,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are,
+Dialogue: 1,0:01:43.22,0:01:45.11,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(616.5,58.5)\fad(300,0)}We
+Dialogue: 2,0:01:45.11,0:01:45.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(616.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We
+Dialogue: 1,0:01:43.26,0:01:45.61,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(702,58.5)\fad(300,0)}are
+Dialogue: 2,0:01:45.61,0:01:46.37,Karaoke,,0,0,0,fx,{\an5\blur0\pos(702,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,500,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are
+Dialogue: 1,0:01:43.34,0:01:46.11,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(776.25,58.5)\fad(300,0)}on
+Dialogue: 2,0:01:46.11,0:01:46.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(776.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}on
+Dialogue: 1,0:01:43.39,0:01:46.33,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(850.5,58.5)\fad(300,0)}the
+Dialogue: 2,0:01:46.33,0:01:46.73,Karaoke,,0,0,0,fx,{\an5\blur0\pos(850.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the
+Dialogue: 1,0:01:43.43,0:01:46.46,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(974.25,58.5)\fad(300,0)}cruise!
+Dialogue: 2,0:01:46.46,0:01:48.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(974.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1600,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}cruise!
+Dialogue: 1,0:01:48.41,0:01:48.86,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(632.25,58.5)\fad(300,0)}
+Dialogue: 2,0:01:48.86,0:01:49.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(632.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:48.51,0:01:48.86,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(632.25,58.5)\fad(300,0)}
+Dialogue: 2,0:01:48.86,0:01:49.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(632.25,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:48.56,0:01:49.03,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(670.5,58.5)\fad(300,0)}We
+Dialogue: 2,0:01:49.03,0:01:49.57,Karaoke,,0,0,0,fx,{\an5\blur0\pos(670.5,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We
+Dialogue: 1,0:01:48.56,0:01:49.35,Karaoke,,0,0,0,fx,{\an5\bord5.85\blur0\pos(765,58.5)\fad(300,0)}are!
+Dialogue: 2,0:01:49.35,0:01:49.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(765,58.5)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are!
+Dialogue: 1,0:00:29.87,0:00:30.33,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:00:30.33,0:00:30.58,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:29.91,0:00:30.33,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:00:30.33,0:00:30.66,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,80,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:29.95,0:00:30.41,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(438.75,182.25)\fad(300,0)}あ
+Dialogue: 2,0:00:30.41,0:00:30.75,Kanji,,0,0,0,fx,{\an5\blur0\pos(438.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}あ
+Dialogue: 1,0:00:30.04,0:00:30.50,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(486,182.25)\fad(300,0)}り
+Dialogue: 2,0:00:30.50,0:00:30.83,Kanji,,0,0,0,fx,{\an5\blur0\pos(486,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}り
+Dialogue: 1,0:00:30.08,0:00:30.58,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(551.25,182.25)\fad(300,0)}った
+Dialogue: 2,0:00:30.58,0:00:31.04,Kanji,,0,0,0,fx,{\an5\blur0\pos(551.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}った
+Dialogue: 1,0:00:30.12,0:00:30.79,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(621,182.25)\fad(300,0)}け
+Dialogue: 2,0:00:30.79,0:00:31.21,Kanji,,0,0,0,fx,{\an5\blur0\pos(621,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}け
+Dialogue: 1,0:00:30.16,0:00:30.96,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(672.75,182.25)\fad(300,0)}の
+Dialogue: 2,0:00:30.96,0:00:31.75,Kanji,,0,0,0,fx,{\an5\blur0\pos(672.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:30.20,0:00:31.50,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(731.25,182.25)\fad(300,0)}夢
+Dialogue: 2,0:00:31.50,0:00:32.29,Kanji,,0,0,0,fx,{\an5\blur0\pos(731.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}夢
+Dialogue: 1,0:00:30.29,0:00:32.04,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(787.5,182.25)\fad(300,0)}を
+Dialogue: 2,0:00:32.04,0:00:33.25,Kanji,,0,0,0,fx,{\an5\blur0\pos(787.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}を
+Dialogue: 1,0:00:30.33,0:00:33.00,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(810,182.25)\fad(300,0)}
+Dialogue: 2,0:00:33.00,0:00:33.54,Kanji,,0,0,0,fx,{\an5\blur0\pos(810,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:30.37,0:00:33.29,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(837,182.25)\fad(300,0)}か
+Dialogue: 2,0:00:33.29,0:00:33.71,Kanji,,0,0,0,fx,{\an5\blur0\pos(837,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:00:30.41,0:00:33.46,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(886.5,182.25)\fad(300,0)}き
+Dialogue: 2,0:00:33.46,0:00:33.88,Kanji,,0,0,0,fx,{\an5\blur0\pos(886.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}き
+Dialogue: 1,0:00:30.46,0:00:33.63,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(942.75,182.25)\fad(300,0)}集
+Dialogue: 2,0:00:33.63,0:00:34.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(942.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,500,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}集
+Dialogue: 1,0:00:30.54,0:00:34.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1001.25,182.25)\fad(300,0)}め
+Dialogue: 2,0:00:34.13,0:00:35.79,Kanji,,0,0,0,fx,{\an5\blur0\pos(1001.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}め
+Dialogue: 1,0:00:30.20,0:00:31.50,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(715.5,126)\fad(300,0)}ゆ
+Dialogue: 2,0:00:31.50,0:00:32.08,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(715.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ゆ
+Dialogue: 1,0:00:30.20,0:00:31.83,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(747,126)\fad(300,0)}め
+Dialogue: 2,0:00:31.83,0:00:32.29,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(747,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}め
+Dialogue: 1,0:00:30.46,0:00:33.63,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(929.25,126)\fad(300,0)}あ
+Dialogue: 2,0:00:33.63,0:00:34.17,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(929.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}あ
+Dialogue: 1,0:00:30.46,0:00:33.92,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(956.25,126)\fad(300,0)}つ
+Dialogue: 2,0:00:33.92,0:00:34.38,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(956.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}つ
+Dialogue: 1,0:00:35.34,0:00:35.79,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:35.79,0:00:36.04,Kanji,,0,0,0,fx,{\an5\blur0\pos(434.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.38,0:00:35.79,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:35.79,0:00:36.17,Kanji,,0,0,0,fx,{\an5\blur0\pos(434.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.42,0:00:35.92,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(465.75,182.25)\fad(300,0)}捜
+Dialogue: 2,0:00:35.92,0:00:36.50,Kanji,,0,0,0,fx,{\an5\blur0\pos(465.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}捜
+Dialogue: 1,0:00:35.46,0:00:36.25,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(519.75,182.25)\fad(300,0)}し
+Dialogue: 2,0:00:36.25,0:00:36.75,Kanji,,0,0,0,fx,{\an5\blur0\pos(519.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:00:35.54,0:00:36.50,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(576,182.25)\fad(300,0)}物
+Dialogue: 2,0:00:36.50,0:00:37.13,Kanji,,0,0,0,fx,{\an5\blur0\pos(576,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}物
+Dialogue: 1,0:00:35.59,0:00:36.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(630,182.25)\fad(300,0)}を
+Dialogue: 2,0:00:36.88,0:00:37.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(630,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}を
+Dialogue: 1,0:00:35.63,0:00:37.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(686.25,182.25)\fad(300,0)}捜
+Dialogue: 2,0:00:37.13,0:00:37.92,Kanji,,0,0,0,fx,{\an5\blur0\pos(686.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}捜
+Dialogue: 1,0:00:35.67,0:00:37.67,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(742.5,182.25)\fad(300,0)}し
+Dialogue: 2,0:00:37.67,0:00:38.55,Kanji,,0,0,0,fx,{\an5\blur0\pos(742.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:00:35.71,0:00:38.30,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(789.75,182.25)\fad(300,0)}に
+Dialogue: 2,0:00:38.30,0:00:38.88,Kanji,,0,0,0,fx,{\an5\blur0\pos(789.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}に
+Dialogue: 1,0:00:35.79,0:00:38.63,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(846,182.25)\fad(300,0)}行
+Dialogue: 2,0:00:38.63,0:00:39.26,Kanji,,0,0,0,fx,{\an5\blur0\pos(846,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}行
+Dialogue: 1,0:00:35.84,0:00:39.01,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(893.25,182.25)\fad(300,0)}く
+Dialogue: 2,0:00:39.01,0:00:39.59,Kanji,,0,0,0,fx,{\an5\blur0\pos(893.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}く
+Dialogue: 1,0:00:35.88,0:00:39.34,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(936,182.25)\fad(300,0)}の
+Dialogue: 2,0:00:39.34,0:00:39.84,Kanji,,0,0,0,fx,{\an5\blur0\pos(936,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:35.92,0:00:39.59,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(983.25,182.25)\fad(300,0)}さ
+Dialogue: 2,0:00:39.59,0:00:41.63,Kanji,,0,0,0,fx,{\an5\blur0\pos(983.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:00:35.42,0:00:35.92,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(450,126)\fad(300,0)}さ
+Dialogue: 2,0:00:35.92,0:00:36.38,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(450,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:00:35.42,0:00:36.13,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(477,126)\fad(300,0)}が
+Dialogue: 2,0:00:36.13,0:00:36.50,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(477,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}が
+Dialogue: 1,0:00:35.54,0:00:36.50,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(560.25,126)\fad(300,0)}も
+Dialogue: 2,0:00:36.50,0:00:36.96,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(560.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}も
+Dialogue: 1,0:00:35.54,0:00:36.71,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(589.5,126)\fad(300,0)}の
+Dialogue: 2,0:00:36.71,0:00:37.13,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(589.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:35.63,0:00:37.13,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(672.75,126)\fad(300,0)}さ
+Dialogue: 2,0:00:37.13,0:00:37.84,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(672.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:00:35.63,0:00:37.59,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(699.75,126)\fad(300,0)}が
+Dialogue: 2,0:00:37.59,0:00:37.92,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(699.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}が
+Dialogue: 1,0:00:35.79,0:00:38.63,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(846,126)\fad(300,0)}ゆ
+Dialogue: 2,0:00:38.63,0:00:39.26,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(846,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ゆ
+Dialogue: 1,0:00:47.45,0:00:47.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(402.75,182.25)\fad(300,0)}
+Dialogue: 2,0:00:47.88,0:00:48.10,Kanji,,0,0,0,fx,{\an5\blur0\pos(402.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.50,0:00:47.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(402.75,182.25)\fad(300,0)}
+Dialogue: 2,0:00:47.88,0:00:48.18,Kanji,,0,0,0,fx,{\an5\blur0\pos(402.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.50,0:00:47.97,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,182.25)\fad(300,0)}羅
+Dialogue: 2,0:00:47.97,0:00:48.39,Kanji,,0,0,0,fx,{\an5\blur0\pos(434.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}羅
+Dialogue: 1,0:00:47.55,0:00:48.14,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(497.25,182.25)\fad(300,0)}針
+Dialogue: 2,0:00:48.14,0:00:48.72,Kanji,,0,0,0,fx,{\an5\blur0\pos(497.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}針
+Dialogue: 1,0:00:47.65,0:00:48.47,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(562.5,182.25)\fad(300,0)}盤
+Dialogue: 2,0:00:48.47,0:00:49.22,Kanji,,0,0,0,fx,{\an5\blur0\pos(562.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}盤
+Dialogue: 1,0:00:47.69,0:00:48.97,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(645.75,182.25)\fad(300,0)}なん
+Dialogue: 2,0:00:48.97,0:00:49.60,Kanji,,0,0,0,fx,{\an5\blur0\pos(645.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}なん
+Dialogue: 1,0:00:47.73,0:00:49.35,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(724.5,182.25)\fad(300,0)}て
+Dialogue: 2,0:00:49.35,0:00:49.85,Kanji,,0,0,0,fx,{\an5\blur0\pos(724.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}て
+Dialogue: 1,0:00:47.78,0:00:49.60,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(762.75,182.25)\fad(300,0)}
+Dialogue: 2,0:00:49.60,0:00:51.02,Kanji,,0,0,0,fx,{\an5\blur0\pos(762.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.83,0:00:50.77,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(794.25,182.25)\fad(300,0)}渋
+Dialogue: 2,0:00:50.77,0:00:51.39,Kanji,,0,0,0,fx,{\an5\blur0\pos(794.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}渋
+Dialogue: 1,0:00:47.88,0:00:51.14,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(866.25,182.25)\fad(300,0)}滞
+Dialogue: 2,0:00:51.14,0:00:51.73,Kanji,,0,0,0,fx,{\an5\blur0\pos(866.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}滞
+Dialogue: 1,0:00:47.92,0:00:51.48,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(922.5,182.25)\fad(300,0)}の
+Dialogue: 2,0:00:51.48,0:00:52.10,Kanji,,0,0,0,fx,{\an5\blur0\pos(922.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:47.97,0:00:51.85,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(974.25,182.25)\fad(300,0)}も
+Dialogue: 2,0:00:51.85,0:00:52.48,Kanji,,0,0,0,fx,{\an5\blur0\pos(974.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}も
+Dialogue: 1,0:00:48.01,0:00:52.23,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1017,182.25)\fad(300,0)}と
+Dialogue: 2,0:00:52.23,0:00:52.89,Kanji,,0,0,0,fx,{\an5\blur0\pos(1017,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}と
+Dialogue: 1,0:00:47.50,0:00:47.97,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,126)\fad(300,0)}ら
+Dialogue: 2,0:00:47.97,0:00:48.39,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(434.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ら
+Dialogue: 1,0:00:47.55,0:00:48.14,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(497.25,126)\fad(300,0)}しん
+Dialogue: 2,0:00:48.14,0:00:48.72,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(497.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}しん
+Dialogue: 1,0:00:47.65,0:00:48.47,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(546.75,126)\fad(300,0)}ば
+Dialogue: 2,0:00:48.47,0:00:48.93,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(546.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ば
+Dialogue: 1,0:00:47.65,0:00:48.68,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(576,126)\fad(300,0)}ん
+Dialogue: 2,0:00:48.68,0:00:49.22,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(576,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ん
+Dialogue: 1,0:00:47.83,0:00:50.77,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(798.75,126)\fad(300,0)}じゅう
+Dialogue: 2,0:00:50.77,0:00:51.39,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(798.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}じゅう
+Dialogue: 1,0:00:47.88,0:00:51.14,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(866.25,126)\fad(300,0)}たい
+Dialogue: 2,0:00:51.14,0:00:51.73,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(866.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}たい
+Dialogue: 1,0:00:53.06,0:00:53.52,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:00:53.52,0:00:53.77,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.10,0:00:53.52,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:00:53.52,0:00:53.85,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.19,0:00:53.60,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(445.5,182.25)\fad(300,0)}熱
+Dialogue: 2,0:00:53.60,0:00:54.23,Kanji,,0,0,0,fx,{\an5\blur0\pos(445.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}熱
+Dialogue: 1,0:00:53.23,0:00:53.98,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(501.75,182.25)\fad(300,0)}に
+Dialogue: 2,0:00:53.98,0:00:54.40,Kanji,,0,0,0,fx,{\an5\blur0\pos(501.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}に
+Dialogue: 1,0:00:53.27,0:00:54.15,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(546.75,182.25)\fad(300,0)}う
+Dialogue: 2,0:00:54.15,0:00:54.60,Kanji,,0,0,0,fx,{\an5\blur0\pos(546.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}う
+Dialogue: 1,0:00:53.31,0:00:54.35,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(591.75,182.25)\fad(300,0)}か
+Dialogue: 2,0:00:54.35,0:00:54.90,Kanji,,0,0,0,fx,{\an5\blur0\pos(591.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:00:53.35,0:00:54.65,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(639,182.25)\fad(300,0)}さ
+Dialogue: 2,0:00:54.65,0:00:55.31,Kanji,,0,0,0,fx,{\an5\blur0\pos(639,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:00:53.44,0:00:55.06,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(688.5,182.25)\fad(300,0)}れ
+Dialogue: 2,0:00:55.06,0:00:55.56,Kanji,,0,0,0,fx,{\an5\blur0\pos(688.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}れ
+Dialogue: 1,0:00:53.48,0:00:55.31,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(731.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:55.31,0:00:55.98,Kanji,,0,0,0,fx,{\an5\blur0\pos(731.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.52,0:00:55.73,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(762.75,182.25)\fad(300,0)}舵
+Dialogue: 2,0:00:55.73,0:00:56.40,Kanji,,0,0,0,fx,{\an5\blur0\pos(762.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}舵
+Dialogue: 1,0:00:53.56,0:00:56.15,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(794.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:56.15,0:00:56.73,Kanji,,0,0,0,fx,{\an5\blur0\pos(794.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.60,0:00:56.48,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(819,182.25)\fad(300,0)}を
+Dialogue: 2,0:00:56.48,0:00:57.44,Kanji,,0,0,0,fx,{\an5\blur0\pos(819,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}を
+Dialogue: 1,0:00:53.69,0:00:57.19,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(861.75,182.25)\fad(300,0)}と
+Dialogue: 2,0:00:57.19,0:00:57.65,Kanji,,0,0,0,fx,{\an5\blur0\pos(861.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}と
+Dialogue: 1,0:00:53.73,0:00:57.40,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(906.75,182.25)\fad(300,0)}る
+Dialogue: 2,0:00:57.40,0:00:57.82,Kanji,,0,0,0,fx,{\an5\blur0\pos(906.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}る
+Dialogue: 1,0:00:53.77,0:00:57.57,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(956.25,182.25)\fad(300,0)}の
+Dialogue: 2,0:00:57.57,0:00:57.94,Kanji,,0,0,0,fx,{\an5\blur0\pos(956.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:53.81,0:00:57.69,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1003.5,182.25)\fad(300,0)}さ
+Dialogue: 2,0:00:57.69,0:00:58.69,Kanji,,0,0,0,fx,{\an5\blur0\pos(1003.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,730,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:00:53.19,0:00:53.60,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(432,126)\fad(300,0)}ね
+Dialogue: 2,0:00:53.60,0:00:54.10,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(432,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ね
+Dialogue: 1,0:00:53.19,0:00:53.85,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(461.25,126)\fad(300,0)}つ
+Dialogue: 2,0:00:53.85,0:00:54.23,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(461.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}つ
+Dialogue: 1,0:00:53.52,0:00:55.73,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(749.25,126)\fad(300,0)}か
+Dialogue: 2,0:00:55.73,0:00:56.40,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(749.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:00:53.56,0:00:56.15,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(776.25,126)\fad(300,0)}じ
+Dialogue: 2,0:00:56.15,0:00:56.73,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(776.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}じ
+Dialogue: 1,0:00:58.82,0:00:59.28,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(380.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.53,Kanji,,0,0,0,fx,{\an5\blur0\pos(380.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.86,0:00:59.28,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(380.25,182.25)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.61,Kanji,,0,0,0,fx,{\an5\blur0\pos(380.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.90,0:00:59.36,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(405,182.25)\fad(300,0)}ホ
+Dialogue: 2,0:00:59.36,0:00:59.86,Kanji,,0,0,0,fx,{\an5\blur0\pos(405,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,250,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ホ
+Dialogue: 1,0:00:58.94,0:00:59.61,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(452.25,182.25)\fad(300,0)}コ
+Dialogue: 2,0:00:59.61,0:00:59.94,Kanji,,0,0,0,fx,{\an5\blur0\pos(452.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}コ
+Dialogue: 1,0:00:59.03,0:00:59.69,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(492.75,182.25)\fad(300,0)}リ
+Dialogue: 2,0:00:59.69,0:01:00.15,Kanji,,0,0,0,fx,{\an5\blur0\pos(492.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}リ
+Dialogue: 1,0:00:59.07,0:00:59.90,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(537.75,182.25)\fad(300,0)}か
+Dialogue: 2,0:00:59.90,0:01:00.32,Kanji,,0,0,0,fx,{\an5\blur0\pos(537.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:00:59.11,0:01:00.07,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(589.5,182.25)\fad(300,0)}ぶ
+Dialogue: 2,0:01:00.07,0:01:00.69,Kanji,,0,0,0,fx,{\an5\blur0\pos(589.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ぶ
+Dialogue: 1,0:00:59.15,0:01:00.44,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(661.5,182.25)\fad(300,0)}って
+Dialogue: 2,0:01:00.44,0:01:00.99,Kanji,,0,0,0,fx,{\an5\blur0\pos(661.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}って
+Dialogue: 1,0:00:59.19,0:01:00.74,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(731.25,182.25)\fad(300,0)}た
+Dialogue: 2,0:01:00.74,0:01:01.28,Kanji,,0,0,0,fx,{\an5\blur0\pos(731.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}た
+Dialogue: 1,0:00:59.28,0:01:01.03,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(769.5,182.25)\fad(300,0)}
+Dialogue: 2,0:01:01.03,0:01:02.11,Kanji,,0,0,0,fx,{\an5\blur0\pos(769.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,840,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:59.32,0:01:01.86,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(801,182.25)\fad(300,0)}宝
+Dialogue: 2,0:01:01.86,0:01:02.78,Kanji,,0,0,0,fx,{\an5\blur0\pos(801,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,700,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}宝
+Dialogue: 1,0:00:59.36,0:01:02.53,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(859.5,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:02.53,0:01:03.11,Kanji,,0,0,0,fx,{\an5\blur0\pos(859.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:00:59.40,0:01:02.86,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(915.75,182.25)\fad(300,0)}地
+Dialogue: 2,0:01:02.86,0:01:03.53,Kanji,,0,0,0,fx,{\an5\blur0\pos(915.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}地
+Dialogue: 1,0:00:59.44,0:01:03.28,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(981,182.25)\fad(300,0)}図
+Dialogue: 2,0:01:03.28,0:01:03.74,Kanji,,0,0,0,fx,{\an5\blur0\pos(981,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}図
+Dialogue: 1,0:00:59.53,0:01:03.49,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1037.25,182.25)\fad(300,0)}も
+Dialogue: 2,0:01:03.49,0:01:04.70,Kanji,,0,0,0,fx,{\an5\blur0\pos(1037.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,990,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}も
+Dialogue: 1,0:00:59.32,0:01:01.86,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(774,126)\fad(300,0)}た
+Dialogue: 2,0:01:01.86,0:01:02.28,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(774,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}た
+Dialogue: 1,0:00:59.32,0:01:02.03,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(803.25,126)\fad(300,0)}か
+Dialogue: 2,0:01:02.03,0:01:02.45,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(803.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:00:59.32,0:01:02.20,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(830.25,126)\fad(300,0)}ら
+Dialogue: 2,0:01:02.20,0:01:02.78,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(830.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ら
+Dialogue: 1,0:00:59.40,0:01:02.86,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(915.75,126)\fad(300,0)}ち
+Dialogue: 2,0:01:02.86,0:01:03.53,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(915.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ち
+Dialogue: 1,0:00:59.44,0:01:03.28,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(981,126)\fad(300,0)}ず
+Dialogue: 2,0:01:03.28,0:01:03.74,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(981,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ず
+Dialogue: 1,0:01:03.99,0:01:04.45,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(360,182.25)\fad(300,0)}
+Dialogue: 2,0:01:04.45,0:01:04.70,Kanji,,0,0,0,fx,{\an5\blur0\pos(360,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.07,0:01:04.45,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(360,182.25)\fad(300,0)}
+Dialogue: 2,0:01:04.45,0:01:04.95,Kanji,,0,0,0,fx,{\an5\blur0\pos(360,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.11,0:01:04.70,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(391.5,182.25)\fad(300,0)}確
+Dialogue: 2,0:01:04.70,0:01:05.32,Kanji,,0,0,0,fx,{\an5\blur0\pos(391.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}確
+Dialogue: 1,0:01:04.16,0:01:05.07,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(447.75,182.25)\fad(300,0)}か
+Dialogue: 2,0:01:05.07,0:01:05.66,Kanji,,0,0,0,fx,{\an5\blur0\pos(447.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:01:04.20,0:01:05.41,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(499.5,182.25)\fad(300,0)}め
+Dialogue: 2,0:01:05.41,0:01:05.99,Kanji,,0,0,0,fx,{\an5\blur0\pos(499.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}め
+Dialogue: 1,0:01:04.24,0:01:05.74,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(551.25,182.25)\fad(300,0)}た
+Dialogue: 2,0:01:05.74,0:01:06.41,Kanji,,0,0,0,fx,{\an5\blur0\pos(551.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}た
+Dialogue: 1,0:01:04.32,0:01:06.16,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(603,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:06.16,0:01:06.74,Kanji,,0,0,0,fx,{\an5\blur0\pos(603,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:04.36,0:01:06.49,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(654.75,182.25)\fad(300,0)}な
+Dialogue: 2,0:01:06.49,0:01:07.28,Kanji,,0,0,0,fx,{\an5\blur0\pos(654.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}な
+Dialogue: 1,0:01:04.41,0:01:07.03,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(704.25,182.25)\fad(300,0)}ら
+Dialogue: 2,0:01:07.03,0:01:07.83,Kanji,,0,0,0,fx,{\an5\blur0\pos(704.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,550,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ら
+Dialogue: 1,0:01:04.45,0:01:07.58,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(771.75,182.25)\fad(300,0)}伝
+Dialogue: 2,0:01:07.58,0:01:08.08,Kanji,,0,0,0,fx,{\an5\blur0\pos(771.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}伝
+Dialogue: 1,0:01:04.49,0:01:07.83,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(834.75,182.25)\fad(300,0)}説
+Dialogue: 2,0:01:07.83,0:01:08.87,Kanji,,0,0,0,fx,{\an5\blur0\pos(834.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,790,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}説
+Dialogue: 1,0:01:04.57,0:01:08.62,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(911.25,182.25)\fad(300,0)}じゃ
+Dialogue: 2,0:01:08.62,0:01:09.24,Kanji,,0,0,0,fx,{\an5\blur0\pos(911.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}じゃ
+Dialogue: 1,0:01:04.61,0:01:08.99,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(985.5,182.25)\fad(300,0)}な
+Dialogue: 2,0:01:08.99,0:01:09.45,Kanji,,0,0,0,fx,{\an5\blur0\pos(985.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}な
+Dialogue: 1,0:01:04.66,0:01:09.20,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1046.25,182.25)\fad(300,0)}い!
+Dialogue: 2,0:01:09.20,0:01:09.95,Kanji,,0,0,0,fx,{\an5\blur0\pos(1046.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}い!
+Dialogue: 1,0:01:04.11,0:01:04.70,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(378,126)\fad(300,0)}た
+Dialogue: 2,0:01:04.70,0:01:05.03,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(378,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}た
+Dialogue: 1,0:01:04.11,0:01:04.78,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(405,126)\fad(300,0)}し
+Dialogue: 2,0:01:04.78,0:01:05.32,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(405,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:01:04.45,0:01:07.58,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(771.75,126)\fad(300,0)}でん
+Dialogue: 2,0:01:07.58,0:01:08.08,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(771.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}でん
+Dialogue: 1,0:01:04.49,0:01:07.83,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(821.25,126)\fad(300,0)}せ
+Dialogue: 2,0:01:07.83,0:01:08.45,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(821.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}せ
+Dialogue: 1,0:01:04.49,0:01:08.20,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(850.5,126)\fad(300,0)}つ
+Dialogue: 2,0:01:08.20,0:01:08.87,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(850.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}つ
+Dialogue: 1,0:01:10.87,0:01:11.33,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(447.75,182.25)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.58,Kanji,,0,0,0,fx,{\an5\blur0\pos(447.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:10.91,0:01:11.33,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(447.75,182.25)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.70,Kanji,,0,0,0,fx,{\an5\blur0\pos(447.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:11.00,0:01:11.45,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(479.25,182.25)\fad(300,0)}個
+Dialogue: 2,0:01:11.45,0:01:12.08,Kanji,,0,0,0,fx,{\an5\blur0\pos(479.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}個
+Dialogue: 1,0:01:11.04,0:01:11.83,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(544.5,182.25)\fad(300,0)}人
+Dialogue: 2,0:01:11.83,0:01:13.12,Kanji,,0,0,0,fx,{\an5\blur0\pos(544.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1060,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}人
+Dialogue: 1,0:01:11.08,0:01:12.87,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(607.5,182.25)\fad(300,0)}的
+Dialogue: 2,0:01:12.87,0:01:13.71,Kanji,,0,0,0,fx,{\an5\blur0\pos(607.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,580,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}的
+Dialogue: 1,0:01:11.12,0:01:13.46,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(666,182.25)\fad(300,0)}な
+Dialogue: 2,0:01:13.46,0:01:14.42,Kanji,,0,0,0,fx,{\an5\blur0\pos(666,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}な
+Dialogue: 1,0:01:11.16,0:01:14.17,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(724.5,182.25)\fad(300,0)}嵐
+Dialogue: 2,0:01:14.17,0:01:15.04,Kanji,,0,0,0,fx,{\an5\blur0\pos(724.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,600,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}嵐
+Dialogue: 1,0:01:11.25,0:01:14.79,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(783,182.25)\fad(300,0)}は
+Dialogue: 2,0:01:14.79,0:01:15.67,Kanji,,0,0,0,fx,{\an5\blur0\pos(783,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}は
+Dialogue: 1,0:01:11.29,0:01:15.42,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(857.25,182.25)\fad(300,0)}誰
+Dialogue: 2,0:01:15.42,0:01:16.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(857.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,720,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}誰
+Dialogue: 1,0:01:11.33,0:01:16.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(913.5,182.25)\fad(300,0)}か
+Dialogue: 2,0:01:16.13,0:01:16.54,Kanji,,0,0,0,fx,{\an5\blur0\pos(913.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:01:11.37,0:01:16.29,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(965.25,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:16.29,0:01:17.04,Kanji,,0,0,0,fx,{\an5\blur0\pos(965.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:11.00,0:01:11.45,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(479.25,126)\fad(300,0)}こ
+Dialogue: 2,0:01:11.45,0:01:12.08,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(479.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}こ
+Dialogue: 1,0:01:11.04,0:01:11.83,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,126)\fad(300,0)}じ
+Dialogue: 2,0:01:11.83,0:01:12.46,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(528.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}じ
+Dialogue: 1,0:01:11.04,0:01:12.21,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(555.75,126)\fad(300,0)}ん
+Dialogue: 2,0:01:12.21,0:01:13.12,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(555.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,680,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ん
+Dialogue: 1,0:01:11.08,0:01:12.87,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(594,126)\fad(300,0)}て
+Dialogue: 2,0:01:12.87,0:01:13.25,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(594,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}て
+Dialogue: 1,0:01:11.08,0:01:13.00,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(621,126)\fad(300,0)}き
+Dialogue: 2,0:01:13.00,0:01:13.71,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(621,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}き
+Dialogue: 1,0:01:11.16,0:01:14.17,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(699.75,126)\fad(300,0)}あ
+Dialogue: 2,0:01:14.17,0:01:14.75,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(699.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}あ
+Dialogue: 1,0:01:11.16,0:01:14.50,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(726.75,126)\fad(300,0)}ら
+Dialogue: 2,0:01:14.50,0:01:14.92,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(726.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ら
+Dialogue: 1,0:01:11.16,0:01:14.67,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(751.5,126)\fad(300,0)}し
+Dialogue: 2,0:01:14.67,0:01:15.04,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(751.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:01:11.29,0:01:15.42,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(841.5,126)\fad(300,0)}だ
+Dialogue: 2,0:01:15.42,0:01:16.17,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(841.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}だ
+Dialogue: 1,0:01:11.29,0:01:15.92,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(870.75,126)\fad(300,0)}れ
+Dialogue: 2,0:01:15.92,0:01:16.38,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(870.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}れ
+Dialogue: 1,0:01:16.67,0:01:17.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(452.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(452.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.71,0:01:17.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(452.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.46,Kanji,,0,0,0,fx,{\an5\blur0\pos(452.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.75,0:01:17.21,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(479.25,182.25)\fad(300,0)}バ
+Dialogue: 2,0:01:17.21,0:01:17.84,Kanji,,0,0,0,fx,{\an5\blur0\pos(479.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}バ
+Dialogue: 1,0:01:16.83,0:01:17.59,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,182.25)\fad(300,0)}イ
+Dialogue: 2,0:01:17.59,0:01:18.13,Kanji,,0,0,0,fx,{\an5\blur0\pos(528.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}イ
+Dialogue: 1,0:01:16.88,0:01:17.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(576,182.25)\fad(300,0)}オ
+Dialogue: 2,0:01:17.88,0:01:18.88,Kanji,,0,0,0,fx,{\an5\blur0\pos(576,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,740,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}オ
+Dialogue: 1,0:01:16.92,0:01:18.63,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(618.75,182.25)\fad(300,0)}リ
+Dialogue: 2,0:01:18.63,0:01:19.17,Kanji,,0,0,0,fx,{\an5\blur0\pos(618.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}リ
+Dialogue: 1,0:01:16.96,0:01:18.92,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(663.75,182.25)\fad(300,0)}ズ
+Dialogue: 2,0:01:18.92,0:01:19.42,Kanji,,0,0,0,fx,{\an5\blur0\pos(663.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ズ
+Dialogue: 1,0:01:17.00,0:01:19.17,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(715.5,182.25)\fad(300,0)}ム
+Dialogue: 2,0:01:19.17,0:01:19.96,Kanji,,0,0,0,fx,{\an5\blur0\pos(715.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ム
+Dialogue: 1,0:01:17.09,0:01:19.71,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(774,182.25)\fad(300,0)}乗
+Dialogue: 2,0:01:19.71,0:01:20.21,Kanji,,0,0,0,fx,{\an5\blur0\pos(774,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}乗
+Dialogue: 1,0:01:17.13,0:01:19.96,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(852.75,182.25)\fad(300,0)}っか
+Dialogue: 2,0:01:19.96,0:01:20.51,Kanji,,0,0,0,fx,{\an5\blur0\pos(852.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}っか
+Dialogue: 1,0:01:17.17,0:01:20.25,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(918,182.25)\fad(300,0)}っ
+Dialogue: 2,0:01:20.25,0:01:20.84,Kanji,,0,0,0,fx,{\an5\blur0\pos(918,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}っ
+Dialogue: 1,0:01:17.21,0:01:20.59,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(963,182.25)\fad(300,0)}て
+Dialogue: 2,0:01:20.59,0:01:22.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(963,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}て
+Dialogue: 1,0:01:17.09,0:01:19.71,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(774,126)\fad(300,0)}の
+Dialogue: 2,0:01:19.71,0:01:20.21,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(774,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:21.84,0:01:22.30,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(495,182.25)\fad(300,0)}
+Dialogue: 2,0:01:22.30,0:01:22.55,Kanji,,0,0,0,fx,{\an5\blur0\pos(495,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:21.92,0:01:22.30,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(495,182.25)\fad(300,0)}
+Dialogue: 2,0:01:22.30,0:01:22.63,Kanji,,0,0,0,fx,{\an5\blur0\pos(495,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:21.97,0:01:22.38,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(528.75,182.25)\fad(300,0)}思
+Dialogue: 2,0:01:22.38,0:01:22.97,Kanji,,0,0,0,fx,{\an5\blur0\pos(528.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}思
+Dialogue: 1,0:01:22.01,0:01:22.72,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(585,182.25)\fad(300,0)}い
+Dialogue: 2,0:01:22.72,0:01:23.05,Kanji,,0,0,0,fx,{\an5\blur0\pos(585,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}い
+Dialogue: 1,0:01:22.05,0:01:22.80,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(639,182.25)\fad(300,0)}す
+Dialogue: 2,0:01:22.80,0:01:23.34,Kanji,,0,0,0,fx,{\an5\blur0\pos(639,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}す
+Dialogue: 1,0:01:22.09,0:01:23.09,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(690.75,182.25)\fad(300,0)}ご
+Dialogue: 2,0:01:23.09,0:01:23.51,Kanji,,0,0,0,fx,{\an5\blur0\pos(690.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ご
+Dialogue: 1,0:01:22.17,0:01:23.26,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(742.5,182.25)\fad(300,0)}せ
+Dialogue: 2,0:01:23.26,0:01:23.72,Kanji,,0,0,0,fx,{\an5\blur0\pos(742.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}せ
+Dialogue: 1,0:01:22.22,0:01:23.47,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(796.5,182.25)\fad(300,0)}ば
+Dialogue: 2,0:01:23.47,0:01:23.88,Kanji,,0,0,0,fx,{\an5\blur0\pos(796.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ば
+Dialogue: 1,0:01:22.26,0:01:23.63,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(884.25,182.25)\fad(300,0)}いい!
+Dialogue: 2,0:01:23.63,0:01:24.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(884.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}いい!
+Dialogue: 1,0:01:21.97,0:01:22.38,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(515.25,126)\fad(300,0)}お
+Dialogue: 2,0:01:22.38,0:01:22.80,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(515.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}お
+Dialogue: 1,0:01:21.97,0:01:22.55,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(542.25,126)\fad(300,0)}も
+Dialogue: 2,0:01:22.55,0:01:22.97,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(542.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}も
+Dialogue: 1,0:01:25.58,0:01:26.04,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:01:26.04,0:01:26.29,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.62,0:01:26.04,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(414,182.25)\fad(300,0)}
+Dialogue: 2,0:01:26.04,0:01:26.33,Kanji,,0,0,0,fx,{\an5\blur0\pos(414,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.66,0:01:26.08,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(438.75,182.25)\fad(300,0)}あ
+Dialogue: 2,0:01:26.08,0:01:26.41,Kanji,,0,0,0,fx,{\an5\blur0\pos(438.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}あ
+Dialogue: 1,0:01:25.74,0:01:26.16,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(486,182.25)\fad(300,0)}り
+Dialogue: 2,0:01:26.16,0:01:26.54,Kanji,,0,0,0,fx,{\an5\blur0\pos(486,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}り
+Dialogue: 1,0:01:25.79,0:01:26.29,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(551.25,182.25)\fad(300,0)}った
+Dialogue: 2,0:01:26.29,0:01:26.74,Kanji,,0,0,0,fx,{\an5\blur0\pos(551.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}った
+Dialogue: 1,0:01:25.83,0:01:26.49,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(621,182.25)\fad(300,0)}け
+Dialogue: 2,0:01:26.49,0:01:26.91,Kanji,,0,0,0,fx,{\an5\blur0\pos(621,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}け
+Dialogue: 1,0:01:25.87,0:01:26.66,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(672.75,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:26.66,0:01:27.45,Kanji,,0,0,0,fx,{\an5\blur0\pos(672.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:25.91,0:01:27.16,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(731.25,182.25)\fad(300,0)}夢
+Dialogue: 2,0:01:27.16,0:01:28.00,Kanji,,0,0,0,fx,{\an5\blur0\pos(731.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}夢
+Dialogue: 1,0:01:25.99,0:01:27.75,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(787.5,182.25)\fad(300,0)}を
+Dialogue: 2,0:01:27.75,0:01:28.96,Kanji,,0,0,0,fx,{\an5\blur0\pos(787.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}を
+Dialogue: 1,0:01:26.04,0:01:28.71,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(810,182.25)\fad(300,0)}
+Dialogue: 2,0:01:28.71,0:01:29.25,Kanji,,0,0,0,fx,{\an5\blur0\pos(810,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:26.08,0:01:29.00,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(837,182.25)\fad(300,0)}か
+Dialogue: 2,0:01:29.00,0:01:29.41,Kanji,,0,0,0,fx,{\an5\blur0\pos(837,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}か
+Dialogue: 1,0:01:26.12,0:01:29.16,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(886.5,182.25)\fad(300,0)}き
+Dialogue: 2,0:01:29.16,0:01:29.58,Kanji,,0,0,0,fx,{\an5\blur0\pos(886.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}き
+Dialogue: 1,0:01:26.16,0:01:29.33,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(942.75,182.25)\fad(300,0)}集
+Dialogue: 2,0:01:29.33,0:01:30.08,Kanji,,0,0,0,fx,{\an5\blur0\pos(942.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,500,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}集
+Dialogue: 1,0:01:26.24,0:01:29.83,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1001.25,182.25)\fad(300,0)}め
+Dialogue: 2,0:01:29.83,0:01:31.62,Kanji,,0,0,0,fx,{\an5\blur0\pos(1001.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}め
+Dialogue: 1,0:01:25.91,0:01:27.16,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(715.5,126)\fad(300,0)}ゆ
+Dialogue: 2,0:01:27.16,0:01:27.79,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(715.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ゆ
+Dialogue: 1,0:01:25.91,0:01:27.54,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(747,126)\fad(300,0)}め
+Dialogue: 2,0:01:27.54,0:01:28.00,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(747,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}め
+Dialogue: 1,0:01:26.16,0:01:29.33,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(929.25,126)\fad(300,0)}あ
+Dialogue: 2,0:01:29.33,0:01:29.83,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(929.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}あ
+Dialogue: 1,0:01:26.16,0:01:29.58,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(956.25,126)\fad(300,0)}つ
+Dialogue: 2,0:01:29.58,0:01:30.08,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(956.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}つ
+Dialogue: 1,0:01:31.12,0:01:31.54,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:31.54,0:01:31.79,Kanji,,0,0,0,fx,{\an5\blur0\pos(434.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.17,0:01:31.54,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(434.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:31.54,0:01:31.87,Kanji,,0,0,0,fx,{\an5\blur0\pos(434.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.21,0:01:31.62,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(465.75,182.25)\fad(300,0)}捜
+Dialogue: 2,0:01:31.62,0:01:32.21,Kanji,,0,0,0,fx,{\an5\blur0\pos(465.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}捜
+Dialogue: 1,0:01:31.25,0:01:31.96,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(519.75,182.25)\fad(300,0)}し
+Dialogue: 2,0:01:31.96,0:01:32.42,Kanji,,0,0,0,fx,{\an5\blur0\pos(519.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:01:31.29,0:01:32.17,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(576,182.25)\fad(300,0)}物
+Dialogue: 2,0:01:32.17,0:01:32.83,Kanji,,0,0,0,fx,{\an5\blur0\pos(576,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}物
+Dialogue: 1,0:01:31.37,0:01:32.58,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(630,182.25)\fad(300,0)}を
+Dialogue: 2,0:01:32.58,0:01:33.13,Kanji,,0,0,0,fx,{\an5\blur0\pos(630,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}を
+Dialogue: 1,0:01:31.42,0:01:32.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(686.25,182.25)\fad(300,0)}捜
+Dialogue: 2,0:01:32.88,0:01:33.63,Kanji,,0,0,0,fx,{\an5\blur0\pos(686.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}捜
+Dialogue: 1,0:01:31.46,0:01:33.38,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(742.5,182.25)\fad(300,0)}し
+Dialogue: 2,0:01:33.38,0:01:34.21,Kanji,,0,0,0,fx,{\an5\blur0\pos(742.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}し
+Dialogue: 1,0:01:31.50,0:01:33.96,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(789.75,182.25)\fad(300,0)}に
+Dialogue: 2,0:01:33.96,0:01:34.63,Kanji,,0,0,0,fx,{\an5\blur0\pos(789.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}に
+Dialogue: 1,0:01:31.54,0:01:34.38,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(846,182.25)\fad(300,0)}行
+Dialogue: 2,0:01:34.38,0:01:34.96,Kanji,,0,0,0,fx,{\an5\blur0\pos(846,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}行
+Dialogue: 1,0:01:31.62,0:01:34.71,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(893.25,182.25)\fad(300,0)}く
+Dialogue: 2,0:01:34.71,0:01:35.30,Kanji,,0,0,0,fx,{\an5\blur0\pos(893.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}く
+Dialogue: 1,0:01:31.67,0:01:35.04,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(936,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:35.04,0:01:35.59,Kanji,,0,0,0,fx,{\an5\blur0\pos(936,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:31.67,0:01:35.34,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(983.25,182.25)\fad(300,0)}さ
+Dialogue: 2,0:01:35.34,0:01:37.13,Kanji,,0,0,0,fx,{\an5\blur0\pos(983.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1610,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:01:31.21,0:01:31.62,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(450,126)\fad(300,0)}さ
+Dialogue: 2,0:01:31.62,0:01:32.13,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(450,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:01:31.21,0:01:31.87,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(477,126)\fad(300,0)}が
+Dialogue: 2,0:01:31.87,0:01:32.21,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(477,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}が
+Dialogue: 1,0:01:31.29,0:01:32.17,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(560.25,126)\fad(300,0)}も
+Dialogue: 2,0:01:32.17,0:01:32.67,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(560.25,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}も
+Dialogue: 1,0:01:31.29,0:01:32.42,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(589.5,126)\fad(300,0)}の
+Dialogue: 2,0:01:32.42,0:01:32.83,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(589.5,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:31.42,0:01:32.88,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(672.75,126)\fad(300,0)}さ
+Dialogue: 2,0:01:32.88,0:01:33.50,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(672.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}さ
+Dialogue: 1,0:01:31.42,0:01:33.25,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(699.75,126)\fad(300,0)}が
+Dialogue: 2,0:01:33.25,0:01:33.63,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(699.75,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}が
+Dialogue: 1,0:01:31.54,0:01:34.38,Kanji-furigana,,0,0,0,fx,{\an5\bord5.85\blur0\pos(846,126)\fad(300,0)}ゆ
+Dialogue: 2,0:01:34.38,0:01:34.96,Kanji-furigana,,0,0,0,fx,{\an5\blur0\pos(846,126)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ゆ
+Dialogue: 1,0:01:36.80,0:01:37.31,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(533.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:37.31,0:01:37.59,Kanji,,0,0,0,fx,{\an5\blur0\pos(533.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.84,0:01:37.31,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(533.25,182.25)\fad(300,0)}
+Dialogue: 2,0:01:37.31,0:01:37.63,Kanji,,0,0,0,fx,{\an5\blur0\pos(533.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.88,0:01:37.36,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(560.25,182.25)\fad(300,0)}ポ
+Dialogue: 2,0:01:37.36,0:01:37.80,Kanji,,0,0,0,fx,{\an5\blur0\pos(560.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ポ
+Dialogue: 1,0:01:36.92,0:01:37.59,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(609.75,182.25)\fad(300,0)}ケ
+Dialogue: 2,0:01:37.59,0:01:38.13,Kanji,,0,0,0,fx,{\an5\blur0\pos(609.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ケ
+Dialogue: 1,0:01:37.05,0:01:37.88,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(677.25,182.25)\fad(300,0)}ット
+Dialogue: 2,0:01:37.88,0:01:38.76,Kanji,,0,0,0,fx,{\an5\blur0\pos(677.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,570,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ット
+Dialogue: 1,0:01:37.05,0:01:38.51,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(742.5,182.25)\fad(300,0)}の
+Dialogue: 2,0:01:38.51,0:01:39.26,Kanji,,0,0,0,fx,{\an5\blur0\pos(742.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}の
+Dialogue: 1,0:01:37.09,0:01:39.01,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(792,182.25)\fad(300,0)}コ
+Dialogue: 2,0:01:39.01,0:01:39.51,Kanji,,0,0,0,fx,{\an5\blur0\pos(792,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}コ
+Dialogue: 1,0:01:37.13,0:01:39.26,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(859.5,182.25)\fad(300,0)}イン
+Dialogue: 2,0:01:39.26,0:01:40.22,Kanji,,0,0,0,fx,{\an5\blur0\pos(859.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,720,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}イン
+Dialogue: 1,0:01:39.51,0:01:39.97,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,182.25)\fad(300,0)}
+Dialogue: 2,0:01:39.97,0:01:40.22,Kanji,,0,0,0,fx,{\an5\blur0\pos(348.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.55,0:01:39.97,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(348.75,182.25)\fad(300,0)}
+Dialogue: 2,0:01:39.97,0:01:40.47,Kanji,,0,0,0,fx,{\an5\blur0\pos(348.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.67,0:01:40.22,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(371.25,182.25)\fad(300,0)}そ
+Dialogue: 2,0:01:40.22,0:01:40.68,Kanji,,0,0,0,fx,{\an5\blur0\pos(371.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}そ
+Dialogue: 1,0:01:39.72,0:01:40.43,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(423,182.25)\fad(300,0)}れ
+Dialogue: 2,0:01:40.43,0:01:40.88,Kanji,,0,0,0,fx,{\an5\blur0\pos(423,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}れ
+Dialogue: 1,0:01:39.76,0:01:40.63,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(472.5,182.25)\fad(300,0)}と
+Dialogue: 2,0:01:40.63,0:01:40.97,Kanji,,0,0,0,fx,{\an5\blur0\pos(472.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}と
+Dialogue: 1,0:01:39.76,0:01:40.72,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(549,182.25)\fad(300,0)}You
+Dialogue: 2,0:01:40.72,0:01:41.22,Kanji,,0,0,0,fx,{\an5\blur0\pos(549,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}You
+Dialogue: 1,0:01:39.80,0:01:40.97,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(652.5,182.25)\fad(300,0)}wan
+Dialogue: 2,0:01:40.97,0:01:41.38,Kanji,,0,0,0,fx,{\an5\blur0\pos(652.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wan
+Dialogue: 1,0:01:39.84,0:01:41.13,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(726.75,182.25)\fad(300,0)}na
+Dialogue: 2,0:01:41.13,0:01:41.55,Kanji,,0,0,0,fx,{\an5\blur0\pos(726.75,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:39.97,0:01:41.30,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(792,182.25)\fad(300,0)}be
+Dialogue: 2,0:01:41.30,0:01:41.93,Kanji,,0,0,0,fx,{\an5\blur0\pos(792,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be
+Dialogue: 1,0:01:39.97,0:01:41.68,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(866.25,182.25)\fad(300,0)}my
+Dialogue: 2,0:01:41.68,0:01:42.18,Kanji,,0,0,0,fx,{\an5\blur0\pos(866.25,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}my
+Dialogue: 1,0:01:40.01,0:01:41.93,Kanji,,0,0,0,fx,{\an5\bord5.85\blur0\pos(1003.5,182.25)\fad(300,0)}Friend?
+Dialogue: 2,0:01:41.93,0:01:43.39,Kanji,,0,0,0,fx,{\an5\blur0\pos(1003.5,182.25)\bord6.75\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1210,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Friend?

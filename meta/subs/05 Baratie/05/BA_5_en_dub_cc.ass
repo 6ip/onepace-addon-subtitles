@@ -19,24 +19,16 @@ Style: Captions-207-,Chinacat,99,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,
 Style: Thoughts-207-,Impress BT Pace,82,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,4.4,3.8,2,180,180,27,1
 Style: Credits-207-,FOT-Greco Std B Strp,43,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
 Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Opening-Karaoke,Duality,72,&H00DC8F37,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,3,0,1,5.9,0,2,23,23,23,1
 Style: Opening-Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
 Style: Ending-Memories,DFGHSMaruGothic-W4-EN,48,&H00FFFFFF,&H003592BE,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,0,4,2,10,10,20,1
-Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
-Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,32,1
+Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=38}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:50.01,0:01:50.05,Main-207-,chptr,0,0,0,,{Episode}
-Comment: 0,0:20:35.34,0:20:35.38,Main-207-,chptr,0,0,0,,{Ending}
-Comment: 0,0:00:47.90,0:00:47.94,Main-207-,OP,0,0,0,,
-Comment: 0,0:20:35.34,0:20:35.38,Main-207-,ED,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:01:50.01,0:02:00.01,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=46}================================== OPENING ===================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=42}============================= OPENING NARRATION ==============================
 Dialogue: 0,0:00:01.15,0:00:01.31,Opening-Roger-Monologue,,0,0,0,,{\clip(m 918.03 993.05 l 787.54 899.23 1059.97 894.66 1050.81 1070.85)\i1}Wealth, fame, power...{\i0}
 Dialogue: 0,0:00:01.31,0:00:01.40,Opening-Roger-Monologue,,0,0,0,,{\clip(m 503.66 1057.12 l 327.37 887.8 1089.73 892.37 1075.99 1052.54)}{\i1}Wealth, fame, power...
 Dialogue: 0,0:00:01.40,0:00:02.94,Opening-Roger-Monologue,,0,0,0,,{\i1}Wealth, fame, power...{\i0}
@@ -50,357 +42,679 @@ Dialogue: 0,0:00:17.04,0:00:19.25,Opening-Roger-Monologue,,0,0,0,,Now you just h
 Dialogue: 0,0:00:20.92,0:00:23.75,Opening-Roger-Monologue,,0,0,0,,{\q2}{\i1}These words lured\Nmen to the Grand Line
 Dialogue: 0,0:00:23.75,0:00:26.92,Opening-Roger-Monologue,,0,0,0,,{\q2}{\i1}in pursuit of dreams greater than\Nthey'd ever dared to imagine!
 Dialogue: 0,0:00:26.92,0:00:29.85,Opening-Roger-Monologue,,0,0,0,,{\q2}{\i1}This is the time known as\Nthe Great Pirate Era!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=43}============================= OPENING NARRATION ==============================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=44}================================== KARAOKE ===================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=45}================================== KARAOKE ===================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=47}================================== OPENING ===================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=39}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=28}===============================DIALOGUE============================
-Dialogue: 0,0:01:54.05,0:01:58.97,Main-207-,,0,0,0,,{\q2}[GHIN] I don't care how much of a bad ass\Nhe used to be; now he's just a cook.
-Dialogue: 0,0:01:58.97,0:02:02.19,Main-207-,,0,0,0,,I wouldn't have to break a\Nsweat to kill this old fart.
-Dialogue: 0,0:02:02.94,0:02:05.90,Main-207-,,0,0,0,,I'll spare him, but you have to leave.
-Dialogue: 0,0:02:05.90,0:02:09.86,Main-207-,,0,0,0,,Please, don't make this any\Nharder, Sanji. Just leave.
-Dialogue: 0,0:02:09.86,0:02:12.74,Main-207-,,0,0,0,,Don't force me to kill both of you.
-Dialogue: 0,0:02:15.53,0:02:19.29,Main-207-,,0,0,0,,Run away... Not a chance!
-Dialogue: 0,0:02:18.79,0:02:20.41,Main-207-,,0,0,0,,{\an8}[gasps]
-Dialogue: 0,0:02:20.45,0:02:23.33,Main-207-,,0,0,0,,[SANJI] You look even dumber\Nat gunpoint, Old Man.
-Dialogue: 0,0:02:23.96,0:02:27.88,Main-207-,,0,0,0,,What kind of example do you think\Nyou're setting for all the other cooks?
-Dialogue: 0,0:02:27.88,0:02:31.71,Main-207-,,0,0,0,,Hah! I don't need a lecture\Nfrom a brat like you.
-Dialogue: 0,0:02:31.71,0:02:34.47,Main-207-,,0,0,0,,Would you stop calling me names?!
-Dialogue: 0,0:02:34.47,0:02:36.43,Main-207-,,0,0,0,,Quit treating me like a kid!
-Dialogue: 0,0:02:36.43,0:02:37.89,Main-207-,,0,0,0,,This is crazy!
-Dialogue: 0,0:02:37.89,0:02:40.60,Main-207-,,0,0,0,,Sanji wouldn't abandon\NZeff now would he?
-Dialogue: 0,0:02:40.60,0:02:44.31,Main-207-,,0,0,0,,[SANJI] Ghin, point that gun at me.
-Dialogue: 0,0:02:44.31,0:02:45.73,Main-207-,,0,0,0,,[ZEFF grunts]
-Dialogue: 0,0:02:45.73,0:02:47.73,Main-207-,,0,0,0,,Hey, but what if you die?!
-Dialogue: 0,0:02:47.73,0:02:49.02,Main-207-,,0,0,0,,Shut up.
-Dialogue: 0,0:02:49.02,0:02:51.98,Main-207-,,0,0,0,,Sanji, why you?
-Dialogue: 0,0:02:51.98,0:02:54.07,Main-207-,,0,0,0,,[PEARL] Someone's eager to die.
-Dialogue: 0,0:02:54.07,0:02:57.28,Main-207-,,0,0,0,,Lucky for you, I'd be\Nmore than happy to oblige.
-Dialogue: 0,0:02:58.37,0:02:59.99,Main-207-,,0,0,0,,Allow me...
-Dialogue: 0,0:02:59.99,0:03:03.16,Main-207-,,0,0,0,,It would be my pleasure to beat\Nyou to a bloody, lifeless pulp.
-Dialogue: 0,0:03:03.16,0:03:04.58,Main-207-,,0,0,0,,[grunts]
-Dialogue: 0,0:03:04.58,0:03:06.08,Main-207-,,0,0,0,,{\fad(150,150)}[PEARL] The absolutely natural Pearl...
-Dialogue: 0,0:03:06.08,0:03:06.92,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:03:06.92,0:03:08.58,Main-207-,,0,0,0,,{\fad(150,0)}[PEARL] Surprise!
-Dialogue: 0,0:03:08.58,0:03:10.13,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:03:10.13,0:03:11.55,Main-207-,,0,0,0,,Sanji!
-Dialogue: 0,0:03:11.55,0:03:14.01,Main-207-,,0,0,0,,Why didn't you dodge that?!
-Dialogue: 0,0:03:14.01,0:03:15.76,Main-207-,,0,0,0,,[SANJI grunts]\NBecause if I did,
-Dialogue: 0,0:03:15.76,0:03:18.30,Main-207-,,0,0,0,,that rat over there would\Npull the trigger on Zeff.
-Dialogue: 0,0:03:18.30,0:03:19.10,Main-207-,,0,0,0,,[huffs]
-Dialogue: 0,0:03:19.10,0:03:20.26,Main-207-,,0,0,0,,[GHIN] Why are you doing this?
-Dialogue: 0,0:03:20.26,0:03:23.68,Main-207-,,0,0,0,,Just leave the restaurant\Npeacefully and no one gets hurt.
-Dialogue: 0,0:03:23.68,0:03:24.64,Main-207-,,0,0,0,,Please!
-Dialogue: 0,0:03:24.64,0:03:28.10,Main-207-,,0,0,0,,This restaurant is that old man's life!
-Dialogue: 0,0:03:30.61,0:03:34.78,Main-207-,,0,0,0,,[SANJI] I've already taken everything\Nelse that man holds dear.
-Dialogue: 0,0:03:37.32,0:03:43.37,Main-207-,,0,0,0,,[SANJI] His power... his dreams...
-Dialogue: 0,0:03:43.37,0:03:46.54,Main-207-,,0,0,0,,[SANJI grunts]\NSo, while I'm around...
-Dialogue: 0,0:03:46.54,0:03:50.29,Main-207-,,0,0,0,,... I'm not gonna let anything\Nelse get taken from him!
-Dialogue: 0,0:03:50.29,0:03:51.34,Main-207-,,0,0,0,,[ZEFF grunts]
-Dialogue: 0,0:03:51.34,0:03:52.46,Main-207-,,0,0,0,,Behind you!
-Dialogue: 0,0:03:52.46,0:03:55.55,Main-207-,,0,0,0,,{\fad(150,150)}[PEARL] Pearl... Cymbals!
-Dialogue: 0,0:03:55.55,0:03:57.13,Main-207-,,0,0,0,,[CARNE] Sanji!
-Dialogue: 0,0:03:57.13,0:03:58.76,Main-207-,,0,0,0,,[LUFFY grunting]
-Dialogue: 0,0:03:58.76,0:04:02.01,Main-207-,,0,0,0,,[SANJI groans]
-Dialogue: 0,0:04:02.01,0:04:03.85,Flashbacks-207-,,0,0,0,,The All Blue?
-Dialogue: 0,0:04:03.85,0:04:05.81,Flashbacks-207-,,0,0,0,,[SANJI] Yeah! It's out there somewhere.
-Dialogue: 0,0:04:05.81,0:04:09.10,Flashbacks-207-,,0,0,0,,And I'll bet it's even\Nawesomer than they say it is!
-Dialogue: 0,0:04:15.74,0:04:17.74,Main-207-,,0,0,0,,{\an8}[COOK A] Stop being a doofus.
-Dialogue: 0,0:04:17.61,0:04:20.53,Main-207-,,0,0,0,,{\an8}That's just a fairy tale\Nfor seafaring cooks.
-Dialogue: 0,0:04:20.53,0:04:21.95,Main-207-,,0,0,0,,{\an8}[COOK B] Don't get me wrong,
-Dialogue: 0,0:04:21.95,0:04:23.91,Main-207-,,0,0,0,,we've all had our little\Nfantasies about it,
-Dialogue: 0,0:04:23.91,0:04:26.62,Main-207-,,0,0,0,,but you gotta remember\Nthat it's just a dream.
-Dialogue: 0,0:04:26.62,0:04:31.08,Main-207-,,0,0,0,,A dream? Well I'm gonna find the All\NBlue, then we'll see who's dreaming.
-Dialogue: 0,0:04:31.08,0:04:33.46,Main-207-,,0,0,0,,That's quite the quest. Good luck!
-Dialogue: 0,0:04:33.46,0:04:34.80,Main-207-,,0,0,0,,All right there little man.
-Dialogue: 0,0:04:34.80,0:04:37.80,Main-207-,,0,0,0,,Tell me, do you even know what\Nkind of place the All Blue is?
-Dialogue: 0,0:04:37.80,0:04:40.05,Main-207-,,0,0,0,,[SANJI] Yeah, I do. I'm not an idiot.
-Dialogue: 0,0:04:40.05,0:04:43.97,Main-207-,,0,0,0,,The All Blue is a place where\Nfish from all four seas live.
-Dialogue: 0,0:04:43.97,0:04:49.94,Main-207-,,0,0,0,,{\q2}There're fish from East Blue, the West Blue,\Nthe North Blue, and the South Blue.
-Dialogue: 0,0:04:49.94,0:04:54.15,Main-207-,,0,0,0,,To cooks who have taken to the sea,\Nit's an irresistible paradise!
-Dialogue: 0,0:04:55.69,0:04:57.19,Main-207-,,0,0,0,,I'll find it!
-Dialogue: 0,0:04:57.19,0:04:59.78,Main-207-,,0,0,0,,Oh yeah! That place is a goldmine!
-Dialogue: 0,0:04:59.78,0:05:02.24,Main-207-,,0,0,0,,It's got fish and plants\Nfrom all over the world!
-Dialogue: 0,0:05:02.24,0:05:04.83,Main-207-,,0,0,0,,Any chef would jump at\Nthe chance to cook there!
-Dialogue: 0,0:05:04.83,0:05:08.33,Main-207-,,0,0,0,,True. The cooks I know would\Nrisk life and limb to find it.
-Dialogue: 0,0:05:08.33,0:05:10.67,Main-207-,,0,0,0,,[COOK A] Yeah! Well, if it were real.
-Dialogue: 0,0:05:10.67,0:05:11.33,Main-207-,,0,0,0,,Oh?
-Dialogue: 0,0:05:11.33,0:05:14.29,Main-207-,,0,0,0,,You think a miracle sea like the\NAll Blue could actually exist?
-Dialogue: 0,0:05:15.17,0:05:17.96,Main-207-,,0,0,0,,Think about it kid, it's impossible.
-Dialogue: 0,0:05:17.96,0:05:21.80,Main-207-,,0,0,0,,{\q2}[COOK C] Ha, ha! I bet it's probably\Njust a lie told by some daydreaming cook.
-Dialogue: 0,0:05:21.80,0:05:23.80,Main-207-,,0,0,0,,[COOK A] Okay, enough\Nwith the silly stories.
-Dialogue: 0,0:05:23.80,0:05:26.31,Main-207-,,0,0,0,,Get out there and collect\Nsome plates, Sanji.
-Dialogue: 0,0:05:26.31,0:05:27.27,Main-207-,,0,0,0,,[SANJI] Hmph.
-Dialogue: 0,0:05:29.73,0:05:31.48,Main-207-,,0,0,0,,[COOK A] Aw man. What a waste!
-Dialogue: 0,0:05:31.48,0:05:33.81,Main-207-,,0,0,0,,They left behind plates and plates\Nfull of this delicious grub.
-Dialogue: 0,0:05:33.81,0:05:35.11,Main-207-,,0,0,0,,[COOK C] This one's barely been touched!
-Dialogue: 0,0:05:35.11,0:05:37.98,Main-207-,,0,0,0,,It's pretty good stuff too. I\Nthought they'd love it for sure.
-Dialogue: 0,0:05:37.98,0:05:41.36,Main-207-,,0,0,0,,[COOK B] If you ask me,\Nthe customers these days are spoiled.
-Dialogue: 0,0:05:41.36,0:05:44.07,Main-207-,,0,0,0,,It's way gross to eat\Nthe leftovers of strangers.
-Dialogue: 0,0:05:44.07,0:05:46.28,Main-207-,,0,0,0,,You should just let me\Nthrow that stuff away.
-Dialogue: 0,0:05:46.28,0:05:50.20,Main-207-,,0,0,0,,{\q2}That kind of talk proves you gotta whole lot\Nto learn, so listen up, shorty.
-Dialogue: 0,0:05:50.20,0:05:53.67,Main-207-,,0,0,0,,If you choose life on the high\Nseas, you gotta be resourceful.
-Dialogue: 0,0:05:53.67,0:05:56.09,Main-207-,,0,0,0,,The ocean is a strange\Nand unpredictable place,
-Dialogue: 0,0:05:56.09,0:05:58.80,Main-207-,,0,0,0,,where wasting food\Ncould be a fatal mistake.
-Dialogue: 0,0:05:58.80,0:06:01.38,Main-207-,,0,0,0,,So, why don't you have some? Heh?
-Dialogue: 0,0:06:01.38,0:06:02.51,Main-207-,,0,0,0,,No way!
-Dialogue: 0,0:06:02.51,0:06:03.22,Main-207-,,0,0,0,,[COOK II giggles]
-Dialogue: 0,0:06:03.22,0:06:05.05,Main-207-,,0,0,0,,[passengers screaming]
-Dialogue: 0,0:06:05.05,0:06:08.18,Main-207-,,0,0,0,,Calm down, people!\NPanicking won't help!
-Dialogue: 0,0:06:08.18,0:06:09.89,Main-207-,,0,0,0,,[SANJI, COOKS] Hm?
-Dialogue: 0,0:06:09.89,0:06:10.89,Main-207-,,0,0,0,,[SAILOR B grunts]
-Dialogue: 0,0:06:12.23,0:06:13.23,Main-207-,,0,0,0,,Pirates are here!
-Dialogue: 0,0:06:15.27,0:06:16.11,Main-207-,,0,0,0,,[COOKS whimper]
-Dialogue: 0,0:06:16.11,0:06:16.81,Main-207-,,0,0,0,,[gasps]\NWhat?
-Dialogue: 0,0:06:16.81,0:06:17.69,Main-207-,,0,0,0,,Pirates?
-Dialogue: 0,0:06:20.74,0:06:21.90,Main-207-,,0,0,0,,[SAILOR C] That ship.
-Dialogue: 0,0:06:21.90,0:06:25.03,Main-207-,,0,0,0,,It's Red Foot Zeff\Nand the Cook Pirates!
-Dialogue: 0,0:06:25.03,0:06:27.16,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:06:27.16,0:06:30.29,Main-207-,,0,0,0,,[SAILOR B] They're back...\Nfrom the Grand Line!
-Dialogue: 0,0:06:36.33,0:06:39.21,Main-207-,,0,0,0,,[PIRATES chuckle]
-Dialogue: 0,0:06:39.21,0:06:40.50,Main-207-,,0,0,0,,[ZEFF laughs]
-Dialogue: 0,0:06:42.17,0:06:44.34,Main-207-,,0,0,0,,I take it you're the\Ninfamous pirate captain
-Dialogue: 0,0:06:44.34,0:06:45.72,Main-207-,,0,0,0,,Red Foot Zeff.
-Dialogue: 0,0:06:45.72,0:06:48.60,Main-207-,,0,0,0,,So, what do you want?
-Dialogue: 0,0:06:48.60,0:06:49.60,Main-207-,,0,0,0,,Steal!
-Dialogue: 0,0:06:49.60,0:06:51.43,Main-207-,,0,0,0,,[PIRATES yelling]
-Dialogue: 0,0:06:51.43,0:06:55.14,Main-207-,,0,0,0,,[ZEFF] Steal everything\Nthat isn't nailed down!
-Dialogue: 0,0:06:55.14,0:06:58.56,Thoughts-207-,,0,0,0,,[passengers screaming]
-Dialogue: 0,0:06:58.56,0:07:00.40,Thoughts-207-,,0,0,0,,[SANJI] Those bastards!
-Dialogue: 0,0:07:00.40,0:07:03.07,Thoughts-207-,,0,0,0,,I refuse to die at the\Nhands of those animals!
-Dialogue: 0,0:07:03.07,0:07:06.45,Main-207-,,0,0,0,,[PIRATE 2] Whoa, look at this!
-Dialogue: 0,0:07:08.16,0:07:11.95,Main-207-,,0,0,0,,{\q2}Hey, Killer, if you're not careful,\Nyou might just put someone's eye out with that.
-Dialogue: 0,0:07:11.95,0:07:15.00,Main-207-,,0,0,0,,He got me. Look, I'm bleeding.
-Dialogue: 0,0:07:15.00,0:07:18.75,Main-207-,,0,0,0,,Shut up! You mongrels\Nbetter stay away from me!
-Dialogue: 0,0:07:19.79,0:07:20.88,Main-207-,,0,0,0,,[COOK A yelps] Sanji!
-Dialogue: 0,0:07:20.88,0:07:23.59,Main-207-,,0,0,0,,Stop it! You'll make them mad!
-Dialogue: 0,0:07:23.59,0:07:28.18,Main-207-,,0,0,0,,{\q2}[ZEFF] A bit young to have a death wish,\Nbut that's no reason not to grant it.
-Dialogue: 0,0:07:28.18,0:07:29.51,Main-207-,,0,0,0,,All right, you jerks!
-Dialogue: 0,0:07:29.51,0:07:33.02,Main-207-,,0,0,0,,If I'm dying here, then I'm\Ntakin' some of you with me!
-Dialogue: 0,0:07:33.02,0:07:33.72,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:07:33.72,0:07:34.98,Main-207-,,0,0,0,,[SANJI] Ah!
-Dialogue: 0,0:07:36.44,0:07:37.44,Main-207-,,0,0,0,,Sanji!
-Dialogue: 0,0:07:38.60,0:07:40.15,Main-207-,,0,0,0,,Wow, good one!
-Dialogue: 0,0:07:40.15,0:07:41.69,Main-207-,,0,0,0,,Yeah, that was brutal!
-Dialogue: 0,0:07:45.11,0:07:46.86,Main-207-,,0,0,0,,[PIRATES chuckle]
-Dialogue: 0,0:07:46.86,0:07:51.16,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:07:52.20,0:07:55.79,Main-207-,,0,0,0,,[SANJI] I'm not gonna die.
-Dialogue: 0,0:07:55.79,0:07:58.08,Main-207-,,0,0,0,,Not here... Ah!
-Dialogue: 0,0:07:58.08,0:08:03.05,Main-207-,,0,0,0,,I've got to live... so that\NI can find the All Blue!
-Dialogue: 0,0:08:05.67,0:08:06.51,Main-207-,,0,0,0,,[ALL laughing]
-Dialogue: 0,0:08:06.51,0:08:08.84,Main-207-,,0,0,0,,[PIRATE 3] He said, "the All Blue!"
-Dialogue: 0,0:08:08.84,0:08:11.85,Main-207-,,0,0,0,,[PIRATE 4] Pretty ambitious!
-Dialogue: 0,0:08:11.85,0:08:13.35,Main-207-,,0,0,0,,[PIRATE 1] Oh, that's a good one!
-Dialogue: 0,0:08:13.35,0:08:17.48,Main-207-,,0,0,0,,Hey Captain, should we tell the\Nlittle tyke it doesn't exist?
-Dialogue: 0,0:08:17.48,0:08:18.44,Main-207-,,0,0,0,,[COOKS whimpering]
-Dialogue: 0,0:08:18.44,0:08:21.06,Main-207-,,0,0,0,,He won't shut up!
-Dialogue: 0,0:08:18.81,0:08:19.73,Main-207-,,0,0,0,,{\an8}That fool...
-Dialogue: 0,0:08:21.06,0:08:22.31,Main-207-,,0,0,0,,[ZEFF growls]
-Dialogue: 0,0:08:26.94,0:08:32.24,Main-207-,,0,0,0,,I'm not gonna draw my last breath\Nuntil I've seen the All Blue.
-Dialogue: 0,0:08:32.24,0:08:33.12,Main-207-,,0,0,0,,[PIRATE 3] Captain!
-Dialogue: 0,0:08:33.12,0:08:35.49,Main-207-,,0,0,0,,I recommend we withdraw, immediately!
-Dialogue: 0,0:08:35.49,0:08:38.46,Main-207-,,0,0,0,,This storm is way bigger than expected!
-Dialogue: 0,0:08:38.46,0:08:40.92,Main-207-,,0,0,0,,[ZEFF] All right men, playtime's over.
-Dialogue: 0,0:08:40.92,0:08:43.96,Main-207-,,0,0,0,,Let's load up the treasure\Nand get out of here.
-Dialogue: 0,0:08:47.26,0:08:49.18,Main-207-,,0,0,0,,[whimpering]
-Dialogue: 0,0:08:50.84,0:08:51.97,Main-207-,,0,0,0,,[ALL yelling]
-Dialogue: 0,0:08:51.97,0:08:52.97,Main-207-,,0,0,0,,[gasps]
-Dialogue: 0,0:08:54.51,0:08:56.02,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:08:58.27,0:08:59.48,Main-207-,,0,0,0,,Sanji!
-Dialogue: 0,0:08:59.48,0:09:00.31,Main-207-,,0,0,0,,[ZEFF grumbles]
-Dialogue: 0,0:09:00.31,0:09:02.19,Main-207-,,0,0,0,,[PIRATE 2] The captain!
-Dialogue: 0,0:09:08.69,0:09:10.32,Main-207-,,0,0,0,,Damn brat!
-Dialogue: 0,0:09:13.95,0:09:15.53,Main-207-,,0,0,0,,[PIRATE 5] Captain!
-Dialogue: 0,0:09:15.53,0:09:18.62,Main-207-,,0,0,0,,[PIRATE 3] Why'd he risk\Nhis life for one measly kid?
-Dialogue: 0,0:10:01.50,0:10:03.42,Main-207-,,0,0,0,,[ZEFF] The brat finally wakes up.
-Dialogue: 0,0:10:03.42,0:10:05.29,Main-207-,,0,0,0,,You're lucky to be alive, you know.
-Dialogue: 0,0:10:05.29,0:10:08.09,Main-207-,,0,0,0,,[SANJI groans] You!
-Dialogue: 0,0:10:08.09,0:10:10.01,Main-207-,,0,0,0,,[ZEFF] Moving isn't a good idea.
-Dialogue: 0,0:10:10.01,0:10:12.68,Main-207-,,0,0,0,,You're still pretty banged up\Nfrom the beating you took.
-Dialogue: 0,0:10:12.68,0:10:13.59,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:10:13.59,0:10:14.89,Main-207-,,0,0,0,,[SANJI] What about the ships?
-Dialogue: 0,0:10:14.89,0:10:16.18,Main-207-,,0,0,0,,[ZEFF] Who knows?
-Dialogue: 0,0:10:16.18,0:10:17.60,Main-207-,,0,0,0,,It was terrible storm.
-Dialogue: 0,0:10:17.60,0:10:20.52,Main-207-,,0,0,0,,Our ships were most likely destroyed.
-Dialogue: 0,0:10:20.52,0:10:22.60,Main-207-,,0,0,0,,Seems we're the only survivors.
-Dialogue: 0,0:10:22.60,0:10:28.32,Main-207-,,0,0,0,,{\q2}Washed ashore on a desolate rock, without\Nso much as a coconut tree to give us food.
-Dialogue: 0,0:10:28.32,0:10:30.73,Main-207-,,0,0,0,,Sure, there are fish in the sea,
-Dialogue: 0,0:10:30.73,0:10:33.70,Main-207-,,0,0,0,,but the rock has been curved\Nby the waves in such a manner
-Dialogue: 0,0:10:33.70,0:10:37.41,Main-207-,,0,0,0,,that we wouldn't be able to climb\Nback up, if we ever went down.
-Dialogue: 0,0:10:37.41,0:10:38.58,Main-207-,,0,0,0,,Sad, isn't it?
-Dialogue: 0,0:10:38.58,0:10:40.83,Main-207-,,0,0,0,,This is all your fault, Old Man!
-Dialogue: 0,0:10:40.83,0:10:42.29,Main-207-,,0,0,0,,I hope you die!
-Dialogue: 0,0:10:42.29,0:10:44.92,Main-207-,,0,0,0,,[ZEFF] You can whine all\Nyou want, it won't help.
-Dialogue: 0,0:10:44.92,0:10:49.38,Main-207-,,0,0,0,,{\q2}If nobody comes, we'll just dry up\Nand become two more skeletons in the sea.
-Dialogue: 0,0:10:49.38,0:10:51.26,Main-207-,,0,0,0,,Skeletons?
-Dialogue: 0,0:10:51.26,0:10:52.55,Main-207-,,0,0,0,,Really?
-Dialogue: 0,0:10:52.55,0:10:55.84,Main-207-,,0,0,0,,[ZEFF] That bag there...\NIt's your share of it.
-Dialogue: 0,0:10:55.84,0:10:56.59,Main-207-,,0,0,0,,Ah!
-Dialogue: 0,0:10:58.51,0:11:00.72,Main-207-,,0,0,0,,[ZEFF] It's some of the food\Nthat washed up.
-Dialogue: 0,0:11:00.72,0:11:02.93,Main-207-,,0,0,0,,Should be about five days worth.
-Dialogue: 0,0:11:02.93,0:11:05.69,Main-207-,,0,0,0,,It's not much, but it's\Nbetter than nothin'.
-Dialogue: 0,0:11:05.69,0:11:10.44,Main-207-,,0,0,0,,If you ration it out, it'll last longer,\Nso use your head when you eat.
-Dialogue: 0,0:11:10.44,0:11:13.28,Main-207-,,0,0,0,,Good thing we're both cooks, huh?
-Dialogue: 0,0:11:13.28,0:11:14.40,Main-207-,,0,0,0,,Hey, wait!
-Dialogue: 0,0:11:14.40,0:11:16.45,Main-207-,,0,0,0,,Is that bag your share of the food?!
-Dialogue: 0,0:11:16.45,0:11:17.95,Main-207-,,0,0,0,,You got way more than me!
-Dialogue: 0,0:11:17.95,0:11:20.45,Main-207-,,0,0,0,,You fat, old pig!
-Dialogue: 0,0:11:20.45,0:11:23.04,Main-207-,,0,0,0,,[ZEFF] Of course I get more food...
-Dialogue: 0,0:11:23.04,0:11:27.75,Main-207-,,0,0,0,,I'm a grown man, so I need more\Nto survive than a runt like you.
-Dialogue: 0,0:11:27.75,0:11:32.00,Main-207-,,0,0,0,,You should be grateful that\NI'm sharing any of it with you.
-Dialogue: 0,0:11:32.00,0:11:35.97,Main-207-,,0,0,0,,Don't expect any pity\Nfrom me, you little brat!
-Dialogue: 0,0:11:35.97,0:11:37.97,Main-207-,,0,0,0,,[growling]
-Dialogue: 0,0:11:37.97,0:11:39.47,Main-207-,,0,0,0,,Bastard!
-Dialogue: 0,0:11:42.43,0:11:45.94,Flashbacks-207-,,0,0,0,,[ZEFF] Get to the other side of\Nthis rock and watch for ships.
-Dialogue: 0,0:11:45.94,0:11:48.10,Flashbacks-207-,,0,0,0,,Let me know as soon as you see one.
-Dialogue: 0,0:11:48.10,0:11:51.86,Flashbacks-207-,,0,0,0,,Until then, don't bother talkin'\Nto me or movin' from your post.
-Dialogue: 0,0:11:51.86,0:11:55.28,Flashbacks-207-,,0,0,0,,That'll just waste energy,\Nand we can't afford that.
-Dialogue: 0,0:11:55.28,0:11:57.03,Flashbacks-207-,,0,0,0,,Good luck.
-Dialogue: 0,0:11:57.03,0:11:58.28,Main-207-,,0,0,0,,Screw you, gramps.
-Dialogue: 0,0:11:58.28,0:12:01.16,Main-207-,,0,0,0,,I'm not saying anything\Nif I see a ship.
-Dialogue: 0,0:12:01.16,0:12:04.70,Main-207-,,0,0,0,,I'll be fine. I have five\Nwhole days worth of food.
-Dialogue: 0,0:12:04.70,0:12:07.46,Main-207-,,0,0,0,,We'll definitely see a ship\Nor two before I run out.
-Dialogue: 0,0:12:07.46,0:12:08.62,Main-207-,,0,0,0,,I'm sure of it.
-Dialogue: 0,0:12:08.62,0:12:12.13,Main-207-,,0,0,0,,Just to be extra safe, I'll\Ndivide it up for twenty days.
-Dialogue: 0,0:12:12.13,0:12:14.38,Main-207-,,0,0,0,,That's more than enough\Ntime to get rescued.
-Dialogue: 0,0:12:14.38,0:12:18.18,Main-207-,,0,0,0,,I guess all I gotta\Ndo now is sit and wait.
-Dialogue: 0,0:12:18.18,0:12:21.05,Main-207-,,0,0,0,,Easy! I'll make it\Nthrough this thing...
-Dialogue: 0,0:12:21.05,0:12:22.97,Main-207-,,0,0,0,,No problem!
-Dialogue: 0,0:12:31.81,0:12:33.90,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:12:35.86,0:12:38.78,Main-207-,,0,0,0,,Didn't see a ship today.
-Dialogue: 0,0:12:38.78,0:12:42.07,Main-207-,,0,0,0,,That's all right.\NIt'll only be a few more days.
-Dialogue: 0,0:12:48.37,0:12:50.42,Main-207-,,0,0,0,,[SANJI] I don't wanna die...
-Dialogue: 0,0:13:01.68,0:13:03.22,Main-207-,,0,0,0,,[SANJI weakly]\NThis is it...
-Dialogue: 0,0:13:03.22,0:13:05.39,Main-207-,,0,0,0,,One moldy piece of bread.
-Dialogue: 0,0:13:13.73,0:13:15.73,Flashbacks-207-,,0,0,0,,[COOK A] Aw man, what a waste.
-Dialogue: 0,0:13:15.73,0:13:18.90,Flashbacks-207-,,0,0,0,,They left behind plates and plates\Nfull of this delicious grub.
-Dialogue: 0,0:13:18.90,0:13:22.07,Flashbacks-207-,,0,0,0,,[SANJI] It's way gross to eat\Nthe leftovers of strangers.
-Dialogue: 0,0:13:22.07,0:13:25.20,Flashbacks-207-,,0,0,0,,You should just let me\Nthrow that stuff away.
-Dialogue: 0,0:13:25.20,0:13:28.50,Flashbacks-207-,,0,0,0,,So, why don't you have some... huh?
-Dialogue: 0,0:13:28.50,0:13:31.87,Flashbacks-207-,,0,0,0,,{\fad(0,2040)}[SANJI] No way!
-Dialogue: 0,0:13:34.59,0:13:39.59,Main-207-,,0,0,0,,– [sniffling]\N– [stomach growls]
-Dialogue: 0,0:13:43.64,0:13:45.97,Main-207-,,0,0,0,,[SANJI yelps]
-Dialogue: 0,0:13:45.97,0:13:47.10,Main-207-,,0,0,0,,[SANJI screams]
-Dialogue: 0,0:13:47.10,0:13:51.77,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:13:52.85,0:13:54.48,Main-207-,,0,0,0,,[SANJI] of bread.
-Dialogue: 0,0:14:31.23,0:14:33.77,Main-207-,,0,0,0,,[SANJI] I wonder...
-Dialogue: 0,0:14:33.77,0:14:36.06,Main-207-,,0,0,0,,Is the geezer dead yet?
-Dialogue: 0,0:14:44.11,0:14:46.07,Main-207-,,0,0,0,,[SANJI grunting]
-Dialogue: 0,0:14:47.32,0:14:49.74,Main-207-,,0,0,0,,And he's still got food!
-Dialogue: 0,0:14:49.74,0:14:51.37,Main-207-,,0,0,0,,A lot of food!
-Dialogue: 0,0:14:51.37,0:14:53.00,Main-207-,,0,0,0,,[SANJI gasps]\NHe's alive...
-Dialogue: 0,0:14:53.00,0:14:54.16,Main-207-,,0,0,0,,So much.
-Dialogue: 0,0:14:54.16,0:14:56.33,Main-207-,,0,0,0,,There's so much left!
-Dialogue: 0,0:14:59.84,0:15:02.84,Main-207-,,0,0,0,,I've got to get that food.
-Dialogue: 0,0:15:02.84,0:15:05.97,Main-207-,,0,0,0,,It's not fair that he has\Nso much more than me.
-Dialogue: 0,0:15:05.97,0:15:08.80,Main-207-,,0,0,0,,Besides, this is all his fault!
-Dialogue: 0,0:15:18.77,0:15:20.65,Main-207-,,0,0,0,,[ZEFF] What're you doing here, ya' brat?
-Dialogue: 0,0:15:20.65,0:15:21.61,Main-207-,,0,0,0,,[gasps]
-Dialogue: 0,0:15:21.61,0:15:23.94,Main-207-,,0,0,0,,[ZEFF] Are you here\Nbecause ya' saw a ship?
-Dialogue: 0,0:15:23.94,0:15:27.82,Main-207-,,0,0,0,,[panting]
-Dialogue: 0,0:15:27.82,0:15:30.70,Main-207-,,0,0,0,,I came over here to\Nsteal your food, Old Man.
-Dialogue: 0,0:15:30.70,0:15:32.95,Main-207-,,0,0,0,,If you wanna kill me for it, go ahead.
-Dialogue: 0,0:15:32.95,0:15:36.54,Main-207-,,0,0,0,,Soon enough I'll starve, so\Nit makes no difference to me.
-Dialogue: 0,0:15:37.37,0:15:39.92,Main-207-,,0,0,0,,[SANJI panting]
-Dialogue: 0,0:15:57.27,0:16:01.44,Main-207-,,0,0,0,,[ZEFF] Didn't I tell you not to come\Nover here unless you saw a ship?
-Dialogue: 0,0:16:03.48,0:16:05.94,Main-207-,,0,0,0,,[SANJI] Why?
-Dialogue: 0,0:16:05.94,0:16:08.24,Main-207-,,0,0,0,,You said it's... food.
-Dialogue: 0,0:16:08.24,0:16:09.87,Main-207-,,0,0,0,,[ZEFF] Strange, isn't it?
-Dialogue: 0,0:16:09.87,0:16:12.53,Main-207-,,0,0,0,,We have all this money and\Nyet, we're going to starve.
-Dialogue: 0,0:16:15.45,0:16:17.37,Main-207-,,0,0,0,,It's only treasure...
-Dialogue: 0,0:16:17.37,0:16:18.54,Main-207-,,0,0,0,,It's worthless.
-Dialogue: 0,0:16:21.04,0:16:25.09,Main-207-,,0,0,0,,[labored breathing]
-Dialogue: 0,0:16:25.09,0:16:27.55,Main-207-,,0,0,0,,[SANJI] Hey! What's\Ngoing on here, Old Man?
-Dialogue: 0,0:16:27.55,0:16:29.01,Main-207-,,0,0,0,,Where's your food?
-Dialogue: 0,0:16:29.01,0:16:30.80,Main-207-,,0,0,0,,You had to have eaten something!
-Dialogue: 0,0:16:30.80,0:16:31.93,Main-207-,,0,0,0,,Now, where is it?
-Dialogue: 0,0:16:31.93,0:16:33.10,Main-207-,,0,0,0,,I'm talking to you!
-Dialogue: 0,0:16:33.10,0:16:34.72,Main-207-,,0,0,0,,Answer me!
-Dialogue: 0,0:16:34.72,0:16:35.81,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:16:38.94,0:16:39.94,Main-207-,,0,0,0,,[SANJI gasps]
-Dialogue: 0,0:16:45.44,0:16:47.95,Main-207-,,0,0,0,,What happened to your leg?
-Dialogue: 0,0:16:49.15,0:16:50.07,Main-207-,,0,0,0,,The food...
-Dialogue: 0,0:16:50.07,0:16:52.82,Main-207-,,0,0,0,,Did you give me {\i1}all{\i0}\Nof the food you had?
-Dialogue: 0,0:16:54.41,0:16:55.79,Main-207-,,0,0,0,,I did.
-Dialogue: 0,0:16:55.79,0:16:58.66,Main-207-,,0,0,0,,And you had to have known\Nthat without that leg,
-Dialogue: 0,0:16:58.66,0:17:00.71,Main-207-,,0,0,0,,you'd never be a pirate again.
-Dialogue: 0,0:17:00.71,0:17:02.08,Main-207-,,0,0,0,,[ZEFF] That's right.
-Dialogue: 0,0:17:02.08,0:17:04.46,Main-207-,,0,0,0,,[gasps] You old fool.
-Dialogue: 0,0:17:04.46,0:17:06.09,Main-207-,,0,0,0,,Why'd you help me?
-Dialogue: 0,0:17:06.09,0:17:11.30,Main-207-,,0,0,0,,It doesn't make sense to\Nsacrifice so much for me!
-Dialogue: 0,0:17:11.30,0:17:13.14,Main-207-,,0,0,0,,So, why?
-Dialogue: 0,0:17:13.14,0:17:14.35,Main-207-,,0,0,0,,Tell me!
-Dialogue: 0,0:17:14.35,0:17:16.68,Main-207-,,0,0,0,,[ZEFF] Because...
-Dialogue: 0,0:17:16.68,0:17:20.77,Main-207-,,0,0,0,,For my entire life I've\Nhad the same dream as you.
-Dialogue: 0,0:17:22.52,0:17:25.98,Main-207-,,0,0,0,,The All Blue...
-Dialogue: 0,0:17:25.98,0:17:29.19,Main-207-,,0,0,0,,But... your men said\Nthat it doesn't exist.
-Dialogue: 0,0:17:29.19,0:17:31.11,Main-207-,,0,0,0,,[ZEFF] Of course it does!
-Dialogue: 0,0:17:31.11,0:17:32.78,Main-207-,,0,0,0,,Never mind them.
-Dialogue: 0,0:17:32.78,0:17:35.62,Main-207-,,0,0,0,,When the time comes,\Nhead to the Grand Line.
-Dialogue: 0,0:17:35.62,0:17:37.70,Main-207-,,0,0,0,,That's where the All\NBlue is sure to be.
-Dialogue: 0,0:17:38.20,0:17:44.88,Main-207-,,0,0,0,,My days as a pirate are done,\Nbut {\i1}you{\i0} have your whole life to find it.
-Dialogue: 0,0:17:44.88,0:17:46.42,Main-207-,,0,0,0,,[ZEFF sighs]
-Dialogue: 0,0:17:46.42,0:17:48.67,Main-207-,,0,0,0,,Don't die, now! Get up!
-Dialogue: 0,0:17:48.67,0:17:50.80,Main-207-,,0,0,0,,C'mon, Old Man!
-Dialogue: 0,0:17:50.80,0:17:54.51,Main-207-,,0,0,0,,Don't you dare give up!
-Dialogue: 0,0:17:54.51,0:17:56.85,Main-207-,,0,0,0,,[ZEFF] I wonder...
-Dialogue: 0,0:17:56.85,0:18:00.64,Main-207-,,0,0,0,,How many men have lost their\Nlives cursing the ocean,
-Dialogue: 0,0:18:00.64,0:18:05.19,Main-207-,,0,0,0,,knowing that it will\Nsoon be their grave.
-Dialogue: 0,0:18:05.19,0:18:09.23,Main-207-,,0,0,0,,{\q2}This isn't the first time I've been\Nhungry enough to look death in the eyes,
-Dialogue: 0,0:18:09.23,0:18:12.28,Main-207-,,0,0,0,,and my thoughts are the same each time.
-Dialogue: 0,0:18:12.28,0:18:17.28,Main-207-,,0,0,0,,{\q2}It is always my deepest wish that there\Nbe a restaurant in the middle of the sea.
-Dialogue: 0,0:18:17.28,0:18:18.70,Main-207-,,0,0,0,,[SANJI] A restaurant?
-Dialogue: 0,0:18:18.70,0:18:22.25,Main-207-,,0,0,0,,[ZEFF] Yeah, I was thinking that if\NI make it out of this mess alive,
-Dialogue: 0,0:18:22.25,0:18:26.21,Main-207-,,0,0,0,,I'd like to build a restaurant\Nas my final purpose in life.
-Dialogue: 0,0:18:26.21,0:18:28.71,Main-207-,,0,0,0,,Great! And I'll even help you do it!
-Dialogue: 0,0:18:28.71,0:18:30.80,Main-207-,,0,0,0,,So, don't die, okay? Ha!
-Dialogue: 0,0:18:30.80,0:18:31.51,Main-207-,,0,0,0,,Ha, ha!
-Dialogue: 0,0:18:31.51,0:18:32.88,Main-207-,,0,0,0,,A weak little brat like you
-Dialogue: 0,0:18:33.59,0:18:35.14,Main-207-,,0,0,0,,couldn't be much good for anything.
-Dialogue: 0,0:18:35.14,0:18:37.10,Main-207-,,0,0,0,,Then, I'll become strong!
-Dialogue: 0,0:18:37.10,0:18:40.89,Main-207-,,0,0,0,,[whimpers]\NSo... Don't die!
-Dialogue: 0,0:18:40.89,0:18:43.89,Main-207-,,0,0,0,,[whimpering]
-Dialogue: 0,0:18:54.24,0:18:55.49,Main-207-,,0,0,0,,Help!
-Dialogue: 0,0:18:55.49,0:18:57.62,Main-207-,,0,0,0,,The geezer needs help!
-Dialogue: 0,0:18:57.62,0:18:58.33,Main-207-,,0,0,0,,Over here!
-Dialogue: 0,0:18:58.33,0:18:59.79,Main-207-,,0,0,0,,Please help!
-Dialogue: 0,0:18:59.79,0:19:00.74,Main-207-,,0,0,0,,Please, please!
-Dialogue: 0,0:19:00.74,0:19:02.70,Main-207-,,0,0,0,,Help us!
-Dialogue: 0,0:19:02.70,0:19:04.46,Main-207-,,0,0,0,,[ZEFF groans]
-Dialogue: 0,0:19:04.46,0:19:06.33,Main-207-,,0,0,0,,[SANJI] Hey!
-Dialogue: 0,0:19:06.33,0:19:07.38,Main-207-,,0,0,0,,Hey!
-Dialogue: 0,0:19:07.38,0:19:12.34,Main-207-,,0,0,0,,Over here! Help us!\NThis way! Please, please!
-Dialogue: 0,0:19:12.34,0:19:14.76,Main-207-,,0,0,0,,{\fade(0,0,53,0,0,1590,2420)}Over here! Over here!
-Dialogue: 0,0:19:14.76,0:19:17.34,Main-207-,,0,0,0,,{\fade(53,53,220,0,0,0,2580)}Help, help! This way!
-Dialogue: 0,0:19:17.34,0:19:17.89,Main-207-,,0,0,0,,{\fade(220,220,255,0,0,0,550)}Please!
-Dialogue: 0,0:19:20.31,0:19:22.93,Main-207-,,0,0,0,,[SANJI] That old coot...
-Dialogue: 0,0:19:22.93,0:19:26.85,Main-207-,,0,0,0,,He gave up his leg\Nso that I could live!
-Dialogue: 0,0:19:26.85,0:19:29.73,Main-207-,,0,0,0,,[ALL gasping]
-Dialogue: 0,0:19:29.73,0:19:32.82,Main-207-,,0,0,0,,[SANJI grunts]
-Dialogue: 0,0:19:32.82,0:19:35.82,Main-207-,,0,0,0,,There's no way to repay the\Nold geezer for his kindness,
-Dialogue: 0,0:19:35.82,0:19:37.91,Main-207-,,0,0,0,,unless I risk my life for him!
-Dialogue: 0,0:19:43.70,0:19:46.67,Main-207-,,0,0,0,,Why? Why are you standing, Sanji?
-Dialogue: 0,0:19:46.67,0:19:49.58,Main-207-,,0,0,0,,Stay down!
-Dialogue: 0,0:19:49.58,0:19:51.25,Main-207-,,0,0,0,,'Fraid I can't do that.
-Dialogue: 0,0:19:51.25,0:19:53.76,Main-207-,,0,0,0,,It's a little too much like giving up.
-Dialogue: 0,0:19:53.76,0:19:55.22,Main-207-,,0,0,0,,[COOKS gasp]
-Dialogue: 0,0:19:55.22,0:19:57.59,Main-207-,,0,0,0,,Idiot! They'll kill you!
-Dialogue: 0,0:19:57.59,0:20:01.05,Main-207-,,0,0,0,,[LUFFY grunting]
-Dialogue: 0,0:20:01.05,0:20:03.39,Main-207-,,0,0,0,,You little brat!
-Dialogue: 0,0:20:03.39,0:20:06.52,Main-207-,,0,0,0,,Ha! That is so very refined of you!
-Dialogue: 0,0:20:06.52,0:20:11.48,Main-207-,,0,0,0,,{\q2}But, this restaurant will be closing soon,\Nand it'll open again for business...
-Dialogue: 0,0:20:11.48,0:20:12.98,Main-207-,,0,0,0,,... as a pirate ship.
-Dialogue: 0,0:20:12.98,0:20:14.07,Main-207-,,0,0,0,,[LUFFY grunts]
-Dialogue: 0,0:20:14.07,0:20:15.99,Main-207-,,0,0,0,,[LUFFY yells]
-Dialogue: 0,0:20:15.99,0:20:17.03,Main-207-,,0,0,0,,No! Don't!
-Dialogue: 0,0:20:17.03,0:20:18.91,Main-207-,,0,0,0,,Ghin'll shoot the old man!
-Dialogue: 0,0:20:18.91,0:20:20.12,Main-207-,,0,0,0,,[PATTY, CARNE gasp]
-Dialogue: 0,0:20:20.12,0:20:21.62,Main-207-,,0,0,0,,[COOK D] What'd he do?
-Dialogue: 0,0:20:23.70,0:20:26.66,Main-207-,,0,0,0,,{\fad(150,150)}Now, Gum-Gum!
-Dialogue: 0,0:20:26.66,0:20:29.25,Main-207-,,0,0,0,,{\fad(150,0)}Battle-Axe!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=29}===============================DIALOGUE============================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=40}============================SIGNS AND TITLE=========================
+Dialogue: 1,0:00:29.94,0:00:30.34,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,1021)\fad(300,0)}Come 
+Dialogue: 2,0:00:30.34,0:00:30.86,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Come 
+Dialogue: 1,0:00:29.99,0:00:30.61,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(528,1021)\fad(300,0)}a
+Dialogue: 2,0:00:30.61,0:00:31.00,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(528,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:00:30.04,0:00:30.75,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(608,1021)\fad(300,0)}board
+Dialogue: 2,0:00:30.75,0:00:31.48,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(608,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,480,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}board
+Dialogue: 1,0:00:30.14,0:00:31.35,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(734,1021)\fad(300,0)}and 
+Dialogue: 2,0:00:31.35,0:00:31.80,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(734,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}and 
+Dialogue: 1,0:00:30.19,0:00:31.55,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(859,1021)\fad(300,0)}bring 
+Dialogue: 2,0:00:31.55,0:00:32.14,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(859,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}bring 
+Dialogue: 1,0:00:30.24,0:00:31.89,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(954,1021)\fad(300,0)}a
+Dialogue: 2,0:00:31.89,0:00:32.31,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(954,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:00:30.29,0:00:32.06,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1018,1021)\fad(300,0)}long
+Dialogue: 2,0:00:32.06,0:00:33.21,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1018,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,900,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}long
+Dialogue: 1,0:00:32.69,0:00:33.09,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,1021)\fad(300,0)}all 
+Dialogue: 2,0:00:33.09,0:00:33.62,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}all 
+Dialogue: 1,0:00:32.74,0:00:33.37,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(536,1021)\fad(300,0)}your 
+Dialogue: 2,0:00:33.37,0:00:33.91,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(536,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}your 
+Dialogue: 1,0:00:32.79,0:00:33.66,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(675,1021)\fad(300,0)}hopes
+Dialogue: 2,0:00:33.66,0:00:34.30,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(675,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}hopes
+Dialogue: 1,0:00:32.84,0:00:34.05,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(802,1021)\fad(300,0)} and 
+Dialogue: 2,0:00:34.05,0:00:34.41,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(802,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} and 
+Dialogue: 1,0:00:32.89,0:00:34.16,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(949,1021)\fad(300,0)}dreams
+Dialogue: 2,0:00:34.16,0:00:36.22,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(949,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1810,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}dreams
+Dialogue: 1,0:00:35.57,0:00:35.97,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(353,1021)\fad(300,0)}To
+Dialogue: 2,0:00:35.97,0:00:36.40,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(353,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}To
+Dialogue: 1,0:00:35.62,0:00:36.15,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(434,1021)\fad(300,0)}geth
+Dialogue: 2,0:00:36.15,0:00:36.59,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(434,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}geth
+Dialogue: 1,0:00:35.67,0:00:36.34,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(510,1021)\fad(300,0)}er 
+Dialogue: 2,0:00:36.34,0:00:36.79,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(510,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}er 
+Dialogue: 1,0:00:35.72,0:00:36.54,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(586,1021)\fad(300,0)}we
+Dialogue: 2,0:00:36.54,0:00:37.19,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(586,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,400,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}we
+Dialogue: 1,0:00:35.82,0:00:37.12,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(685,1021)\fad(300,0)}will 
+Dialogue: 2,0:00:37.12,0:00:37.52,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(685,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}will 
+Dialogue: 1,0:00:35.87,0:00:37.27,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(801,1021)\fad(300,0)}find 
+Dialogue: 2,0:00:37.27,0:00:37.87,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(801,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}find 
+Dialogue: 1,0:00:35.92,0:00:37.62,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(895,1021)\fad(300,0)}ev
+Dialogue: 2,0:00:37.62,0:00:38.06,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(895,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ev
+Dialogue: 1,0:00:35.97,0:00:37.81,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(956,1021)\fad(300,0)}'ry
+Dialogue: 2,0:00:37.81,0:00:38.36,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(956,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}'ry
+Dialogue: 1,0:00:36.02,0:00:38.11,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1053,1021)\fad(300,0)}thing
+Dialogue: 2,0:00:38.11,0:00:38.84,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1053,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,480,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}thing
+Dialogue: 1,0:00:38.24,0:00:38.64,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(503,1021)\fad(300,0)}that 
+Dialogue: 2,0:00:38.64,0:00:39.23,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(503,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}that 
+Dialogue: 1,0:00:38.29,0:00:38.98,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(632,1021)\fad(300,0)}we're 
+Dialogue: 2,0:00:38.98,0:00:39.59,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(632,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}we're 
+Dialogue: 1,0:00:38.34,0:00:39.34,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(765,1021)\fad(300,0)}look
+Dialogue: 2,0:00:39.34,0:00:39.78,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(765,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}look
+Dialogue: 1,0:00:38.39,0:00:39.53,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(856,1021)\fad(300,0)}ing 
+Dialogue: 2,0:00:39.53,0:00:39.96,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(856,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ing 
+Dialogue: 1,0:00:38.44,0:00:39.71,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(947,1021)\fad(300,0)}for
+Dialogue: 2,0:00:39.71,0:00:42.01,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(947,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,2050,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}for
+Dialogue: 1,0:00:41.45,0:00:41.85,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(633,1021)\fad(300,0)}ONE 
+Dialogue: 2,0:00:41.85,0:00:42.47,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(633,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ONE 
+Dialogue: 1,0:00:41.50,0:00:42.22,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(783,1021)\fad(300,0)}PIECE
+Dialogue: 2,0:00:42.22,0:00:43.01,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(783,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}PIECE
+Dialogue: 1,0:00:47.54,0:00:47.94,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(235,1021)\fad(300,0)}Com
+Dialogue: 2,0:00:47.94,0:00:48.58,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(235,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Com
+Dialogue: 1,0:00:47.59,0:00:48.33,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(338,1021)\fad(300,0)}pass 
+Dialogue: 2,0:00:48.33,0:00:48.91,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(338,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}pass 
+Dialogue: 1,0:00:47.64,0:00:48.66,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(446,1021)\fad(300,0)}left 
+Dialogue: 2,0:00:48.66,0:00:49.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(446,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}left 
+Dialogue: 1,0:00:47.69,0:00:49.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(531,1021)\fad(300,0)}be
+Dialogue: 2,0:00:49.03,0:00:49.44,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(531,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be
+Dialogue: 1,0:00:47.74,0:00:49.19,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(623,1021)\fad(300,0)}hind,
+Dialogue: 2,0:00:49.19,0:00:50.33,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(623,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,890,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}hind,
+Dialogue: 1,0:00:47.84,0:00:50.44,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(723,1021)\fad(300,0)}It
+Dialogue: 2,0:00:50.44,0:00:50.85,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(723,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}It
+Dialogue: 1,0:00:47.89,0:00:50.60,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(769,1021)\fad(300,0)}'ll 
+Dialogue: 2,0:00:50.60,0:00:51.02,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(769,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}'ll 
+Dialogue: 1,0:00:47.94,0:00:50.77,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(839,1021)\fad(300,0)}on
+Dialogue: 2,0:00:50.77,0:00:51.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(839,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}on
+Dialogue: 1,0:00:47.99,0:00:51.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(891,1021)\fad(300,0)}ly 
+Dialogue: 2,0:00:51.03,0:00:51.63,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(891,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ly 
+Dialogue: 1,0:00:48.04,0:00:51.38,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(986,1021)\fad(300,0)}slow 
+Dialogue: 2,0:00:51.38,0:00:51.89,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(986,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}slow 
+Dialogue: 1,0:00:48.09,0:00:51.64,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1084,1021)\fad(300,0)}us 
+Dialogue: 2,0:00:51.64,0:00:52.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1084,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}us 
+Dialogue: 1,0:00:48.14,0:00:52.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1192,1021)\fad(300,0)}down
+Dialogue: 2,0:00:52.03,0:00:53.57,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1192,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}down
+Dialogue: 1,0:00:53.04,0:00:53.44,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(423,1021)\fad(300,0)}Your 
+Dialogue: 2,0:00:53.44,0:00:53.92,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(423,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Your 
+Dialogue: 1,0:00:53.09,0:00:53.67,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(562,1021)\fad(300,0)}heart 
+Dialogue: 2,0:00:53.67,0:00:54.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(562,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}heart 
+Dialogue: 1,0:00:53.14,0:00:54.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(690,1021)\fad(300,0)}will 
+Dialogue: 2,0:00:54.03,0:00:54.45,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(690,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}will 
+Dialogue: 1,0:00:53.19,0:00:54.20,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(782,1021)\fad(300,0)}be 
+Dialogue: 2,0:00:54.20,0:00:54.77,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(782,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be 
+Dialogue: 1,0:00:53.24,0:00:54.52,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(880,1021)\fad(300,0)}your 
+Dialogue: 2,0:00:54.52,0:00:55.18,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(880,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}your 
+Dialogue: 1,0:00:53.29,0:00:54.93,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1014,1021)\fad(300,0)}guide
+Dialogue: 2,0:00:54.93,0:00:55.87,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1014,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,690,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}guide
+Dialogue: 1,0:00:55.29,0:00:55.69,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(386,1021)\fad(300,0)}Raise 
+Dialogue: 2,0:00:55.69,0:00:56.30,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(386,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Raise 
+Dialogue: 1,0:00:55.34,0:00:56.05,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(506,1021)\fad(300,0)}the 
+Dialogue: 2,0:00:56.05,0:00:56.43,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(506,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:00:55.39,0:00:56.18,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(615,1021)\fad(300,0)}sails
+Dialogue: 2,0:00:56.18,0:00:57.23,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(615,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sails
+Dialogue: 1,0:00:55.49,0:00:57.04,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(730,1021)\fad(300,0)}and 
+Dialogue: 2,0:00:57.04,0:00:57.41,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(730,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}and 
+Dialogue: 1,0:00:55.54,0:00:57.16,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(840,1021)\fad(300,0)}take 
+Dialogue: 2,0:00:57.16,0:00:57.84,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(840,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}take 
+Dialogue: 1,0:00:55.59,0:00:57.59,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(945,1021)\fad(300,0)}the 
+Dialogue: 2,0:00:57.59,0:00:57.99,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(945,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:00:55.64,0:00:57.74,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1060,1021)\fad(300,0)}helm
+Dialogue: 2,0:00:57.74,0:00:59.03,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1060,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1040,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}helm
+Dialogue: 1,0:00:58.63,0:00:59.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(525,1021)\fad(300,0)}That 
+Dialogue: 2,0:00:59.03,0:00:59.52,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(525,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}That 
+Dialogue: 1,0:00:58.68,0:00:59.27,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(618,1021)\fad(300,0)}le
+Dialogue: 2,0:00:59.27,0:00:59.87,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(618,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}le
+Dialogue: 1,0:00:58.73,0:00:59.62,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(682,1021)\fad(300,0)}gen
+Dialogue: 2,0:00:59.62,0:01:00.21,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(682,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}gen
+Dialogue: 1,0:00:58.78,0:00:59.96,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(764,1021)\fad(300,0)}dar
+Dialogue: 2,0:00:59.96,0:01:00.56,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(764,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}dar
+Dialogue: 1,0:00:58.83,0:01:00.31,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(818,1021)\fad(300,0)}y 
+Dialogue: 2,0:01:00.31,0:01:00.88,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(818,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}y 
+Dialogue: 1,0:00:58.88,0:01:00.63,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(909,1021)\fad(300,0)}place
+Dialogue: 2,0:01:00.63,0:01:01.51,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(909,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,630,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}place
+Dialogue: 1,0:01:01.47,0:01:01.87,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(393,1021)\fad(300,0)}that 
+Dialogue: 2,0:01:01.87,0:01:02.30,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(393,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}that 
+Dialogue: 1,0:01:01.52,0:01:02.05,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(494,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:02.05,0:01:02.47,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(494,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:01.57,0:01:02.22,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(590,1021)\fad(300,0)}end 
+Dialogue: 2,0:01:02.22,0:01:02.85,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(590,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}end 
+Dialogue: 1,0:01:01.62,0:01:02.60,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(674,1021)\fad(300,0)}of 
+Dialogue: 2,0:01:02.60,0:01:03.03,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(674,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}of 
+Dialogue: 1,0:01:01.67,0:01:02.78,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(752,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:02.78,0:01:03.22,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(752,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:01.72,0:01:02.97,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(856,1021)\fad(300,0)}map 
+Dialogue: 2,0:01:02.97,0:01:03.54,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(856,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}map 
+Dialogue: 1,0:01:01.77,0:01:03.29,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(948,1021)\fad(300,0)}re
+Dialogue: 2,0:01:03.29,0:01:03.74,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(948,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:01:01.82,0:01:03.49,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1033,1021)\fad(300,0)}veals
+Dialogue: 2,0:01:03.49,0:01:04.66,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1033,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,920,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}veals
+Dialogue: 1,0:01:04.34,0:01:04.74,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(189,1021)\fad(300,0)}Is 
+Dialogue: 2,0:01:04.74,0:01:05.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(189,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Is 
+Dialogue: 1,0:01:04.39,0:01:05.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(258,1021)\fad(300,0)}on
+Dialogue: 2,0:01:05.03,0:01:05.60,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(258,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}on
+Dialogue: 1,0:01:04.44,0:01:05.35,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(311,1021)\fad(300,0)}ly 
+Dialogue: 2,0:01:05.35,0:01:05.94,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(311,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ly 
+Dialogue: 1,0:01:04.49,0:01:05.69,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(371,1021)\fad(300,0)}le
+Dialogue: 2,0:01:05.69,0:01:06.35,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(371,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}le
+Dialogue: 1,0:01:04.54,0:01:06.10,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,1021)\fad(300,0)}gen
+Dialogue: 2,0:01:06.10,0:01:06.74,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}gen
+Dialogue: 1,0:01:04.59,0:01:06.49,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(517,1021)\fad(300,0)}dar
+Dialogue: 2,0:01:06.49,0:01:07.24,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(517,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,500,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}dar
+Dialogue: 1,0:01:04.64,0:01:06.99,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(571,1021)\fad(300,0)}y 
+Dialogue: 2,0:01:06.99,0:01:07.66,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(571,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}y 
+Dialogue: 1,0:01:04.69,0:01:07.41,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(632,1021)\fad(300,0)}un
+Dialogue: 2,0:01:07.41,0:01:07.79,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(632,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}un
+Dialogue: 1,0:01:04.74,0:01:07.54,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(691,1021)\fad(300,0)}til 
+Dialogue: 2,0:01:07.54,0:01:08.02,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(691,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}til 
+Dialogue: 1,0:01:04.79,0:01:07.77,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(794,1021)\fad(300,0)}some
+Dialogue: 2,0:01:07.77,0:01:08.43,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(794,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}some
+Dialogue: 1,0:01:04.84,0:01:08.18,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(897,1021)\fad(300,0)}one 
+Dialogue: 2,0:01:08.18,0:01:08.85,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(897,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}one 
+Dialogue: 1,0:01:04.89,0:01:08.60,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1034,1021)\fad(300,0)}proves 
+Dialogue: 2,0:01:08.60,0:01:09.27,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1034,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}proves 
+Dialogue: 1,0:01:04.94,0:01:09.02,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1146,1021)\fad(300,0)}it 
+Dialogue: 2,0:01:09.02,0:01:09.61,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1146,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}it 
+Dialogue: 1,0:01:04.99,0:01:09.36,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1228,1021)\fad(300,0)}real
+Dialogue: 2,0:01:09.36,0:01:10.79,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1228,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}real
+Dialogue: 1,0:01:10.98,0:01:11.38,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(271,1021)\fad(300,0)}Through 
+Dialogue: 2,0:01:11.38,0:01:12.08,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(271,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,450,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Through 
+Dialogue: 1,0:01:11.03,0:01:11.83,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(408,1021)\fad(300,0)}it 
+Dialogue: 2,0:01:11.83,0:01:12.47,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(408,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}it 
+Dialogue: 1,0:01:11.08,0:01:12.22,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(481,1021)\fad(300,0)}all, 
+Dialogue: 2,0:01:12.22,0:01:12.99,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(481,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}all, 
+Dialogue: 1,0:01:11.13,0:01:12.74,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(631,1021)\fad(300,0)}through 
+Dialogue: 2,0:01:12.74,0:01:13.26,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(631,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}through 
+Dialogue: 1,0:01:11.18,0:01:13.01,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(772,1021)\fad(300,0)}all 
+Dialogue: 2,0:01:13.01,0:01:13.56,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(772,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}all 
+Dialogue: 1,0:01:11.23,0:01:13.31,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(857,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:13.31,0:01:13.69,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(857,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:11.28,0:01:13.44,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(960,1021)\fad(300,0)}trou
+Dialogue: 2,0:01:13.44,0:01:14.10,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(960,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}trou
+Dialogue: 1,0:01:11.33,0:01:13.85,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1059,1021)\fad(300,0)}bled 
+Dialogue: 2,0:01:13.85,0:01:14.40,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1059,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}bled 
+Dialogue: 1,0:01:11.38,0:01:14.15,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1199,1021)\fad(300,0)}times,
+Dialogue: 2,0:01:14.15,0:01:14.84,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1199,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}times,
+Dialogue: 1,0:01:14.19,0:01:14.59,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(279,1021)\fad(300,0)}through 
+Dialogue: 2,0:01:14.59,0:01:14.98,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(279,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}through 
+Dialogue: 1,0:01:14.24,0:01:14.73,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(427,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:14.73,0:01:15.12,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(427,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:14.29,0:01:14.87,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(545,1021)\fad(300,0)}heart
+Dialogue: 2,0:01:14.87,0:01:15.69,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(545,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,570,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}heart
+Dialogue: 1,0:01:14.34,0:01:15.44,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(671,1021)\fad(300,0)}ache,
+Dialogue: 2,0:01:15.44,0:01:16.17,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(671,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,480,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ache,
+Dialogue: 1,0:01:14.44,0:01:15.99,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(793,1021)\fad(300,0)}and 
+Dialogue: 2,0:01:15.99,0:01:16.40,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(793,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}and 
+Dialogue: 1,0:01:14.49,0:01:16.15,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(947,1021)\fad(300,0)}through 
+Dialogue: 2,0:01:16.15,0:01:16.60,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(947,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}through 
+Dialogue: 1,0:01:14.54,0:01:16.35,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1095,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:16.35,0:01:16.79,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1095,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:14.59,0:01:16.54,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1202,1021)\fad(300,0)}pain
+Dialogue: 2,0:01:16.54,0:01:17.47,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1202,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,680,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}pain
+Dialogue: 1,0:01:16.82,0:01:17.22,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(294,1021)\fad(300,0)}Know 
+Dialogue: 2,0:01:17.22,0:01:17.85,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(294,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Know 
+Dialogue: 1,0:01:16.87,0:01:17.60,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(428,1021)\fad(300,0)}that 
+Dialogue: 2,0:01:17.60,0:01:18.20,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(428,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}that 
+Dialogue: 1,0:01:16.92,0:01:17.95,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(502,1021)\fad(300,0)}I
+Dialogue: 2,0:01:17.95,0:01:18.66,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(502,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,460,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}I
+Dialogue: 1,0:01:17.02,0:01:18.50,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(579,1021)\fad(300,0)}will 
+Dialogue: 2,0:01:18.50,0:01:19.13,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(579,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}will 
+Dialogue: 1,0:01:17.07,0:01:18.88,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(671,1021)\fad(300,0)}be 
+Dialogue: 2,0:01:18.88,0:01:19.44,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(671,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be 
+Dialogue: 1,0:01:17.12,0:01:19.19,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(777,1021)\fad(300,0)}there 
+Dialogue: 2,0:01:19.19,0:01:19.91,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(777,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,470,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}there 
+Dialogue: 1,0:01:17.17,0:01:19.66,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(878,1021)\fad(300,0)}to 
+Dialogue: 2,0:01:19.66,0:01:20.06,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(878,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to 
+Dialogue: 1,0:01:17.22,0:01:19.81,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(980,1021)\fad(300,0)}stand 
+Dialogue: 2,0:01:19.81,0:01:20.50,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(980,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}stand 
+Dialogue: 1,0:01:17.27,0:01:20.25,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1088,1021)\fad(300,0)}by 
+Dialogue: 2,0:01:20.25,0:01:20.80,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1088,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}by 
+Dialogue: 1,0:01:17.32,0:01:20.55,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1175,1021)\fad(300,0)}you
+Dialogue: 2,0:01:20.55,0:01:22.26,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1175,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1460,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}you
+Dialogue: 1,0:01:22.03,0:01:22.43,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(332,1021)\fad(300,0)}Just 
+Dialogue: 2,0:01:22.43,0:01:22.83,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(332,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Just 
+Dialogue: 1,0:01:22.08,0:01:22.58,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(448,1021)\fad(300,0)}like 
+Dialogue: 2,0:01:22.58,0:01:23.00,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(448,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}like 
+Dialogue: 1,0:01:22.13,0:01:22.75,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(523,1021)\fad(300,0)}I 
+Dialogue: 2,0:01:22.75,0:01:23.15,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(523,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}I 
+Dialogue: 1,0:01:22.18,0:01:22.90,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(618,1021)\fad(300,0)}know 
+Dialogue: 2,0:01:22.90,0:01:23.31,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(618,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}know 
+Dialogue: 1,0:01:22.23,0:01:23.06,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(769,1021)\fad(300,0)}you'll 
+Dialogue: 2,0:01:23.06,0:01:23.48,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(769,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}you'll 
+Dialogue: 1,0:01:22.28,0:01:23.23,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(915,1021)\fad(300,0)}stand 
+Dialogue: 2,0:01:23.23,0:01:23.67,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(915,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}stand 
+Dialogue: 1,0:01:22.33,0:01:23.42,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1024,1021)\fad(300,0)}by 
+Dialogue: 2,0:01:23.42,0:01:23.95,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1024,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}by 
+Dialogue: 1,0:01:22.38,0:01:23.70,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1114,1021)\fad(300,0)}me!
+Dialogue: 2,0:01:23.70,0:01:24.68,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1114,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,730,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me!
+Dialogue: 1,0:01:25.49,0:01:25.89,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(366,1021)\fad(300,0)}So 
+Dialogue: 2,0:01:25.89,0:01:26.35,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(366,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,210,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}So 
+Dialogue: 1,0:01:25.54,0:01:26.10,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(472,1021)\fad(300,0)}come 
+Dialogue: 2,0:01:26.10,0:01:26.60,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(472,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,250,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}come 
+Dialogue: 1,0:01:25.59,0:01:26.35,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(563,1021)\fad(300,0)}a
+Dialogue: 2,0:01:26.35,0:01:26.78,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(563,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:25.64,0:01:26.53,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(642,1021)\fad(300,0)}board 
+Dialogue: 2,0:01:26.53,0:01:27.31,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(642,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}board 
+Dialogue: 1,0:01:25.69,0:01:27.06,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(769,1021)\fad(300,0)}and 
+Dialogue: 2,0:01:27.06,0:01:27.51,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(769,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}and 
+Dialogue: 1,0:01:25.74,0:01:27.26,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(894,1021)\fad(300,0)}bring 
+Dialogue: 2,0:01:27.26,0:01:27.84,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(894,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}bring 
+Dialogue: 1,0:01:25.79,0:01:27.59,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(988,1021)\fad(300,0)}a
+Dialogue: 2,0:01:27.59,0:01:28.00,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(988,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:25.84,0:01:27.75,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1052,1021)\fad(300,0)}long
+Dialogue: 2,0:01:27.75,0:01:29.02,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1052,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1020,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}long
+Dialogue: 1,0:01:28.37,0:01:28.77,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,1021)\fad(300,0)}all 
+Dialogue: 2,0:01:28.77,0:01:29.31,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}all 
+Dialogue: 1,0:01:28.42,0:01:29.06,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(536,1021)\fad(300,0)}your 
+Dialogue: 2,0:01:29.06,0:01:29.59,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(536,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}your 
+Dialogue: 1,0:01:28.47,0:01:29.34,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(675,1021)\fad(300,0)}hopes 
+Dialogue: 2,0:01:29.34,0:01:29.99,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(675,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,400,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}hopes 
+Dialogue: 1,0:01:28.52,0:01:29.74,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(802,1021)\fad(300,0)}and 
+Dialogue: 2,0:01:29.74,0:01:30.14,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(802,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}and 
+Dialogue: 1,0:01:28.57,0:01:29.89,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(949,1021)\fad(300,0)}dreams
+Dialogue: 2,0:01:29.89,0:01:31.73,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(949,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1590,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}dreams
+Dialogue: 1,0:01:31.29,0:01:31.69,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(353,1021)\fad(300,0)}To
+Dialogue: 2,0:01:31.69,0:01:32.14,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(353,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}To
+Dialogue: 1,0:01:31.34,0:01:31.89,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(434,1021)\fad(300,0)}geth
+Dialogue: 2,0:01:31.89,0:01:32.33,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(434,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}geth
+Dialogue: 1,0:01:31.39,0:01:32.08,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(510,1021)\fad(300,0)}er 
+Dialogue: 2,0:01:32.08,0:01:32.51,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(510,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}er 
+Dialogue: 1,0:01:31.44,0:01:32.26,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(586,1021)\fad(300,0)}we
+Dialogue: 2,0:01:32.26,0:01:32.86,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(586,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}we
+Dialogue: 1,0:01:31.54,0:01:32.79,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(685,1021)\fad(300,0)}will 
+Dialogue: 2,0:01:32.79,0:01:33.21,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(685,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}will 
+Dialogue: 1,0:01:31.59,0:01:32.96,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(801,1021)\fad(300,0)}find 
+Dialogue: 2,0:01:32.96,0:01:33.58,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(801,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}find 
+Dialogue: 1,0:01:31.64,0:01:33.33,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(895,1021)\fad(300,0)}ev
+Dialogue: 2,0:01:33.33,0:01:33.77,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(895,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ev
+Dialogue: 1,0:01:31.69,0:01:33.52,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(956,1021)\fad(300,0)}'ry
+Dialogue: 2,0:01:33.52,0:01:34.07,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(956,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}'ry
+Dialogue: 1,0:01:31.74,0:01:33.82,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1053,1021)\fad(300,0)}thing
+Dialogue: 2,0:01:33.82,0:01:34.52,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1053,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,450,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}thing
+Dialogue: 1,0:01:33.92,0:01:34.32,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(503,1021)\fad(300,0)}that 
+Dialogue: 2,0:01:34.32,0:01:34.92,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(503,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}that 
+Dialogue: 1,0:01:33.97,0:01:34.67,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(632,1021)\fad(300,0)}we're 
+Dialogue: 2,0:01:34.67,0:01:35.31,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(632,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}we're 
+Dialogue: 1,0:01:34.02,0:01:35.06,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(765,1021)\fad(300,0)}look
+Dialogue: 2,0:01:35.06,0:01:35.49,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(765,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}look
+Dialogue: 1,0:01:34.07,0:01:35.24,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(856,1021)\fad(300,0)}ing 
+Dialogue: 2,0:01:35.24,0:01:35.70,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(856,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,210,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ing 
+Dialogue: 1,0:01:34.12,0:01:35.45,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(947,1021)\fad(300,0)}for
+Dialogue: 2,0:01:35.45,0:01:37.74,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(947,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,2040,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}for
+Dialogue: 1,0:01:37.13,0:01:37.53,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(465,1021)\fad(300,0)}There's 
+Dialogue: 2,0:01:37.53,0:01:38.23,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(465,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,450,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}There's 
+Dialogue: 1,0:01:37.18,0:01:37.98,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(593,1021)\fad(300,0)}al
+Dialogue: 2,0:01:37.98,0:01:38.51,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(593,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}al
+Dialogue: 1,0:01:37.23,0:01:38.26,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(676,1021)\fad(300,0)}ways 
+Dialogue: 2,0:01:38.26,0:01:38.78,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(676,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ways 
+Dialogue: 1,0:01:37.28,0:01:38.53,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(814,1021)\fad(300,0)}room 
+Dialogue: 2,0:01:38.53,0:01:39.04,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(814,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}room 
+Dialogue: 1,0:01:37.33,0:01:38.79,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(929,1021)\fad(300,0)}for 
+Dialogue: 2,0:01:38.79,0:01:39.44,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(929,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,400,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}for 
+Dialogue: 1,0:01:37.38,0:01:39.19,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1024,1021)\fad(300,0)}you
+Dialogue: 2,0:01:39.19,0:01:40.66,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(1024,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}you
+Dialogue: 1,0:01:40.01,0:01:40.41,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(416,1021)\fad(300,0)}if 
+Dialogue: 2,0:01:40.41,0:01:40.92,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(416,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}if 
+Dialogue: 1,0:01:40.06,0:01:40.67,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(495,1021)\fad(300,0)}you 
+Dialogue: 2,0:01:40.67,0:01:41.16,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(495,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}you 
+Dialogue: 1,0:01:40.11,0:01:40.91,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(604,1021)\fad(300,0)}wan
+Dialogue: 2,0:01:40.91,0:01:41.34,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(604,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wan
+Dialogue: 1,0:01:40.16,0:01:41.09,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(685,1021)\fad(300,0)}na 
+Dialogue: 2,0:01:41.09,0:01:41.54,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(685,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na 
+Dialogue: 1,0:01:40.21,0:01:41.29,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(757,1021)\fad(300,0)}be 
+Dialogue: 2,0:01:41.29,0:01:41.85,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(757,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be 
+Dialogue: 1,0:01:40.26,0:01:41.60,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(838,1021)\fad(300,0)}my 
+Dialogue: 2,0:01:41.60,0:01:42.24,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(838,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,390,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}my 
+Dialogue: 1,0:01:40.31,0:01:41.99,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(968,1021)\fad(300,0)}friend
+Dialogue: 2,0:01:41.99,0:01:43.66,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(968,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}friend
+Dialogue: 1,0:01:43.22,0:01:43.62,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(402,1021)\fad(300,0)}We 
+Dialogue: 2,0:01:43.62,0:01:44.43,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(402,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,560,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We 
+Dialogue: 1,0:01:43.27,0:01:44.18,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(505,1021)\fad(300,0)}are, 
+Dialogue: 2,0:01:44.18,0:01:45.28,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(505,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,850,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are, 
+Dialogue: 1,0:01:43.32,0:01:45.03,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(602,1021)\fad(300,0)}we 
+Dialogue: 2,0:01:45.03,0:01:45.82,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(602,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}we 
+Dialogue: 1,0:01:43.37,0:01:45.57,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(690,1021)\fad(300,0)}are 
+Dialogue: 2,0:01:45.57,0:01:46.25,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(690,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are 
+Dialogue: 1,0:01:43.42,0:01:46.00,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(774,1021)\fad(300,0)}on 
+Dialogue: 2,0:01:46.00,0:01:46.40,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(774,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}on 
+Dialogue: 1,0:01:43.47,0:01:46.15,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(857,1021)\fad(300,0)}the 
+Dialogue: 2,0:01:46.15,0:01:46.52,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(857,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:43.52,0:01:46.27,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(995,1021)\fad(300,0)}cruise!
+Dialogue: 2,0:01:46.27,0:01:48.45,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(995,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1930,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}cruise!
+Dialogue: 1,0:01:48.64,0:01:49.04,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(664,1021)\fad(300,0)}We 
+Dialogue: 2,0:01:49.04,0:01:49.62,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(664,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We 
+Dialogue: 1,0:01:48.69,0:01:49.37,Opening-Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(769,1021)\fad(300,0)}are!
+Dialogue: 2,0:01:49.37,0:01:50.00,Opening-Karaoke,,0,0,0,fx,{\an5\blur0\pos(769,1021)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are!
+Dialogue: 50,0:01:54.05,0:01:58.97,Main-207-,,0,0,0,,{\q2}[GHIN] I don't care how much of a bad ass\Nhe used to be; now he's just a cook.
+Dialogue: 50,0:01:58.97,0:02:02.19,Main-207-,,0,0,0,,I wouldn't have to break a\Nsweat to kill this old fart.
+Dialogue: 50,0:02:02.94,0:02:05.90,Main-207-,,0,0,0,,I'll spare him, but you have to leave.
+Dialogue: 50,0:02:05.90,0:02:09.86,Main-207-,,0,0,0,,Please, don't make this any\Nharder, Sanji. Just leave.
+Dialogue: 50,0:02:09.86,0:02:12.74,Main-207-,,0,0,0,,Don't force me to kill both of you.
+Dialogue: 50,0:02:15.53,0:02:19.29,Main-207-,,0,0,0,,Run away... Not a chance!
+Dialogue: 50,0:02:18.79,0:02:20.41,Main-207-,,0,0,0,,{\an8}[gasps]
+Dialogue: 50,0:02:20.45,0:02:23.33,Main-207-,,0,0,0,,[SANJI] You look even dumber\Nat gunpoint, Old Man.
+Dialogue: 50,0:02:23.96,0:02:27.88,Main-207-,,0,0,0,,What kind of example do you think\Nyou're setting for all the other cooks?
+Dialogue: 50,0:02:27.88,0:02:31.71,Main-207-,,0,0,0,,Hah! I don't need a lecture\Nfrom a brat like you.
+Dialogue: 50,0:02:31.71,0:02:34.47,Main-207-,,0,0,0,,Would you stop calling me names?!
+Dialogue: 50,0:02:34.47,0:02:36.43,Main-207-,,0,0,0,,Quit treating me like a kid!
+Dialogue: 50,0:02:36.43,0:02:37.89,Main-207-,,0,0,0,,This is crazy!
+Dialogue: 50,0:02:37.89,0:02:40.60,Main-207-,,0,0,0,,Sanji wouldn't abandon\NZeff now would he?
+Dialogue: 50,0:02:40.60,0:02:44.31,Main-207-,,0,0,0,,[SANJI] Ghin, point that gun at me.
+Dialogue: 50,0:02:44.31,0:02:45.73,Main-207-,,0,0,0,,[ZEFF grunts]
+Dialogue: 50,0:02:45.73,0:02:47.73,Main-207-,,0,0,0,,Hey, but what if you die?!
+Dialogue: 50,0:02:47.73,0:02:49.02,Main-207-,,0,0,0,,Shut up.
+Dialogue: 50,0:02:49.02,0:02:51.98,Main-207-,,0,0,0,,Sanji, why you?
+Dialogue: 50,0:02:51.98,0:02:54.07,Main-207-,,0,0,0,,[PEARL] Someone's eager to die.
+Dialogue: 50,0:02:54.07,0:02:57.28,Main-207-,,0,0,0,,Lucky for you, I'd be\Nmore than happy to oblige.
+Dialogue: 50,0:02:58.37,0:02:59.99,Main-207-,,0,0,0,,Allow me...
+Dialogue: 50,0:02:59.99,0:03:03.16,Main-207-,,0,0,0,,It would be my pleasure to beat\Nyou to a bloody, lifeless pulp.
+Dialogue: 50,0:03:03.16,0:03:04.58,Main-207-,,0,0,0,,[grunts]
+Dialogue: 50,0:03:04.58,0:03:06.08,Main-207-,,0,0,0,,{\fad(150,150)}[PEARL] The absolutely natural Pearl...
+Dialogue: 50,0:03:06.08,0:03:06.92,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:03:06.92,0:03:08.58,Main-207-,,0,0,0,,{\fad(150,0)}[PEARL] Surprise!
+Dialogue: 50,0:03:08.58,0:03:10.13,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:03:10.13,0:03:11.55,Main-207-,,0,0,0,,Sanji!
+Dialogue: 50,0:03:11.55,0:03:14.01,Main-207-,,0,0,0,,Why didn't you dodge that?!
+Dialogue: 50,0:03:14.01,0:03:15.76,Main-207-,,0,0,0,,[SANJI grunts]\NBecause if I did,
+Dialogue: 50,0:03:15.76,0:03:18.30,Main-207-,,0,0,0,,that rat over there would\Npull the trigger on Zeff.
+Dialogue: 50,0:03:18.30,0:03:19.10,Main-207-,,0,0,0,,[huffs]
+Dialogue: 50,0:03:19.10,0:03:20.26,Main-207-,,0,0,0,,[GHIN] Why are you doing this?
+Dialogue: 50,0:03:20.26,0:03:23.68,Main-207-,,0,0,0,,Just leave the restaurant\Npeacefully and no one gets hurt.
+Dialogue: 50,0:03:23.68,0:03:24.64,Main-207-,,0,0,0,,Please!
+Dialogue: 50,0:03:24.64,0:03:28.10,Main-207-,,0,0,0,,This restaurant is that old man's life!
+Dialogue: 50,0:03:30.61,0:03:34.78,Main-207-,,0,0,0,,[SANJI] I've already taken everything\Nelse that man holds dear.
+Dialogue: 50,0:03:37.32,0:03:43.37,Main-207-,,0,0,0,,[SANJI] His power... his dreams...
+Dialogue: 50,0:03:43.37,0:03:46.54,Main-207-,,0,0,0,,[SANJI grunts]\NSo, while I'm around...
+Dialogue: 50,0:03:46.54,0:03:50.29,Main-207-,,0,0,0,,... I'm not gonna let anything\Nelse get taken from him!
+Dialogue: 50,0:03:50.29,0:03:51.34,Main-207-,,0,0,0,,[ZEFF grunts]
+Dialogue: 50,0:03:51.34,0:03:52.46,Main-207-,,0,0,0,,Behind you!
+Dialogue: 50,0:03:52.46,0:03:55.55,Main-207-,,0,0,0,,{\fad(150,150)}[PEARL] Pearl... Cymbals!
+Dialogue: 50,0:03:55.55,0:03:57.13,Main-207-,,0,0,0,,[CARNE] Sanji!
+Dialogue: 50,0:03:57.13,0:03:58.76,Main-207-,,0,0,0,,[LUFFY grunting]
+Dialogue: 50,0:03:58.76,0:04:02.01,Main-207-,,0,0,0,,[SANJI groans]
+Dialogue: 50,0:04:02.01,0:04:03.85,Flashbacks-207-,,0,0,0,,The All Blue?
+Dialogue: 50,0:04:03.85,0:04:05.81,Flashbacks-207-,,0,0,0,,[SANJI] Yeah! It's out there somewhere.
+Dialogue: 50,0:04:05.81,0:04:09.10,Flashbacks-207-,,0,0,0,,And I'll bet it's even\Nawesomer than they say it is!
+Dialogue: 50,0:04:15.74,0:04:17.74,Main-207-,,0,0,0,,{\an8}[COOK A] Stop being a doofus.
+Dialogue: 50,0:04:17.61,0:04:20.53,Main-207-,,0,0,0,,{\an8}That's just a fairy tale\Nfor seafaring cooks.
+Dialogue: 50,0:04:20.53,0:04:21.95,Main-207-,,0,0,0,,{\an8}[COOK B] Don't get me wrong,
+Dialogue: 50,0:04:21.95,0:04:23.91,Main-207-,,0,0,0,,we've all had our little\Nfantasies about it,
+Dialogue: 50,0:04:23.91,0:04:26.62,Main-207-,,0,0,0,,but you gotta remember\Nthat it's just a dream.
+Dialogue: 50,0:04:26.62,0:04:31.08,Main-207-,,0,0,0,,A dream? Well I'm gonna find the All\NBlue, then we'll see who's dreaming.
+Dialogue: 50,0:04:31.08,0:04:33.46,Main-207-,,0,0,0,,That's quite the quest. Good luck!
+Dialogue: 50,0:04:33.46,0:04:34.80,Main-207-,,0,0,0,,All right there little man.
+Dialogue: 50,0:04:34.80,0:04:37.80,Main-207-,,0,0,0,,Tell me, do you even know what\Nkind of place the All Blue is?
+Dialogue: 50,0:04:37.80,0:04:40.05,Main-207-,,0,0,0,,[SANJI] Yeah, I do. I'm not an idiot.
+Dialogue: 50,0:04:40.05,0:04:43.97,Main-207-,,0,0,0,,The All Blue is a place where\Nfish from all four seas live.
+Dialogue: 50,0:04:43.97,0:04:49.94,Main-207-,,0,0,0,,{\q2}There're fish from East Blue, the West Blue,\Nthe North Blue, and the South Blue.
+Dialogue: 50,0:04:49.94,0:04:54.15,Main-207-,,0,0,0,,To cooks who have taken to the sea,\Nit's an irresistible paradise!
+Dialogue: 50,0:04:55.69,0:04:57.19,Main-207-,,0,0,0,,I'll find it!
+Dialogue: 50,0:04:57.19,0:04:59.78,Main-207-,,0,0,0,,Oh yeah! That place is a goldmine!
+Dialogue: 50,0:04:59.78,0:05:02.24,Main-207-,,0,0,0,,It's got fish and plants\Nfrom all over the world!
+Dialogue: 50,0:05:02.24,0:05:04.83,Main-207-,,0,0,0,,Any chef would jump at\Nthe chance to cook there!
+Dialogue: 50,0:05:04.83,0:05:08.33,Main-207-,,0,0,0,,True. The cooks I know would\Nrisk life and limb to find it.
+Dialogue: 50,0:05:08.33,0:05:10.67,Main-207-,,0,0,0,,[COOK A] Yeah! Well, if it were real.
+Dialogue: 50,0:05:10.67,0:05:11.33,Main-207-,,0,0,0,,Oh?
+Dialogue: 50,0:05:11.33,0:05:14.29,Main-207-,,0,0,0,,You think a miracle sea like the\NAll Blue could actually exist?
+Dialogue: 50,0:05:15.17,0:05:17.96,Main-207-,,0,0,0,,Think about it kid, it's impossible.
+Dialogue: 50,0:05:17.96,0:05:21.80,Main-207-,,0,0,0,,{\q2}[COOK C] Ha, ha! I bet it's probably\Njust a lie told by some daydreaming cook.
+Dialogue: 50,0:05:21.80,0:05:23.80,Main-207-,,0,0,0,,[COOK A] Okay, enough\Nwith the silly stories.
+Dialogue: 50,0:05:23.80,0:05:26.31,Main-207-,,0,0,0,,Get out there and collect\Nsome plates, Sanji.
+Dialogue: 50,0:05:26.31,0:05:27.27,Main-207-,,0,0,0,,[SANJI] Hmph.
+Dialogue: 50,0:05:29.73,0:05:31.48,Main-207-,,0,0,0,,[COOK A] Aw man. What a waste!
+Dialogue: 50,0:05:31.48,0:05:33.81,Main-207-,,0,0,0,,They left behind plates and plates\Nfull of this delicious grub.
+Dialogue: 50,0:05:33.81,0:05:35.11,Main-207-,,0,0,0,,[COOK C] This one's barely been touched!
+Dialogue: 50,0:05:35.11,0:05:37.98,Main-207-,,0,0,0,,It's pretty good stuff too. I\Nthought they'd love it for sure.
+Dialogue: 50,0:05:37.98,0:05:41.36,Main-207-,,0,0,0,,[COOK B] If you ask me,\Nthe customers these days are spoiled.
+Dialogue: 50,0:05:41.36,0:05:44.07,Main-207-,,0,0,0,,It's way gross to eat\Nthe leftovers of strangers.
+Dialogue: 50,0:05:44.07,0:05:46.28,Main-207-,,0,0,0,,You should just let me\Nthrow that stuff away.
+Dialogue: 50,0:05:46.28,0:05:50.20,Main-207-,,0,0,0,,{\q2}That kind of talk proves you gotta whole lot\Nto learn, so listen up, shorty.
+Dialogue: 50,0:05:50.20,0:05:53.67,Main-207-,,0,0,0,,If you choose life on the high\Nseas, you gotta be resourceful.
+Dialogue: 50,0:05:53.67,0:05:56.09,Main-207-,,0,0,0,,The ocean is a strange\Nand unpredictable place,
+Dialogue: 50,0:05:56.09,0:05:58.80,Main-207-,,0,0,0,,where wasting food\Ncould be a fatal mistake.
+Dialogue: 50,0:05:58.80,0:06:01.38,Main-207-,,0,0,0,,So, why don't you have some? Heh?
+Dialogue: 50,0:06:01.38,0:06:02.51,Main-207-,,0,0,0,,No way!
+Dialogue: 50,0:06:02.51,0:06:03.22,Main-207-,,0,0,0,,[COOK II giggles]
+Dialogue: 50,0:06:03.22,0:06:05.05,Main-207-,,0,0,0,,[passengers screaming]
+Dialogue: 50,0:06:05.05,0:06:08.18,Main-207-,,0,0,0,,Calm down, people!\NPanicking won't help!
+Dialogue: 50,0:06:08.18,0:06:09.89,Main-207-,,0,0,0,,[SANJI, COOKS] Hm?
+Dialogue: 50,0:06:09.89,0:06:10.89,Main-207-,,0,0,0,,[SAILOR B grunts]
+Dialogue: 50,0:06:12.23,0:06:13.23,Main-207-,,0,0,0,,Pirates are here!
+Dialogue: 50,0:06:15.27,0:06:16.11,Main-207-,,0,0,0,,[COOKS whimper]
+Dialogue: 50,0:06:16.11,0:06:16.81,Main-207-,,0,0,0,,[gasps]\NWhat?
+Dialogue: 50,0:06:16.81,0:06:17.69,Main-207-,,0,0,0,,Pirates?
+Dialogue: 50,0:06:20.74,0:06:21.90,Main-207-,,0,0,0,,[SAILOR C] That ship.
+Dialogue: 50,0:06:21.90,0:06:25.03,Main-207-,,0,0,0,,It's Red Foot Zeff\Nand the Cook Pirates!
+Dialogue: 50,0:06:25.03,0:06:27.16,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:06:27.16,0:06:30.29,Main-207-,,0,0,0,,[SAILOR B] They're back...\Nfrom the Grand Line!
+Dialogue: 50,0:06:36.33,0:06:39.21,Main-207-,,0,0,0,,[PIRATES chuckle]
+Dialogue: 50,0:06:39.21,0:06:40.50,Main-207-,,0,0,0,,[ZEFF laughs]
+Dialogue: 50,0:06:42.17,0:06:44.34,Main-207-,,0,0,0,,I take it you're the\Ninfamous pirate captain
+Dialogue: 50,0:06:44.34,0:06:45.72,Main-207-,,0,0,0,,Red Foot Zeff.
+Dialogue: 50,0:06:45.72,0:06:48.60,Main-207-,,0,0,0,,So, what do you want?
+Dialogue: 50,0:06:48.60,0:06:49.60,Main-207-,,0,0,0,,Steal!
+Dialogue: 50,0:06:49.60,0:06:51.43,Main-207-,,0,0,0,,[PIRATES yelling]
+Dialogue: 50,0:06:51.43,0:06:55.14,Main-207-,,0,0,0,,[ZEFF] Steal everything\Nthat isn't nailed down!
+Dialogue: 50,0:06:55.14,0:06:58.56,Thoughts-207-,,0,0,0,,[passengers screaming]
+Dialogue: 50,0:06:58.56,0:07:00.40,Thoughts-207-,,0,0,0,,[SANJI] Those bastards!
+Dialogue: 50,0:07:00.40,0:07:03.07,Thoughts-207-,,0,0,0,,I refuse to die at the\Nhands of those animals!
+Dialogue: 50,0:07:03.07,0:07:06.45,Main-207-,,0,0,0,,[PIRATE 2] Whoa, look at this!
+Dialogue: 50,0:07:08.16,0:07:11.95,Main-207-,,0,0,0,,{\q2}Hey, Killer, if you're not careful,\Nyou might just put someone's eye out with that.
+Dialogue: 50,0:07:11.95,0:07:15.00,Main-207-,,0,0,0,,He got me. Look, I'm bleeding.
+Dialogue: 50,0:07:15.00,0:07:18.75,Main-207-,,0,0,0,,Shut up! You mongrels\Nbetter stay away from me!
+Dialogue: 50,0:07:19.79,0:07:20.88,Main-207-,,0,0,0,,[COOK A yelps] Sanji!
+Dialogue: 50,0:07:20.88,0:07:23.59,Main-207-,,0,0,0,,Stop it! You'll make them mad!
+Dialogue: 50,0:07:23.59,0:07:28.18,Main-207-,,0,0,0,,{\q2}[ZEFF] A bit young to have a death wish,\Nbut that's no reason not to grant it.
+Dialogue: 50,0:07:28.18,0:07:29.51,Main-207-,,0,0,0,,All right, you jerks!
+Dialogue: 50,0:07:29.51,0:07:33.02,Main-207-,,0,0,0,,If I'm dying here, then I'm\Ntakin' some of you with me!
+Dialogue: 50,0:07:33.02,0:07:33.72,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:07:33.72,0:07:34.98,Main-207-,,0,0,0,,[SANJI] Ah!
+Dialogue: 50,0:07:36.44,0:07:37.44,Main-207-,,0,0,0,,Sanji!
+Dialogue: 50,0:07:38.60,0:07:40.15,Main-207-,,0,0,0,,Wow, good one!
+Dialogue: 50,0:07:40.15,0:07:41.69,Main-207-,,0,0,0,,Yeah, that was brutal!
+Dialogue: 50,0:07:45.11,0:07:46.86,Main-207-,,0,0,0,,[PIRATES chuckle]
+Dialogue: 50,0:07:46.86,0:07:51.16,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:07:52.20,0:07:55.79,Main-207-,,0,0,0,,[SANJI] I'm not gonna die.
+Dialogue: 50,0:07:55.79,0:07:58.08,Main-207-,,0,0,0,,Not here... Ah!
+Dialogue: 50,0:07:58.08,0:08:03.05,Main-207-,,0,0,0,,I've got to live... so that\NI can find the All Blue!
+Dialogue: 50,0:08:05.67,0:08:06.51,Main-207-,,0,0,0,,[ALL laughing]
+Dialogue: 50,0:08:06.51,0:08:08.84,Main-207-,,0,0,0,,[PIRATE 3] He said, "the All Blue!"
+Dialogue: 50,0:08:08.84,0:08:11.85,Main-207-,,0,0,0,,[PIRATE 4] Pretty ambitious!
+Dialogue: 50,0:08:11.85,0:08:13.35,Main-207-,,0,0,0,,[PIRATE 1] Oh, that's a good one!
+Dialogue: 50,0:08:13.35,0:08:17.48,Main-207-,,0,0,0,,Hey Captain, should we tell the\Nlittle tyke it doesn't exist?
+Dialogue: 50,0:08:17.48,0:08:18.44,Main-207-,,0,0,0,,[COOKS whimpering]
+Dialogue: 50,0:08:18.44,0:08:21.06,Main-207-,,0,0,0,,He won't shut up!
+Dialogue: 50,0:08:18.81,0:08:19.73,Main-207-,,0,0,0,,{\an8}That fool...
+Dialogue: 50,0:08:21.06,0:08:22.31,Main-207-,,0,0,0,,[ZEFF growls]
+Dialogue: 50,0:08:26.94,0:08:32.24,Main-207-,,0,0,0,,I'm not gonna draw my last breath\Nuntil I've seen the All Blue.
+Dialogue: 50,0:08:32.24,0:08:33.12,Main-207-,,0,0,0,,[PIRATE 3] Captain!
+Dialogue: 50,0:08:33.12,0:08:35.49,Main-207-,,0,0,0,,I recommend we withdraw, immediately!
+Dialogue: 50,0:08:35.49,0:08:38.46,Main-207-,,0,0,0,,This storm is way bigger than expected!
+Dialogue: 50,0:08:38.46,0:08:40.92,Main-207-,,0,0,0,,[ZEFF] All right men, playtime's over.
+Dialogue: 50,0:08:40.92,0:08:43.96,Main-207-,,0,0,0,,Let's load up the treasure\Nand get out of here.
+Dialogue: 50,0:08:47.26,0:08:49.18,Main-207-,,0,0,0,,[whimpering]
+Dialogue: 50,0:08:50.84,0:08:51.97,Main-207-,,0,0,0,,[ALL yelling]
+Dialogue: 50,0:08:51.97,0:08:52.97,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:08:54.51,0:08:56.02,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:08:58.27,0:08:59.48,Main-207-,,0,0,0,,Sanji!
+Dialogue: 50,0:08:59.48,0:09:00.31,Main-207-,,0,0,0,,[ZEFF grumbles]
+Dialogue: 50,0:09:00.31,0:09:02.19,Main-207-,,0,0,0,,[PIRATE 2] The captain!
+Dialogue: 50,0:09:08.69,0:09:10.32,Main-207-,,0,0,0,,Damn brat!
+Dialogue: 50,0:09:13.95,0:09:15.53,Main-207-,,0,0,0,,[PIRATE 5] Captain!
+Dialogue: 50,0:09:15.53,0:09:18.62,Main-207-,,0,0,0,,[PIRATE 3] Why'd he risk\Nhis life for one measly kid?
+Dialogue: 50,0:10:01.50,0:10:03.42,Main-207-,,0,0,0,,[ZEFF] The brat finally wakes up.
+Dialogue: 50,0:10:03.42,0:10:05.29,Main-207-,,0,0,0,,You're lucky to be alive, you know.
+Dialogue: 50,0:10:05.29,0:10:08.09,Main-207-,,0,0,0,,[SANJI groans] You!
+Dialogue: 50,0:10:08.09,0:10:10.01,Main-207-,,0,0,0,,[ZEFF] Moving isn't a good idea.
+Dialogue: 50,0:10:10.01,0:10:12.68,Main-207-,,0,0,0,,You're still pretty banged up\Nfrom the beating you took.
+Dialogue: 50,0:10:12.68,0:10:13.59,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:10:13.59,0:10:14.89,Main-207-,,0,0,0,,[SANJI] What about the ships?
+Dialogue: 50,0:10:14.89,0:10:16.18,Main-207-,,0,0,0,,[ZEFF] Who knows?
+Dialogue: 50,0:10:16.18,0:10:17.60,Main-207-,,0,0,0,,It was terrible storm.
+Dialogue: 50,0:10:17.60,0:10:20.52,Main-207-,,0,0,0,,Our ships were most likely destroyed.
+Dialogue: 50,0:10:20.52,0:10:22.60,Main-207-,,0,0,0,,Seems we're the only survivors.
+Dialogue: 50,0:10:22.60,0:10:28.32,Main-207-,,0,0,0,,{\q2}Washed ashore on a desolate rock, without\Nso much as a coconut tree to give us food.
+Dialogue: 50,0:10:28.32,0:10:30.73,Main-207-,,0,0,0,,Sure, there are fish in the sea,
+Dialogue: 50,0:10:30.73,0:10:33.70,Main-207-,,0,0,0,,but the rock has been curved\Nby the waves in such a manner
+Dialogue: 50,0:10:33.70,0:10:37.41,Main-207-,,0,0,0,,that we wouldn't be able to climb\Nback up, if we ever went down.
+Dialogue: 50,0:10:37.41,0:10:38.58,Main-207-,,0,0,0,,Sad, isn't it?
+Dialogue: 50,0:10:38.58,0:10:40.83,Main-207-,,0,0,0,,This is all your fault, Old Man!
+Dialogue: 50,0:10:40.83,0:10:42.29,Main-207-,,0,0,0,,I hope you die!
+Dialogue: 50,0:10:42.29,0:10:44.92,Main-207-,,0,0,0,,[ZEFF] You can whine all\Nyou want, it won't help.
+Dialogue: 50,0:10:44.92,0:10:49.38,Main-207-,,0,0,0,,{\q2}If nobody comes, we'll just dry up\Nand become two more skeletons in the sea.
+Dialogue: 50,0:10:49.38,0:10:51.26,Main-207-,,0,0,0,,Skeletons?
+Dialogue: 50,0:10:51.26,0:10:52.55,Main-207-,,0,0,0,,Really?
+Dialogue: 50,0:10:52.55,0:10:55.84,Main-207-,,0,0,0,,[ZEFF] That bag there...\NIt's your share of it.
+Dialogue: 50,0:10:55.84,0:10:56.59,Main-207-,,0,0,0,,Ah!
+Dialogue: 50,0:10:58.51,0:11:00.72,Main-207-,,0,0,0,,[ZEFF] It's some of the food\Nthat washed up.
+Dialogue: 50,0:11:00.72,0:11:02.93,Main-207-,,0,0,0,,Should be about five days worth.
+Dialogue: 50,0:11:02.93,0:11:05.69,Main-207-,,0,0,0,,It's not much, but it's\Nbetter than nothin'.
+Dialogue: 50,0:11:05.69,0:11:10.44,Main-207-,,0,0,0,,If you ration it out, it'll last longer,\Nso use your head when you eat.
+Dialogue: 50,0:11:10.44,0:11:13.28,Main-207-,,0,0,0,,Good thing we're both cooks, huh?
+Dialogue: 50,0:11:13.28,0:11:14.40,Main-207-,,0,0,0,,Hey, wait!
+Dialogue: 50,0:11:14.40,0:11:16.45,Main-207-,,0,0,0,,Is that bag your share of the food?!
+Dialogue: 50,0:11:16.45,0:11:17.95,Main-207-,,0,0,0,,You got way more than me!
+Dialogue: 50,0:11:17.95,0:11:20.45,Main-207-,,0,0,0,,You fat, old pig!
+Dialogue: 50,0:11:20.45,0:11:23.04,Main-207-,,0,0,0,,[ZEFF] Of course I get more food...
+Dialogue: 50,0:11:23.04,0:11:27.75,Main-207-,,0,0,0,,I'm a grown man, so I need more\Nto survive than a runt like you.
+Dialogue: 50,0:11:27.75,0:11:32.00,Main-207-,,0,0,0,,You should be grateful that\NI'm sharing any of it with you.
+Dialogue: 50,0:11:32.00,0:11:35.97,Main-207-,,0,0,0,,Don't expect any pity\Nfrom me, you little brat!
+Dialogue: 50,0:11:35.97,0:11:37.97,Main-207-,,0,0,0,,[growling]
+Dialogue: 50,0:11:37.97,0:11:39.47,Main-207-,,0,0,0,,Bastard!
+Dialogue: 50,0:11:42.43,0:11:45.94,Flashbacks-207-,,0,0,0,,[ZEFF] Get to the other side of\Nthis rock and watch for ships.
+Dialogue: 50,0:11:45.94,0:11:48.10,Flashbacks-207-,,0,0,0,,Let me know as soon as you see one.
+Dialogue: 50,0:11:48.10,0:11:51.86,Flashbacks-207-,,0,0,0,,Until then, don't bother talkin'\Nto me or movin' from your post.
+Dialogue: 50,0:11:51.86,0:11:55.28,Flashbacks-207-,,0,0,0,,That'll just waste energy,\Nand we can't afford that.
+Dialogue: 50,0:11:55.28,0:11:57.03,Flashbacks-207-,,0,0,0,,Good luck.
+Dialogue: 50,0:11:57.03,0:11:58.28,Main-207-,,0,0,0,,Screw you, gramps.
+Dialogue: 50,0:11:58.28,0:12:01.16,Main-207-,,0,0,0,,I'm not saying anything\Nif I see a ship.
+Dialogue: 50,0:12:01.16,0:12:04.70,Main-207-,,0,0,0,,I'll be fine. I have five\Nwhole days worth of food.
+Dialogue: 50,0:12:04.70,0:12:07.46,Main-207-,,0,0,0,,We'll definitely see a ship\Nor two before I run out.
+Dialogue: 50,0:12:07.46,0:12:08.62,Main-207-,,0,0,0,,I'm sure of it.
+Dialogue: 50,0:12:08.62,0:12:12.13,Main-207-,,0,0,0,,Just to be extra safe, I'll\Ndivide it up for twenty days.
+Dialogue: 50,0:12:12.13,0:12:14.38,Main-207-,,0,0,0,,That's more than enough\Ntime to get rescued.
+Dialogue: 50,0:12:14.38,0:12:18.18,Main-207-,,0,0,0,,I guess all I gotta\Ndo now is sit and wait.
+Dialogue: 50,0:12:18.18,0:12:21.05,Main-207-,,0,0,0,,Easy! I'll make it\Nthrough this thing...
+Dialogue: 50,0:12:21.05,0:12:22.97,Main-207-,,0,0,0,,No problem!
+Dialogue: 50,0:12:31.81,0:12:33.90,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:12:35.86,0:12:38.78,Main-207-,,0,0,0,,Didn't see a ship today.
+Dialogue: 50,0:12:38.78,0:12:42.07,Main-207-,,0,0,0,,That's all right.\NIt'll only be a few more days.
+Dialogue: 50,0:12:48.37,0:12:50.42,Main-207-,,0,0,0,,[SANJI] I don't wanna die...
+Dialogue: 50,0:13:01.68,0:13:03.22,Main-207-,,0,0,0,,[SANJI weakly]\NThis is it...
+Dialogue: 50,0:13:03.22,0:13:05.39,Main-207-,,0,0,0,,One moldy piece of bread.
+Dialogue: 50,0:13:13.73,0:13:15.73,Flashbacks-207-,,0,0,0,,[COOK A] Aw man, what a waste.
+Dialogue: 50,0:13:15.73,0:13:18.90,Flashbacks-207-,,0,0,0,,They left behind plates and plates\Nfull of this delicious grub.
+Dialogue: 50,0:13:18.90,0:13:22.07,Flashbacks-207-,,0,0,0,,[SANJI] It's way gross to eat\Nthe leftovers of strangers.
+Dialogue: 50,0:13:22.07,0:13:25.20,Flashbacks-207-,,0,0,0,,You should just let me\Nthrow that stuff away.
+Dialogue: 50,0:13:25.20,0:13:28.50,Flashbacks-207-,,0,0,0,,So, why don't you have some... huh?
+Dialogue: 50,0:13:28.50,0:13:31.87,Flashbacks-207-,,0,0,0,,{\fad(0,2040)}[SANJI] No way!
+Dialogue: 50,0:13:34.59,0:13:39.59,Main-207-,,0,0,0,,– [sniffling]\N– [stomach growls]
+Dialogue: 50,0:13:43.64,0:13:45.97,Main-207-,,0,0,0,,[SANJI yelps]
+Dialogue: 50,0:13:45.97,0:13:47.10,Main-207-,,0,0,0,,[SANJI screams]
+Dialogue: 50,0:13:47.10,0:13:51.77,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:13:52.85,0:13:54.48,Main-207-,,0,0,0,,[SANJI] of bread.
+Dialogue: 50,0:14:31.23,0:14:33.77,Main-207-,,0,0,0,,[SANJI] I wonder...
+Dialogue: 50,0:14:33.77,0:14:36.06,Main-207-,,0,0,0,,Is the geezer dead yet?
+Dialogue: 50,0:14:44.11,0:14:46.07,Main-207-,,0,0,0,,[SANJI grunting]
+Dialogue: 50,0:14:47.32,0:14:49.74,Main-207-,,0,0,0,,And he's still got food!
+Dialogue: 50,0:14:49.74,0:14:51.37,Main-207-,,0,0,0,,A lot of food!
+Dialogue: 50,0:14:51.37,0:14:53.00,Main-207-,,0,0,0,,[SANJI gasps]\NHe's alive...
+Dialogue: 50,0:14:53.00,0:14:54.16,Main-207-,,0,0,0,,So much.
+Dialogue: 50,0:14:54.16,0:14:56.33,Main-207-,,0,0,0,,There's so much left!
+Dialogue: 50,0:14:59.84,0:15:02.84,Main-207-,,0,0,0,,I've got to get that food.
+Dialogue: 50,0:15:02.84,0:15:05.97,Main-207-,,0,0,0,,It's not fair that he has\Nso much more than me.
+Dialogue: 50,0:15:05.97,0:15:08.80,Main-207-,,0,0,0,,Besides, this is all his fault!
+Dialogue: 50,0:15:18.77,0:15:20.65,Main-207-,,0,0,0,,[ZEFF] What're you doing here, ya' brat?
+Dialogue: 50,0:15:20.65,0:15:21.61,Main-207-,,0,0,0,,[gasps]
+Dialogue: 50,0:15:21.61,0:15:23.94,Main-207-,,0,0,0,,[ZEFF] Are you here\Nbecause ya' saw a ship?
+Dialogue: 50,0:15:23.94,0:15:27.82,Main-207-,,0,0,0,,[panting]
+Dialogue: 50,0:15:27.82,0:15:30.70,Main-207-,,0,0,0,,I came over here to\Nsteal your food, Old Man.
+Dialogue: 50,0:15:30.70,0:15:32.95,Main-207-,,0,0,0,,If you wanna kill me for it, go ahead.
+Dialogue: 50,0:15:32.95,0:15:36.54,Main-207-,,0,0,0,,Soon enough I'll starve, so\Nit makes no difference to me.
+Dialogue: 50,0:15:37.37,0:15:39.92,Main-207-,,0,0,0,,[SANJI panting]
+Dialogue: 50,0:15:57.27,0:16:01.44,Main-207-,,0,0,0,,[ZEFF] Didn't I tell you not to come\Nover here unless you saw a ship?
+Dialogue: 50,0:16:03.48,0:16:05.94,Main-207-,,0,0,0,,[SANJI] Why?
+Dialogue: 50,0:16:05.94,0:16:08.24,Main-207-,,0,0,0,,You said it's... food.
+Dialogue: 50,0:16:08.24,0:16:09.87,Main-207-,,0,0,0,,[ZEFF] Strange, isn't it?
+Dialogue: 50,0:16:09.87,0:16:12.53,Main-207-,,0,0,0,,We have all this money and\Nyet, we're going to starve.
+Dialogue: 50,0:16:15.45,0:16:17.37,Main-207-,,0,0,0,,It's only treasure...
+Dialogue: 50,0:16:17.37,0:16:18.54,Main-207-,,0,0,0,,It's worthless.
+Dialogue: 50,0:16:21.04,0:16:25.09,Main-207-,,0,0,0,,[labored breathing]
+Dialogue: 50,0:16:25.09,0:16:27.55,Main-207-,,0,0,0,,[SANJI] Hey! What's\Ngoing on here, Old Man?
+Dialogue: 50,0:16:27.55,0:16:29.01,Main-207-,,0,0,0,,Where's your food?
+Dialogue: 50,0:16:29.01,0:16:30.80,Main-207-,,0,0,0,,You had to have eaten something!
+Dialogue: 50,0:16:30.80,0:16:31.93,Main-207-,,0,0,0,,Now, where is it?
+Dialogue: 50,0:16:31.93,0:16:33.10,Main-207-,,0,0,0,,I'm talking to you!
+Dialogue: 50,0:16:33.10,0:16:34.72,Main-207-,,0,0,0,,Answer me!
+Dialogue: 50,0:16:34.72,0:16:35.81,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:16:38.94,0:16:39.94,Main-207-,,0,0,0,,[SANJI gasps]
+Dialogue: 50,0:16:45.44,0:16:47.95,Main-207-,,0,0,0,,What happened to your leg?
+Dialogue: 50,0:16:49.15,0:16:50.07,Main-207-,,0,0,0,,The food...
+Dialogue: 50,0:16:50.07,0:16:52.82,Main-207-,,0,0,0,,Did you give me {\i1}all{\i0}\Nof the food you had?
+Dialogue: 50,0:16:54.41,0:16:55.79,Main-207-,,0,0,0,,I did.
+Dialogue: 50,0:16:55.79,0:16:58.66,Main-207-,,0,0,0,,And you had to have known\Nthat without that leg,
+Dialogue: 50,0:16:58.66,0:17:00.71,Main-207-,,0,0,0,,you'd never be a pirate again.
+Dialogue: 50,0:17:00.71,0:17:02.08,Main-207-,,0,0,0,,[ZEFF] That's right.
+Dialogue: 50,0:17:02.08,0:17:04.46,Main-207-,,0,0,0,,[gasps] You old fool.
+Dialogue: 50,0:17:04.46,0:17:06.09,Main-207-,,0,0,0,,Why'd you help me?
+Dialogue: 50,0:17:06.09,0:17:11.30,Main-207-,,0,0,0,,It doesn't make sense to\Nsacrifice so much for me!
+Dialogue: 50,0:17:11.30,0:17:13.14,Main-207-,,0,0,0,,So, why?
+Dialogue: 50,0:17:13.14,0:17:14.35,Main-207-,,0,0,0,,Tell me!
+Dialogue: 50,0:17:14.35,0:17:16.68,Main-207-,,0,0,0,,[ZEFF] Because...
+Dialogue: 50,0:17:16.68,0:17:20.77,Main-207-,,0,0,0,,For my entire life I've\Nhad the same dream as you.
+Dialogue: 50,0:17:22.52,0:17:25.98,Main-207-,,0,0,0,,The All Blue...
+Dialogue: 50,0:17:25.98,0:17:29.19,Main-207-,,0,0,0,,But... your men said\Nthat it doesn't exist.
+Dialogue: 50,0:17:29.19,0:17:31.11,Main-207-,,0,0,0,,[ZEFF] Of course it does!
+Dialogue: 50,0:17:31.11,0:17:32.78,Main-207-,,0,0,0,,Never mind them.
+Dialogue: 50,0:17:32.78,0:17:35.62,Main-207-,,0,0,0,,When the time comes,\Nhead to the Grand Line.
+Dialogue: 50,0:17:35.62,0:17:37.70,Main-207-,,0,0,0,,That's where the All\NBlue is sure to be.
+Dialogue: 50,0:17:38.20,0:17:44.88,Main-207-,,0,0,0,,My days as a pirate are done,\Nbut {\i1}you{\i0} have your whole life to find it.
+Dialogue: 50,0:17:44.88,0:17:46.42,Main-207-,,0,0,0,,[ZEFF sighs]
+Dialogue: 50,0:17:46.42,0:17:48.67,Main-207-,,0,0,0,,Don't die, now! Get up!
+Dialogue: 50,0:17:48.67,0:17:50.80,Main-207-,,0,0,0,,C'mon, Old Man!
+Dialogue: 50,0:17:50.80,0:17:54.51,Main-207-,,0,0,0,,Don't you dare give up!
+Dialogue: 50,0:17:54.51,0:17:56.85,Main-207-,,0,0,0,,[ZEFF] I wonder...
+Dialogue: 50,0:17:56.85,0:18:00.64,Main-207-,,0,0,0,,How many men have lost their\Nlives cursing the ocean,
+Dialogue: 50,0:18:00.64,0:18:05.19,Main-207-,,0,0,0,,knowing that it will\Nsoon be their grave.
+Dialogue: 50,0:18:05.19,0:18:09.23,Main-207-,,0,0,0,,{\q2}This isn't the first time I've been\Nhungry enough to look death in the eyes,
+Dialogue: 50,0:18:09.23,0:18:12.28,Main-207-,,0,0,0,,and my thoughts are the same each time.
+Dialogue: 50,0:18:12.28,0:18:17.28,Main-207-,,0,0,0,,{\q2}It is always my deepest wish that there\Nbe a restaurant in the middle of the sea.
+Dialogue: 50,0:18:17.28,0:18:18.70,Main-207-,,0,0,0,,[SANJI] A restaurant?
+Dialogue: 50,0:18:18.70,0:18:22.25,Main-207-,,0,0,0,,[ZEFF] Yeah, I was thinking that if\NI make it out of this mess alive,
+Dialogue: 50,0:18:22.25,0:18:26.21,Main-207-,,0,0,0,,I'd like to build a restaurant\Nas my final purpose in life.
+Dialogue: 50,0:18:26.21,0:18:28.71,Main-207-,,0,0,0,,Great! And I'll even help you do it!
+Dialogue: 50,0:18:28.71,0:18:30.80,Main-207-,,0,0,0,,So, don't die, okay? Ha!
+Dialogue: 50,0:18:30.80,0:18:31.51,Main-207-,,0,0,0,,Ha, ha!
+Dialogue: 50,0:18:31.51,0:18:32.88,Main-207-,,0,0,0,,A weak little brat like you
+Dialogue: 50,0:18:33.59,0:18:35.14,Main-207-,,0,0,0,,couldn't be much good for anything.
+Dialogue: 50,0:18:35.14,0:18:37.10,Main-207-,,0,0,0,,Then, I'll become strong!
+Dialogue: 50,0:18:37.10,0:18:40.89,Main-207-,,0,0,0,,[whimpers]\NSo... Don't die!
+Dialogue: 50,0:18:40.89,0:18:43.89,Main-207-,,0,0,0,,[whimpering]
+Dialogue: 50,0:18:54.24,0:18:55.49,Main-207-,,0,0,0,,Help!
+Dialogue: 50,0:18:55.49,0:18:57.62,Main-207-,,0,0,0,,The geezer needs help!
+Dialogue: 50,0:18:57.62,0:18:58.33,Main-207-,,0,0,0,,Over here!
+Dialogue: 50,0:18:58.33,0:18:59.79,Main-207-,,0,0,0,,Please help!
+Dialogue: 50,0:18:59.79,0:19:00.74,Main-207-,,0,0,0,,Please, please!
+Dialogue: 50,0:19:00.74,0:19:02.70,Main-207-,,0,0,0,,Help us!
+Dialogue: 50,0:19:02.70,0:19:04.46,Main-207-,,0,0,0,,[ZEFF groans]
+Dialogue: 50,0:19:04.46,0:19:06.33,Main-207-,,0,0,0,,[SANJI] Hey!
+Dialogue: 50,0:19:06.33,0:19:07.38,Main-207-,,0,0,0,,Hey!
+Dialogue: 50,0:19:07.38,0:19:12.34,Main-207-,,0,0,0,,Over here! Help us!\NThis way! Please, please!
+Dialogue: 50,0:19:12.34,0:19:14.76,Main-207-,,0,0,0,,{\fade(0,0,53,0,0,1590,2420)}Over here! Over here!
+Dialogue: 50,0:19:14.76,0:19:17.34,Main-207-,,0,0,0,,{\fade(53,53,220,0,0,0,2580)}Help, help! This way!
+Dialogue: 50,0:19:17.34,0:19:17.89,Main-207-,,0,0,0,,{\fade(220,220,255,0,0,0,550)}Please!
+Dialogue: 50,0:19:20.31,0:19:22.93,Main-207-,,0,0,0,,[SANJI] That old coot...
+Dialogue: 50,0:19:22.93,0:19:26.85,Main-207-,,0,0,0,,He gave up his leg\Nso that I could live!
+Dialogue: 50,0:19:26.85,0:19:29.73,Main-207-,,0,0,0,,[ALL gasping]
+Dialogue: 50,0:19:29.73,0:19:32.82,Main-207-,,0,0,0,,[SANJI grunts]
+Dialogue: 50,0:19:32.82,0:19:35.82,Main-207-,,0,0,0,,There's no way to repay the\Nold geezer for his kindness,
+Dialogue: 50,0:19:35.82,0:19:37.91,Main-207-,,0,0,0,,unless I risk my life for him!
+Dialogue: 50,0:19:43.70,0:19:46.67,Main-207-,,0,0,0,,Why? Why are you standing, Sanji?
+Dialogue: 50,0:19:46.67,0:19:49.58,Main-207-,,0,0,0,,Stay down!
+Dialogue: 50,0:19:49.58,0:19:51.25,Main-207-,,0,0,0,,'Fraid I can't do that.
+Dialogue: 50,0:19:51.25,0:19:53.76,Main-207-,,0,0,0,,It's a little too much like giving up.
+Dialogue: 50,0:19:53.76,0:19:55.22,Main-207-,,0,0,0,,[COOKS gasp]
+Dialogue: 50,0:19:55.22,0:19:57.59,Main-207-,,0,0,0,,Idiot! They'll kill you!
+Dialogue: 50,0:19:57.59,0:20:01.05,Main-207-,,0,0,0,,[LUFFY grunting]
+Dialogue: 50,0:20:01.05,0:20:03.39,Main-207-,,0,0,0,,You little brat!
+Dialogue: 50,0:20:03.39,0:20:06.52,Main-207-,,0,0,0,,Ha! That is so very refined of you!
+Dialogue: 50,0:20:06.52,0:20:11.48,Main-207-,,0,0,0,,{\q2}But, this restaurant will be closing soon,\Nand it'll open again for business...
+Dialogue: 50,0:20:11.48,0:20:12.98,Main-207-,,0,0,0,,... as a pirate ship.
+Dialogue: 50,0:20:12.98,0:20:14.07,Main-207-,,0,0,0,,[LUFFY grunts]
+Dialogue: 50,0:20:14.07,0:20:15.99,Main-207-,,0,0,0,,[LUFFY yells]
+Dialogue: 50,0:20:15.99,0:20:17.03,Main-207-,,0,0,0,,No! Don't!
+Dialogue: 50,0:20:17.03,0:20:18.91,Main-207-,,0,0,0,,Ghin'll shoot the old man!
+Dialogue: 50,0:20:18.91,0:20:20.12,Main-207-,,0,0,0,,[PATTY, CARNE gasp]
+Dialogue: 50,0:20:20.12,0:20:21.62,Main-207-,,0,0,0,,[COOK D] What'd he do?
+Dialogue: 50,0:20:23.70,0:20:26.66,Main-207-,,0,0,0,,{\fad(150,150)}Now, Gum-Gum!
+Dialogue: 50,0:20:26.66,0:20:29.25,Main-207-,,0,0,0,,{\fad(150,0)}Battle-Axe!
 Dialogue: 0,0:04:08.98,0:04:15.74,Title-207-,,0,0,0,,{\blur0.5\fad(728,0)\3c&H1E1E1E&\c&H1E1E1E&\bord2\1a&HFF&\t(686,728,\1a&H00&)}Because of a Dream
 Dialogue: 1,0:04:08.98,0:04:15.74,Title-207-,,0,0,0,,{\blur0.5\fad(728,0)\c&HFAFAFA&\bord0\4a&HFF&}Because of a Dream
 Dialogue: 0,0:04:15.78,0:04:21.66,Captions-207-,,0,0,0,,{\blur0.7\fad(434,774)\an2\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,715)\c&H000000&\3c&H000000&\1a&HFF&\t(393,434,\1a&H00&)\t(5106,5147,\1a&HFF&)}The Orbit\NA Passenger Ship
@@ -412,8 +726,6 @@ Dialogue: 2,0:04:26.66,0:04:31.08,Captions-207-,,0,0,0,,{\blur0.7\fad(482,0)\an8
 Dialogue: 0,0:06:38.25,0:06:40.92,Captions-207-,,0,0,0,,{\blur0.7\fad(482,0)\an8\bord5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,90)\c&H000000&\3c&H000000&\1a&HFF&\t(440,482,\1a&H00&)}"Red Leg" Zeff\NCook Pirates
 Dialogue: 1,0:06:38.25,0:06:40.92,Captions-207-,,0,0,0,,{\blur0.7\fad(482,0)\an8\bord0.5\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,90)\3c&HF9F8FB&\c&HF9F8FB&\1a&HFF&\t(440,482,\1a&H00&)\4a&HFF&}"Red Leg" Zeff\NCook Pirates
 Dialogue: 2,0:06:38.25,0:06:40.92,Captions-207-,,0,0,0,,{\blur0.7\fad(482,0)\an8\bord0\fnDFPGiHi-W7-Strp\fscx85\fscy90\pos(720,90)\c&HF9F8FB&\4a&HFF&}"Red Leg" Zeff\NCook Pirates
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=41}============================SIGNS AND TITLE=========================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=36}===============================CREDITS==============================
 Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord3\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Video Editing
 Dialogue: 1,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord0\4a&HFF&}Video Editing
 Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Galaxy 9000\NMeggo
@@ -450,9 +762,6 @@ Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\
 Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord0\4a&HFF&}Translation
 Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Chloelyy\NDemonRin\NFunimation\NPamkinPinguin\Nrangicus
 Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Chloelyy\NDemonRin\NFunimation\NPamkinPinguin\Nrangicus
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=37}===============================CREDITS==============================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=48}=================================== ENDING ===================================
-Comment: 0,0:20:35.34,0:20:35.36,Ending-Memories,sync,0000,0000,0000,,
 Dialogue: 0,0:20:35.34,0:20:41.58,Ending-Memories,,0000,0000,0000,,{\an5\pos(122.344,1000.500)\fad(200,200)\c&H47A6D8&\bord0\blur0.6\t(200,200,\c&HFFFFFF&)}♪ As
 Dialogue: 1,0:20:35.53,0:20:35.90,Ending-Memories,,0000,0000,0000,,{\an5\pos(122.344,1000.500)\fad(0,123)\bord0\shad0\blur3\c&HFFFFFF&\fscx125\fscy125\t(\fscx100\fscy100)}♪ As
 Dialogue: 0,0:20:35.35,0:20:41.60,Ending-Memories,,0000,0000,0000,,{\an5\pos(203.508,1000.500)\fad(200,200)\c&H47A6D8&\bord0\blur0.6\t(545,545,\c&HFFFFFF&)}a
@@ -687,43 +996,6 @@ Dialogue: 0,0:21:39.01,0:21:44.73,Ending-Memories,,0000,0000,0000,,{\an5\pos(865
 Dialogue: 1,0:21:41.73,0:21:42.58,Ending-Memories,,0000,0000,0000,,{\an5\pos(865.195,1000.500)\fad(0,283)\bord0\shad0\blur3\c&HFFFFFF&\fscx125\fscy125\t(\fscx100\fscy100)}true
 Dialogue: 0,0:21:39.04,0:21:44.75,Ending-Memories,,0000,0000,0000,,{\an5\pos(1014.234,1000.500)\fad(200,200)\c&H47A6D8&\bord0\blur0.6\t(3540,3540,\c&HFFFFFF&)}dream♪
 Dialogue: 1,0:21:42.58,0:21:44.58,Ending-Memories,,0000,0000,0000,,{\an5\pos(1014.234,1000.500)\fad(0,666)\bord0\shad0\blur3\c&HFFFFFF&\fscx125\fscy125\t(\fscx100\fscy100)}dream♪
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=49}=================================== ENDING ===================================
-Dialogue: 0,0:00:01.52,0:00:03.65,OnePaceLyrics,,0,0,0,,Wealth, fame, power...
-Dialogue: 0,0:00:03.65,0:00:07.82,OnePaceLyrics,,0,0,0,,Gold Roger, the King of the Pirates, obtained everything the world has to offer.
-Dialogue: 0,0:00:07.82,0:00:11.66,OnePaceLyrics,,0,0,0,,What he said in his final moments drove countless souls to the seas.
-Dialogue: 0,0:00:11.66,0:00:13.66,OnePaceLyrics,,0,0,0,,You want my treasure?
-Dialogue: 0,0:00:13.66,0:00:15.45,OnePaceLyrics,,0,0,0,,Go ahead.
-Dialogue: 0,0:00:15.45,0:00:16.66,OnePaceLyrics,,0,0,0,,Find it!
-Dialogue: 0,0:00:16.66,0:00:19.25,OnePaceLyrics,,0,0,0,,Everything is right where I left it!
-Dialogue: 0,0:00:21.67,0:00:26.38,OnePaceLyrics,,0,0,0,,People set their sights on the Grand Line in pursuit of their dreams.
-Dialogue: 0,0:00:26.38,0:00:29.63,OnePaceLyrics,,0,0,0,,The world has truly entered the Great Pirate Era!
-Dialogue: 0,0:00:30.39,0:00:35.64,OnePaceLyrics,,0,0,0,,Come aboard and bring along all your hopes and dreams
-Dialogue: 0,0:00:35.85,0:00:41.44,OnePaceLyrics,,0,0,0,,I know together we'll find everything we're looking for
-Dialogue: 0,0:00:41.77,0:00:42.69,OnePaceLyrics,,0,0,0,,One Piece!
-Dialogue: 0,0:00:47.90,0:00:52.70,OnePaceLyrics,,0,0,0,,Compasses? Not for me. Left them all behind
-Dialogue: 0,0:00:53.58,0:00:58.50,OnePaceLyrics,,0,0,0,,I'm headed out to sea, with my heart serving as guide
-Dialogue: 0,0:00:59.33,0:01:04.54,OnePaceLyrics,,0,0,0,,Following the ancient map to the spot marked "X" reveals
-Dialogue: 0,0:01:04.54,0:01:09.76,OnePaceLyrics,,0,0,0,,Yeah, it's only legendary till someone proves it's real
-Dialogue: 0,0:01:11.38,0:01:13.71,OnePaceLyrics,,0,0,0,,When the world's got you down,
-Dialogue: 0,0:01:13.71,0:01:16.85,OnePaceLyrics,,0,0,0,,lean on your crew, they'll turn it around
-Dialogue: 0,0:01:17.18,0:01:22.19,OnePaceLyrics,,0,0,0,,Their biorhythm will carry you through
-Dialogue: 0,0:01:22.40,0:01:24.23,OnePaceLyrics,,0,0,0,,We're gonna make the most of it
-Dialogue: 0,0:01:26.11,0:01:31.40,OnePaceLyrics,,0,0,0,,Come aboard and bring along all your hopes and dreams
-Dialogue: 0,0:01:31.61,0:01:36.99,OnePaceLyrics,,0,0,0,,I know together we'll find everything we're looking for
-Dialogue: 0,0:01:37.33,0:01:40.04,OnePaceLyrics,,0,0,0,,Got some change to my name,
-Dialogue: 0,0:01:40.04,0:01:43.25,OnePaceLyrics,,0,0,0,,and maybe you wanna be my friend?
-Dialogue: 0,0:01:43.54,0:01:48.13,OnePaceLyrics,,0,0,0,,We are, we are on the cruise!
-Dialogue: 0,0:01:48.92,0:01:49.76,OnePaceLyrics,,0,0,0,,WE ARE!
-Dialogue: 0,0:20:35.34,0:20:42.20,OnePaceLyrics,,0,0,0,,As a kid I had a dream of a dazzling treasure
-Dialogue: 0,0:20:42.40,0:20:49.22,OnePaceLyrics,,0,0,0,,I had a map in my head that I knew would lead me
-Dialogue: 0,0:20:49.47,0:20:56.32,OnePaceLyrics,,0,0,0,,Charted a course all on my own so nobody would beat me
-Dialogue: 0,0:20:56.44,0:21:03.58,OnePaceLyrics,,0,0,0,,The promised land was in my hand drew a line in the sand
-Dialogue: 0,0:21:06.28,0:21:08.96,OnePaceLyrics,,0,0,0,,Look where I am
-Dialogue: 0,0:21:11.19,0:21:17.37,OnePaceLyrics,,0,0,0,,My one ambitions slipping right through my hands
-Dialogue: 0,0:21:17.71,0:21:24.64,OnePaceLyrics,,0,0,0,,But if the world ever changes Ill call out your name
-Dialogue: 0,0:21:24.80,0:21:31.72,OnePaceLyrics,,0,0,0,,We could return to a time when our lives were still the same
-Dialogue: 0,0:21:31.85,0:21:38.85,OnePaceLyrics,,0,0,0,,Take me to the place where memories remain
-Dialogue: 0,0:21:38.95,0:21:44.72,OnePaceLyrics,,0,0,0,,Please dont ever let them fade
 [Aegisub Extradata]
 Data: 28,_aegi_folddata,e0;0;2
 Data: 29,_aegi_folddata,e1;0;2

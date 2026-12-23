@@ -22,6 +22,9 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Title,Agency FB,63,&H00FEFEFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,100,0.5,0,1,2,0,2,10,10,10,1
 Style: Credits,FOT-Greco Std B,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,95,100,1,0,1,2.2,0,7,10,10,10,1
 Style: English - OP20,Designosaur,39,&H00FFFFFF,&H00FFFFFF,&H00030303,&H00000000,0,0,0,0,110,100,1,0,1,2.25,0,2,22,22,18,1
+Style: Karaoke,Duality,55,&H00FFFFFF,&H000000FF,&H00E4BA0F,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,10,10,10,1
+Style: Karaoke Gray,Duality,55,&H00FFFFFF,&H000000FF,&H00807C7A,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,10,10,10,1
+Style: Karaoke - Copy - Copy,Duality,55,&H00FFFFFF,&H000000FF,&H00E4BA0F,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,373,0,10,1
 Style: Default,Open Sans Semibold,54,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,2.55,0,2,0,0,42,1
 Style: OP Normal2,International Playboy,54,&H00ECEFEA,&H00C0C0C0,&H00222221,&H82222221,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,11,11,20,0
 Style: Enmedio2,International Playboy,54,&H00B9D1E5,&H00FFFFFF,&H00394143,&H82394143,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,11,11,48,0
@@ -605,3 +608,631 @@ Dialogue: 0,0:06:39.97,0:06:42.77,English - OP20,,0,0,0,,{\be1\fad(200,200)}En l
 Dialogue: 0,0:06:43.39,0:06:45.81,English - OP20,,0,0,0,,{\be1\fad(200,200)}hay un lugar al que quiero ir contigo.
 Dialogue: 0,0:06:45.81,0:06:48.56,English - OP20,,0,0,0,,{\be1\fad(200,200)}Si hay una ruta para llegar allí,
 Dialogue: 0,0:06:48.56,0:06:55.20,English - OP20,,0,0,0,,{\be1\fad(200,200)}ya lo decidimos hace mucho tiempo.
+Dialogue: 1,0:05:23.79,0:05:24.29,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(395,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:24.29,0:05:24.59,Karaoke,,0,0,0,fx,{\an5\pos(395,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:23.83,0:05:24.29,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(395,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:24.29,0:05:24.64,Karaoke,,0,0,0,fx,{\an5\pos(395,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,50,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:23.87,0:05:24.34,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(416,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Ki
+Dialogue: 2,0:05:24.34,0:05:24.84,Karaoke,,0,0,0,fx,{\an5\pos(416,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}Ki
+Dialogue: 1,0:05:23.91,0:05:24.54,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(459,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:05:24.54,0:05:25.23,Karaoke,,0,0,0,fx,{\an5\pos(459,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:05:23.95,0:05:24.93,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(513,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}he
+Dialogue: 2,0:05:24.93,0:05:25.50,Karaoke,,0,0,0,fx,{\an5\pos(513,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,270,\fscx100\fscy100)\bord3\fad(0,300)}he
+Dialogue: 1,0:05:23.99,0:05:25.20,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(564,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:05:25.20,0:05:25.72,Karaoke,,0,0,0,fx,{\an5\pos(564,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:05:24.03,0:05:25.42,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(603,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}o
+Dialogue: 2,0:05:25.42,0:05:26.02,Karaoke,,0,0,0,fx,{\an5\pos(603,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}o
+Dialogue: 1,0:05:24.07,0:05:25.72,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(638,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mo
+Dialogue: 2,0:05:25.72,0:05:26.40,Karaoke,,0,0,0,fx,{\an5\pos(638,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,380,\fscx100\fscy100)\bord3\fad(0,300)}mo
+Dialogue: 1,0:05:24.11,0:05:26.10,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(670,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:05:26.10,0:05:26.56,Karaoke,,0,0,0,fx,{\an5\pos(670,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:05:24.15,0:05:26.26,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(704,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ga
+Dialogue: 2,0:05:26.26,0:05:26.89,Karaoke,,0,0,0,fx,{\an5\pos(704,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}ga
+Dialogue: 1,0:05:24.19,0:05:26.59,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(747,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:05:26.59,0:05:27.19,Karaoke,,0,0,0,fx,{\an5\pos(747,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:05:24.23,0:05:26.89,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(782,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:05:26.89,0:05:27.40,Karaoke,,0,0,0,fx,{\an5\pos(782,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:24.27,0:05:27.10,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(824,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:05:27.10,0:05:27.83,Karaoke,,0,0,0,fx,{\an5\pos(824,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,430,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:24.31,0:05:27.53,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(865,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}tte
+Dialogue: 2,0:05:27.53,0:05:28.21,Karaoke,,0,0,0,fx,{\an5\pos(865,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,380,\fscx100\fscy100)\bord3\fad(0,300)}tte
+Dialogue: 1,0:05:27.43,0:05:27.93,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(376,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:27.93,0:05:28.23,Karaoke,,0,0,0,fx,{\an5\pos(376,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:27.47,0:05:27.93,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(376,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:27.93,0:05:28.30,Karaoke,,0,0,0,fx,{\an5\pos(376,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,70,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:27.51,0:05:28.00,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(399,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Ka
+Dialogue: 2,0:05:28.00,0:05:28.61,Karaoke,,0,0,0,fx,{\an5\pos(399,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,310,\fscx100\fscy100)\bord3\fad(0,300)}Ka
+Dialogue: 1,0:05:27.55,0:05:28.31,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(438,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}gi
+Dialogue: 2,0:05:28.31,0:05:28.94,Karaoke,,0,0,0,fx,{\an5\pos(438,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}gi
+Dialogue: 1,0:05:27.59,0:05:28.64,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(468,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ri
+Dialogue: 2,0:05:28.64,0:05:29.15,Karaoke,,0,0,0,fx,{\an5\pos(468,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}ri
+Dialogue: 1,0:05:27.63,0:05:28.85,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(503,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:05:28.85,0:05:29.49,Karaoke,,0,0,0,fx,{\an5\pos(503,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:27.67,0:05:29.19,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(542,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:05:29.19,0:05:29.73,Karaoke,,0,0,0,fx,{\an5\pos(542,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:05:27.71,0:05:29.43,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(603,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}CHI
+Dialogue: 2,0:05:29.43,0:05:30.00,Karaoke,,0,0,0,fx,{\an5\pos(603,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,270,\fscx100\fscy100)\bord3\fad(0,300)}CHI
+Dialogue: 1,0:05:27.75,0:05:29.70,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(665,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}KA
+Dialogue: 2,0:05:29.70,0:05:30.35,Karaoke,,0,0,0,fx,{\an5\pos(665,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}KA
+Dialogue: 1,0:05:27.79,0:05:30.05,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(721,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}RA
+Dialogue: 2,0:05:30.05,0:05:30.69,Karaoke,,0,0,0,fx,{\an5\pos(721,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}RA
+Dialogue: 1,0:05:27.83,0:05:30.39,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(770,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}u
+Dialogue: 2,0:05:30.39,0:05:30.87,Karaoke,,0,0,0,fx,{\an5\pos(770,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}u
+Dialogue: 1,0:05:27.87,0:05:30.57,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(806,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ma
+Dialogue: 2,0:05:30.57,0:05:31.19,Karaoke,,0,0,0,fx,{\an5\pos(806,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}ma
+Dialogue: 1,0:05:27.91,0:05:30.89,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(849,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}re
+Dialogue: 2,0:05:30.89,0:05:31.52,Karaoke,,0,0,0,fx,{\an5\pos(849,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}re
+Dialogue: 1,0:05:27.95,0:05:31.22,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(885,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:05:31.22,0:05:31.72,Karaoke,,0,0,0,fx,{\an5\pos(885,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:05:30.93,0:05:31.43,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(377,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:31.43,0:05:31.73,Karaoke,,0,0,0,fx,{\an5\pos(377,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:30.97,0:05:31.43,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(377,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:31.43,0:05:31.95,Karaoke,,0,0,0,fx,{\an5\pos(377,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:31.01,0:05:31.65,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(404,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Mo
+Dialogue: 2,0:05:31.65,0:05:32.05,Karaoke,,0,0,0,fx,{\an5\pos(404,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}Mo
+Dialogue: 1,0:05:31.05,0:05:31.75,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(446,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:05:31.75,0:05:32.14,Karaoke,,0,0,0,fx,{\an5\pos(446,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:05:31.09,0:05:31.84,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(487,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}me
+Dialogue: 2,0:05:31.84,0:05:32.37,Karaoke,,0,0,0,fx,{\an5\pos(487,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}me
+Dialogue: 1,0:05:31.13,0:05:32.07,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(531,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:05:32.07,0:05:32.56,Karaoke,,0,0,0,fx,{\an5\pos(531,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:05:31.17,0:05:32.26,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(581,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:05:32.26,0:05:32.92,Karaoke,,0,0,0,fx,{\an5\pos(581,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,360,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:31.21,0:05:32.62,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(619,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:05:32.62,0:05:33.21,Karaoke,,0,0,0,fx,{\an5\pos(619,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,290,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:05:31.25,0:05:32.91,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(656,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ba
+Dialogue: 2,0:05:32.91,0:05:33.44,Karaoke,,0,0,0,fx,{\an5\pos(656,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}ba
+Dialogue: 1,0:05:31.29,0:05:33.14,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(685,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:33.14,0:05:33.65,Karaoke,,0,0,0,fx,{\an5\pos(685,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:31.33,0:05:33.35,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(703,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}do
+Dialogue: 2,0:05:33.35,0:05:33.86,Karaoke,,0,0,0,fx,{\an5\pos(703,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}do
+Dialogue: 1,0:05:31.37,0:05:33.56,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(743,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:05:33.56,0:05:34.07,Karaoke,,0,0,0,fx,{\an5\pos(743,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:05:31.41,0:05:33.77,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(789,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ma
+Dialogue: 2,0:05:33.77,0:05:34.30,Karaoke,,0,0,0,fx,{\an5\pos(789,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}ma
+Dialogue: 1,0:05:31.45,0:05:34.00,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(833,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}de
+Dialogue: 2,0:05:34.00,0:05:34.62,Karaoke,,0,0,0,fx,{\an5\pos(833,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}de
+Dialogue: 1,0:05:31.49,0:05:34.32,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(877,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mo
+Dialogue: 2,0:05:34.32,0:05:34.93,Karaoke,,0,0,0,fx,{\an5\pos(877,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,310,\fscx100\fscy100)\bord3\fad(0,300)}mo
+Dialogue: 1,0:05:34.14,0:05:34.64,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(367,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:34.64,0:05:34.94,Karaoke,,0,0,0,fx,{\an5\pos(367,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:34.18,0:05:34.64,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(367,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:34.64,0:05:35.13,Karaoke,,0,0,0,fx,{\an5\pos(367,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:34.22,0:05:34.83,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(390,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Ka
+Dialogue: 2,0:05:34.83,0:05:35.27,Karaoke,,0,0,0,fx,{\an5\pos(390,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}Ka
+Dialogue: 1,0:05:34.26,0:05:34.97,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(438,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:05:34.97,0:05:35.37,Karaoke,,0,0,0,fx,{\an5\pos(438,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:05:34.30,0:05:35.07,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(480,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:05:35.07,0:05:35.47,Karaoke,,0,0,0,fx,{\an5\pos(480,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:05:34.34,0:05:35.17,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(520,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}nu
+Dialogue: 2,0:05:35.17,0:05:35.59,Karaoke,,0,0,0,fx,{\an5\pos(520,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}nu
+Dialogue: 1,0:05:34.38,0:05:35.29,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(574,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}KI
+Dialogue: 2,0:05:35.29,0:05:35.70,Karaoke,,0,0,0,fx,{\an5\pos(574,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}KI
+Dialogue: 1,0:05:34.42,0:05:35.40,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(621,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ZU
+Dialogue: 2,0:05:35.40,0:05:35.89,Karaoke,,0,0,0,fx,{\an5\pos(621,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}ZU
+Dialogue: 1,0:05:34.46,0:05:35.59,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(675,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}NA
+Dialogue: 2,0:05:35.59,0:05:36.23,Karaoke,,0,0,0,fx,{\an5\pos(675,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}NA
+Dialogue: 1,0:05:34.50,0:05:35.93,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(732,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}fu
+Dialogue: 2,0:05:35.93,0:05:36.45,Karaoke,,0,0,0,fx,{\an5\pos(732,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}fu
+Dialogue: 1,0:05:34.54,0:05:36.15,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(765,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ri
+Dialogue: 2,0:05:36.15,0:05:36.65,Karaoke,,0,0,0,fx,{\an5\pos(765,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}ri
+Dialogue: 1,0:05:34.58,0:05:36.35,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(801,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:05:36.35,0:05:36.78,Karaoke,,0,0,0,fx,{\an5\pos(801,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:34.62,0:05:36.48,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(840,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}za
+Dialogue: 2,0:05:36.48,0:05:37.08,Karaoke,,0,0,0,fx,{\an5\pos(840,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}za
+Dialogue: 1,0:05:34.66,0:05:36.78,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(886,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}sou
+Dialogue: 2,0:05:36.78,0:05:37.49,Karaoke,,0,0,0,fx,{\an5\pos(886,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,410,\fscx100\fscy100)\bord3\fad(0,300)}sou
+Dialogue: 1,0:05:36.67,0:05:37.17,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(535,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:37.17,0:05:37.47,Karaoke,,0,0,0,fx,{\an5\pos(535,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:36.71,0:05:37.17,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(535,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:37.17,0:05:37.50,Karaoke,,0,0,0,fx,{\an5\pos(535,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,30,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:36.75,0:05:37.20,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(564,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}We
+Dialogue: 2,0:05:37.20,0:05:37.82,Karaoke,,0,0,0,fx,{\an5\pos(564,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}We
+Dialogue: 1,0:05:36.79,0:05:37.52,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(630,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}are
+Dialogue: 2,0:05:37.52,0:05:38.15,Karaoke,,0,0,0,fx,{\an5\pos(630,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}are
+Dialogue: 1,0:05:36.83,0:05:37.85,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(706,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}hope
+Dialogue: 2,0:05:37.85,0:05:38.93,Karaoke,,0,0,0,fx,{\an5\pos(706,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,780,\fscx100\fscy100)\bord3\fad(0,300)}hope
+Dialogue: 1,0:05:44.15,0:05:44.65,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(225,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:44.65,0:05:44.95,Karaoke,,0,0,0,fx,{\an5\pos(225,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:44.19,0:05:44.65,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(225,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:44.65,0:05:45.20,Karaoke,,0,0,0,fx,{\an5\pos(225,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,250,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:44.23,0:05:44.90,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(246,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Ki
+Dialogue: 2,0:05:44.90,0:05:45.43,Karaoke,,0,0,0,fx,{\an5\pos(246,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}Ki
+Dialogue: 1,0:05:44.27,0:05:45.13,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(289,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:05:45.13,0:05:45.76,Karaoke,,0,0,0,fx,{\an5\pos(289,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:05:44.31,0:05:45.46,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(337,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:05:45.46,0:05:46.10,Karaoke,,0,0,0,fx,{\an5\pos(337,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:05:44.35,0:05:45.80,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(394,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}hon
+Dialogue: 2,0:05:45.80,0:05:46.29,Karaoke,,0,0,0,fx,{\an5\pos(394,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}hon
+Dialogue: 1,0:05:44.39,0:05:45.99,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(444,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:05:45.99,0:05:46.64,Karaoke,,0,0,0,fx,{\an5\pos(444,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:05:44.43,0:05:46.34,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(491,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}de
+Dialogue: 2,0:05:46.34,0:05:46.92,Karaoke,,0,0,0,fx,{\an5\pos(491,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,280,\fscx100\fscy100)\bord3\fad(0,300)}de
+Dialogue: 1,0:05:44.47,0:05:46.62,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(540,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:05:46.62,0:05:47.14,Karaoke,,0,0,0,fx,{\an5\pos(540,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:05:44.51,0:05:46.84,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(581,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:05:46.84,0:05:47.47,Karaoke,,0,0,0,fx,{\an5\pos(581,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:05:44.55,0:05:47.17,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(620,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ro
+Dialogue: 2,0:05:47.17,0:05:47.82,Karaoke,,0,0,0,fx,{\an5\pos(620,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}ro
+Dialogue: 1,0:05:44.59,0:05:47.52,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(668,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}bu
+Dialogue: 2,0:05:47.52,0:05:47.91,Karaoke,,0,0,0,fx,{\an5\pos(668,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}bu
+Dialogue: 1,0:05:44.63,0:05:47.61,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(712,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}tsu
+Dialogue: 2,0:05:47.61,0:05:48.01,Karaoke,,0,0,0,fx,{\an5\pos(712,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}tsu
+Dialogue: 1,0:05:44.67,0:05:47.71,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(757,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ke
+Dialogue: 2,0:05:47.71,0:05:48.31,Karaoke,,0,0,0,fx,{\an5\pos(757,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}ke
+Dialogue: 1,0:05:44.71,0:05:48.01,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(786,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}a
+Dialogue: 2,0:05:48.01,0:05:48.65,Karaoke,,0,0,0,fx,{\an5\pos(786,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}a
+Dialogue: 1,0:05:44.75,0:05:48.35,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(816,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}tta
+Dialogue: 2,0:05:48.35,0:05:48.86,Karaoke,,0,0,0,fx,{\an5\pos(816,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}tta
+Dialogue: 1,0:05:44.79,0:05:48.56,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(865,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}yo
+Dialogue: 2,0:05:48.56,0:05:49.31,Karaoke,,0,0,0,fx,{\an5\pos(865,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,450,\fscx100\fscy100)\bord3\fad(0,300)}yo
+Dialogue: 1,0:05:44.83,0:05:49.01,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(902,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ro
+Dialogue: 2,0:05:49.01,0:05:49.49,Karaoke,,0,0,0,fx,{\an5\pos(902,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}ro
+Dialogue: 1,0:05:44.87,0:05:49.19,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(940,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:05:49.19,0:05:49.95,Karaoke,,0,0,0,fx,{\an5\pos(940,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,460,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:05:44.91,0:05:49.65,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(977,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}bi
+Dialogue: 2,0:05:49.65,0:05:50.15,Karaoke,,0,0,0,fx,{\an5\pos(977,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}bi
+Dialogue: 1,0:05:44.95,0:05:49.85,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(1029,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mo
+Dialogue: 2,0:05:49.85,0:05:51.83,Karaoke,,0,0,0,fx,{\an5\pos(1029,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,1680,\fscx100\fscy100)\bord3\fad(0,300)}mo
+Dialogue: 1,0:05:51.02,0:05:51.52,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(197,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:51.52,0:05:51.82,Karaoke,,0,0,0,fx,{\an5\pos(197,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:51.06,0:05:51.52,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(197,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:51.52,0:05:52.06,Karaoke,,0,0,0,fx,{\an5\pos(197,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:51.10,0:05:51.76,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(227,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Wa
+Dialogue: 2,0:05:51.76,0:05:52.29,Karaoke,,0,0,0,fx,{\an5\pos(227,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}Wa
+Dialogue: 1,0:05:51.14,0:05:51.99,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(274,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:05:51.99,0:05:52.62,Karaoke,,0,0,0,fx,{\an5\pos(274,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:05:51.18,0:05:52.32,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(298,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:05:52.32,0:05:52.92,Karaoke,,0,0,0,fx,{\an5\pos(298,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:05:51.22,0:05:52.62,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(335,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:05:52.62,0:05:53.02,Karaoke,,0,0,0,fx,{\an5\pos(335,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:05:51.26,0:05:52.72,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(373,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ro
+Dialogue: 2,0:05:52.72,0:05:53.13,Karaoke,,0,0,0,fx,{\an5\pos(373,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}ro
+Dialogue: 1,0:05:51.30,0:05:52.83,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(408,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ge
+Dialogue: 2,0:05:52.83,0:05:53.46,Karaoke,,0,0,0,fx,{\an5\pos(408,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}ge
+Dialogue: 1,0:05:51.34,0:05:53.16,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(440,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:05:53.16,0:05:53.81,Karaoke,,0,0,0,fx,{\an5\pos(440,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:05:51.38,0:05:53.51,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(494,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}NA
+Dialogue: 2,0:05:53.51,0:05:54.01,Karaoke,,0,0,0,fx,{\an5\pos(494,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}NA
+Dialogue: 1,0:05:51.42,0:05:53.71,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(550,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}MI
+Dialogue: 2,0:05:53.71,0:05:54.33,Karaoke,,0,0,0,fx,{\an5\pos(550,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}MI
+Dialogue: 1,0:05:51.46,0:05:54.03,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(603,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}DA
+Dialogue: 2,0:05:54.03,0:05:54.65,Karaoke,,0,0,0,fx,{\an5\pos(603,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}DA
+Dialogue: 1,0:05:51.50,0:05:54.35,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(661,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:05:54.35,0:05:54.76,Karaoke,,0,0,0,fx,{\an5\pos(661,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:51.54,0:05:54.46,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(706,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:05:54.46,0:05:54.84,Karaoke,,0,0,0,fx,{\an5\pos(706,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,80,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:05:51.58,0:05:54.54,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(751,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:05:54.54,0:05:55.09,Karaoke,,0,0,0,fx,{\an5\pos(751,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,250,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:51.62,0:05:54.79,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(798,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:05:54.79,0:05:55.51,Karaoke,,0,0,0,fx,{\an5\pos(798,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:05:51.66,0:05:55.21,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(838,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:05:55.21,0:05:55.59,Karaoke,,0,0,0,fx,{\an5\pos(838,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,80,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:05:51.70,0:05:55.29,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(880,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}se
+Dialogue: 2,0:05:55.29,0:05:56.07,Karaoke,,0,0,0,fx,{\an5\pos(880,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,480,\fscx100\fscy100)\bord3\fad(0,300)}se
+Dialogue: 1,0:05:51.74,0:05:55.77,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(921,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}tsu
+Dialogue: 2,0:05:55.77,0:05:56.37,Karaoke,,0,0,0,fx,{\an5\pos(921,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}tsu
+Dialogue: 1,0:05:51.78,0:05:56.07,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(966,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:05:56.07,0:05:56.70,Karaoke,,0,0,0,fx,{\an5\pos(966,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:51.82,0:05:56.40,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(1004,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}sa
+Dialogue: 2,0:05:56.40,0:05:57.00,Karaoke,,0,0,0,fx,{\an5\pos(1004,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}sa
+Dialogue: 1,0:05:51.86,0:05:56.70,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(1057,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mo
+Dialogue: 2,0:05:56.70,0:05:59.12,Karaoke,,0,0,0,fx,{\an5\pos(1057,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,2120,\fscx100\fscy100)\bord3\fad(0,300)}mo
+Dialogue: 1,0:05:58.33,0:05:58.83,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(356,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:58.83,0:05:59.13,Karaoke Gray,,0,0,0,fx,{\an5\pos(356,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:58.37,0:05:58.83,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(356,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:05:58.83,0:05:59.49,Karaoke Gray,,0,0,0,fx,{\an5\pos(356,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,360,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:05:58.41,0:05:59.19,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(387,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Tsu
+Dialogue: 2,0:05:59.19,0:06:00.01,Karaoke Gray,,0,0,0,fx,{\an5\pos(387,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,520,\fscx100\fscy100)\bord3\fad(0,300)}Tsu
+Dialogue: 1,0:05:58.45,0:05:59.71,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(439,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:05:59.71,0:06:00.43,Karaoke Gray,,0,0,0,fx,{\an5\pos(439,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:58.49,0:06:00.13,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(474,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}gi
+Dialogue: 2,0:06:00.13,0:06:00.86,Karaoke Gray,,0,0,0,fx,{\an5\pos(474,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,430,\fscx100\fscy100)\bord3\fad(0,300)}gi
+Dialogue: 1,0:05:58.53,0:06:00.56,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(509,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}a
+Dialogue: 2,0:06:00.56,0:06:01.28,Karaoke Gray,,0,0,0,fx,{\an5\pos(509,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}a
+Dialogue: 1,0:05:58.57,0:06:00.98,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(542,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:06:00.98,0:06:01.56,Karaoke Gray,,0,0,0,fx,{\an5\pos(542,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,280,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:05:58.61,0:06:01.26,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(584,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}se
+Dialogue: 2,0:06:01.26,0:06:02.14,Karaoke Gray,,0,0,0,fx,{\an5\pos(584,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,580,\fscx100\fscy100)\bord3\fad(0,300)}se
+Dialogue: 1,0:05:58.65,0:06:01.84,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(615,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:01.84,0:06:02.58,Karaoke Gray,,0,0,0,fx,{\an5\pos(615,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,440,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:05:58.69,0:06:02.28,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(660,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:02.28,0:06:02.92,Karaoke Gray,,0,0,0,fx,{\an5\pos(660,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:58.73,0:06:02.62,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(699,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ze
+Dialogue: 2,0:06:02.62,0:06:03.21,Karaoke Gray,,0,0,0,fx,{\an5\pos(699,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,290,\fscx100\fscy100)\bord3\fad(0,300)}ze
+Dialogue: 1,0:05:58.77,0:06:02.91,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(749,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:02.91,0:06:03.63,Karaoke Gray,,0,0,0,fx,{\an5\pos(749,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:05:58.81,0:06:03.33,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(800,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:06:03.33,0:06:03.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(800,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,250,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:05:58.85,0:06:03.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(841,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:03.58,0:06:05.14,Karaoke Gray,,0,0,0,fx,{\an5\pos(841,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1260,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:05:58.89,0:06:04.84,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(898,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Ah
+Dialogue: 2,0:06:04.84,0:06:05.97,Karaoke Gray,,0,0,0,fx,{\an5\pos(898,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,830,\fscx100\fscy100)\bord3\fad(0,300)}Ah
+Dialogue: 1,0:06:05.17,0:06:05.67,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(382,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:05.67,0:06:05.97,Karaoke,,0,0,0,fx,{\an5\pos(382,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:05.21,0:06:05.67,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(382,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:05.67,0:06:06.36,Karaoke,,0,0,0,fx,{\an5\pos(382,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:05.25,0:06:06.06,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(405,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Ha
+Dialogue: 2,0:06:06.06,0:06:06.84,Karaoke,,0,0,0,fx,{\an5\pos(405,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,480,\fscx100\fscy100)\bord3\fad(0,300)}Ha
+Dialogue: 1,0:06:05.29,0:06:06.54,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(443,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:06.54,0:06:07.29,Karaoke,,0,0,0,fx,{\an5\pos(443,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,450,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:05.33,0:06:06.99,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(483,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}me
+Dialogue: 2,0:06:06.99,0:06:07.73,Karaoke,,0,0,0,fx,{\an5\pos(483,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,440,\fscx100\fscy100)\bord3\fad(0,300)}me
+Dialogue: 1,0:06:05.37,0:06:07.43,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(515,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:07.43,0:06:08.15,Karaoke,,0,0,0,fx,{\an5\pos(515,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:05.41,0:06:07.85,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(535,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:07.85,0:06:08.52,Karaoke,,0,0,0,fx,{\an5\pos(535,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,370,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:05.45,0:06:08.22,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(556,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:08.22,0:06:08.61,Karaoke,,0,0,0,fx,{\an5\pos(556,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:05.49,0:06:08.31,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(581,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:06:08.31,0:06:09.00,Karaoke,,0,0,0,fx,{\an5\pos(581,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:06:05.53,0:06:08.70,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(630,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}yo
+Dialogue: 2,0:06:08.70,0:06:10.45,Karaoke,,0,0,0,fx,{\an5\pos(630,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,1450,\fscx100\fscy100)\bord3\fad(0,300)}yo
+Dialogue: 1,0:06:05.57,0:06:10.15,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(659,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:10.15,0:06:10.94,Karaoke,,0,0,0,fx,{\an5\pos(659,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,490,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:05.61,0:06:10.64,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(674,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:10.64,0:06:11.03,Karaoke,,0,0,0,fx,{\an5\pos(674,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:05.65,0:06:10.73,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(709,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:10.73,0:06:11.15,Karaoke,,0,0,0,fx,{\an5\pos(709,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:05.69,0:06:10.85,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(751,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ku
+Dialogue: 2,0:06:10.85,0:06:11.57,Karaoke,,0,0,0,fx,{\an5\pos(751,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}ku
+Dialogue: 1,0:06:05.73,0:06:11.27,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(798,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:11.27,0:06:11.76,Karaoke,,0,0,0,fx,{\an5\pos(798,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:05.77,0:06:11.46,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(834,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:11.46,0:06:12.20,Karaoke,,0,0,0,fx,{\an5\pos(834,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,440,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:05.81,0:06:11.90,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(876,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ku
+Dialogue: 2,0:06:11.90,0:06:12.73,Karaoke,,0,0,0,fx,{\an5\pos(876,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,530,\fscx100\fscy100)\bord3\fad(0,300)}ku
+Dialogue: 1,0:06:11.94,0:06:12.44,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(354,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:12.44,0:06:12.74,Karaoke Gray,,0,0,0,fx,{\an5\pos(354,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:11.98,0:06:12.44,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(354,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:12.44,0:06:12.87,Karaoke Gray,,0,0,0,fx,{\an5\pos(354,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:12.02,0:06:12.57,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(396,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Why
+Dialogue: 2,0:06:12.57,0:06:13.20,Karaoke Gray,,0,0,0,fx,{\an5\pos(396,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}Why
+Dialogue: 1,0:06:12.06,0:06:12.90,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(465,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}sa
+Dialogue: 2,0:06:12.90,0:06:13.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(465,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}sa
+Dialogue: 1,0:06:12.10,0:06:13.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(500,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ga
+Dialogue: 2,0:06:13.14,0:06:13.56,Karaoke Gray,,0,0,0,fx,{\an5\pos(500,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}ga
+Dialogue: 1,0:06:12.14,0:06:13.26,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(537,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}su
+Dialogue: 2,0:06:13.26,0:06:13.73,Karaoke Gray,,0,0,0,fx,{\an5\pos(537,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}su
+Dialogue: 1,0:06:12.18,0:06:13.43,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(586,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:06:13.43,0:06:13.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(586,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:06:12.22,0:06:13.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(621,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:06:13.58,0:06:13.99,Karaoke Gray,,0,0,0,fx,{\an5\pos(621,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:06:12.26,0:06:13.69,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(670,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}wo
+Dialogue: 2,0:06:13.69,0:06:14.15,Karaoke Gray,,0,0,0,fx,{\an5\pos(670,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}wo
+Dialogue: 1,0:06:12.30,0:06:13.85,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(714,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}a
+Dialogue: 2,0:06:13.85,0:06:14.30,Karaoke Gray,,0,0,0,fx,{\an5\pos(714,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}a
+Dialogue: 1,0:06:12.34,0:06:14.00,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(741,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:06:14.00,0:06:14.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(741,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:06:12.38,0:06:14.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(777,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:06:14.14,0:06:14.58,Karaoke Gray,,0,0,0,fx,{\an5\pos(777,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:06:12.42,0:06:14.28,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(820,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}me
+Dialogue: 2,0:06:14.28,0:06:14.72,Karaoke Gray,,0,0,0,fx,{\an5\pos(820,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}me
+Dialogue: 1,0:06:12.46,0:06:14.42,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(860,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:14.42,0:06:14.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(860,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:12.50,0:06:14.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(906,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:14.58,0:06:15.91,Karaoke Gray,,0,0,0,fx,{\an5\pos(906,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1030,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:15.11,0:06:15.61,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(370,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:15.61,0:06:15.91,Karaoke Gray,,0,0,0,fx,{\an5\pos(370,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:15.15,0:06:15.61,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(370,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:15.61,0:06:16.29,Karaoke Gray,,0,0,0,fx,{\an5\pos(370,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,380,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:15.19,0:06:15.99,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(412,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Why
+Dialogue: 2,0:06:15.99,0:06:16.68,Karaoke Gray,,0,0,0,fx,{\an5\pos(412,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}Why
+Dialogue: 1,0:06:15.23,0:06:16.38,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(482,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}hi
+Dialogue: 2,0:06:16.38,0:06:16.86,Karaoke Gray,,0,0,0,fx,{\an5\pos(482,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}hi
+Dialogue: 1,0:06:15.27,0:06:16.56,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(514,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:06:16.56,0:06:17.01,Karaoke Gray,,0,0,0,fx,{\an5\pos(514,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:06:15.31,0:06:16.71,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(544,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ri
+Dialogue: 2,0:06:16.71,0:06:17.17,Karaoke Gray,,0,0,0,fx,{\an5\pos(544,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}ri
+Dialogue: 1,0:06:15.35,0:06:16.87,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(584,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:16.87,0:06:17.31,Karaoke Gray,,0,0,0,fx,{\an5\pos(584,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:15.39,0:06:17.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(613,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:17.01,0:06:17.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(613,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:15.43,0:06:17.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(649,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:17.14,0:06:17.60,Karaoke Gray,,0,0,0,fx,{\an5\pos(649,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:15.47,0:06:17.30,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(676,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:17.30,0:06:17.72,Karaoke Gray,,0,0,0,fx,{\an5\pos(676,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:15.51,0:06:17.42,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(716,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}tsu
+Dialogue: 2,0:06:17.42,0:06:17.85,Karaoke Gray,,0,0,0,fx,{\an5\pos(716,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}tsu
+Dialogue: 1,0:06:15.55,0:06:17.55,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(760,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}zu
+Dialogue: 2,0:06:17.55,0:06:18.02,Karaoke Gray,,0,0,0,fx,{\an5\pos(760,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}zu
+Dialogue: 1,0:06:15.59,0:06:17.72,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(801,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ke
+Dialogue: 2,0:06:17.72,0:06:18.19,Karaoke Gray,,0,0,0,fx,{\an5\pos(801,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}ke
+Dialogue: 1,0:06:15.63,0:06:17.89,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(840,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:06:17.89,0:06:18.32,Karaoke Gray,,0,0,0,fx,{\an5\pos(840,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:06:15.67,0:06:18.02,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(890,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:18.02,0:06:19.33,Karaoke Gray,,0,0,0,fx,{\an5\pos(890,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1010,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:18.52,0:06:19.02,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(362,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:19.02,0:06:19.32,Karaoke Gray,,0,0,0,fx,{\an5\pos(362,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:18.56,0:06:19.02,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(362,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:19.02,0:06:19.73,Karaoke Gray,,0,0,0,fx,{\an5\pos(362,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,410,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:18.60,0:06:19.43,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(395,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Nee
+Dialogue: 2,0:06:19.43,0:06:20.15,Karaoke Gray,,0,0,0,fx,{\an5\pos(395,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,420,\fscx100\fscy100)\bord3\fad(0,300)}Nee
+Dialogue: 1,0:06:18.64,0:06:19.85,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(468,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}don
+Dialogue: 2,0:06:19.85,0:06:20.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(468,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,290,\fscx100\fscy100)\bord3\fad(0,300)}don
+Dialogue: 1,0:06:18.68,0:06:20.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(519,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:06:20.14,0:06:20.58,Karaoke Gray,,0,0,0,fx,{\an5\pos(519,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:06:18.72,0:06:20.28,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(573,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:20.28,0:06:20.71,Karaoke Gray,,0,0,0,fx,{\an5\pos(573,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:18.76,0:06:20.41,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(613,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:06:20.41,0:06:20.87,Karaoke Gray,,0,0,0,fx,{\an5\pos(613,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:06:18.80,0:06:20.57,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(637,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:20.57,0:06:21.00,Karaoke Gray,,0,0,0,fx,{\an5\pos(637,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:18.84,0:06:20.70,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(674,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:20.70,0:06:21.18,Karaoke Gray,,0,0,0,fx,{\an5\pos(674,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:18.88,0:06:20.88,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(717,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ku
+Dialogue: 2,0:06:20.88,0:06:21.28,Karaoke Gray,,0,0,0,fx,{\an5\pos(717,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}ku
+Dialogue: 1,0:06:18.92,0:06:20.98,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(757,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}go
+Dialogue: 2,0:06:20.98,0:06:21.39,Karaoke Gray,,0,0,0,fx,{\an5\pos(757,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}go
+Dialogue: 1,0:06:18.96,0:06:21.09,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(811,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:06:21.09,0:06:21.57,Karaoke Gray,,0,0,0,fx,{\an5\pos(811,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:06:19.00,0:06:21.27,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(851,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:21.27,0:06:21.75,Karaoke Gray,,0,0,0,fx,{\an5\pos(851,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:19.04,0:06:21.45,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(897,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:21.45,0:06:22.20,Karaoke Gray,,0,0,0,fx,{\an5\pos(897,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,450,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:21.42,0:06:21.92,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(405,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:21.92,0:06:22.22,Karaoke Gray,,0,0,0,fx,{\an5\pos(405,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:21.46,0:06:21.92,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(405,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:21.92,0:06:22.52,Karaoke Gray,,0,0,0,fx,{\an5\pos(405,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:21.50,0:06:22.22,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(430,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Yu
+Dialogue: 2,0:06:22.22,0:06:22.73,Karaoke Gray,,0,0,0,fx,{\an5\pos(430,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}Yu
+Dialogue: 1,0:06:21.54,0:06:22.43,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(479,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}me
+Dialogue: 2,0:06:22.43,0:06:22.95,Karaoke Gray,,0,0,0,fx,{\an5\pos(479,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}me
+Dialogue: 1,0:06:21.58,0:06:22.65,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(540,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:06:22.65,0:06:23.15,Karaoke Gray,,0,0,0,fx,{\an5\pos(540,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:06:21.62,0:06:22.85,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(610,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mou
+Dialogue: 2,0:06:22.85,0:06:23.60,Karaoke Gray,,0,0,0,fx,{\an5\pos(610,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,450,\fscx100\fscy100)\bord3\fad(0,300)}mou
+Dialogue: 1,0:06:21.66,0:06:23.30,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(671,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:23.30,0:06:23.82,Karaoke Gray,,0,0,0,fx,{\an5\pos(671,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:21.70,0:06:23.52,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(713,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ni
+Dialogue: 2,0:06:23.52,0:06:23.94,Karaoke Gray,,0,0,0,fx,{\an5\pos(713,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}ni
+Dialogue: 1,0:06:21.74,0:06:23.64,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(768,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:06:23.64,0:06:24.23,Karaoke Gray,,0,0,0,fx,{\an5\pos(768,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,290,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:06:21.78,0:06:23.93,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(808,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:23.93,0:06:24.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(808,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:21.82,0:06:24.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(854,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:24.14,0:06:25.93,Karaoke Gray,,0,0,0,fx,{\an5\pos(854,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1490,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:25.32,0:06:25.82,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(367,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:25.82,0:06:26.12,Karaoke,,0,0,0,fx,{\an5\pos(367,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:25.36,0:06:25.82,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(367,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:25.82,0:06:26.37,Karaoke,,0,0,0,fx,{\an5\pos(367,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,250,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:25.40,0:06:26.07,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(394,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Me
+Dialogue: 2,0:06:26.07,0:06:26.60,Karaoke,,0,0,0,fx,{\an5\pos(394,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}Me
+Dialogue: 1,0:06:25.44,0:06:26.30,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(456,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}wo
+Dialogue: 2,0:06:26.30,0:06:26.92,Karaoke,,0,0,0,fx,{\an5\pos(456,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}wo
+Dialogue: 1,0:06:25.48,0:06:26.62,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(505,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:06:26.62,0:06:27.16,Karaoke,,0,0,0,fx,{\an5\pos(505,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:06:25.52,0:06:26.86,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(532,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ji
+Dialogue: 2,0:06:26.86,0:06:27.43,Karaoke,,0,0,0,fx,{\an5\pos(532,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,270,\fscx100\fscy100)\bord3\fad(0,300)}ji
+Dialogue: 1,0:06:25.56,0:06:27.13,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(558,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:27.13,0:06:27.75,Karaoke,,0,0,0,fx,{\an5\pos(558,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:25.60,0:06:27.45,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(606,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:27.45,0:06:28.08,Karaoke,,0,0,0,fx,{\an5\pos(606,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:25.64,0:06:27.78,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(652,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:27.78,0:06:28.30,Karaoke,,0,0,0,fx,{\an5\pos(652,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:25.68,0:06:28.00,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(709,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}wo
+Dialogue: 2,0:06:28.00,0:06:28.53,Karaoke,,0,0,0,fx,{\an5\pos(709,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}wo
+Dialogue: 1,0:06:25.72,0:06:28.23,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(762,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}su
+Dialogue: 2,0:06:28.23,0:06:28.92,Karaoke,,0,0,0,fx,{\an5\pos(762,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}su
+Dialogue: 1,0:06:25.76,0:06:28.62,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(806,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ma
+Dialogue: 2,0:06:28.62,0:06:29.05,Karaoke,,0,0,0,fx,{\an5\pos(806,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ma
+Dialogue: 1,0:06:25.80,0:06:28.75,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(858,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:06:28.75,0:06:29.57,Karaoke,,0,0,0,fx,{\an5\pos(858,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,520,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:06:25.84,0:06:29.27,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(899,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:29.27,0:06:29.88,Karaoke,,0,0,0,fx,{\an5\pos(899,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,310,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:29.19,0:06:29.69,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(374,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:29.69,0:06:29.99,Karaoke,,0,0,0,fx,{\an5\pos(374,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:29.23,0:06:29.69,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(374,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:29.69,0:06:30.02,Karaoke,,0,0,0,fx,{\an5\pos(374,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,30,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:29.27,0:06:29.72,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(395,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}Sa
+Dialogue: 2,0:06:29.72,0:06:30.35,Karaoke,,0,0,0,fx,{\an5\pos(395,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}Sa
+Dialogue: 1,0:06:29.31,0:06:30.05,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(433,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ga
+Dialogue: 2,0:06:30.05,0:06:30.59,Karaoke,,0,0,0,fx,{\an5\pos(433,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}ga
+Dialogue: 1,0:06:29.35,0:06:30.29,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(477,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:06:30.29,0:06:30.89,Karaoke,,0,0,0,fx,{\an5\pos(477,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:06:29.39,0:06:30.59,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(532,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}da
+Dialogue: 2,0:06:30.59,0:06:31.14,Karaoke,,0,0,0,fx,{\an5\pos(532,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,250,\fscx100\fscy100)\bord3\fad(0,300)}da
+Dialogue: 1,0:06:29.43,0:06:30.84,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(578,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}sou
+Dialogue: 2,0:06:30.84,0:06:31.53,Karaoke,,0,0,0,fx,{\an5\pos(578,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,390,\fscx100\fscy100)\bord3\fad(0,300)}sou
+Dialogue: 1,0:06:29.47,0:06:31.23,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(633,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:06:31.23,0:06:31.75,Karaoke,,0,0,0,fx,{\an5\pos(633,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:06:29.51,0:06:31.45,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(674,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:31.45,0:06:32.07,Karaoke,,0,0,0,fx,{\an5\pos(674,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,320,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:29.55,0:06:31.77,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(728,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:31.77,0:06:32.35,Karaoke,,0,0,0,fx,{\an5\pos(728,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,280,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:29.59,0:06:32.05,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(779,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:06:32.05,0:06:32.61,Karaoke,,0,0,0,fx,{\an5\pos(779,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:06:29.63,0:06:32.31,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(815,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:32.31,0:06:33.04,Karaoke,,0,0,0,fx,{\an5\pos(815,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,430,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:29.67,0:06:32.74,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(838,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}e
+Dialogue: 2,0:06:32.74,0:06:33.25,Karaoke,,0,0,0,fx,{\an5\pos(838,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}e
+Dialogue: 1,0:06:29.71,0:06:32.95,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(882,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}wo
+Dialogue: 2,0:06:32.95,0:06:33.59,Karaoke,,0,0,0,fx,{\an5\pos(882,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}wo
+Dialogue: 1,0:06:32.63,0:06:33.13,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(356,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:33.13,0:06:33.43,Karaoke Gray,,0,0,0,fx,{\an5\pos(356,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:32.67,0:06:33.13,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(356,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:33.13,0:06:33.67,Karaoke Gray,,0,0,0,fx,{\an5\pos(356,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,240,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:32.71,0:06:33.37,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(381,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Mi
+Dialogue: 2,0:06:33.37,0:06:33.76,Karaoke Gray,,0,0,0,fx,{\an5\pos(381,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}Mi
+Dialogue: 1,0:06:32.75,0:06:33.46,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(432,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}chi
+Dialogue: 2,0:06:33.46,0:06:33.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(432,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}chi
+Dialogue: 1,0:06:32.79,0:06:33.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(493,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:06:33.58,0:06:34.10,Karaoke Gray,,0,0,0,fx,{\an5\pos(493,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:06:32.83,0:06:33.80,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(549,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:33.80,0:06:34.29,Karaoke Gray,,0,0,0,fx,{\an5\pos(549,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:32.87,0:06:33.99,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(590,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:06:33.99,0:06:34.62,Karaoke Gray,,0,0,0,fx,{\an5\pos(590,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:06:32.91,0:06:34.32,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(628,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ra
+Dialogue: 2,0:06:34.32,0:06:34.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(628,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}ra
+Dialogue: 1,0:06:32.95,0:06:34.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(666,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}zu
+Dialogue: 2,0:06:34.58,0:06:35.31,Karaoke Gray,,0,0,0,fx,{\an5\pos(666,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,430,\fscx100\fscy100)\bord3\fad(0,300)}zu
+Dialogue: 1,0:06:32.99,0:06:35.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(720,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}tsu
+Dialogue: 2,0:06:35.01,0:06:35.50,Karaoke Gray,,0,0,0,fx,{\an5\pos(720,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}tsu
+Dialogue: 1,0:06:33.03,0:06:35.20,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(764,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}zu
+Dialogue: 2,0:06:35.20,0:06:35.71,Karaoke Gray,,0,0,0,fx,{\an5\pos(764,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}zu
+Dialogue: 1,0:06:33.07,0:06:35.41,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(790,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:35.41,0:06:35.79,Karaoke Gray,,0,0,0,fx,{\an5\pos(790,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,80,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:33.11,0:06:35.49,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(811,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:35.49,0:06:35.97,Karaoke Gray,,0,0,0,fx,{\an5\pos(811,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:33.15,0:06:35.67,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(831,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:35.67,0:06:36.05,Karaoke Gray,,0,0,0,fx,{\an5\pos(831,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,80,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:33.19,0:06:35.75,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(857,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:06:35.75,0:06:36.31,Karaoke Gray,,0,0,0,fx,{\an5\pos(857,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:06:33.23,0:06:36.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(905,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}yo
+Dialogue: 2,0:06:36.01,0:06:36.64,Karaoke Gray,,0,0,0,fx,{\an5\pos(905,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,330,\fscx100\fscy100)\bord3\fad(0,300)}yo
+Dialogue: 1,0:06:35.83,0:06:36.33,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(394,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:36.33,0:06:36.63,Karaoke Gray,,0,0,0,fx,{\an5\pos(394,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:35.87,0:06:36.33,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(394,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:36.33,0:06:36.86,Karaoke Gray,,0,0,0,fx,{\an5\pos(394,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:35.91,0:06:36.56,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(422,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Ma
+Dialogue: 2,0:06:36.56,0:06:36.97,Karaoke Gray,,0,0,0,fx,{\an5\pos(422,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}Ma
+Dialogue: 1,0:06:35.95,0:06:36.67,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(468,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}da
+Dialogue: 2,0:06:36.67,0:06:37.08,Karaoke Gray,,0,0,0,fx,{\an5\pos(468,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}da
+Dialogue: 1,0:06:35.99,0:06:36.78,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(520,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:36.78,0:06:37.15,Karaoke Gray,,0,0,0,fx,{\an5\pos(520,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,70,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:36.03,0:06:36.85,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(557,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:36.85,0:06:37.29,Karaoke Gray,,0,0,0,fx,{\an5\pos(557,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:36.07,0:06:36.99,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(593,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ko
+Dialogue: 2,0:06:36.99,0:06:37.39,Karaoke Gray,,0,0,0,fx,{\an5\pos(593,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}ko
+Dialogue: 1,0:06:36.11,0:06:37.09,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(628,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:06:37.09,0:06:37.61,Karaoke Gray,,0,0,0,fx,{\an5\pos(628,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:06:36.15,0:06:37.31,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(674,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:37.31,0:06:37.95,Karaoke Gray,,0,0,0,fx,{\an5\pos(674,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,340,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:36.19,0:06:37.65,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(725,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}na
+Dialogue: 2,0:06:37.65,0:06:38.13,Karaoke Gray,,0,0,0,fx,{\an5\pos(725,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}na
+Dialogue: 1,0:06:36.23,0:06:37.83,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(752,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:37.83,0:06:38.35,Karaoke Gray,,0,0,0,fx,{\an5\pos(752,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:36.27,0:06:38.05,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(779,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}u
+Dialogue: 2,0:06:38.05,0:06:38.56,Karaoke Gray,,0,0,0,fx,{\an5\pos(779,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}u
+Dialogue: 1,0:06:36.31,0:06:38.26,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(812,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:38.26,0:06:38.91,Karaoke Gray,,0,0,0,fx,{\an5\pos(812,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:36.35,0:06:38.61,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(865,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}he
+Dialogue: 2,0:06:38.61,0:06:39.17,Karaoke Gray,,0,0,0,fx,{\an5\pos(865,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}he
+Dialogue: 1,0:06:37.96,0:06:37.96,Karaoke - Copy - Copy,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(768,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:37.96,0:06:38.26,Karaoke - Copy - Copy,,0,0,0,fx,{\an5\pos(768,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:37.96,0:06:37.96,Karaoke - Copy - Copy,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(768,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:37.96,0:06:38.35,Karaoke - Copy - Copy,,0,0,0,fx,{\an5\pos(768,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:37.96,0:06:38.05,Karaoke - Copy - Copy,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(778,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}u
+Dialogue: 2,0:06:38.05,0:06:38.56,Karaoke - Copy - Copy,,0,0,0,fx,{\an5\pos(778,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}u
+Dialogue: 1,0:06:37.96,0:06:38.26,Karaoke - Copy - Copy,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(811,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:38.26,0:06:38.91,Karaoke - Copy - Copy,,0,0,0,fx,{\an5\pos(811,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:37.96,0:06:38.61,Karaoke - Copy - Copy,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(865,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}he
+Dialogue: 2,0:06:38.61,0:06:39.17,Karaoke - Copy - Copy,,0,0,0,fx,{\an5\pos(865,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}he
+Dialogue: 1,0:06:38.37,0:06:38.87,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(535,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:38.87,0:06:39.17,Karaoke,,0,0,0,fx,{\an5\pos(535,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:38.41,0:06:38.87,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(535,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:38.87,0:06:39.23,Karaoke,,0,0,0,fx,{\an5\pos(535,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,60,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:38.45,0:06:38.93,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(564,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}We
+Dialogue: 2,0:06:38.93,0:06:39.58,Karaoke,,0,0,0,fx,{\an5\pos(564,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,350,\fscx100\fscy100)\bord3\fad(0,300)}We
+Dialogue: 1,0:06:38.49,0:06:39.28,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(630,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}are
+Dialogue: 2,0:06:39.28,0:06:39.86,Karaoke,,0,0,0,fx,{\an5\pos(630,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,280,\fscx100\fscy100)\bord3\fad(0,300)}are
+Dialogue: 1,0:06:38.53,0:06:39.56,Karaoke,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(706,38)\shad0\bord3\1c&HE4BA0F&\3c&HFFFFFF&\fscx100\fscy100}hope
+Dialogue: 2,0:06:39.56,0:06:40.48,Karaoke,,0,0,0,fx,{\an5\pos(706,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&HE4BA0F&\1c&HFFFFFF&)\t(33,620,\fscx100\fscy100)\bord3\fad(0,300)}hope
+Dialogue: 1,0:06:39.64,0:06:40.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(410,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:40.14,0:06:40.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(410,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:39.68,0:06:40.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(410,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:40.14,0:06:40.73,Karaoke Gray,,0,0,0,fx,{\an5\pos(410,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,290,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:39.72,0:06:40.43,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(424,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}A
+Dialogue: 2,0:06:40.43,0:06:40.85,Karaoke Gray,,0,0,0,fx,{\an5\pos(424,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}A
+Dialogue: 1,0:06:39.76,0:06:40.55,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(448,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}o
+Dialogue: 2,0:06:40.55,0:06:41.00,Karaoke Gray,,0,0,0,fx,{\an5\pos(448,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}o
+Dialogue: 1,0:06:39.80,0:06:40.70,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(478,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ku
+Dialogue: 2,0:06:40.70,0:06:41.15,Karaoke Gray,,0,0,0,fx,{\an5\pos(478,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}ku
+Dialogue: 1,0:06:39.84,0:06:40.85,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(528,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}hi
+Dialogue: 2,0:06:40.85,0:06:41.31,Karaoke Gray,,0,0,0,fx,{\an5\pos(528,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}hi
+Dialogue: 1,0:06:39.88,0:06:41.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(564,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ro
+Dialogue: 2,0:06:41.01,0:06:41.42,Karaoke Gray,,0,0,0,fx,{\an5\pos(564,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,110,\fscx100\fscy100)\bord3\fad(0,300)}ro
+Dialogue: 1,0:06:39.92,0:06:41.12,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(588,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:41.12,0:06:41.52,Karaoke Gray,,0,0,0,fx,{\an5\pos(588,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:39.96,0:06:41.22,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(621,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}se
+Dialogue: 2,0:06:41.22,0:06:41.70,Karaoke Gray,,0,0,0,fx,{\an5\pos(621,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}se
+Dialogue: 1,0:06:40.00,0:06:41.40,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(659,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:41.40,0:06:41.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(659,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,180,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:40.04,0:06:41.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(686,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:41.58,0:06:42.00,Karaoke Gray,,0,0,0,fx,{\an5\pos(686,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:40.08,0:06:41.70,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(723,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}no
+Dialogue: 2,0:06:41.70,0:06:42.17,Karaoke Gray,,0,0,0,fx,{\an5\pos(723,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}no
+Dialogue: 1,0:06:40.12,0:06:41.87,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(774,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ha
+Dialogue: 2,0:06:41.87,0:06:42.29,Karaoke Gray,,0,0,0,fx,{\an5\pos(774,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}ha
+Dialogue: 1,0:06:40.16,0:06:41.99,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(809,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:41.99,0:06:42.43,Karaoke Gray,,0,0,0,fx,{\an5\pos(809,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:40.20,0:06:42.13,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(852,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ni
+Dialogue: 2,0:06:42.13,0:06:43.81,Karaoke Gray,,0,0,0,fx,{\an5\pos(852,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1380,\fscx100\fscy100)\bord3\fad(0,300)}ni
+Dialogue: 1,0:06:43.01,0:06:43.51,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(373,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:43.51,0:06:43.81,Karaoke Gray,,0,0,0,fx,{\an5\pos(373,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:43.05,0:06:43.51,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(373,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:43.51,0:06:44.11,Karaoke Gray,,0,0,0,fx,{\an5\pos(373,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,300,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:43.09,0:06:43.81,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(393,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Ki
+Dialogue: 2,0:06:43.81,0:06:44.28,Karaoke Gray,,0,0,0,fx,{\an5\pos(393,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}Ki
+Dialogue: 1,0:06:43.13,0:06:43.98,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(437,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mi
+Dialogue: 2,0:06:43.98,0:06:44.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(437,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,160,\fscx100\fscy100)\bord3\fad(0,300)}mi
+Dialogue: 1,0:06:43.17,0:06:44.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(485,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}to
+Dialogue: 2,0:06:44.14,0:06:44.56,Karaoke Gray,,0,0,0,fx,{\an5\pos(485,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,120,\fscx100\fscy100)\bord3\fad(0,300)}to
+Dialogue: 1,0:06:43.21,0:06:44.26,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(530,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:44.26,0:06:44.77,Karaoke Gray,,0,0,0,fx,{\an5\pos(530,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:43.25,0:06:44.47,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(560,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}e
+Dialogue: 2,0:06:44.47,0:06:44.87,Karaoke Gray,,0,0,0,fx,{\an5\pos(560,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}e
+Dialogue: 1,0:06:43.29,0:06:44.57,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(587,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:06:44.57,0:06:45.00,Karaoke Gray,,0,0,0,fx,{\an5\pos(587,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:06:43.33,0:06:44.70,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(635,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}be
+Dialogue: 2,0:06:44.70,0:06:45.13,Karaoke Gray,,0,0,0,fx,{\an5\pos(635,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}be
+Dialogue: 1,0:06:43.37,0:06:44.83,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(672,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:06:44.83,0:06:45.28,Karaoke Gray,,0,0,0,fx,{\an5\pos(672,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:06:43.41,0:06:44.98,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(719,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ba
+Dialogue: 2,0:06:44.98,0:06:45.38,Karaoke Gray,,0,0,0,fx,{\an5\pos(719,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,100,\fscx100\fscy100)\bord3\fad(0,300)}ba
+Dialogue: 1,0:06:43.45,0:06:45.08,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(767,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}sho
+Dialogue: 2,0:06:45.08,0:06:45.57,Karaoke Gray,,0,0,0,fx,{\an5\pos(767,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}sho
+Dialogue: 1,0:06:43.49,0:06:45.27,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(823,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ga
+Dialogue: 2,0:06:45.27,0:06:45.77,Karaoke Gray,,0,0,0,fx,{\an5\pos(823,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}ga
+Dialogue: 1,0:06:43.53,0:06:45.47,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(860,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}a
+Dialogue: 2,0:06:45.47,0:06:45.86,Karaoke Gray,,0,0,0,fx,{\an5\pos(860,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,90,\fscx100\fscy100)\bord3\fad(0,300)}a
+Dialogue: 1,0:06:43.57,0:06:45.56,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(888,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ru
+Dialogue: 2,0:06:45.56,0:06:46.27,Karaoke Gray,,0,0,0,fx,{\an5\pos(888,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,410,\fscx100\fscy100)\bord3\fad(0,300)}ru
+Dialogue: 1,0:06:45.51,0:06:46.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(457,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:46.01,0:06:46.31,Karaoke Gray,,0,0,0,fx,{\an5\pos(457,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:45.55,0:06:46.01,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(457,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:46.01,0:06:46.57,Karaoke Gray,,0,0,0,fx,{\an5\pos(457,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,260,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:45.59,0:06:46.27,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(479,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Bo
+Dialogue: 2,0:06:46.27,0:06:46.74,Karaoke Gray,,0,0,0,fx,{\an5\pos(479,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}Bo
+Dialogue: 1,0:06:45.63,0:06:46.44,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(522,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ku
+Dialogue: 2,0:06:46.44,0:06:46.87,Karaoke Gray,,0,0,0,fx,{\an5\pos(522,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,130,\fscx100\fscy100)\bord3\fad(0,300)}ku
+Dialogue: 1,0:06:45.67,0:06:46.57,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(569,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:46.57,0:06:47.01,Karaoke Gray,,0,0,0,fx,{\an5\pos(569,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,140,\fscx100\fscy100)\bord3\fad(0,300)}ta
+Dialogue: 1,0:06:45.71,0:06:46.71,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(610,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}chi
+Dialogue: 2,0:06:46.71,0:06:47.18,Karaoke Gray,,0,0,0,fx,{\an5\pos(610,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}chi
+Dialogue: 1,0:06:45.75,0:06:46.88,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(671,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}wa
+Dialogue: 2,0:06:46.88,0:06:47.88,Karaoke Gray,,0,0,0,fx,{\an5\pos(671,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,700,\fscx100\fscy100)\bord3\fad(0,300)}wa
+Dialogue: 1,0:06:45.79,0:06:47.58,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(715,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}e
+Dialogue: 2,0:06:47.58,0:06:48.03,Karaoke Gray,,0,0,0,fx,{\an5\pos(715,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}e
+Dialogue: 1,0:06:45.83,0:06:47.73,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(730,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:47.73,0:06:48.22,Karaoke Gray,,0,0,0,fx,{\an5\pos(730,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,190,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:45.87,0:06:47.92,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(756,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}en
+Dialogue: 2,0:06:47.92,0:06:48.44,Karaoke Gray,,0,0,0,fx,{\an5\pos(756,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,220,\fscx100\fscy100)\bord3\fad(0,300)}en
+Dialogue: 1,0:06:45.91,0:06:48.14,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(805,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ni
+Dialogue: 2,0:06:48.14,0:06:49.09,Karaoke Gray,,0,0,0,fx,{\an5\pos(805,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,650,\fscx100\fscy100)\bord3\fad(0,300)}ni
+Dialogue: 1,0:06:48.31,0:06:48.81,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(408,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:48.81,0:06:49.11,Karaoke Gray,,0,0,0,fx,{\an5\pos(408,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,0,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:48.35,0:06:48.81,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(408,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:06:48.81,0:06:49.26,Karaoke Gray,,0,0,0,fx,{\an5\pos(408,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}
+Dialogue: 1,0:06:48.39,0:06:48.96,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(439,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}Too
+Dialogue: 2,0:06:48.96,0:06:49.95,Karaoke Gray,,0,0,0,fx,{\an5\pos(439,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,690,\fscx100\fscy100)\bord3\fad(0,300)}Too
+Dialogue: 1,0:06:48.43,0:06:49.65,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(475,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:49.65,0:06:50.12,Karaoke Gray,,0,0,0,fx,{\an5\pos(475,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,170,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:48.47,0:06:49.82,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(519,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}mu
+Dialogue: 2,0:06:49.82,0:06:50.33,Karaoke Gray,,0,0,0,fx,{\an5\pos(519,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}mu
+Dialogue: 1,0:06:48.51,0:06:50.03,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(566,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ka
+Dialogue: 2,0:06:50.03,0:06:50.48,Karaoke Gray,,0,0,0,fx,{\an5\pos(566,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,150,\fscx100\fscy100)\bord3\fad(0,300)}ka
+Dialogue: 1,0:06:48.55,0:06:50.18,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(613,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}shi
+Dialogue: 2,0:06:50.18,0:06:52.42,Karaoke Gray,,0,0,0,fx,{\an5\pos(613,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,1940,\fscx100\fscy100)\bord3\fad(0,300)}shi
+Dialogue: 1,0:06:48.59,0:06:52.12,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(676,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}sou
+Dialogue: 2,0:06:52.12,0:06:52.95,Karaoke Gray,,0,0,0,fx,{\an5\pos(676,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,530,\fscx100\fscy100)\bord3\fad(0,300)}sou
+Dialogue: 1,0:06:48.63,0:06:52.65,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(732,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ki
+Dialogue: 2,0:06:52.65,0:06:53.18,Karaoke Gray,,0,0,0,fx,{\an5\pos(732,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}ki
+Dialogue: 1,0:06:48.67,0:06:52.88,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(775,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}me
+Dialogue: 2,0:06:52.88,0:06:53.39,Karaoke Gray,,0,0,0,fx,{\an5\pos(775,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,210,\fscx100\fscy100)\bord3\fad(0,300)}me
+Dialogue: 1,0:06:48.71,0:06:53.09,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(815,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}te
+Dialogue: 2,0:06:53.09,0:06:53.62,Karaoke Gray,,0,0,0,fx,{\an5\pos(815,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,230,\fscx100\fscy100)\bord3\fad(0,300)}te
+Dialogue: 1,0:06:48.75,0:06:53.32,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(836,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}i
+Dialogue: 2,0:06:53.32,0:06:53.82,Karaoke Gray,,0,0,0,fx,{\an5\pos(836,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,200,\fscx100\fscy100)\bord3\fad(0,300)}i
+Dialogue: 1,0:06:48.79,0:06:53.52,Karaoke Gray,,0,0,0,fx,{\fad(300,0)\blur0\an5\pos(857,38)\shad0\bord3\1c&H807C7A&\3c&HFFFFFF&\fscx100\fscy100}ta
+Dialogue: 2,0:06:53.52,0:06:56.23,Karaoke Gray,,0,0,0,fx,{\an5\pos(857,38)\blur0\t(0,33,\fscx130\fscy130\bord5\3c&H807C7A&\1c&HFFFFFF&)\t(33,2410,\fscx100\fscy100)\bord3\fad(0,300)}ta

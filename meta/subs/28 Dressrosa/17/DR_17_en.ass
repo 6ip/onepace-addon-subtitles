@@ -33,8 +33,10 @@ Style: Flashbacks,Impress BT,55,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,-1
 Style: Thoughts,Impress BT,55,&H00FFFFFF,&H00FFFFFF,&H00525252,&H78000000,0,0,0,0,100,100,0,0,1,1.75,1.5,2,120,120,18,1
 Style: Captions,impress bt,45,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
 Style: Credits,Impress BT,34,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,95,100,1,0,1,2.2,0,1,10,30,30,1
+Style: OP_665_White_Box,Impress BT,55,&H00FDFDFD,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,0,1,120,120,18,1
 Style: OP_665_Signs,Roboto,35,&H00000000,&H000000FF,&H00C8C7C3,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Lyrics,Impress BT,43,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,15,1
+Style: OP_664_White_Box,Impress BT,55,&H00FDFDFD,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,0,0,2,120,120,18,1
 Style: OP_664_Signs,Roboto,35,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: OnePaceAddon,Duality,31,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,21,1
 
@@ -75,7 +77,20 @@ Dialogue: 0,0:01:36.36,0:01:39.44,Captions,,0,0,180,,{\fad(500,0)}Riku Royal Arm
 Dialogue: 0,0:01:40.08,0:01:42.25,Main,Thunder Soldier,0,0,0,,Everyone ready?
 Dialogue: 0,0:01:42.25,0:01:44.05,Main,Gnome,0,0,0,,{\i1}Yeah!
 Dialogue: 1,0:01:44.05,0:01:49.02,OP_664_Signs,Caption,0,0,0,,{\pos(1064,146)\blur(0.4)}Flower Fields\N(Current Location)
+Dialogue: 0,0:01:44.05,0:01:49.02,OP_664_White_Box,Caption,0,0,0,,{\blur(1)\p1\pos(1064.6,183.4)}m 0 0 l 250 0 250 145 0 145{\p0}
 Dialogue: 1,0:01:46.31,0:01:49.02,OP_664_Signs,Caption,0,0,0,,{\fad(404,0)\blur0.4\pos(547,601)\fs(54)}Trading port
+Dialogue: 0,0:01:46.31,0:01:46.37,OP_664_White_Box,Caption,0,0,0,,{\c&HAD948B&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.37,0:01:46.40,OP_664_White_Box,Caption,0,0,0,,{\c&HB39E96&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.40,0:01:46.43,OP_664_White_Box,Caption,0,0,0,,{\c&HBDA9A1&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.43,0:01:46.47,OP_664_White_Box,Caption,0,0,0,,{\c&HC2B2AC&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.47,0:01:46.50,OP_664_White_Box,Caption,0,0,0,,{\c&HCABBB6&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.50,0:01:46.53,OP_664_White_Box,Caption,0,0,0,,{\c&HD1C5BF&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.53,0:01:46.57,OP_664_White_Box,Caption,0,0,0,,{\c&HD5D0C8&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.57,0:01:46.60,OP_664_White_Box,Caption,0,0,0,,{\c&HE2D8D3&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.60,0:01:46.63,OP_664_White_Box,Caption,0,0,0,,{\c&HE6E3DE&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.63,0:01:46.67,OP_664_White_Box,Caption,0,0,0,,{\c&HF0ECEA&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.67,0:01:46.70,OP_664_White_Box,Caption,0,0,0,,{\c&HF5F5F3&\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
+Dialogue: 0,0:01:46.70,0:01:49.02,OP_664_White_Box,Caption,0,0,0,,{\blur1\p1\pos(547.267,624.733)}m 0 0 l 280 0 280 103 0 103{\p0}
 Dialogue: 0,0:01:44.79,0:01:47.42,Main,Thunder Soldier,0,0,0,,We will now take the underground passage,
 Dialogue: 0,0:01:47.42,0:01:49.02,Main,Thunder Soldier,0,0,0,,and go into the enemy trading port!
 Dialogue: 0,0:01:49.02,0:01:52.62,Main,Leo,0,0,0,,Our goal is one little girl.
@@ -323,6 +338,16 @@ Dialogue: 0,0:16:51.22,0:16:54.51,Main,Usopp,0,0,0,,Oh... No... wait...
 Dialogue: 0,0:16:54.51,0:16:56.26,Main,Usopp,0,0,0,,Go on ahead!
 Dialogue: 0,0:16:56.26,0:16:59.36,Main,Dwarves,0,0,0,,{\i1}Yeah!{\i0}
 Dialogue: 0,0:16:59.36,0:17:02.17,Main,Leo,0,0,0,,Let's go to the Officer's Tower!
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(985.714,495.143)}{\1c&HCFDDDB&\3c&HCFDDDB&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB8C7C4&\3c&HB8C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HCCDAD6&\3c&HCCDAD6&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC4D1D0&\3c&HC4D1D0&}
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(972.572,493.428)}{\1c&HCFDDDB&\3c&HCFDDDB&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB8C7C4&\3c&HB8C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HCCDAD6&\3c&HCCDAD6&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC4D1D0&\3c&HC4D1D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(966.571,677.143)}{\1c&HDDEAE8&\3c&HDDEAE8&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HD0DFDD&\3c&HD0DFDD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC3D0D0&\3c&HC3D0D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC3D0D0&\3c&HC3D0D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB8C7C4&\3c&HB8C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HBDCCC9&\3c&HBDCCC9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC4D1D0&\3c&HC4D1D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC1CFCF&\3c&HC1CFCF&}{\p1}m 0 0 l 0 -80 l 27 -80 l 27 0{\p0}
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(978,677.143)}{\1c&HDDEAE8&\3c&HDDEAE8&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HD0DFDD&\3c&HD0DFDD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC3D0D0&\3c&HC3D0D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC3D0D0&\3c&HC3D0D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB8C7C4&\3c&HB8C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HBDCCC9&\3c&HBDCCC9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC4D1D0&\3c&HC4D1D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(159.428,303.429)}{\1c&HC5D4D1&\3c&HC5D4D1&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HD0DFDD&\3c&HD0DFDD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HCAD8D7&\3c&HCAD8D7&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC3D0D0&\3c&HC3D0D0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC8D6D4&\3c&HC8D6D4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(170.857,301.143)}{\1c&HD0DCDC&\3c&HD0DCDC&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HCCDAD9&\3c&HCCDAD9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HCAD8D7&\3c&HCAD8D7&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HCAD8D7&\3c&HCAD8D7&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC8D6D4&\3c&HC8D6D4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(138.286,699.428)}{\1c&HB0BEBD&\3c&HB0BEBD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC9D6D6&\3c&HC9D6D6&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB9C7C4&\3c&HB9C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HBCCBC9&\3c&HBCCBC9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC6D6D5&\3c&HC6D6D5&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(154.286,700.571)}{\1c&HC9D6D6&\3c&HC9D6D6&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HB9C7C4&\3c&HB9C7C4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HBCCBC9&\3c&HBCCBC9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HBCCBC9&\3c&HBCCBC9&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC6D6D5&\3c&HC6D6D5&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(109.286,503.428)}{\1c&HB0BEBD&\3c&HB0BEBD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC5D3D1&\3c&HC5D3D1&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HCFDDDB&\3c&HCFDDDB&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC2D1CF&\3c&HC2D1CF&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB7C4C1&\3c&HB7C4C1&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC5D2D2&\3c&HC5D2D2&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HCFDDDD&\3c&HCFDDDD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HDCE8E7&\3c&HDCE8E7&}{\p1}m 0 0 l 0 -80 l 30 -80 l 30 0{\p0}
+Dialogue: 0,0:17:02.17,0:17:05.87,OP_665_White_Box,,0,0,0,,{\fscy110\fscx100\bord0\blur5\pos(120.286,498.428)}{\1c&HB5C3C1&\3c&HB0BEBD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC7D5D4&\3c&HC7D5D4&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HC2D1CF&\3c&HC2D1CF&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HBFCDCC&\3c&HBFCDCC&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0 {\p0}{\1c&HB5C1C0&\3c&HB5C1C0&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HC5D2D1&\3c&HC5D2D1&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}{\1c&HCFDDDD&\3c&HCFDDDD&}{\p1}m 0 0 l 0 -80 l 25 -80 l 25 0{\p0}
 Dialogue: 1,0:17:02.17,0:17:05.87,OP_665_Signs,Top left caption,0,0,0,,{\pos(225.143,190)\blur0.5}Royal Palace
 Dialogue: 1,0:17:02.17,0:17:05.87,OP_665_Signs,Middle left caption,0,0,0,,{\pos(207,410)\blur0.5}The Toys' \NHouse
 Dialogue: 1,0:17:02.17,0:17:05.87,OP_665_Signs,Middle right caption,0,0,0,,{\pos(1072,398)\blur0.5}Officer's \NTower
@@ -400,5 +425,3 @@ Dialogue: 0,0:21:13.00,0:21:16.25,Main,Announcer,0,0,0,,Is this for real?!
 Dialogue: 0,0:21:16.25,0:21:20.72,Main,Announcer,0,0,0,,The assault on Block D happened in an instant!
 Dialogue: 0,0:21:26.86,0:21:28.00,Main,Announcer,0,0,0,,No, wait!
 Dialogue: 0,0:21:29.20,0:21:32.80,Main,Announcer,0,0,0,,Someone's trying to stand up!
-Comment: 0,0:00:00.00,0:00:00.00,Main,,0,0,0,,
-

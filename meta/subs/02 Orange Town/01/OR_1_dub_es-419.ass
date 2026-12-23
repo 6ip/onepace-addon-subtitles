@@ -23,6 +23,7 @@ Style: WeAreKara,Geek a byte,72,&H009BBCFF,&H008DD2E7,&H00000000,&H00000000,0,0,
 Style: WeAreTrad,WoodlandLtITC TT,68,&H008DD2E7,&H008DD2E7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,2,23,23,32,1
 Style: Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
 Style: Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.2,0,2,23,23,383,1
+Style: Luffy Comentarios,Nina,30,&H00FFFFFF,&H00000000,&H82010108,&H82010108,0,0,0,0,100,100,0,0,1,2,0,7,7,7,10,0
 Style: MemoriesTrad,Palatino Linotype,74,&H00B1EDFE,&H003ED2FD,&H003E3E42,&H503E3E42,0,0,0,0,100,100,0,0,1,4.5,0,2,11,11,16,0
 Style: MemoriesKara,Scott,72,&H00B1EDFE,&H003ED2FD,&H003ED2FD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,18,9,23,0
 Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
@@ -30,14 +31,8 @@ Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=24}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.02,Main-207-,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:49.96,0:01:50.01,Main-207-,chptr,0,0,0,,{Episode}
-Comment: 0,0:00:47.90,0:00:47.94,Main-207-,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:01:59.99,0:02:09.98,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=25}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=8}========================== DIALOGUE ==================================
 Dialogue: 0,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Edición
 Dialogue: 1,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\bord0\4a&HFF&}Edición
 Dialogue: 0,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Galaxy 9000
@@ -72,18 +67,15 @@ Dialogue: 0,0:00:15.73,0:00:18.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(
 Dialogue: 1,0:00:15.73,0:00:18.73,Credits-207-,,0,0,0,,{\blur0.6\pos(90,83)\fad(600,600)\bord0\fscx120\fscy125\4a&HFF&}El Señor Banano
 Dialogue: 0,0:01:50.01,0:01:53.89,Title-207-,,0,0,0,,{\pos(720,704)\fad(750,650)\blur0.8\bord2\fscx95\fscy95\c&H212220&\3c&H212220&\1a&HFF&\t(705,750,\1a&H00&)\t(3150,3195,\1a&HFF&)}Aparece Nami{(Old title: The Pirate Thief Nami)}{Changing to ナミ登場 Enter: Nami}
 Dialogue: 1,0:01:50.01,0:01:53.89,Title-207-,,0,0,0,,{\pos(720,704)\fad(750,650)\blur0.8\bord0\fscx95\fscy95\4a&HFF&\c&HE6E6E6&}Aparece Nami{(Old title: The Pirate Thief Nami)}{Changing to ナミ登場 Enter: Nami}
-Comment: 0,0:08:56.27,0:09:00.48,Captions_v2-480p,,0,0,0,,{\be2\pos(720,1050.75)}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,765)\fad(400,0)}Ladrona de piratas {el letrero no me dejo poner la descripcion abajo :luffycrying:}
 Dialogue: 2,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs100\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\pos(720,1014.8))\b0}Ladrona de piratas
 Dialogue: 3,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs100\4a&HFF&\4a&HFF&\4a&HFF&\pos(720,1014.8)\b0}Ladrona de piratas
 Dialogue: 2,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs100\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,747.2))}Nami
 Dialogue: 3,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs100\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,747.2)}Nami
-Comment: 0,0:08:56.31,0:09:00.48,Captions_v2-480p,,0,0,0,,{\be2\pos(720,832.5)}{\fs51.75\bord4.5\fscx120\fscy120\fad(400,0)}Nami{el letrero no me dejo poner la descripcion abajo :luffycrying:}
-Comment: 0,0:09:23.23,0:09:28.97,Captions_v2-480p,,0,0,0,,{\be2}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,740.25)\fad(480,0)}Buggy el Payaso {lo mismo D:}
 Dialogue: 2,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs95\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,661.2)}Capitán de los Piratas de Buggy
 Dialogue: 3,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs95\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,661.2)}Capitán de los Piratas de Buggy
 Dialogue: 2,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs95\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,1075.2)}"Buggy, el Payaso"
 Dialogue: 3,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs95\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,1075.2)}"Buggy, el Payaso"
-Comment: 0,0:09:23.23,0:09:28.97,Captions_v2-480p,,0,0,0,,{\be2}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,1050.75)\fad(480,0)}Capitán pirata{lo mismo D:}
+Dialogue: 0,0:23:22.96,0:23:25.18,Luffy Comentarios,,0,0,0,,{\bord0\p1\fs25\pos(512.333,825.667)\c&HF3EBEE&\clip(m 493 952 l 491 928 491 830 656 830 831 830 957 830 960 922 958 950)}m 0 0 l 483.75 0 483.75 128.25 0 121.5{\r\p0}
 Dialogue: 0,0:23:22.96,0:23:25.18,OPLetreros,,0,0,0,,{\blur0.6\fs80\bord0\pos(725,925)\c&H000000&\fnsecond breakfast}Humano de goma
 Dialogue: 1,0:23:22.96,0:23:25.18,OPLetreros,,0,0,0,,{\blur0.6\fs80\bord0\c&H00000000&\pos(725,925)\4a&HFF&\fnsecond breakfast}Humano de goma
 Dialogue: 0,0:00:30.17,0:00:35.67,WeAreTrad,,0,0,0,,{\be2\fad(300,300)}Reuniendo todos nuestros sueños,
@@ -1006,4 +998,4 @@ Dialogue: 70,0:28:34.51,0:28:36.95,MemoriesKara,,0,0,0,,{\org(0,0)\an8\fad(0,200
 Dialogue: 21,0:28:23.50,0:28:34.51,MemoriesKara,,0,0,0,,{\an8\fad(200,0)\be2\move(1241.543,-22.5,1241.543,22.5,0,200)\1c&H3ED2FD&\bord0}ni
 Dialogue: 121,0:28:34.51,0:28:36.73,MemoriesKara,,0,0,0,,{\org(0,0)\an8\move(1241.543,22.5,1230.293,11.25,0,2220)\kf222\be2\bord0\1c&H3ED2FD&\3c&H3ED2FD&\2c&HB2E8FF&\t(0,2220,\1c&HB2E8FF&\3c&H28383B&\bord9\frx-7\fscy112)\t(1110,2220,\1a&H80&\3a&H80&)}ni
 Dialogue: 71,0:28:36.73,0:28:36.95,MemoriesKara,,0,0,0,,{\org(0,0)\an8\fad(0,200)\1c&HB2E8FF&\3c&H28383B&\bord9\frx-7\fscy112\1a&H80&\3a&H80&\pos(1230.293,11.25)}ni
-Dialogue: 0,0:27:44.80,0:27:46.80,Main-480p,,0,0,0,,
+Dialogue: 50,0:27:44.80,0:27:46.80,Main-480p,,0,0,0,,

@@ -152,7 +152,8 @@ for _path in _changed:
         _new = io.open(_new_p, encoding="utf-8-sig").read()
     except OSError:
         continue
-    _prom = _ev(_r.stdout.decode("utf-8-sig"), "Comment") & _ev(_new, "Dialogue")
+    _old = _r.stdout.decode("utf-8-sig")
+    _prom = (_ev(_old, "Comment") & _ev(_new, "Dialogue")) - _ev(_old, "Dialogue")
     if not _prom:
         continue
     promoted_n += len(_prom)

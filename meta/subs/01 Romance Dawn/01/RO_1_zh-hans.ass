@@ -21,7 +21,6 @@ Video Position: 33
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main-207+,Gen Shin Gothic P Bold,82,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,300,300,27,1
 Style: 制作名单,方正粗圆_GBK,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,105,105,1.5,0,1,3.7,0,7,15,15,15,1
 Style: 对话,方正粗圆_GBK,75,&H00E4E4E8,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
 Style: 注释,方正粗圆_GBK,50,&H00FFFFFF,&H000000FF,&H00996150,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,40,1
@@ -32,13 +31,8 @@ Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,注释,,0,0,0,,{=98}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.02,注释,chptr,0,0,0,,{Roger Monologue}
-Comment: 0,0:00:36.47,0:00:36.52,注释,chptr,0,0,0,,{Episode}
 Dialogue: 0,0:00:00.00,0:00:09.99,注释,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:00:36.47,0:00:46.47,注释,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207+,,0,0,0,,{=99}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,对话,,0,0,0,,{=110}===============================DIALOGUE============================
 Dialogue: 0,0:00:01.35,0:00:04.53,对话,旁白,0,0,0,,财富 名声 权力\N{\fs40\fnDFGMaruGothicG-Bd}富 名声 力…
 Dialogue: 0,0:00:05.60,0:00:08.24,对话,旁白,0,0,0,,曾经将整个世界收入囊中的男人\N{\fs40\fnDFGMaruGothicG-Bd}かつてこの世の全てを手に入れた男
 Dialogue: 0,0:00:08.49,0:00:10.90,对话,旁白,0,0,0,,海贼王 哥尔多· 罗杰\N{\fs40\fnDFGMaruGothicG-Bd} 海賊王 ゴルド・ロジャー
@@ -382,8 +376,6 @@ Dialogue: 0,0:17:36.87,0:17:39.25,对话,路飞,0,0,0,,知道我的厉害了吧 
 Dialogue: 0,0:17:46.17,0:17:48.42,对话,路飞,0,0,0,,好嘞 出发咯\N{\fs40\fnDFGMaruGothicG-Bd}よっしゃいくぞ！
 Dialogue: 0,0:17:48.42,0:17:50.01,对话,路飞,0,0,0,,海贼王\N{\fs40\fnDFGMaruGothicG-Bd}海賊王に
 Dialogue: 0,0:17:50.01,0:17:52.72,对话,路飞,0,0,0,,我当定了\N{\fs40\fnDFGMaruGothicG-Bd}俺はなる！
-Comment: 0,0:00:00.00,0:00:00.00,Main-207+,,0,0,0,,{=111}===============================DIALOGUE============================
-Comment: 0,0:00:00.00,0:00:00.00,标题,,0,0,0,,{=108}============================SIGNS AND TITLE=========================
 Dialogue: 2,0:00:37.89,0:00:42.19,标题,,0,0,0,,{\fscx110\fscy110\bord0\c&HE5E6E6&\blur0.8\fad(732,0)\pos(960,935)}~冒险前的黎明~
 Dialogue: 1,0:00:37.89,0:00:42.19,标题,,0,0,0,,{\fscx110\fscy110\1c&H010101&\3c&H010101&\1a&HFF&\blur0.8\fad(732,0)\t(690,732,\1a&H00&)\pos(960,935)}~冒险前的黎明~
 Dialogue: 0,0:00:56.57,0:01:02.04,人名,,0,0,0,,{\pos(1442.5,655)\fad(278,0)\blur0.5\bord2.25\fscx85\fscy90\c&H000000&\3c&H191920&\1a&HFF&\t(237,278,\1a&H00&)}蒙奇·D·路飞\N村中少年
@@ -392,8 +384,6 @@ Dialogue: 0,0:01:40.20,0:01:43.58,人名,,0,0,0,,{\pos(452,655)\fad(275,0)\blur0
 Dialogue: 1,0:01:40.20,0:01:43.58,人名,,0,0,0,,{\pos(452,655)\fad(275,0)\blur0.5\bord0\fscx95\fscy100\4a&HFF&}“红发”香克斯\N海贼船长
 Dialogue: 0,0:16:49.61,0:16:52.70,人名,,0,0,0,,{\pos(990,885)\fad(357,0)\blur0.5\bord2.25\fscx120\fscy125\c&H000000&\3c&H191920&\1a&HFF&\t(316,357,\1a&H00&)}十年后
 Dialogue: 1,0:16:49.61,0:16:52.70,人名,,0,0,0,,{\pos(990,885)\fad(357,0)\blur0.5\bord0\fscx120\fscy125\4a&HFF&}十年后
-Comment: 0,0:00:00.00,0:00:00.00,Main-207+,,0,0,0,,{=109}============================SIGNS AND TITLE=========================
-Comment: 0,0:00:00.00,0:00:00.00,制作名单,,0,0,0,,{=100}===============================CREDITS==============================
 Dialogue: 0,0:00:00.00,0:00:03.48,制作名单,,0,0,0,,{\an1\pos(100,922.13)\fad(0,394)\fs42\bord3\blur0.8\fscx105\fscy110\c&H000000&\1a&H00&\t(3086,3128,\1a&HFF&)}动画制作
 Dialogue: 1,0:00:00.00,0:00:03.48,制作名单,,0,0,0,,{\an1\pos(100,922.13)\fad(0,394)\fs42\bord3\blur0.8\bord0\fscx105\fscy110\4a&HFF&\c&H000000&\t(0,1001,1,\c&HFFFFFF&)}动画制作
 Dialogue: 0,0:00:00.00,0:00:03.48,制作名单,,0,0,0,,{\an1\pos(150,983.33)\fad(0,394)\fs42\bord3\blur0.8\fscx135\fscy140\c&H000000&\1a&H00&\t(3086,3128,\1a&HFF&)}Galaxy 9000
@@ -426,7 +416,6 @@ Dialogue: 0,0:00:20.38,0:00:23.38,制作名单,,0,0,0,,{\an1\pos(100,920)\fad(39
 Dialogue: 1,0:00:20.38,0:00:23.38,制作名单,,0,0,0,,{\an1\pos(100,920)\fad(391,0)\fs42\bord3\blur0.8\bord0\fscx105\fscy110\4a&HFF&}中文汉化
 Dialogue: 0,0:00:20.38,0:00:23.38,制作名单,,0,0,0,,{\an1\pos(150,980)\fad(391,0)\fs42\bord3\blur0.8\fscx135\fscy140\c&H000000&\1a&HFF&\t(349,391,\1a&H00&)}AlexissssOvO
 Dialogue: 1,0:00:20.38,0:00:23.38,制作名单,,0,0,0,,{\an1\pos(150,980)\fad(391,0)\fs42\bord3\blur0.8\bord0\fscx135\fscy140\4a&HFF&}AlexissssOvO
-Comment: 0,0:00:00.00,0:00:00.00,Main-207+,,0,0,0,,{=101}===============================CREDITS==============================
 
 [Aegisub Extradata]
 Data: 98,_aegi_folddata,e0;1;13

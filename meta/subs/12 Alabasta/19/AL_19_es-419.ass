@@ -21,7 +21,6 @@ Video Position: 489
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main-207-,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
 Style: Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
 Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 Style: Title-207-,M+ 1c,95,&H00E7E6E6,&H00002EFF,&H00010110,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,15,15,383,1
@@ -46,14 +45,8 @@ Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=16}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:49.92,0:01:49.96,Main-207-,chptr,0,0,0,,{Episode}
-Comment: 0,0:00:41.10,0:00:41.15,Main-207-,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:01:49.92,0:01:59.91,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=17}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=10}===============================DIALOGUE============================
 Dialogue: 0,0:01:58.26,0:02:00.27,OP Normal2,,0,0,0,,{\be0.5}¿Que la pesadilla ha terminado?
 Dialogue: 0,0:02:00.64,0:02:01.73,OP Normal2,,0,0,0,,{\be0.5}¡No fastidies!
 Dialogue: 0,0:02:02.27,0:02:04.40,OP Normal2,,0,0,0,,{\be0.5}¡No puedes llamar a esto \Nuna simple pesadilla!
@@ -69,7 +62,6 @@ Dialogue: 0,0:02:31.71,0:02:32.97,OP Normal2,,0,0,0,,{\be0.5}¡Chaka-sama!
 Dialogue: 0,0:02:34.88,0:02:36.39,OP Normal2,,0,0,0,,{\be0.5}¡Chaka!
 Dialogue: 0,0:02:37.05,0:02:39.06,OP Normal2,,0,0,0,,{\be0.5}Oye, ¿qué pasa?
 Dialogue: 0,0:02:39.06,0:02:40.06,OP Normal2,,0,0,0,,{\be0.5}Ustedes...
-Comment: 0,0:02:41.68,0:02:44.38,Main-207-,,0,0,0,,Ma-ma-ma...
 Dialogue: 0,0:02:44.27,0:02:47.31,OP Normal2,,0,0,0,,{\be0.5}¡Ustedes también, \NEjército Rebelde!
 Dialogue: 0,0:02:49.61,0:02:51.53,OP Normal2,,0,0,0,,{\be0.5}¡I-Igaram-san!
 Dialogue: 0,0:02:51.53,0:02:53.15,OP Normal2,,0,0,0,,{\be0.5}¡Capitán!
@@ -406,8 +398,6 @@ Dialogue: 0,0:21:36.56,0:21:39.15,OP Normal2,,0,0,0,,{\be0.5}¡Hay muchos libros
 Dialogue: 0,0:21:39.15,0:21:41.11,OP Normal2,,0,0,0,,{\be0.5}¿De verdad puedo llevármelos?
 Dialogue: 0,0:21:41.11,0:21:42.44,OP Normal2,,0,0,0,,{\be0.5}Sí, por supuesto.
 Dialogue: 0,0:21:42.44,0:21:44.11,OP Normal2,,0,0,0,,{\be0.5}Ya los he leído todos.
-Comment: 0,0:21:41.11,0:21:42.40,Main-207-,,0,0,0,,Yeah, that's fine, since I've read all of them.
-Comment: 0,0:21:42.40,0:21:44.11,Main-207-,,0,0,0,,Yeah, that's fine, since I've read all of them.
 Dialogue: 0,0:21:44.44,0:21:45.74,OP Normal2,,0,0,0,,{\be0.5}¡Gracias!
 Dialogue: 0,0:21:45.74,0:21:48.32,OP Normal2,,0,0,0,,{\be0.5}Los tomaré con confianza.
 Dialogue: 0,0:21:48.82,0:21:51.03,OP Normal2,,0,0,0,,{\be0.5}¿No me oyeron decir \Nque no sabemos nada?
@@ -616,16 +606,12 @@ Dialogue: 0,0:29:07.55,0:29:08.85,OP Normal2,,0,0,0,,{\be0}Con este precio por s
 Dialogue: 0,0:29:08.85,0:29:12.39,OP Normal2,,0,0,0,,{\be0}incluso los almirantes del Cuartel\N General de la Marina irán tras ellos.
 Dialogue: 0,0:29:12.77,0:29:15.39,OP Normal2,,0,0,0,,{\be0}Ya no hay vuelta\N atrás, Luffy-kun...
 Dialogue: 0,0:29:16.02,0:29:19.52,OP Normal2,,0,0,0,,{\be0}¡Han derrocado a un Shichibukai!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=11}===============================DIALOGUE============================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=12}============================SIGNS AND TITLE=========================
 Dialogue: 0,0:01:49.96,0:01:54.76,Title-207-,,0,0,0,,{\fad(1000,0)}Un poco de justicia
 Dialogue: 0,0:10:06.96,0:10:12.05,OPLetreros,,0,0,0,,{\bord4\an5\pos(720,512)\fs80\fad(400,400)}REINO DE ARABASTA\NCOSTA NORTE
 Dialogue: 0,0:10:42.83,0:10:47.88,OPLetreros,,0,0,0,,{\an5\fs80\fad(600,450)\pos(720,490)}CAPITANA  DEL CUARTEL \NDE LA MARINA\NHINA, "JAULA NEGRA"
 Dialogue: 0,0:11:15.82,0:11:20.28,OPLetreros,,0,0,0,,{\an5\fs80\fad(500,0)\pos(720,685)}COMPAÑÍA BAROQUE WORKS\NBARCO PRODUCTOR DE LLUVIA ARTIFICIAL\N\N\N\N\N\N\N\N\NFULL
 Dialogue: 0,0:15:16.98,0:15:21.36,OPLetreros,,0,0,0,,{\an5\fs80\fad(900,0)\pos(720,658)}AL DÍA SIGUIENTE
 Dialogue: 0,0:15:21.40,0:15:27.32,OPLetreros,,0,0,0,,{\an5\fs80\fad(1000,0)\pos(720,528)}PUERTO ESTE DE ARABASTA\NTAMARISK
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=13}============================SIGNS AND TITLE=========================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=14}===============================CREDITS==============================
 Dialogue: 0,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Edición
 Dialogue: 1,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\bord0\4a&HFF&}Edición
 Dialogue: 0,0:00:01.73,0:00:03.73,Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Fedew\NGigglebot
@@ -1725,7 +1711,6 @@ Dialogue: 6,0:01:42.63,0:01:45.91,BelieveKara,,0,0,0,,{\an8\org(916,59)\fad(0,15
 Dialogue: 56,0:01:42.63,0:01:46.16,BelieveKara,,0,0,0,,{\an8\be2\bord2.25\fad(0,400)\org(1098,59)\t(\frx-360)\fnOP_SkullKara\fs36\move(877.764,78.75,1018.951,78.75)\1c&HFFFFFF&}S
 Dialogue: 56,0:01:42.63,0:01:46.16,BelieveKara,,0,0,0,,{\an8\be2\bord2.25\fad(0,400)\org(1098,59)\t(\frx-360)\fnOP_SkullKara\fs38.25\move(880.014,83.25,1021.201,83.25)\1c&H00C6FF&}C
 Dialogue: 56,0:01:42.63,0:01:46.16,BelieveKara,,0,0,0,,{\an8\be2\bord2.25\fad(0,400)\org(1098,59)\t(\frx-360)\fnOP_SkullKara\fs36\move(877.764,81,1018.951,81)\1c&H0D1BC6&}F
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=15}===============================CREDITS==============================
 
 [Aegisub Extradata]
 Data: 10,_aegi_folddata,e0;0;2

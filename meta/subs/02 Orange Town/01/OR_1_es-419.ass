@@ -34,6 +34,7 @@ Style: WeAreTrad,WoodlandLtITC TT,68,&H008DD2E7,&H008DD2E7,&H00000000,&H00000000
 Style: Gold,International Playboy,81,&H00000000,&H0000FFFF,&H00BFF2FF,&H80000000,-1,0,0,0,100,100,0,0,1,4.5,3.375,2,25,25,45,0
 Style: Credits-207-,FOT-Greco Std B Strp,50,&H00FFFFFF,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,3,0,7,16,16,16,1
 Style: Title-207-,M+ 1c,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.2,0,2,23,23,383,1
+Style: Luffy Comentarios,Nina,30,&H00FFFFFF,&H00000000,&H82010108,&H82010108,0,0,0,0,100,100,0,0,1,2,0,7,7,7,10,0
 Style: MemoriesTrad,Palatino Linotype,74,&H00B1EDFE,&H003ED2FD,&H003E3E42,&H503E3E42,0,0,0,0,100,100,0,0,1,4.5,0,2,11,11,16,0
 Style: MemoriesKara,Scott,72,&H00B1EDFE,&H003ED2FD,&H003ED2FD,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,18,9,23,0
 Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,8,40,46,32,1
@@ -41,14 +42,8 @@ Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=24}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.02,Main-207-,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:49.96,0:01:50.01,Main-207-,chptr,0,0,0,,{Episode}
-Comment: 0,0:00:47.90,0:00:47.94,Main-207-,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:01:59.99,0:02:09.98,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=25}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=8}========================== DIALOGUE ==================================
 Dialogue: 0,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Edición
 Dialogue: 1,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(60,40)\fad(600,200)\blur0.6\bord0\4a&HFF&}Edición
 Dialogue: 0,0:00:00.73,0:00:02.73,Credits-207-,,0,0,0,,{\pos(90,83)\fad(600,200)\blur0.6\fscx115\fscy120\c&H000000&\1a&HFF&\t(555,600,\1a&H00&)\t(1800,1845,\1a&HFF&)}Galaxy 9000
@@ -199,12 +194,10 @@ Dialogue: 0,0:08:45.63,0:08:47.38,OP Normal2,,0,0,0,,{\be0}¡Eres bastante fuert
 Dialogue: 0,0:08:50.51,0:08:53.26,OP Normal2,,0,0,0,,{\be0}Derrotaste a los piratas a \Npesar de estar desarmado.
 Dialogue: 0,0:08:54.06,0:08:55.52,OP Normal2,,0,0,0,,{\be0}Tú eres la chica de...
 Dialogue: 0,0:08:55.52,0:08:56.27,OP Normal2,,0,0,0,,{\be0}¿Quién eres?
-Comment: 0,0:08:56.27,0:09:00.48,Captions_v2-480p,,0,0,0,,{\be2\pos(720,1050.75)}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,765)\fad(400,0)}Ladrona de piratas {el letrero no me dejo poner la descripcion abajo :luffycrying:}
 Dialogue: 2,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs100\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\pos(720,1014.8))\b0}Ladrona de piratas
 Dialogue: 3,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs100\4a&HFF&\4a&HFF&\4a&HFF&\pos(720,1014.8)\b0}Ladrona de piratas
 Dialogue: 2,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs100\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,747.2))}Nami
 Dialogue: 3,0:08:56.29,0:09:00.48,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs100\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,747.2)}Nami
-Comment: 0,0:08:56.31,0:09:00.48,Captions_v2-480p,,0,0,0,,{\be2\pos(720,832.5)}{\fs51.75\bord4.5\fscx120\fscy120\fad(400,0)}Nami{el letrero no me dejo poner la descripcion abajo :luffycrying:}
 Dialogue: 0,0:08:56.27,0:08:59.31,OP Normal2,,0,0,0,,{\be0}Soy una ladrona de piratas.{\an8}
 Dialogue: 0,0:08:59.31,0:09:00.50,OP Normal2,,0,0,0,,{\be0}Me llamo Nami.{\an8}
 Dialogue: 0,0:09:00.50,0:09:02.45,OP Normal2,,0,0,0,,{\be0}Oye, ¿por qué no hacemos equipo?{\an8}
@@ -214,12 +207,10 @@ Dialogue: 0,0:09:09.78,0:09:11.36,OP Normal2,,0,0,0,,{\be0}¡Espera!
 Dialogue: 0,0:09:13.45,0:09:16.70,OP Normal2,,0,0,0,,{\be0}¿Aún no han capturado a la ladrona?
 Dialogue: 0,0:09:17.83,0:09:22.44,OP Normal2,,0,0,0,,{\be0}A-Aún la estamos buscando, Capitán Buggy.
 Dialogue: 0,0:09:22.44,0:09:23.16,OP Normal2,,0,0,0,,{\be0}Sí...
-Comment: 0,0:09:23.23,0:09:28.97,Captions_v2-480p,,0,0,0,,{\be2}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,740.25)\fad(480,0)}Buggy el Payaso {lo mismo D:}
 Dialogue: 2,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs95\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,661.2)}Capitán de los Piratas de Buggy
 Dialogue: 3,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs95\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,661.2)}Capitán de los Piratas de Buggy
 Dialogue: 2,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord4\fad(496,482)\fs95\4a&HFF&\4a&HFF&\c&H000000&\1a&HFF&\t(435,480,\1a&H00&)\1a&HFF&)\b0\pos(720,1075.2)}"Buggy, el Payaso"
 Dialogue: 3,0:09:23.19,0:09:28.97,OPLetreros,,0,0,0,,{\c&HE6E6E7&\blur0.6\fnSecond Breakfast\bord0\fad(496,482)\fs95\4a&HFF&\4a&HFF&\4a&HFF&\b0\pos(720,1075.2)}"Buggy, el Payaso"
-Comment: 0,0:09:23.23,0:09:28.97,Captions_v2-480p,,0,0,0,,{\be2}{\fs51.75\bord4.5\fscx120\fscy120\\pos(720,1050.75)\fad(480,0)}Capitán pirata{lo mismo D:}
 Dialogue: 0,0:09:24.00,0:09:28.97,OP Normal2,,0,0,0,,{\be0}Además, ¿cómo rayos nos robó la \Ncarta de navegación tan fácilmente?{\an8}
 Dialogue: 0,0:09:30.13,0:09:35.51,OP Normal2,,0,0,0,,{\be0}Justo cuando íbamos al \NGrand Line a causar alboroto.
 Dialogue: 0,0:09:35.51,0:09:37.53,OP Normal2,,0,0,0,,{\be0}B-Bueno, capitán...
@@ -455,6 +446,7 @@ Dialogue: 0,0:23:13.71,0:23:16.24,OP Normal2,,0,0,0,,{\be0}¡Su cuerpo se ha uni
 Dialogue: 0,0:23:16.24,0:23:19.71,OP Normal2,,0,0,0,,{\be0}¡Pensaba que las frutas \Ndel diablo eran un mito!
 Dialogue: 0,0:23:19.71,0:23:21.28,OP Normal2,,0,0,0,,{\be0}¿Un hombre que se separa?
 Dialogue: 0,0:23:21.28,0:23:22.94,OP Normal2,,0,0,0,,{\be0}¿Acaso es un monstruo?
+Dialogue: 0,0:23:22.96,0:23:25.18,Luffy Comentarios,,0,0,0,,{\bord0\p1\pos(481.5,828)}m 0 0 l 483.75 0 483.75 128.25 0 121.5{\r\p0}
 Dialogue: 0,0:23:22.96,0:23:25.18,OPLetreros,,0,0,0,,{\blur0.6\fs50\bord0\pos(725,915)\c&H000000&}HOMBRE DE GOMA
 Dialogue: 1,0:23:22.96,0:23:25.18,OPLetreros,,0,0,0,,{\blur0.6\fs50\bord0\c&H00000000&\pos(725,915)\4a&HFF&}HOMBRE DE GOMA
 Dialogue: 0,0:23:26.18,0:23:29.43,OP Normal2,,0,0,0,,{\be0}No le he dado a tus órganos vitales, \Npero tienes una herida bastante seria.
@@ -1443,4 +1435,4 @@ Dialogue: 70,0:28:34.51,0:28:36.95,MemoriesKara,,0,0,0,,{\org(0,0)\an8\fad(0,200
 Dialogue: 21,0:28:23.50,0:28:34.51,MemoriesKara,,0,0,0,,{\an8\fad(200,0)\be2\move(1241.543,-22.5,1241.543,22.5,0,200)\1c&H3ED2FD&\bord0}ni
 Dialogue: 121,0:28:34.51,0:28:36.73,MemoriesKara,,0,0,0,,{\org(0,0)\an8\move(1241.543,22.5,1230.293,11.25,0,2220)\kf222\be2\bord0\1c&H3ED2FD&\3c&H3ED2FD&\2c&HB2E8FF&\t(0,2220,\1c&HB2E8FF&\3c&H28383B&\bord9\frx-7\fscy112)\t(1110,2220,\1a&H80&\3a&H80&)}ni
 Dialogue: 71,0:28:36.73,0:28:36.95,MemoriesKara,,0,0,0,,{\org(0,0)\an8\fad(0,200)\1c&HB2E8FF&\3c&H28383B&\bord9\frx-7\fscy112\1a&H80&\3a&H80&\pos(1230.293,11.25)}ni
-Dialogue: 0,0:27:44.80,0:27:46.80,Main-480p,,0,0,0,,
+Dialogue: 50,0:27:44.80,0:27:46.80,Main-480p,,0,0,0,,

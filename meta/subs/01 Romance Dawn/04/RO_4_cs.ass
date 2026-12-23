@@ -24,287 +24,277 @@ Style: Secondary-207-,Impress BT Pace,82,&H00D6D6D6,&H00FFFFFF,&H00000000,&H7800
 Style: Credits-207-,FOT-Greco Std B Strp,46,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,-1,0,0,0,95,100,1.6,0,1,5,0,7,16,16,16,1
 Style: Title-207-,M+ 1c Pace,95,&H00FEFEFE,&H00002EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.2,0,2,23,23,383,1
 Style: Warning,Impress BT Pace,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
-Style: OnePaceLyrics,Impress BT Pace,62,&H00FFFFFF,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0,0,1,3.0,1.6,8,60,60,34,1
+Style: Lyrics,Duality,72,&H00DC8F37,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,3,0,1,5.9,0,2,23,23,34,1
+Style: Karaoke,Duality,72,&H00DC8F37,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,3,0,1,5.9,0,8,23,23,23,1
+Style: Roger-Monologue,Impress BT Pace,82,&H00FFFFFF,&H00002EFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,180,180,27,1
 Style: OnePaceAddon,Duality,46,&H00FFD59C,&H000000FF,&H00141414,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.8,1.8,9,40,46,32,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 100,0:00:01.00,0:00:07.00,OnePaceAddon,,0,0,0,,{\fad(450,550)}One Pace Addon
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=41}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.02,Main-207-,chptr,0,0,0,,{Opening}
-Comment: 0,0:01:49.96,0:01:50.01,Main-207-,chptr,0,0,0,,{Episode}
-Comment: 0,0:00:47.90,0:00:47.99,Main-207-,OP,0,0,0,,
 Dialogue: 0,0:00:00.00,0:00:09.99,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
 Dialogue: 0,0:02:16.16,0:02:26.17,Warning,,0,0,0,,{\org(0,0)\fscx0\fscy0\clip(0,0,0,0)\b1}One Pace Addon\NEnable "Style ASS subtitles" in the settings!
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=42}========================CHAPTERS AND OPENINGS=====================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=24}========================== DIALOGUE ==================================
-Dialogue: 0,0:01:52.30,0:01:54.09,Main-207-,,0,0,0,,{Wh-What?! - OG}C-Cože?!{- Whiskers}
-Dialogue: 0,0:01:54.09,0:01:56.35,Main-207-,,0,0,0,,{King of the Pirates?! - OG}Král pirátů?!{- Whiskers}
-Dialogue: 0,0:01:56.35,0:01:59.02,Main-207-,,0,0,0,,{Do you even know what that means?! - OG}Víš vůbec, co to znamená?!{- Whiskers}
-Dialogue: 0,0:01:59.39,0:02:01.06,Main-207-,,0,0,0,,{I was shocked, too! - OG}I mě to šokovalo!{- Whiskers}
-Dialogue: 0,0:02:01.06,0:02:02.77,Main-207-,,0,0,0,,{But Luffy[-san] is serious! - OG}Ale Luffy to myslí vážně!{- Whiskers}
-Dialogue: 0,0:02:02.77,0:02:04.31,Main-207-,,0,0,0,,{That's how he is! - OG}Takový prostě je!{- Whiskers}
-Dialogue: 0,0:02:08.11,0:02:09.69,Main-207-,,0,0,0,,{Here's your treasure! - OG}Tady! Mám zpátky tvůj poklad!{- Whiskers}
-Dialogue: 0,0:02:09.69,0:02:13.28,Main-207-,,0,0,0,,{Which is yours? I couldn't tell,\Nso I brought three of 'em. - OG}Je to jeden z těchto? Nemohl jsem poznat, tak jsem vzal všechny tři.{- Whiskers}
-Dialogue: 0,0:02:13.28,0:02:15.24,Main-207-,,0,0,0,,{All three are mine. - OG}Všechny tři jsou moje.{- Whiskers}
-Dialogue: 0,0:02:15.24,0:02:18.12,Main-207-,,0,0,0,,{I use a three-sword style. - OG}Používám styl tří mečů.{- Whiskers}
-Comment: 0,0:02:18.12,0:02:19.45,Main-207-,,0,0,0,,{You'll take 'em, right? - OG}Takže si je vezmeš?{- Whiskers}
-Dialogue: 0,0:02:18.12,0:02:22.62,Main-207-,,0,0,0,,{If we fight together now, you'll be a government-defying villain! - OG}Když teď budeme bojovat spolu, vláda tě označí za zločince.{- Whiskers}
-Dialogue: 0,0:02:22.62,0:02:26.00,Main-207-,,0,0,0,,{Would you prefer that,\Nor being killed by the Marines like this? - OG}Nebo by ses radši nechal zabít mariňákama?{- Whiskers}
-Dialogue: 0,0:02:26.63,0:02:28.63,Main-207-,,0,0,0,,{What are you,\Nthe devil's son?! - OG}Seš snad ďábel?!{- Whiskers}
-Dialogue: 0,0:02:28.63,0:02:31.51,Main-207-,,0,0,0,,{Well, whatever. I'll be your pirate, if I'm just gonna die here instead! - OG}No co, radši se stanu tvým pirátem, než abych tady zemřel!{- Whiskers}
-Dialogue: 0,0:02:31.51,0:02:34.80,Main-207-,,0,0,0,,{then you've got yourself a pirate! - OG}Tak jsi získal piráta!{- Whiskers}
-Dialogue: 0,0:02:34.80,0:02:38.18,Main-207-,,0,0,0,,{Hooray! So you'll join my crew?! - OG}Hurá! Takže se přidáš k mé posádce?!{- Whiskers}
-Dialogue: 0,0:02:38.43,0:02:40.93,Main-207-,,0,0,0,,{This is great! All right! - OG}To je skvělý! Paráda!{- Whiskers}
-Dialogue: 0,0:02:40.93,0:02:44.02,Main-207-,,0,0,0,,{Okay! Now untie\Nthese stupid ropes already! - OG}Fajn! A teď mi konečně rozvaž ty pitomý provazy!{- Whiskers}
-Dialogue: 0,0:02:41.81,0:02:44.02,Secondary-207-,,0,0,0,,{\an8}{Alright! - OG}Jasně!{- Whiskers}
-Dialogue: 0,0:02:44.02,0:02:45.77,Main-207-,,0,0,0,,{What *is* he? - OG}Co {\i1}je{\i0} zač?{- Whiskers}
-Dialogue: 0,0:02:45.77,0:02:47.81,Main-207-,,0,0,0,,{He flung the bullets back! - OG}Odrazil kulky nazpátek!{- Whiskers}
-Dialogue: 0,0:02:48.19,0:02:50.94,Main-207-,,0,0,0,,{He's no ordinary human,\Nthat straw hat. - OG}Ten slamák není obyčejný člověk.{- Whiskers}
-Dialogue: 0,0:02:50.94,0:02:54.57,Main-207-,,0,0,0,,{Must've eaten one of those\Nrumored devil fruits! - OG}Musel sníst jedno z těch proslulých ďáblových ovocí!{- Whiskers}
-Dialogue: 0,0:02:54.57,0:02:55.57,Main-207-,,0,0,0,,{A devil fruit?! - OG}Ďáblovo ovoce?!{- Whiskers}
-Dialogue: 0,0:02:55.57,0:02:57.28,Main-207-,,0,0,0,,{The secret treasures of the sea?! - OG}Tajné poklady moře?!{- Whiskers}
-Dialogue: 0,0:02:57.28,0:02:58.95,Main-207-,,0,0,0,,{Hurry! Hurry! - OG}Rychle! Rychle!{- Whiskers}
-Dialogue: 0,0:02:58.95,0:03:02.75,Main-207-,,0,0,0,,{Damn! These knots are tight! - OG}Sakra! Ty uzly jsou pevný!{- Whiskers}
-Dialogue: 0,0:03:01.29,0:03:02.75,Secondary-207-,,0,0,0,,{Hey! Quit wasting time! - OG}Hej! Nezdržuj se!{- Whiskers}
-Dialogue: 0,0:03:03.00,0:03:07.25,Main-207-,,0,0,0,,{No matter who they are, everyone who opposes me gets executed! - OG}Je mi jedno, kdo to je, každý, kdo se mi postaví, bude popraven!{- Whiskers}
-Dialogue: 0,0:03:07.25,0:03:09.71,Main-207-,,0,0,0,,{If guns won't work,\Nthen chop them to death! - OG}Když nefungují pistole, tak je rozsekáme!{- Whiskers}
-Dialogue: 0,0:03:14.09,0:03:16.59,Main-207-,,0,0,0,,{Huh, that's weird!\NIt got tighter instead! - OG}Hm, to je divný!\NJe to ještě těsnější!{- Whiskers}
-Dialogue: 0,0:03:16.59,0:03:18.30,Main-207-,,0,0,0,,{Give me a damn sword! - OG}Sakra! Meč! Hned!{- Whiskers}
-Dialogue: 0,0:03:21.47,0:03:22.60,Main-207-,,0,0,0,,Luffy!{- Whiskers}
-Dialogue: 0,0:03:31.77,0:03:33.86,Main-207-,,0,0,0,,Roronoa Zoro!{- Whiskers}
-Dialogue: 0,0:03:35.15,0:03:36.49,Main-207-,,0,0,0,,Tak hustý!{- Whiskers}
-Dialogue: 0,0:03:38.20,0:03:39.87,Main-207-,,0,0,0,,{Move and you're dead. - OG}Pohneš se a zemřeš.{- Whiskers}
-Dialogue: 0,0:03:40.78,0:03:42.66,Main-207-,,0,0,0,,Je děsivej!{- Whiskers}
-Dialogue: 0,0:03:46.66,0:03:49.08,Main-207-,,0,0,0,,Budu pirátem. To ti slibuju.{- Whiskers}
-Dialogue: 0,0:03:49.79,0:03:53.59,Main-207-,,0,0,0,,{I'm officially a criminal,\Nnow that I've fought the Marines. - OG}Tím, že teď bojuju námořnictvem, ze mě oficiálně dělá zločince.{- Whiskers}
-Dialogue: 0,0:03:53.59,0:03:56.22,Main-207-,,0,0,0,,{But I'll tell you this right now. - OG}Ale tohle ti řeknu hned teď.{- Whiskers}
-Dialogue: 0,0:03:56.22,0:03:58.80,Main-207-,,0,0,0,,{I'm only going to\Nfulfill my ambition! - OG}Dělám to jen kvůli svému snu!{- Whiskers}
-Dialogue: 0,0:03:58.80,0:03:59.59,Main-207-,,0,0,0,,{Ambition? - OG}Sen?{- Whiskers}
-Dialogue: 0,0:03:59.84,0:04:02.56,Main-207-,,0,0,0,,{To be the world's\Ngreatest swordsman! - OG}Být největší šermíř na světě!{- Whiskers}
-Dialogue: 0,0:04:03.35,0:04:06.48,Main-207-,,0,0,0,,{If I wind up having\Nto give that up, - OG}Kdybys mě donutil se toho snu vzdát–{- Whiskers}
-Dialogue: 0,0:04:06.48,0:04:10.61,Main-207-,,0,0,0,,{you'd better accept responsibility\Nand apologize to me! - OG}musel bys potom převzít  {\i1}zodpovědnost{\i0}, aby sis zasloužil mé odpuštění!{- Whiskers}
-Dialogue: 0,0:04:10.61,0:04:12.86,Main-207-,,0,0,0,,{The world's greatest swordsman? - OG}Největší šermíř na světě?{- Whiskers}
-Dialogue: 0,0:04:12.86,0:04:14.36,Main-207-,,0,0,0,,{That sounds great! - OG}To zní skvěle!{- Whiskers}
-Dialogue: 0,0:04:14.36,0:04:18.07,Main-207-,,0,0,0,,{The Pirate King would need\Nno less than that on his crew! - OG}Král pirátů by se s ničím menším ve své posádce nespokojil!{- Whiskers}
-Dialogue: 0,0:04:18.82,0:04:20.20,Main-207-,,0,0,0,,{You sure talk big. - OG}Teda, máš fakt velký řeči.{- Whiskers}
-Dialogue: 0,0:04:20.20,0:04:23.08,Main-207-,,0,0,0,,{At this point,\Nwhether it's in fame or infamy, - OG}Ať už jako slavný nebo nechvalně známý,{- Whiskers}
-Dialogue: 0,0:04:23.08,0:04:25.70,Main-207-,,0,0,0,,{I will spread my name\Nthroughout the world! - OG}Moje jméno se rozšíří po celém světě!{- Whiskers}
-Dialogue: 0,0:04:25.95,0:04:28.21,Main-207-,,0,0,0,,{What are you standing around for?! - OG}Na co tu ještě civíte?!{- Whiskers}
-Dialogue: 0,0:04:28.21,0:04:30.25,Main-207-,,0,0,0,,{Slaughter them this instant! - OG}Okamžitě je pobijte!{- Whiskers}
-Dialogue: 0,0:04:31.67,0:04:33.25,Main-207-,,0,0,0,,{Duck, Zoro! - OG}Zoro, skloň se!{- Whiskers}
-Dialogue: 0,0:04:34.00,0:04:38.01,Main-207-,,0,0,0,,{\fad(150,150)}{Gum-Gum Whip! - OG}Gumový Bič!{- Whiskers}
-Dialogue: 0,0:04:40.64,0:04:43.26,Main-207-,,0,0,0,,{Y-You did it! Incredible! - OG}T-Ty jsi to dokázal! Neuvěřitelný!{- Whiskers}
-Dialogue: 0,0:04:43.26,0:04:45.01,Main-207-,,0,0,0,,{What the hell are you? - OG}Co sakra jsi zač?{- Whiskers}
-Dialogue: 0,0:04:45.52,0:04:47.98,Main-207-,,0,0,0,,{I ate the Gum-Gum Fruit. - OG}Snědl jsem Gumové ovoce.{- Whiskers}
-Dialogue: 0,0:04:48.23,0:04:49.69,Main-207-,,0,0,0,,{Gum-Gum Fruit? - OG}Gumové ovoce?{- Whiskers}
-Dialogue: 0,0:04:49.69,0:04:51.40,Main-207-,,0,0,0,,{A rubber person! - OG}Gumovej člověk!{- Whiskers}
-Dialogue: 0,0:04:51.40,0:04:53.90,Main-207-,,0,0,0,,{So he *does* have devil fruit powers! - OG}Takže má opravdu schopnosti ďáblova ovoce!{- Whiskers}
-Dialogue: 0,0:04:53.90,0:04:56.40,Main-207-,,0,0,0,,{Captain! We don't\Nstand a chance against them! - OG}Kapitáne! Proti nim nemáme šanci!{- Whiskers}
-Dialogue: 0,0:04:56.40,0:04:58.03,Main-207-,,0,0,0,,{These guys are crazy! - OG}Ti chlapi jsou šílení!{- Whiskers}
-Dialogue: 0,0:04:58.03,0:05:00.11,Main-207-,,0,0,0,,{We can't even\Nhandle Zoro by himself! - OG}Nedokážeme si poradit ani se Zorem samotným!{- Whiskers}
-Dialogue: 0,0:05:02.82,0:05:04.58,Main-207-,,0,0,0,,{This is a direct order! - OG}Tohle je přímý rozkaz!{- Whiskers}
-Dialogue: 0,0:05:04.58,0:05:08.33,Main-207-,,0,0,0,,{Everyone who spouted weakness just now must now shoot themselves in the head! - OG}Každý slaboch, který teď projevil strach, si okamžitě prostřelí hlavu!{- Whiskers}
-Dialogue: 0,0:05:08.33,0:05:11.62,Main-207-,,0,0,0,,{I have no need for\Nweakling soldiers! - OG}Pro slabochy nemám žádné využití!{- Whiskers}
-Dialogue: 0,0:05:14.04,0:05:16.88,Main-207-,,0,0,0,,{These troops are mental! - OG}Ti mariňáci jsou šílení!{- Whiskers}
-Dialogue: 0,0:05:17.46,0:05:18.76,Main-207-,,0,0,0,,Luffy!{- Whiskers}
-Dialogue: 0,0:05:20.63,0:05:23.34,Main-207-,,0,0,0,,{Crush these Marines! - OG}Zlikviduj ty mariňáky!{- Whiskers}
-Dialogue: 0,0:05:32.27,0:05:36.90,Main-207-,,0,0,0,,{Scum without rank or status\Nhave no right to oppose me! - OG}Póvl bez hodnosti a postavení nemá právo se mi stavět!{- Whiskers}
-Dialogue: 0,0:05:36.90,0:05:40.78,Main-207-,,0,0,0,,{I am Marine captain\N"Axe-Hand" Morgan! - OG}Jsem kapitán námořnictva Morgan, přezdívaný „Sekerník“!{- Whiskers}
-Dialogue: 0,0:05:40.78,0:05:42.53,Main-207-,,0,0,0,,{I'm Luffy! - OG}Já jsem Luffy!{- Whiskers}
-Dialogue: 0,0:05:42.53,0:05:43.41,Main-207-,,0,0,0,,{Nice to meet you! - OG}Těší mě!{- Whiskers}
-Dialogue: 0,0:05:43.78,0:05:45.91,Main-207-,,0,0,0,,{Die! - OG}Zemři!{- Whiskers}
-Dialogue: 0,0:05:55.13,0:05:56.67,Main-207-,,0,0,0,,{Th-The captain! - OG}K-Kapitáne!{- Whiskers}
-Dialogue: 0,0:05:56.67,0:05:59.34,Main-207-,,0,0,0,,{Y-You puny... - OG}T-Ty skrčku...{- Whiskers}
-Dialogue: 0,0:06:01.17,0:06:03.18,Main-207-,,0,0,0,,{Die! - OG}Zhebni!{- Whiskers}
-Dialogue: 0,0:06:03.18,0:06:04.47,Main-207-,,0,0,0,,{No thanks! - OG}Ne, díky!{- Whiskers}
-Dialogue: 0,0:06:07.18,0:06:09.18,Main-207-,,0,0,0,,{C-Captain Morgan is... - OG}K-Kapitán Morgan je...{- Whiskers}
-Dialogue: 0,0:06:11.56,0:06:12.89,Main-207-,,0,0,0,,{He's getting thrashed! - OG}Dostává hrozně na frak!{- Whiskers}
-Dialogue: 0,0:06:14.73,0:06:18.94,Main-207-,,0,0,0,,{You call yourself a Marine?!\NYou're ruining Koby's dream! - OG}To si říkáš mariňák?! Akorát ničíš Kobyho sen!{- Whiskers}
-Dialogue: 0,0:06:20.03,0:06:22.19,Main-207-,,0,0,0,,{Hold it, Straw Hat! - OG}Přestaň, Slamáku!{- Whiskers}
-Dialogue: 0,0:06:22.19,0:06:23.36,Main-207-,,0,0,0,,{Check this out! - OG}Koukej sem!{- Whiskers}
-Dialogue: 0,0:06:25.28,0:06:27.62,Main-207-,,0,0,0,,{I said hold it! Are you stupid?! - OG}Řekl jsem přestaň! Seš snad blbej?!{- Whiskers}
-Dialogue: 0,0:06:27.62,0:06:30.75,Main-207-,,0,0,0,,{Pay attention! I have a hostage here! - OG}Dávej pozor! Mám rukojmí!{- Whiskers}
-Dialogue: 0,0:06:30.75,0:06:32.58,Main-207-,,0,0,0,,{Helmeppo-sama! - OG}Pane Helmeppo!{- Whiskers}
-Dialogue: 0,0:06:32.58,0:06:33.75,Main-207-,,0,0,0,,{Hey. - OG}Hej.{- Whiskers}
-Dialogue: 0,0:06:35.71,0:06:38.71,Main-207-,,0,0,0,,{If you value this guy's life, don't move! - OG}Hni se a tenhle týpek to schytá!{- Whiskers}
-Dialogue: 0,0:06:38.71,0:06:41.92,Main-207-,,0,0,0,,{One move and I'll shoot! - OG}Uděláš krok a střílím!{- Whiskers}
-Dialogue: 0,0:06:45.76,0:06:47.14,Main-207-,,0,0,0,,Luffy!{- Whiskers}
-Dialogue: 0,0:06:47.14,0:06:50.85,Main-207-,,0,0,0,,{I don't want to get in your way! Even if it means dying! - OG}Nechci být přítež!\NI kdyby to znamenalo zemřít!{- Whiskers}
-Dialogue: 0,0:06:51.27,0:06:53.27,Main-207-,,0,0,0,,{Yeah, I know! - OG}Jo, já vím!{- Whiskers}
-Dialogue: 0,0:06:53.27,0:06:55.14,Main-207-,,0,0,0,,{Give it up, idiot son! - OG}Vzdej to, ty pitomej synku!{- Whiskers}
-Dialogue: 0,0:06:55.14,0:06:57.77,Main-207-,,0,0,0,,{Koby really is ready to die! - OG}Koby je vážně připravený zemřít!{- Whiskers}
-Dialogue: 0,0:06:58.90,0:07:00.02,Main-207-,,0,0,0,,{Don't move! - OG}Ani se nehni!{- Whiskers}
-Dialogue: 0,0:07:00.02,0:07:02.61,Main-207-,,0,0,0,,{I told you not to move! I-I'll shoot! - OG}Říkal jsem, ať se nehýbeš!\NJ-Já vystřelím!{- Whiskers}
-Dialogue: 0,0:07:03.49,0:07:05.20,Main-207-,,0,0,0,,{B-Behind you! - OG}Z-Za vámi!{- Whiskers}
-Dialogue: 0,0:07:05.20,0:07:06.53,Main-207-,,0,0,0,,{\fad(150,150)}{Gum-Gum... - OG}Gumová...{- Whiskers}
-Dialogue: 0,0:07:06.53,0:07:11.04,Main-207-,,0,0,0,,{I am Marine captain\N"Axe-Hand" Morgan! - OG}Jsem kapitán námořnictva Morgan, přezdívaný Sekerník!{- Whiskers}
-Dialogue: 0,0:07:12.33,0:07:14.29,Main-207-,,0,0,0,,{\an8}{Dad! Kill him, quick! - OG}Taťko! Zabij ho, hned!{- Whiskers}
-Dialogue: 0,0:07:13.58,0:07:15.41,Main-207-,,0,0,0,,{\fad(150,0)}{Pistol! - OG}Pistole!{- Whiskers}
-Dialogue: 0,0:07:19.96,0:07:21.38,Main-207-,,0,0,0,,{Nice! - OG}Pěkný!{- Whiskers}
-Dialogue: 0,0:07:30.51,0:07:31.35,Main-207-,,0,0,0,,{Zoro. - OG}Zoro.{- Whiskers}
-Dialogue: 0,0:07:31.85,0:07:35.02,Main-207-,,0,0,0,,{My pleasure, Captain. - OG}Bylo mi ctí, kapitáne.{- Whiskers}
-Dialogue: 0,0:07:42.19,0:07:43.61,Main-207-,,0,0,0,,{Captain Morgan's been beaten! - OG}Kapitán Morgan byl poražen!{- Whiskers}
-Dialogue: 0,0:07:43.61,0:07:44.74,Main-207-,,0,0,0,,{Unbelievable! - OG}Neuvěřitelné!{- Whiskers}
-Dialogue: 0,0:07:44.74,0:07:45.86,Main-207-,,0,0,0,,{These guys are insane! - OG}Ti chlapi jsou blázni!{- Whiskers}
-Dialogue: 0,0:07:47.61,0:07:51.58,Main-207-,,0,0,0,,{If anyone else still wants\Nto catch us, come forward! - OG}Jestli si ještě někdo chce troufnout, tak vpřed!{- Whiskers}
-Dialogue: 0,0:07:55.66,0:07:57.71,Main-207-,,0,0,0,,{Hooray! Hooray! - OG}Hurá! Hurá!{- Whiskers}
-Dialogue: 0,0:07:56.66,0:07:57.71,Secondary-207-,,0,0,0,,{We're free! - OG}Jsme volní!{- Whiskers}
-Dialogue: 0,0:07:57.71,0:07:58.83,Main-207-,,0,0,0,,{Yahoo! - OG}Jupí!{- Whiskers}
-Dialogue: 0,0:07:58.83,0:08:00.50,Main-207-,,0,0,0,,{Morgan's reign is over! - OG}Morganova vláda skončila!{- Whiskers}
-Dialogue: 0,0:08:00.50,0:08:02.67,Main-207-,,0,0,0,,{Hooray for the Marines! - OG}Sláva námořníkům!{- Whiskers}
-Dialogue: 0,0:08:02.92,0:08:03.67,Main-207-,,0,0,0,,{Huh? - OG}Cože?{- Whiskers}
-Dialogue: 0,0:08:03.67,0:08:06.92,Main-207-,,0,0,0,,{Everyone's happy their\Ncaptain's been beaten... - OG}Všichni jsou šťastní, že jsme porazili jejich kapitána...{- Whiskers}
-Dialogue: 0,0:08:06.92,0:08:10.14,Main-207-,,0,0,0,,{Everyone was just\Nafraid of Morgan! - OG}Všichni se Morgana jen báli!{- Whiskers}
-Dialogue: 0,0:08:14.43,0:08:16.06,Main-207-,,0,0,0,,{What's wrong, Zoro[-san]?! - OG}Co se děje, Zoro?!{- Whiskers}
-Dialogue: 0,0:08:16.06,0:08:17.18,Main-207-,,0,0,0,,{Are you hurt?! - OG}Jsi zraněný?!{- Whiskers}
-Dialogue: 0,0:08:17.94,0:08:18.89,Main-207-,,0,0,0,,{I'm... - OG}Já jsem...{- Whiskers}
-Dialogue: 0,0:08:18.89,0:08:20.40,Main-207-,,0,0,0,,{hungry... - OG}hladovej...{- Whiskers}
-Dialogue: 0,0:08:25.82,0:08:27.36,Main-207-,,0,0,0,,{I'm stuffed! - OG}Jsem narvanej k prasknutí!{- Whiskers}
-Dialogue: 0,0:08:27.70,0:08:32.32,Main-207-,,0,0,0,,{I was definitely at my rope's end, having not eaten for three weeks! - OG}Tři týdny bez jídla mě vyčerpaly víc, než jsem čekal!{- Whiskers}
-Dialogue: 0,0:08:36.08,0:08:38.54,Main-207-,,0,0,0,,{Huh? You're finished already? - OG}Cože? Ty už jsi dojedl?{- Whiskers}
-Dialogue: 0,0:08:39.04,0:08:42.25,Main-207-,,0,0,0,,{How the heck can you have a bigger appetite than me?! - OG}Jak můžeš mít větší apetit než já?!{- Whiskers}
-Dialogue: 0,0:08:42.25,0:08:44.80,Main-207-,,0,0,0,,{It tastes good! Right, Koby? - OG}Je to výborný! \NCo říkáš, Koby?{- Whiskers}
-Dialogue: 0,0:08:44.80,0:08:47.76,Main-207-,,0,0,0,,{Thank you for treating\Nme to food too. - OG}Díky, že jste pohostili i mě.{- Whiskers}
-Dialogue: 0,0:08:48.01,0:08:51.22,Main-207-,,0,0,0,,{It's no problem!\NThe town has been saved, after all! - OG}To nic! Vždyť jste zachránili naše město!{- Whiskers}
-Dialogue: 0,0:08:51.47,0:08:53.85,Main-207-,,0,0,0,,{You really are amazing! - OG}Seš vážně úžasný!{- Whiskers}
-Dialogue: 0,0:08:53.85,0:08:57.22,Main-207-,,0,0,0,,{Yep, I am! And I'm gonna\Nbe even more amazing! - OG}Jo, to jsem! A budu ještě úžasnější!{- Whiskers}
-Dialogue: 0,0:08:57.22,0:09:00.02,Main-207-,,0,0,0,,{'Cause I'm gonna be King of the Pirates! - OG}Protože se stanu Králem pirátů!{- Whiskers}
-Dialogue: 0,0:09:00.31,0:09:02.10,Main-207-,,0,0,0,,{And I even have a crew! - OG}A už mám i posádku!{- Whiskers}
-Dialogue: 0,0:09:02.48,0:09:06.69,Main-207-,,0,0,0,,{Hey, hey! Where are you guys\Ngonna go to now? - OG}Hej, hej! Kam teď míříte?{- Whiskers}
-Dialogue: 0,0:09:06.69,0:09:09.95,Main-207-,,0,0,0,,{Isn't it obvious?! The Grand Line! - OG}To je jasný, ne?! Na Velkou hráz!{- Whiskers}
-Dialogue: 0,0:09:11.53,0:09:13.66,Main-207-,,0,0,0,,{You still only have two members! - OG}Vždyť jste jen dva!{- Whiskers}
-Dialogue: 0,0:09:13.66,0:09:16.58,Main-207-,,0,0,0,,{There's no way you can go there!\NNo way! No way! No way! - OG}Tam přece nemůžete!\NAni náhodou! Ani náhodou!{- Whiskers}
-Dialogue: 0,0:09:16.83,0:09:20.29,Main-207-,,0,0,0,,{Is the Grand Line\Nthat terrible? - OG}Je Velká hráz opravdu tak strašná?{- Whiskers}
-Dialogue: 0,0:09:20.29,0:09:22.29,Main-207-,,0,0,0,,{Naturally! - OG}Samozřejmě!{- Whiskers}
-Dialogue: 0,0:09:22.29,0:09:26.63,Main-207-,,0,0,0,,{You know this world\Nhas two oceans, right? - OG}Víš, že tenhle svět má dva oceány, že ano?{- Whiskers}
-Dialogue: 0,0:09:26.63,0:09:31.30,Main-207-,,0,0,0,,{And the giant continent that cuts\Nthem right in two is the Red Line. - OG}A ta obří pevnina, co je rozděluje, se jmenuje Rudý kontinent.{- Whiskers}
-Dialogue: 0,0:09:31.30,0:09:34.47,Main-207-,,0,0,0,,{Supposedly, there's a town right\Nin the middle of the Red Line, - OG}Prý je přímo uprostřed Rudého kontinentu jedno město...{- Whiskers}
-Dialogue: 0,0:09:34.47,0:09:39.06,Main-207-,,0,0,0,,{and the Grand Line\Ngoes\Nthrough it at a right angle... - OG}a Velká hráz jej protíná pod pravým úhlem...{- Whiskers}
-Dialogue: 0,0:09:39.06,0:09:42.02,Main-207-,,0,0,0,,{and stretches around the world. - OG}a dál se táhne okolo celého světa.{- Whiskers}
-Dialogue: 0,0:09:42.56,0:09:48.57,Main-207-,,0,0,0,,{It was said that\NPirate King Gold Roger once obtained everything this world had to offer. - OG}Říká se, že Král pirátů Gold Roger získal vše, co svět nabízel.{- Whiskers}
-Dialogue: 0,0:09:48.57,0:09:55.45,Main-207-,,0,0,0,,{And he said he left\Nthe great One Piece treasure there, - OG}A prý zanechal velký poklad One Piece právě tam.{- Whiskers}
-Dialogue: 0,0:09:55.45,0:09:59.29,Main-207-,,0,0,0,,{so pirates everywhere have since\Nset sail for the Grand Line! - OG}Od té doby na Velkou hráz vyplouvají piráti z celého světa!{- Whiskers}
-Dialogue: 0,0:09:59.29,0:10:04.96,Main-207-,,0,0,0,,{It's now an intense battlefield,\Nand even called a pirate graveyard! - OG}Teď je z něj divoké bojiště, přezdívané „hřbitov pirátů“!{- Whiskers}
-Dialogue: 0,0:10:09.30,0:10:15.89,Main-207-,,0,0,0,,{I've heard from patrons before that whoever enters the Grand Line never comes out alive. - OG}Hosté mi říkali, že kdo vstoupí na Velkou hráz, už nikdy nevyjde živý.{- Whiskers}
-Dialogue: 0,0:10:16.14,0:10:21.10,Main-207-,,0,0,0,,{But the One Piece is somewhere there, so we're going there! - OG}Ale One Piece tam někde je, takže tam jdeme!{- Whiskers}
-Dialogue: 0,0:10:21.60,0:10:23.06,Main-207-,,0,0,0,,{Guess it can't be helped! - OG}Tak jinak to asi nejde!{- Whiskers}
-Dialogue: 0,0:10:23.06,0:10:25.10,Main-207-,,0,0,0,,{Not you too, Zoro-san?! - OG}Zoro?! Vy taky?!{- Whiskers}
-Dialogue: 0,0:10:25.10,0:10:26.94,Main-207-,,0,0,0,,{What's it matter?\NYou're not going, are you? - OG}A co jako? Vždyť ty nikam nejdeš, ne?{- Whiskers}
-Dialogue: 0,0:10:26.94,0:10:30.07,Main-207-,,0,0,0,,{N-no, but I'm worried about you! - OG}N-ne, ale mám o vás strach!{- Whiskers}
-Dialogue: 0,0:10:30.07,0:10:31.74,Main-207-,,0,0,0,,{Is that so wrong?! - OG}To je špatně?!{- Whiskers}
-Dialogue: 0,0:10:31.74,0:10:36.49,Main-207-,,0,0,0,,{Luffy-san and I haven't\Nknown each other long, but we are friends! - OG}Luffyho neznám dlouho, ale jsme přátelé!{- Whiskers}
-Dialogue: 0,0:10:36.49,0:10:37.45,Main-207-,,0,0,0,,{Right? - OG}Že jo?{- Whiskers}
-Dialogue: 0,0:10:37.83,0:10:41.41,Main-207-,,0,0,0,,{Yeah! We're gonna part ways,\Nbut we'll always be friends! - OG}Jo! I když se rozdělíme,\nnavždy zůstaneme přáteli!{- Whiskers}
-Dialogue: 0,0:10:45.33,0:10:49.21,Main-207-,,0,0,0,,{Since I was a little kid,\NI've never had friends... - OG}Už od dětství jsem neměl žádné přátele...{- Whiskers}
-Dialogue: 0,0:10:49.21,0:10:52.84,Main-207-,,0,0,0,,{Much less anyone who would\Nfight for my sake... - OG}Natož někoho, kdo by kvůli mně bojoval...{- Whiskers}
-Dialogue: 0,0:10:52.84,0:10:56.93,Main-207-,,0,0,0,,{But more than anything,\NI never tried to fight for anything. - OG}Ale hlavně jsem se nikdy za nic nepostavil.{- Whiskers}
-Dialogue: 0,0:10:58.80,0:11:04.06,Main-207-,,0,0,0,,{But you two taught me\Nhow to live for my beliefs! - OG}Ale vy dva jste mě naučili žít podle vlastního přesvědčení!{- Whiskers}
-Dialogue: 0,0:11:04.06,0:11:07.52,Main-207-,,0,0,0,,{I've decided to make\Nmy childhood dream come true! - OG}Rozhodl jsem se uskutečnit svůj dětský sen!{- Whiskers}
-Dialogue: 0,0:11:07.52,0:11:09.40,Main-207-,,0,0,0,,{I want to join the Marines! - OG}Chci se přidat k námořnictvu!{- Whiskers}
-Dialogue: 0,0:11:09.40,0:11:12.61,Main-207-,,0,0,0,,{Shouldn't you be more\Nworried about yourself, then? - OG}Neměl by ses spíš starat o sebe?{- Whiskers}
-Dialogue: 0,0:11:13.24,0:11:13.82,Main-207-,,0,0,0,,{What...? - OG}Co...?{- Whiskers}
-Dialogue: 0,0:11:14.49,0:11:15.74,Main-207-,,0,0,0,,{Even if you were\Njust a chore boy, - OG}I kdybys byl jen poskok,{- Whiskers}
-Dialogue: 0,0:11:15.74,0:11:19.53,Main-207-,,0,0,0,,{you did spend two years\Non Alvida's pirate ship. - OG}strávil jsi dva roky na Alvidině pirátské lodi.{- Whiskers}
-Dialogue: 0,0:11:21.83,0:11:24.50,Main-207-,,0,0,0,,{Don't underestimate the Marines'\Ninfo-gathering skills. - OG}Nepodceňuj zpravodajské schopnosti námořnictva.{- Whiskers}
-Dialogue: 0,0:11:24.50,0:11:27.29,Main-207-,,0,0,0,,{If they find out about that,\Nyou'll never get to join. - OG}Zjistí-li to, nikdy tě nevezmou.{- Whiskers}
-Dialogue: 0,0:11:27.96,0:11:29.84,Main-207-,,0,0,0,,{N-Now that you mention it... - OG}N-No, teď když to zmiňuješ...{- Whiskers}
-Dialogue: 0,0:11:30.88,0:11:32.00,Main-207-,,0,0,0,,{Pardon me! - OG}S dovolením!{- Whiskers}
-Dialogue: 0,0:11:36.34,0:11:39.30,Main-207-,,0,0,0,,{Is it true that you are pirates?! - OG}Je pravda, že jste piráti?!{- Whiskers}
-Dialogue: 0,0:11:39.55,0:11:44.56,Main-207-,,0,0,0,,{Yeah. We gained a member\Nand became a pirate group just now! - OG}Jo! Právě jsme získali člena, takže jsme teď pirátská skupina!{- Whiskers}
-Dialogue: 0,0:11:44.81,0:11:50.44,Main-207-,,0,0,0,,{We appreciate that you saved our\Nbase and this town from that tyrant! - OG}Vážíme si toho, že jste nás\Ni město zachránili před tyranem!{- Whiskers}
-Dialogue: 0,0:11:50.44,0:11:53.28,Main-207-,,0,0,0,,{However, now that we know\Nyou are pirates, - OG}Ale teď, když víme, že jste piráti–{- Whiskers}
-Dialogue: 0,0:11:53.28,0:11:56.07,Main-207-,,0,0,0,,{in the name of the Marines,\Nwe cannot stand by quietly! - OG}jménem námořnictva nemůžeme jen tak přihlížet!{- Whiskers}
-Dialogue: 0,0:11:56.95,0:11:59.82,Main-207-,,0,0,0,,{You will leave this town at once! - OG}Okamžitě opusťte toto město!{- Whiskers}
-Dialogue: 0,0:11:59.82,0:12:03.58,Main-207-,,0,0,0,,{Out of obligation, we will refrain\Nfrom contacting Headquarters. - OG}Z vděčnosti se zdržíme kontaktování velení.{- Whiskers}
-Dialogue: 0,0:12:03.58,0:12:04.54,Main-207-,,0,0,0,,{Hey, Marine! - OG}Hej, mariňáku!{- Whiskers}
-Dialogue: 0,0:12:05.04,0:12:06.58,Main-207-,,0,0,0,,{How can you talk like that?! - OG}Co to plácáš?!{- Whiskers}
-Dialogue: 0,0:12:06.58,0:12:10.29,Main-207-,,0,0,0,,{Even you guys were subdued\Nand terrified of Morgan! - OG}I vy jste se Morganovi podřídili a báli se ho!{- Whiskers}
-Dialogue: 0,0:12:10.29,0:12:13.50,Main-207-,,0,0,0,,{We owe these people our lives! - OG}Tihle lidé nám zachránili život!{- Whiskers}
-Dialogue: 0,0:12:13.50,0:12:15.09,Main-207-,,0,0,0,,{– Yeah! Yeah!\N– Uh-huh! That's right! - OG}– Jo! Jo!\N– Přesně tak!{- Whiskers}
-Dialogue: 0,0:12:18.59,0:12:20.01,Main-207-,,0,0,0,,{Well, guess we should go! - OG}No jo, asi bychom měli jít!{- Whiskers}
-Dialogue: 0,0:12:20.59,0:12:22.10,Main-207-,,0,0,0,,{Thanks for the food, lady! - OG}Díky za jídlo, paní!{- Whiskers}
-Dialogue: 0,0:12:22.39,0:12:25.02,Main-207-,,0,0,0,,{You guys are leaving already? - OG}Už odcházíte?{- Whiskers}
-Dialogue: 0,0:12:25.31,0:12:26.39,Main-207-,,0,0,0,,{Yeah. - OG}Jo.{- Whiskers}
-Dialogue: 0,0:12:33.82,0:12:35.69,Main-207-,,0,0,0,,{Aren't you part of their crew? - OG}Nejsi snad součást jejich posádky?{- Whiskers}
-Dialogue: 0,0:12:35.69,0:12:37.65,Main-207-,,0,0,0,,{Huh? I... - OG}Cože? Já...{- Whiskers}
-Dialogue: 0,0:12:37.65,0:12:38.95,Main-207-,,0,0,0,,{I'm... - OG}Já...{- Whiskers}
-Dialogue: 0,0:12:43.33,0:12:44.16,Main-207-,,0,0,0,,{Hold it! - OG}Počkejte!{- Whiskers}
-Dialogue: 0,0:12:44.41,0:12:46.16,Main-207-,,0,0,0,,{Well? Is he?! - OG}Tak co? Je?!{- Whiskers}
-Dialogue: 0,0:12:46.95,0:12:50.17,Main-207-,,0,0,0,,{I know what he's done until now. - OG}Chcete vědět, co má tenhle týpek za sebou?{- Whiskers}
-Dialogue: 0,0:12:51.17,0:12:52.92,Thoughts-207-,,0,0,0,,{Luffy[-san]! You wouldn't! - OG}Luffy! To bys neudělal!{- Whiskers}
-Dialogue: 0,0:12:53.25,0:12:56.38,Main-207-,,0,0,0,,{There was this really,\Nreally fat pirate lady, - OG}Byla tam jedna fakt, {\i1}fakt{\i0} tlustá pirátka,{- Whiskers}
-Dialogue: 0,0:12:56.38,0:12:58.13,Main-207-,,0,0,0,,{I think her name was Ahilda. - OG}Myslím, že se jmenovala Ahilda.{- Whiskers}
-Dialogue: 0,0:12:58.13,0:13:00.13,Main-207-,,0,0,0,,{Luffy[-san]! - OG}Luffy!{- Whiskers}
-Dialogue: 0,0:13:00.68,0:13:02.80,Thoughts-207-,,0,0,0,,{If they find out I was\Non a pirate ship, - OG}Když zjistí, že jsem byl na pirátské lodi,{- Whiskers}
-Dialogue: 0,0:13:02.80,0:13:05.39,Thoughts-207-,,0,0,0,,{I'll never get to join the Marines! - OG}nikdy se k námořnictvu nedostanu!{- Whiskers}
-Dialogue: 0,0:13:05.39,0:13:07.39,Main-207-,,0,0,0,,{And she had this iron club. - OG}A měla železnou palici.{- Whiskers}
-Dialogue: 0,0:13:07.39,0:13:10.02,Main-207-,,0,0,0,,{Man, she was an ugly hag! - OG}To byla fakt odporná čarodějnice!{- Whiskers}
-Dialogue: 0,0:13:10.94,0:13:14.44,Main-207-,,0,0,0,,{And for two whole years,\Nthis guy was her... - OG}A tenhle kluk jí dělal poskoka celý dva roky...{- Whiskers}
-Dialogue: 0,0:13:15.07,0:13:19.65,Thoughts-207-,,0,0,0,,{Please don't! Please don't, Luffy[-san]! - OG}Prosím ne! Luffy, nedělej to!{- Whiskers}
-Dialogue: 0,0:13:19.65,0:13:20.86,Main-207-,,0,0,0,,{Shut up! - OG}Mlč!{- Whiskers}
-Dialogue: 0,0:13:28.16,0:13:29.79,Main-207-,,0,0,0,,{Now you've done it, you bastard! - OG}Teď si to přehnal zmetku!{- Whiskers}
-Dialogue: 0,0:13:30.37,0:13:33.29,Main-207-,,0,0,0,,{Damn you!\NDamn you! Damn you! - OG}Ty kreténe! Tohle máš za to! A tohle taky!{- Whiskers}
-Dialogue: 0,0:13:35.50,0:13:36.88,Main-207-,,0,0,0,,{Stop that! - OG}Přestaň!{- Whiskers}
-Dialogue: 0,0:13:36.88,0:13:40.47,Main-207-,,0,0,0,,{We won't allow you to cause\Nany more trouble in this town! - OG}Nenecháme tě tady dělat další problémy!{- Whiskers}
-Dialogue: 0,0:13:40.88,0:13:41.43,Main-207-,,0,0,0,,{Hey! - OG}Hej!{- Whiskers}
-Dialogue: 0,0:13:41.80,0:13:43.34,Main-207-,,0,0,0,,{You've gone too far. - OG}Už jsi zašel přiliš daleko.{- Whiskers}
-Dialogue: 0,0:13:43.34,0:13:44.85,Main-207-,,0,0,0,,{That's enough. - OG}To už stačí.{- Whiskers}
-Dialogue: 0,0:13:49.77,0:13:52.52,Main-207-,,0,0,0,,{It's very clear that you guys\Naren't crewmates! - OG}Je jasné, že nejste  členové stejné posádky!{- Whiskers}
-Dialogue: 0,0:13:52.52,0:13:55.02,Main-207-,,0,0,0,,{Now, leave this town at once! - OG}Okamžitě opusťte tohle město!{- Whiskers}
-Dialogue: 0,0:14:00.94,0:14:02.24,Thoughts-207-,,0,0,0,,{On purpose... - OG}Schválně...{- Whiskers}
-Dialogue: 0,0:14:04.20,0:14:06.28,Thoughts-207-,,0,0,0,,{He did that on purpose... - OG}Udělal to schválně...{- Whiskers}
-Dialogue: 0,0:14:10.16,0:14:12.21,Thoughts-207-,,0,0,0,,{For me... - OG}Kvůli mně...{- Whiskers}
-Dialogue: 0,0:14:12.71,0:14:15.96,Thoughts-207-,,0,0,0,,{He purposely got me riled up\Nto make me hit him. - OG}Naschvál mě naštval, abych ho praštil.{- Whiskers}
-Dialogue: 0,0:14:17.67,0:14:22.63,Thoughts-207-,,0,0,0,,{Even in the very end,\NI wound up relying on him! - OG}I na samém konci jsem se na něj spoléhal!{- Whiskers}
-Dialogue: 0,0:14:25.89,0:14:28.85,Thoughts-207-,,0,0,0,,{Nothing's changed at all! - OG}Nic se nezměnilo!{- Whiskers}
-Dialogue: 0,0:14:31.27,0:14:33.56,Thoughts-207-,,0,0,0,,{Am I an idiot?! - OG}Jsem úplně blbej?!{- Whiskers}
-Dialogue: 0,0:14:34.06,0:14:35.27,Main-207-,,0,0,0,,{Please! - OG}Prosím!{- Whiskers}
-Dialogue: 0,0:14:36.11,0:14:38.94,Main-207-,,0,0,0,,{Please... let me join the Marines! - OG}Prosím... nechte mě vstoupit do námořnictva!{- Whiskers}
-Dialogue: 0,0:14:38.94,0:14:42.07,Main-207-,,0,0,0,,{I'll gladly do chores or anything else... - OG}Klidně budu dělat podřadné práce...{- Whiskers}
-Dialogue: 0,0:14:42.07,0:14:44.49,Main-207-,,0,0,0,,{if it means I can be a Marine! - OG}pokud to znamená, že se stanu mariňákem!{- Whiskers}
-Dialogue: 0,0:14:47.74,0:14:48.74,Main-207-,,0,0,0,,{Commander! - OG}Veliteli!{- Whiskers}
-Dialogue: 0,0:14:48.74,0:14:50.45,Main-207-,,0,0,0,,{I'm against the idea! - OG}Jsem proti tomu!{- Whiskers}
-Dialogue: 0,0:14:51.37,0:14:54.00,Main-207-,,0,0,0,,{I still don't fully trust this kid! - OG}Tomu klukovi pořád úplně nevěřím!{- Whiskers}
-Dialogue: 0,0:14:54.00,0:14:57.08,Main-207-,,0,0,0,,{There have been cases of marines\Nbeing pirate spies! - OG}Byly případy, kdy byli námořníci ve skutečnosti špehové pirátů!{- Whiskers}
-Dialogue: 0,0:14:57.58,0:15:00.09,Main-207-,,0,0,0,,{We'll first need\Nto conduct a background check– - OG}Nejdřív musíme prověřit jeho minulost–{- Whiskers}
-Dialogue: 0,0:15:00.55,0:15:04.09,Main-207-,,0,0,0,,{I'm a man who will become\Na Marines officer! - OG}Já se stanu důstojníkem námořnictva!{- Whiskers}
-Dialogue: 0,0:15:11.14,0:15:14.27,Main-207-,,0,0,0,,{Countless comrades of ours\Nhave been killed by pirates. - OG}Nespočet našich druhů padlo rukou pirátů.{- Whiskers}
-Dialogue: 0,0:15:14.27,0:15:15.94,Main-207-,,0,0,0,,{Don't take the Marines lightly. - OG}Nepodceňuj námořnictvo.{- Whiskers}
-Dialogue: 0,0:15:17.19,0:15:17.90,Main-207-,,0,0,0,,{Then... - OG}Tak tedy...{- Whiskers}
-Dialogue: 0,0:15:18.27,0:15:20.15,Main-207-,,0,0,0,,{Permission to join, granted! - OG}Povolení vstoupit do služby, uděleno!{- Whiskers}
-Dialogue: 0,0:15:22.32,0:15:23.15,Main-207-,,0,0,0,,{Yes, sir! - OG}Rozkaz, pane!{- Whiskers}
-Dialogue: 0,0:15:24.78,0:15:27.11,Main-207-,,0,0,0,,{That was a pretty lame act. - OG}To divadýlko bylo fakt trapný.{- Whiskers}
-Dialogue: 0,0:15:27.11,0:15:28.87,Main-207-,,0,0,0,,{I wouldn't be shocked\Nif they saw through it. - OG}Nepřekvapilo by mě, kdyby to prokoukli.{- Whiskers}
-Dialogue: 0,0:15:29.45,0:15:32.91,Main-207-,,0,0,0,,{Koby'll handle the rest on\Nhis own now. I just know it. - OG}Teď už to Koby zvládne sám. Vím to.{- Whiskers}
-Dialogue: 0,0:15:32.91,0:15:34.66,Main-207-,,0,0,0,,{It's a nice way to leave, though. - OG}Ale je to pěkný způsob rozloučení.{- Whiskers}
-Dialogue: 0,0:15:34.66,0:15:36.87,Main-207-,,0,0,0,,{Being unable to turn back\N'cause everyone hates you– - OG}Nemůžeš se vrátit, protože tě všichni nenávidí–{- Whiskers}
-Dialogue: 0,0:15:37.12,0:15:38.63,Main-207-,,0,0,0,,{it's pirate-like! - OG}To je celkem pirátský!{- Whiskers}
-Dialogue: 0,0:15:40.09,0:15:41.13,Main-207-,,0,0,0,,{That's true! - OG}To je fakt!{- Whiskers}
-Dialogue: 0,0:15:41.13,0:15:42.55,Main-207-,,0,0,0,,{Luffy[-san]! - OG}Luffy!{- Whiskers}
-Dialogue: 0,0:15:41.88,0:15:42.55,Secondary-207-,,0,0,0,,{Huh? - OG}Hm?{- Whiskers}
-Dialogue: 0,0:15:44.55,0:15:48.89,Main-207-,,0,0,0,,{Thank you! I'll never forget\Nall you've done for me! - OG}Děkuju! Nikdy nezapomenu, co jsi pro mě udělal!{- Whiskers}
-Dialogue: 0,0:15:49.68,0:15:53.27,Main-207-,,0,0,0,,{I've never heard of a pirate\Nbeing thanked by a marine... - OG}Tohle slyším poprvé – námořník děkuje pirátovi...{- Whiskers}
-Dialogue: 0,0:15:56.39,0:15:58.85,Main-207-,,0,0,0,,{Let's meet again sometime, Koby! - OG}Tak zase někdy, Koby!{- Whiskers}
-Dialogue: 0,0:15:59.10,0:16:00.86,Main-207-,,0,0,0,,{\pos(1115,1053)}{Luffy[-san]... - OG}Luffy...{- Whiskers}
-Dialogue: 0,0:16:00.11,0:16:02.32,Main-207-,,0,0,0,,{\pos(355,1053)}{Bye! - OG}Na viděnou!{- Whiskers}
-Comment: 0,0:15:59.48,0:16:02.32,Main-207-,,0,0,0,,{– Luffy[-san]... - OG}– Luffy...– {Bye! - OG}Na viděnou!{- Whiskers}
-Dialogue: 0,0:16:02.57,0:16:05.03,Main-207-,,0,0,0,,{\fad(150,150)}{All hands, salute! - OG}Pozor! Všichni vzdejte poctu!{- Whiskers}
-Dialogue: 0,0:16:07.99,0:16:10.95,Main-207-,,0,0,0,,{See ya! - OG}Mějte se!{- Whiskers}
-Dialogue: 0,0:16:11.74,0:16:13.91,Main-207-,,0,0,0,,{That's a great friend\Nyou have there. - OG}Máš skvělého přítele.{- Whiskers}
-Dialogue: 0,0:16:18.83,0:16:19.96,Main-207-,,0,0,0,,{Yes, sir! - OG}Ano, pane!{- Whiskers}
-Dialogue: 0,0:16:21.17,0:16:25.80,Main-207-,,0,0,0,,{Our salute just now is\Nin violation of naval law! - OG}Tímto salutováním jsme právě porušili předpis!{- Whiskers}
-Dialogue: 0,0:16:25.80,0:16:28.68,Main-207-,,0,0,0,,{Therefore, we will all go without\Nfood for three days! - OG}Za trest nebudeme tři dny jíst!{- Whiskers}
-Dialogue: 0,0:16:28.68,0:16:29.68,Main-207-,,0,0,0,,{Understood?! - OG}Rozumíte?!{- Whiskers}
-Dialogue: 0,0:16:29.68,0:16:30.72,Main-207-,,0,0,0,,{–Yes, sir! - OG}– Rozkaz, pane!{- Whiskers}
-Dialogue: 0,0:16:33.81,0:16:36.35,Main-207-,,0,0,0,,{Alright! Let's go! - OG}Dobrá! Jdeme!{- Whiskers}
-Dialogue: 0,0:16:36.35,0:16:40.77,Main-207-,,0,0,0,,{Set sail for the Grand Line! - OG}Vyplouváme na Velkou hráz!{- Whiskers}
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=25}========================== DIALOGUE ==================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=55}======================== TITLE & SIGNS ================================
+Dialogue: 50,0:01:52.30,0:01:54.09,Main-207-,,0,0,0,,{Wh-What?! - OG}C-Cože?!{- Whiskers}
+Dialogue: 50,0:01:54.09,0:01:56.35,Main-207-,,0,0,0,,{King of the Pirates?! - OG}Král pirátů?!{- Whiskers}
+Dialogue: 50,0:01:56.35,0:01:59.02,Main-207-,,0,0,0,,{Do you even know what that means?! - OG}Víš vůbec, co to znamená?!{- Whiskers}
+Dialogue: 50,0:01:59.39,0:02:01.06,Main-207-,,0,0,0,,{I was shocked, too! - OG}I mě to šokovalo!{- Whiskers}
+Dialogue: 50,0:02:01.06,0:02:02.77,Main-207-,,0,0,0,,{But Luffy[-san] is serious! - OG}Ale Luffy to myslí vážně!{- Whiskers}
+Dialogue: 50,0:02:02.77,0:02:04.31,Main-207-,,0,0,0,,{That's how he is! - OG}Takový prostě je!{- Whiskers}
+Dialogue: 50,0:02:08.11,0:02:09.69,Main-207-,,0,0,0,,{Here's your treasure! - OG}Tady! Mám zpátky tvůj poklad!{- Whiskers}
+Dialogue: 50,0:02:09.69,0:02:13.28,Main-207-,,0,0,0,,{Which is yours? I couldn't tell,\Nso I brought three of 'em. - OG}Je to jeden z těchto? Nemohl jsem poznat, tak jsem vzal všechny tři.{- Whiskers}
+Dialogue: 50,0:02:13.28,0:02:15.24,Main-207-,,0,0,0,,{All three are mine. - OG}Všechny tři jsou moje.{- Whiskers}
+Dialogue: 50,0:02:15.24,0:02:18.12,Main-207-,,0,0,0,,{I use a three-sword style. - OG}Používám styl tří mečů.{- Whiskers}
+Dialogue: 50,0:02:18.12,0:02:22.62,Main-207-,,0,0,0,,{If we fight together now, you'll be a government-defying villain! - OG}Když teď budeme bojovat spolu, vláda tě označí za zločince.{- Whiskers}
+Dialogue: 50,0:02:22.62,0:02:26.00,Main-207-,,0,0,0,,{Would you prefer that,\Nor being killed by the Marines like this? - OG}Nebo by ses radši nechal zabít mariňákama?{- Whiskers}
+Dialogue: 50,0:02:26.63,0:02:28.63,Main-207-,,0,0,0,,{What are you,\Nthe devil's son?! - OG}Seš snad ďábel?!{- Whiskers}
+Dialogue: 50,0:02:28.63,0:02:31.51,Main-207-,,0,0,0,,{Well, whatever. I'll be your pirate, if I'm just gonna die here instead! - OG}No co, radši se stanu tvým pirátem, než abych tady zemřel!{- Whiskers}
+Dialogue: 50,0:02:31.51,0:02:34.80,Main-207-,,0,0,0,,{then you've got yourself a pirate! - OG}Tak jsi získal piráta!{- Whiskers}
+Dialogue: 50,0:02:34.80,0:02:38.18,Main-207-,,0,0,0,,{Hooray! So you'll join my crew?! - OG}Hurá! Takže se přidáš k mé posádce?!{- Whiskers}
+Dialogue: 50,0:02:38.43,0:02:40.93,Main-207-,,0,0,0,,{This is great! All right! - OG}To je skvělý! Paráda!{- Whiskers}
+Dialogue: 50,0:02:40.93,0:02:44.02,Main-207-,,0,0,0,,{Okay! Now untie\Nthese stupid ropes already! - OG}Fajn! A teď mi konečně rozvaž ty pitomý provazy!{- Whiskers}
+Dialogue: 50,0:02:41.81,0:02:44.02,Secondary-207-,,0,0,0,,{\an8}{Alright! - OG}Jasně!{- Whiskers}
+Dialogue: 50,0:02:44.02,0:02:45.77,Main-207-,,0,0,0,,{What *is* he? - OG}Co {\i1}je{\i0} zač?{- Whiskers}
+Dialogue: 50,0:02:45.77,0:02:47.81,Main-207-,,0,0,0,,{He flung the bullets back! - OG}Odrazil kulky nazpátek!{- Whiskers}
+Dialogue: 50,0:02:48.19,0:02:50.94,Main-207-,,0,0,0,,{He's no ordinary human,\Nthat straw hat. - OG}Ten slamák není obyčejný člověk.{- Whiskers}
+Dialogue: 50,0:02:50.94,0:02:54.57,Main-207-,,0,0,0,,{Must've eaten one of those\Nrumored devil fruits! - OG}Musel sníst jedno z těch proslulých ďáblových ovocí!{- Whiskers}
+Dialogue: 50,0:02:54.57,0:02:55.57,Main-207-,,0,0,0,,{A devil fruit?! - OG}Ďáblovo ovoce?!{- Whiskers}
+Dialogue: 50,0:02:55.57,0:02:57.28,Main-207-,,0,0,0,,{The secret treasures of the sea?! - OG}Tajné poklady moře?!{- Whiskers}
+Dialogue: 50,0:02:57.28,0:02:58.95,Main-207-,,0,0,0,,{Hurry! Hurry! - OG}Rychle! Rychle!{- Whiskers}
+Dialogue: 50,0:02:58.95,0:03:02.75,Main-207-,,0,0,0,,{Damn! These knots are tight! - OG}Sakra! Ty uzly jsou pevný!{- Whiskers}
+Dialogue: 50,0:03:01.29,0:03:02.75,Secondary-207-,,0,0,0,,{Hey! Quit wasting time! - OG}Hej! Nezdržuj se!{- Whiskers}
+Dialogue: 50,0:03:03.00,0:03:07.25,Main-207-,,0,0,0,,{No matter who they are, everyone who opposes me gets executed! - OG}Je mi jedno, kdo to je, každý, kdo se mi postaví, bude popraven!{- Whiskers}
+Dialogue: 50,0:03:07.25,0:03:09.71,Main-207-,,0,0,0,,{If guns won't work,\Nthen chop them to death! - OG}Když nefungují pistole, tak je rozsekáme!{- Whiskers}
+Dialogue: 50,0:03:14.09,0:03:16.59,Main-207-,,0,0,0,,{Huh, that's weird!\NIt got tighter instead! - OG}Hm, to je divný!\NJe to ještě těsnější!{- Whiskers}
+Dialogue: 50,0:03:16.59,0:03:18.30,Main-207-,,0,0,0,,{Give me a damn sword! - OG}Sakra! Meč! Hned!{- Whiskers}
+Dialogue: 50,0:03:21.47,0:03:22.60,Main-207-,,0,0,0,,Luffy!{- Whiskers}
+Dialogue: 50,0:03:31.77,0:03:33.86,Main-207-,,0,0,0,,Roronoa Zoro!{- Whiskers}
+Dialogue: 50,0:03:35.15,0:03:36.49,Main-207-,,0,0,0,,Tak hustý!{- Whiskers}
+Dialogue: 50,0:03:38.20,0:03:39.87,Main-207-,,0,0,0,,{Move and you're dead. - OG}Pohneš se a zemřeš.{- Whiskers}
+Dialogue: 50,0:03:40.78,0:03:42.66,Main-207-,,0,0,0,,Je děsivej!{- Whiskers}
+Dialogue: 50,0:03:46.66,0:03:49.08,Main-207-,,0,0,0,,Budu pirátem. To ti slibuju.{- Whiskers}
+Dialogue: 50,0:03:49.79,0:03:53.59,Main-207-,,0,0,0,,{I'm officially a criminal,\Nnow that I've fought the Marines. - OG}Tím, že teď bojuju námořnictvem, ze mě oficiálně dělá zločince.{- Whiskers}
+Dialogue: 50,0:03:53.59,0:03:56.22,Main-207-,,0,0,0,,{But I'll tell you this right now. - OG}Ale tohle ti řeknu hned teď.{- Whiskers}
+Dialogue: 50,0:03:56.22,0:03:58.80,Main-207-,,0,0,0,,{I'm only going to\Nfulfill my ambition! - OG}Dělám to jen kvůli svému snu!{- Whiskers}
+Dialogue: 50,0:03:58.80,0:03:59.59,Main-207-,,0,0,0,,{Ambition? - OG}Sen?{- Whiskers}
+Dialogue: 50,0:03:59.84,0:04:02.56,Main-207-,,0,0,0,,{To be the world's\Ngreatest swordsman! - OG}Být největší šermíř na světě!{- Whiskers}
+Dialogue: 50,0:04:03.35,0:04:06.48,Main-207-,,0,0,0,,{If I wind up having\Nto give that up, - OG}Kdybys mě donutil se toho snu vzdát–{- Whiskers}
+Dialogue: 50,0:04:06.48,0:04:10.61,Main-207-,,0,0,0,,{you'd better accept responsibility\Nand apologize to me! - OG}musel bys potom převzít  {\i1}zodpovědnost{\i0}, aby sis zasloužil mé odpuštění!{- Whiskers}
+Dialogue: 50,0:04:10.61,0:04:12.86,Main-207-,,0,0,0,,{The world's greatest swordsman? - OG}Největší šermíř na světě?{- Whiskers}
+Dialogue: 50,0:04:12.86,0:04:14.36,Main-207-,,0,0,0,,{That sounds great! - OG}To zní skvěle!{- Whiskers}
+Dialogue: 50,0:04:14.36,0:04:18.07,Main-207-,,0,0,0,,{The Pirate King would need\Nno less than that on his crew! - OG}Král pirátů by se s ničím menším ve své posádce nespokojil!{- Whiskers}
+Dialogue: 50,0:04:18.82,0:04:20.20,Main-207-,,0,0,0,,{You sure talk big. - OG}Teda, máš fakt velký řeči.{- Whiskers}
+Dialogue: 50,0:04:20.20,0:04:23.08,Main-207-,,0,0,0,,{At this point,\Nwhether it's in fame or infamy, - OG}Ať už jako slavný nebo nechvalně známý,{- Whiskers}
+Dialogue: 50,0:04:23.08,0:04:25.70,Main-207-,,0,0,0,,{I will spread my name\Nthroughout the world! - OG}Moje jméno se rozšíří po celém světě!{- Whiskers}
+Dialogue: 50,0:04:25.95,0:04:28.21,Main-207-,,0,0,0,,{What are you standing around for?! - OG}Na co tu ještě civíte?!{- Whiskers}
+Dialogue: 50,0:04:28.21,0:04:30.25,Main-207-,,0,0,0,,{Slaughter them this instant! - OG}Okamžitě je pobijte!{- Whiskers}
+Dialogue: 50,0:04:31.67,0:04:33.25,Main-207-,,0,0,0,,{Duck, Zoro! - OG}Zoro, skloň se!{- Whiskers}
+Dialogue: 50,0:04:34.00,0:04:38.01,Main-207-,,0,0,0,,{\fad(150,150)}{Gum-Gum Whip! - OG}Gumový Bič!{- Whiskers}
+Dialogue: 50,0:04:40.64,0:04:43.26,Main-207-,,0,0,0,,{Y-You did it! Incredible! - OG}T-Ty jsi to dokázal! Neuvěřitelný!{- Whiskers}
+Dialogue: 50,0:04:43.26,0:04:45.01,Main-207-,,0,0,0,,{What the hell are you? - OG}Co sakra jsi zač?{- Whiskers}
+Dialogue: 50,0:04:45.52,0:04:47.98,Main-207-,,0,0,0,,{I ate the Gum-Gum Fruit. - OG}Snědl jsem Gumové ovoce.{- Whiskers}
+Dialogue: 50,0:04:48.23,0:04:49.69,Main-207-,,0,0,0,,{Gum-Gum Fruit? - OG}Gumové ovoce?{- Whiskers}
+Dialogue: 50,0:04:49.69,0:04:51.40,Main-207-,,0,0,0,,{A rubber person! - OG}Gumovej člověk!{- Whiskers}
+Dialogue: 50,0:04:51.40,0:04:53.90,Main-207-,,0,0,0,,{So he *does* have devil fruit powers! - OG}Takže má opravdu schopnosti ďáblova ovoce!{- Whiskers}
+Dialogue: 50,0:04:53.90,0:04:56.40,Main-207-,,0,0,0,,{Captain! We don't\Nstand a chance against them! - OG}Kapitáne! Proti nim nemáme šanci!{- Whiskers}
+Dialogue: 50,0:04:56.40,0:04:58.03,Main-207-,,0,0,0,,{These guys are crazy! - OG}Ti chlapi jsou šílení!{- Whiskers}
+Dialogue: 50,0:04:58.03,0:05:00.11,Main-207-,,0,0,0,,{We can't even\Nhandle Zoro by himself! - OG}Nedokážeme si poradit ani se Zorem samotným!{- Whiskers}
+Dialogue: 50,0:05:02.82,0:05:04.58,Main-207-,,0,0,0,,{This is a direct order! - OG}Tohle je přímý rozkaz!{- Whiskers}
+Dialogue: 50,0:05:04.58,0:05:08.33,Main-207-,,0,0,0,,{Everyone who spouted weakness just now must now shoot themselves in the head! - OG}Každý slaboch, který teď projevil strach, si okamžitě prostřelí hlavu!{- Whiskers}
+Dialogue: 50,0:05:08.33,0:05:11.62,Main-207-,,0,0,0,,{I have no need for\Nweakling soldiers! - OG}Pro slabochy nemám žádné využití!{- Whiskers}
+Dialogue: 50,0:05:14.04,0:05:16.88,Main-207-,,0,0,0,,{These troops are mental! - OG}Ti mariňáci jsou šílení!{- Whiskers}
+Dialogue: 50,0:05:17.46,0:05:18.76,Main-207-,,0,0,0,,Luffy!{- Whiskers}
+Dialogue: 50,0:05:20.63,0:05:23.34,Main-207-,,0,0,0,,{Crush these Marines! - OG}Zlikviduj ty mariňáky!{- Whiskers}
+Dialogue: 50,0:05:32.27,0:05:36.90,Main-207-,,0,0,0,,{Scum without rank or status\Nhave no right to oppose me! - OG}Póvl bez hodnosti a postavení nemá právo se mi stavět!{- Whiskers}
+Dialogue: 50,0:05:36.90,0:05:40.78,Main-207-,,0,0,0,,{I am Marine captain\N"Axe-Hand" Morgan! - OG}Jsem kapitán námořnictva Morgan, přezdívaný „Sekerník“!{- Whiskers}
+Dialogue: 50,0:05:40.78,0:05:42.53,Main-207-,,0,0,0,,{I'm Luffy! - OG}Já jsem Luffy!{- Whiskers}
+Dialogue: 50,0:05:42.53,0:05:43.41,Main-207-,,0,0,0,,{Nice to meet you! - OG}Těší mě!{- Whiskers}
+Dialogue: 50,0:05:43.78,0:05:45.91,Main-207-,,0,0,0,,{Die! - OG}Zemři!{- Whiskers}
+Dialogue: 50,0:05:55.13,0:05:56.67,Main-207-,,0,0,0,,{Th-The captain! - OG}K-Kapitáne!{- Whiskers}
+Dialogue: 50,0:05:56.67,0:05:59.34,Main-207-,,0,0,0,,{Y-You puny... - OG}T-Ty skrčku...{- Whiskers}
+Dialogue: 50,0:06:01.17,0:06:03.18,Main-207-,,0,0,0,,{Die! - OG}Zhebni!{- Whiskers}
+Dialogue: 50,0:06:03.18,0:06:04.47,Main-207-,,0,0,0,,{No thanks! - OG}Ne, díky!{- Whiskers}
+Dialogue: 50,0:06:07.18,0:06:09.18,Main-207-,,0,0,0,,{C-Captain Morgan is... - OG}K-Kapitán Morgan je...{- Whiskers}
+Dialogue: 50,0:06:11.56,0:06:12.89,Main-207-,,0,0,0,,{He's getting thrashed! - OG}Dostává hrozně na frak!{- Whiskers}
+Dialogue: 50,0:06:14.73,0:06:18.94,Main-207-,,0,0,0,,{You call yourself a Marine?!\NYou're ruining Koby's dream! - OG}To si říkáš mariňák?! Akorát ničíš Kobyho sen!{- Whiskers}
+Dialogue: 50,0:06:20.03,0:06:22.19,Main-207-,,0,0,0,,{Hold it, Straw Hat! - OG}Přestaň, Slamáku!{- Whiskers}
+Dialogue: 50,0:06:22.19,0:06:23.36,Main-207-,,0,0,0,,{Check this out! - OG}Koukej sem!{- Whiskers}
+Dialogue: 50,0:06:25.28,0:06:27.62,Main-207-,,0,0,0,,{I said hold it! Are you stupid?! - OG}Řekl jsem přestaň! Seš snad blbej?!{- Whiskers}
+Dialogue: 50,0:06:27.62,0:06:30.75,Main-207-,,0,0,0,,{Pay attention! I have a hostage here! - OG}Dávej pozor! Mám rukojmí!{- Whiskers}
+Dialogue: 50,0:06:30.75,0:06:32.58,Main-207-,,0,0,0,,{Helmeppo-sama! - OG}Pane Helmeppo!{- Whiskers}
+Dialogue: 50,0:06:32.58,0:06:33.75,Main-207-,,0,0,0,,{Hey. - OG}Hej.{- Whiskers}
+Dialogue: 50,0:06:35.71,0:06:38.71,Main-207-,,0,0,0,,{If you value this guy's life, don't move! - OG}Hni se a tenhle týpek to schytá!{- Whiskers}
+Dialogue: 50,0:06:38.71,0:06:41.92,Main-207-,,0,0,0,,{One move and I'll shoot! - OG}Uděláš krok a střílím!{- Whiskers}
+Dialogue: 50,0:06:45.76,0:06:47.14,Main-207-,,0,0,0,,Luffy!{- Whiskers}
+Dialogue: 50,0:06:47.14,0:06:50.85,Main-207-,,0,0,0,,{I don't want to get in your way! Even if it means dying! - OG}Nechci být přítež!\NI kdyby to znamenalo zemřít!{- Whiskers}
+Dialogue: 50,0:06:51.27,0:06:53.27,Main-207-,,0,0,0,,{Yeah, I know! - OG}Jo, já vím!{- Whiskers}
+Dialogue: 50,0:06:53.27,0:06:55.14,Main-207-,,0,0,0,,{Give it up, idiot son! - OG}Vzdej to, ty pitomej synku!{- Whiskers}
+Dialogue: 50,0:06:55.14,0:06:57.77,Main-207-,,0,0,0,,{Koby really is ready to die! - OG}Koby je vážně připravený zemřít!{- Whiskers}
+Dialogue: 50,0:06:58.90,0:07:00.02,Main-207-,,0,0,0,,{Don't move! - OG}Ani se nehni!{- Whiskers}
+Dialogue: 50,0:07:00.02,0:07:02.61,Main-207-,,0,0,0,,{I told you not to move! I-I'll shoot! - OG}Říkal jsem, ať se nehýbeš!\NJ-Já vystřelím!{- Whiskers}
+Dialogue: 50,0:07:03.49,0:07:05.20,Main-207-,,0,0,0,,{B-Behind you! - OG}Z-Za vámi!{- Whiskers}
+Dialogue: 50,0:07:05.20,0:07:06.53,Main-207-,,0,0,0,,{\fad(150,150)}{Gum-Gum... - OG}Gumová...{- Whiskers}
+Dialogue: 50,0:07:06.53,0:07:11.04,Main-207-,,0,0,0,,{I am Marine captain\N"Axe-Hand" Morgan! - OG}Jsem kapitán námořnictva Morgan, přezdívaný Sekerník!{- Whiskers}
+Dialogue: 50,0:07:12.33,0:07:14.29,Main-207-,,0,0,0,,{\an8}{Dad! Kill him, quick! - OG}Taťko! Zabij ho, hned!{- Whiskers}
+Dialogue: 50,0:07:13.58,0:07:15.41,Main-207-,,0,0,0,,{\fad(150,0)}{Pistol! - OG}Pistole!{- Whiskers}
+Dialogue: 50,0:07:19.96,0:07:21.38,Main-207-,,0,0,0,,{Nice! - OG}Pěkný!{- Whiskers}
+Dialogue: 50,0:07:30.51,0:07:31.35,Main-207-,,0,0,0,,{Zoro. - OG}Zoro.{- Whiskers}
+Dialogue: 50,0:07:31.85,0:07:35.02,Main-207-,,0,0,0,,{My pleasure, Captain. - OG}Bylo mi ctí, kapitáne.{- Whiskers}
+Dialogue: 50,0:07:42.19,0:07:43.61,Main-207-,,0,0,0,,{Captain Morgan's been beaten! - OG}Kapitán Morgan byl poražen!{- Whiskers}
+Dialogue: 50,0:07:43.61,0:07:44.74,Main-207-,,0,0,0,,{Unbelievable! - OG}Neuvěřitelné!{- Whiskers}
+Dialogue: 50,0:07:44.74,0:07:45.86,Main-207-,,0,0,0,,{These guys are insane! - OG}Ti chlapi jsou blázni!{- Whiskers}
+Dialogue: 50,0:07:47.61,0:07:51.58,Main-207-,,0,0,0,,{If anyone else still wants\Nto catch us, come forward! - OG}Jestli si ještě někdo chce troufnout, tak vpřed!{- Whiskers}
+Dialogue: 50,0:07:55.66,0:07:57.71,Main-207-,,0,0,0,,{Hooray! Hooray! - OG}Hurá! Hurá!{- Whiskers}
+Dialogue: 50,0:07:56.66,0:07:57.71,Secondary-207-,,0,0,0,,{We're free! - OG}Jsme volní!{- Whiskers}
+Dialogue: 50,0:07:57.71,0:07:58.83,Main-207-,,0,0,0,,{Yahoo! - OG}Jupí!{- Whiskers}
+Dialogue: 50,0:07:58.83,0:08:00.50,Main-207-,,0,0,0,,{Morgan's reign is over! - OG}Morganova vláda skončila!{- Whiskers}
+Dialogue: 50,0:08:00.50,0:08:02.67,Main-207-,,0,0,0,,{Hooray for the Marines! - OG}Sláva námořníkům!{- Whiskers}
+Dialogue: 50,0:08:02.92,0:08:03.67,Main-207-,,0,0,0,,{Huh? - OG}Cože?{- Whiskers}
+Dialogue: 50,0:08:03.67,0:08:06.92,Main-207-,,0,0,0,,{Everyone's happy their\Ncaptain's been beaten... - OG}Všichni jsou šťastní, že jsme porazili jejich kapitána...{- Whiskers}
+Dialogue: 50,0:08:06.92,0:08:10.14,Main-207-,,0,0,0,,{Everyone was just\Nafraid of Morgan! - OG}Všichni se Morgana jen báli!{- Whiskers}
+Dialogue: 50,0:08:14.43,0:08:16.06,Main-207-,,0,0,0,,{What's wrong, Zoro[-san]?! - OG}Co se děje, Zoro?!{- Whiskers}
+Dialogue: 50,0:08:16.06,0:08:17.18,Main-207-,,0,0,0,,{Are you hurt?! - OG}Jsi zraněný?!{- Whiskers}
+Dialogue: 50,0:08:17.94,0:08:18.89,Main-207-,,0,0,0,,{I'm... - OG}Já jsem...{- Whiskers}
+Dialogue: 50,0:08:18.89,0:08:20.40,Main-207-,,0,0,0,,{hungry... - OG}hladovej...{- Whiskers}
+Dialogue: 50,0:08:25.82,0:08:27.36,Main-207-,,0,0,0,,{I'm stuffed! - OG}Jsem narvanej k prasknutí!{- Whiskers}
+Dialogue: 50,0:08:27.70,0:08:32.32,Main-207-,,0,0,0,,{I was definitely at my rope's end, having not eaten for three weeks! - OG}Tři týdny bez jídla mě vyčerpaly víc, než jsem čekal!{- Whiskers}
+Dialogue: 50,0:08:36.08,0:08:38.54,Main-207-,,0,0,0,,{Huh? You're finished already? - OG}Cože? Ty už jsi dojedl?{- Whiskers}
+Dialogue: 50,0:08:39.04,0:08:42.25,Main-207-,,0,0,0,,{How the heck can you have a bigger appetite than me?! - OG}Jak můžeš mít větší apetit než já?!{- Whiskers}
+Dialogue: 50,0:08:42.25,0:08:44.80,Main-207-,,0,0,0,,{It tastes good! Right, Koby? - OG}Je to výborný! \NCo říkáš, Koby?{- Whiskers}
+Dialogue: 50,0:08:44.80,0:08:47.76,Main-207-,,0,0,0,,{Thank you for treating\Nme to food too. - OG}Díky, že jste pohostili i mě.{- Whiskers}
+Dialogue: 50,0:08:48.01,0:08:51.22,Main-207-,,0,0,0,,{It's no problem!\NThe town has been saved, after all! - OG}To nic! Vždyť jste zachránili naše město!{- Whiskers}
+Dialogue: 50,0:08:51.47,0:08:53.85,Main-207-,,0,0,0,,{You really are amazing! - OG}Seš vážně úžasný!{- Whiskers}
+Dialogue: 50,0:08:53.85,0:08:57.22,Main-207-,,0,0,0,,{Yep, I am! And I'm gonna\Nbe even more amazing! - OG}Jo, to jsem! A budu ještě úžasnější!{- Whiskers}
+Dialogue: 50,0:08:57.22,0:09:00.02,Main-207-,,0,0,0,,{'Cause I'm gonna be King of the Pirates! - OG}Protože se stanu Králem pirátů!{- Whiskers}
+Dialogue: 50,0:09:00.31,0:09:02.10,Main-207-,,0,0,0,,{And I even have a crew! - OG}A už mám i posádku!{- Whiskers}
+Dialogue: 50,0:09:02.48,0:09:06.69,Main-207-,,0,0,0,,{Hey, hey! Where are you guys\Ngonna go to now? - OG}Hej, hej! Kam teď míříte?{- Whiskers}
+Dialogue: 50,0:09:06.69,0:09:09.95,Main-207-,,0,0,0,,{Isn't it obvious?! The Grand Line! - OG}To je jasný, ne?! Na Velkou hráz!{- Whiskers}
+Dialogue: 50,0:09:11.53,0:09:13.66,Main-207-,,0,0,0,,{You still only have two members! - OG}Vždyť jste jen dva!{- Whiskers}
+Dialogue: 50,0:09:13.66,0:09:16.58,Main-207-,,0,0,0,,{There's no way you can go there!\NNo way! No way! No way! - OG}Tam přece nemůžete!\NAni náhodou! Ani náhodou!{- Whiskers}
+Dialogue: 50,0:09:16.83,0:09:20.29,Main-207-,,0,0,0,,{Is the Grand Line\Nthat terrible? - OG}Je Velká hráz opravdu tak strašná?{- Whiskers}
+Dialogue: 50,0:09:20.29,0:09:22.29,Main-207-,,0,0,0,,{Naturally! - OG}Samozřejmě!{- Whiskers}
+Dialogue: 50,0:09:22.29,0:09:26.63,Main-207-,,0,0,0,,{You know this world\Nhas two oceans, right? - OG}Víš, že tenhle svět má dva oceány, že ano?{- Whiskers}
+Dialogue: 50,0:09:26.63,0:09:31.30,Main-207-,,0,0,0,,{And the giant continent that cuts\Nthem right in two is the Red Line. - OG}A ta obří pevnina, co je rozděluje, se jmenuje Rudý kontinent.{- Whiskers}
+Dialogue: 50,0:09:31.30,0:09:34.47,Main-207-,,0,0,0,,{Supposedly, there's a town right\Nin the middle of the Red Line, - OG}Prý je přímo uprostřed Rudého kontinentu jedno město...{- Whiskers}
+Dialogue: 50,0:09:34.47,0:09:39.06,Main-207-,,0,0,0,,{and the Grand Line\Ngoes\Nthrough it at a right angle... - OG}a Velká hráz jej protíná pod pravým úhlem...{- Whiskers}
+Dialogue: 50,0:09:39.06,0:09:42.02,Main-207-,,0,0,0,,{and stretches around the world. - OG}a dál se táhne okolo celého světa.{- Whiskers}
+Dialogue: 50,0:09:42.56,0:09:48.57,Main-207-,,0,0,0,,{It was said that\NPirate King Gold Roger once obtained everything this world had to offer. - OG}Říká se, že Král pirátů Gold Roger získal vše, co svět nabízel.{- Whiskers}
+Dialogue: 50,0:09:48.57,0:09:55.45,Main-207-,,0,0,0,,{And he said he left\Nthe great One Piece treasure there, - OG}A prý zanechal velký poklad One Piece právě tam.{- Whiskers}
+Dialogue: 50,0:09:55.45,0:09:59.29,Main-207-,,0,0,0,,{so pirates everywhere have since\Nset sail for the Grand Line! - OG}Od té doby na Velkou hráz vyplouvají piráti z celého světa!{- Whiskers}
+Dialogue: 50,0:09:59.29,0:10:04.96,Main-207-,,0,0,0,,{It's now an intense battlefield,\Nand even called a pirate graveyard! - OG}Teď je z něj divoké bojiště, přezdívané „hřbitov pirátů“!{- Whiskers}
+Dialogue: 50,0:10:09.30,0:10:15.89,Main-207-,,0,0,0,,{I've heard from patrons before that whoever enters the Grand Line never comes out alive. - OG}Hosté mi říkali, že kdo vstoupí na Velkou hráz, už nikdy nevyjde živý.{- Whiskers}
+Dialogue: 50,0:10:16.14,0:10:21.10,Main-207-,,0,0,0,,{But the One Piece is somewhere there, so we're going there! - OG}Ale One Piece tam někde je, takže tam jdeme!{- Whiskers}
+Dialogue: 50,0:10:21.60,0:10:23.06,Main-207-,,0,0,0,,{Guess it can't be helped! - OG}Tak jinak to asi nejde!{- Whiskers}
+Dialogue: 50,0:10:23.06,0:10:25.10,Main-207-,,0,0,0,,{Not you too, Zoro-san?! - OG}Zoro?! Vy taky?!{- Whiskers}
+Dialogue: 50,0:10:25.10,0:10:26.94,Main-207-,,0,0,0,,{What's it matter?\NYou're not going, are you? - OG}A co jako? Vždyť ty nikam nejdeš, ne?{- Whiskers}
+Dialogue: 50,0:10:26.94,0:10:30.07,Main-207-,,0,0,0,,{N-no, but I'm worried about you! - OG}N-ne, ale mám o vás strach!{- Whiskers}
+Dialogue: 50,0:10:30.07,0:10:31.74,Main-207-,,0,0,0,,{Is that so wrong?! - OG}To je špatně?!{- Whiskers}
+Dialogue: 50,0:10:31.74,0:10:36.49,Main-207-,,0,0,0,,{Luffy-san and I haven't\Nknown each other long, but we are friends! - OG}Luffyho neznám dlouho, ale jsme přátelé!{- Whiskers}
+Dialogue: 50,0:10:36.49,0:10:37.45,Main-207-,,0,0,0,,{Right? - OG}Že jo?{- Whiskers}
+Dialogue: 50,0:10:37.83,0:10:41.41,Main-207-,,0,0,0,,{Yeah! We're gonna part ways,\Nbut we'll always be friends! - OG}Jo! I když se rozdělíme,\nnavždy zůstaneme přáteli!{- Whiskers}
+Dialogue: 50,0:10:45.33,0:10:49.21,Main-207-,,0,0,0,,{Since I was a little kid,\NI've never had friends... - OG}Už od dětství jsem neměl žádné přátele...{- Whiskers}
+Dialogue: 50,0:10:49.21,0:10:52.84,Main-207-,,0,0,0,,{Much less anyone who would\Nfight for my sake... - OG}Natož někoho, kdo by kvůli mně bojoval...{- Whiskers}
+Dialogue: 50,0:10:52.84,0:10:56.93,Main-207-,,0,0,0,,{But more than anything,\NI never tried to fight for anything. - OG}Ale hlavně jsem se nikdy za nic nepostavil.{- Whiskers}
+Dialogue: 50,0:10:58.80,0:11:04.06,Main-207-,,0,0,0,,{But you two taught me\Nhow to live for my beliefs! - OG}Ale vy dva jste mě naučili žít podle vlastního přesvědčení!{- Whiskers}
+Dialogue: 50,0:11:04.06,0:11:07.52,Main-207-,,0,0,0,,{I've decided to make\Nmy childhood dream come true! - OG}Rozhodl jsem se uskutečnit svůj dětský sen!{- Whiskers}
+Dialogue: 50,0:11:07.52,0:11:09.40,Main-207-,,0,0,0,,{I want to join the Marines! - OG}Chci se přidat k námořnictvu!{- Whiskers}
+Dialogue: 50,0:11:09.40,0:11:12.61,Main-207-,,0,0,0,,{Shouldn't you be more\Nworried about yourself, then? - OG}Neměl by ses spíš starat o sebe?{- Whiskers}
+Dialogue: 50,0:11:13.24,0:11:13.82,Main-207-,,0,0,0,,{What...? - OG}Co...?{- Whiskers}
+Dialogue: 50,0:11:14.49,0:11:15.74,Main-207-,,0,0,0,,{Even if you were\Njust a chore boy, - OG}I kdybys byl jen poskok,{- Whiskers}
+Dialogue: 50,0:11:15.74,0:11:19.53,Main-207-,,0,0,0,,{you did spend two years\Non Alvida's pirate ship. - OG}strávil jsi dva roky na Alvidině pirátské lodi.{- Whiskers}
+Dialogue: 50,0:11:21.83,0:11:24.50,Main-207-,,0,0,0,,{Don't underestimate the Marines'\Ninfo-gathering skills. - OG}Nepodceňuj zpravodajské schopnosti námořnictva.{- Whiskers}
+Dialogue: 50,0:11:24.50,0:11:27.29,Main-207-,,0,0,0,,{If they find out about that,\Nyou'll never get to join. - OG}Zjistí-li to, nikdy tě nevezmou.{- Whiskers}
+Dialogue: 50,0:11:27.96,0:11:29.84,Main-207-,,0,0,0,,{N-Now that you mention it... - OG}N-No, teď když to zmiňuješ...{- Whiskers}
+Dialogue: 50,0:11:30.88,0:11:32.00,Main-207-,,0,0,0,,{Pardon me! - OG}S dovolením!{- Whiskers}
+Dialogue: 50,0:11:36.34,0:11:39.30,Main-207-,,0,0,0,,{Is it true that you are pirates?! - OG}Je pravda, že jste piráti?!{- Whiskers}
+Dialogue: 50,0:11:39.55,0:11:44.56,Main-207-,,0,0,0,,{Yeah. We gained a member\Nand became a pirate group just now! - OG}Jo! Právě jsme získali člena, takže jsme teď pirátská skupina!{- Whiskers}
+Dialogue: 50,0:11:44.81,0:11:50.44,Main-207-,,0,0,0,,{We appreciate that you saved our\Nbase and this town from that tyrant! - OG}Vážíme si toho, že jste nás\Ni město zachránili před tyranem!{- Whiskers}
+Dialogue: 50,0:11:50.44,0:11:53.28,Main-207-,,0,0,0,,{However, now that we know\Nyou are pirates, - OG}Ale teď, když víme, že jste piráti–{- Whiskers}
+Dialogue: 50,0:11:53.28,0:11:56.07,Main-207-,,0,0,0,,{in the name of the Marines,\Nwe cannot stand by quietly! - OG}jménem námořnictva nemůžeme jen tak přihlížet!{- Whiskers}
+Dialogue: 50,0:11:56.95,0:11:59.82,Main-207-,,0,0,0,,{You will leave this town at once! - OG}Okamžitě opusťte toto město!{- Whiskers}
+Dialogue: 50,0:11:59.82,0:12:03.58,Main-207-,,0,0,0,,{Out of obligation, we will refrain\Nfrom contacting Headquarters. - OG}Z vděčnosti se zdržíme kontaktování velení.{- Whiskers}
+Dialogue: 50,0:12:03.58,0:12:04.54,Main-207-,,0,0,0,,{Hey, Marine! - OG}Hej, mariňáku!{- Whiskers}
+Dialogue: 50,0:12:05.04,0:12:06.58,Main-207-,,0,0,0,,{How can you talk like that?! - OG}Co to plácáš?!{- Whiskers}
+Dialogue: 50,0:12:06.58,0:12:10.29,Main-207-,,0,0,0,,{Even you guys were subdued\Nand terrified of Morgan! - OG}I vy jste se Morganovi podřídili a báli se ho!{- Whiskers}
+Dialogue: 50,0:12:10.29,0:12:13.50,Main-207-,,0,0,0,,{We owe these people our lives! - OG}Tihle lidé nám zachránili život!{- Whiskers}
+Dialogue: 50,0:12:13.50,0:12:15.09,Main-207-,,0,0,0,,{– Yeah! Yeah!\N– Uh-huh! That's right! - OG}– Jo! Jo!\N– Přesně tak!{- Whiskers}
+Dialogue: 50,0:12:18.59,0:12:20.01,Main-207-,,0,0,0,,{Well, guess we should go! - OG}No jo, asi bychom měli jít!{- Whiskers}
+Dialogue: 50,0:12:20.59,0:12:22.10,Main-207-,,0,0,0,,{Thanks for the food, lady! - OG}Díky za jídlo, paní!{- Whiskers}
+Dialogue: 50,0:12:22.39,0:12:25.02,Main-207-,,0,0,0,,{You guys are leaving already? - OG}Už odcházíte?{- Whiskers}
+Dialogue: 50,0:12:25.31,0:12:26.39,Main-207-,,0,0,0,,{Yeah. - OG}Jo.{- Whiskers}
+Dialogue: 50,0:12:33.82,0:12:35.69,Main-207-,,0,0,0,,{Aren't you part of their crew? - OG}Nejsi snad součást jejich posádky?{- Whiskers}
+Dialogue: 50,0:12:35.69,0:12:37.65,Main-207-,,0,0,0,,{Huh? I... - OG}Cože? Já...{- Whiskers}
+Dialogue: 50,0:12:37.65,0:12:38.95,Main-207-,,0,0,0,,{I'm... - OG}Já...{- Whiskers}
+Dialogue: 50,0:12:43.33,0:12:44.16,Main-207-,,0,0,0,,{Hold it! - OG}Počkejte!{- Whiskers}
+Dialogue: 50,0:12:44.41,0:12:46.16,Main-207-,,0,0,0,,{Well? Is he?! - OG}Tak co? Je?!{- Whiskers}
+Dialogue: 50,0:12:46.95,0:12:50.17,Main-207-,,0,0,0,,{I know what he's done until now. - OG}Chcete vědět, co má tenhle týpek za sebou?{- Whiskers}
+Dialogue: 50,0:12:51.17,0:12:52.92,Thoughts-207-,,0,0,0,,{Luffy[-san]! You wouldn't! - OG}Luffy! To bys neudělal!{- Whiskers}
+Dialogue: 50,0:12:53.25,0:12:56.38,Main-207-,,0,0,0,,{There was this really,\Nreally fat pirate lady, - OG}Byla tam jedna fakt, {\i1}fakt{\i0} tlustá pirátka,{- Whiskers}
+Dialogue: 50,0:12:56.38,0:12:58.13,Main-207-,,0,0,0,,{I think her name was Ahilda. - OG}Myslím, že se jmenovala Ahilda.{- Whiskers}
+Dialogue: 50,0:12:58.13,0:13:00.13,Main-207-,,0,0,0,,{Luffy[-san]! - OG}Luffy!{- Whiskers}
+Dialogue: 50,0:13:00.68,0:13:02.80,Thoughts-207-,,0,0,0,,{If they find out I was\Non a pirate ship, - OG}Když zjistí, že jsem byl na pirátské lodi,{- Whiskers}
+Dialogue: 50,0:13:02.80,0:13:05.39,Thoughts-207-,,0,0,0,,{I'll never get to join the Marines! - OG}nikdy se k námořnictvu nedostanu!{- Whiskers}
+Dialogue: 50,0:13:05.39,0:13:07.39,Main-207-,,0,0,0,,{And she had this iron club. - OG}A měla železnou palici.{- Whiskers}
+Dialogue: 50,0:13:07.39,0:13:10.02,Main-207-,,0,0,0,,{Man, she was an ugly hag! - OG}To byla fakt odporná čarodějnice!{- Whiskers}
+Dialogue: 50,0:13:10.94,0:13:14.44,Main-207-,,0,0,0,,{And for two whole years,\Nthis guy was her... - OG}A tenhle kluk jí dělal poskoka celý dva roky...{- Whiskers}
+Dialogue: 50,0:13:15.07,0:13:19.65,Thoughts-207-,,0,0,0,,{Please don't! Please don't, Luffy[-san]! - OG}Prosím ne! Luffy, nedělej to!{- Whiskers}
+Dialogue: 50,0:13:19.65,0:13:20.86,Main-207-,,0,0,0,,{Shut up! - OG}Mlč!{- Whiskers}
+Dialogue: 50,0:13:28.16,0:13:29.79,Main-207-,,0,0,0,,{Now you've done it, you bastard! - OG}Teď si to přehnal zmetku!{- Whiskers}
+Dialogue: 50,0:13:30.37,0:13:33.29,Main-207-,,0,0,0,,{Damn you!\NDamn you! Damn you! - OG}Ty kreténe! Tohle máš za to! A tohle taky!{- Whiskers}
+Dialogue: 50,0:13:35.50,0:13:36.88,Main-207-,,0,0,0,,{Stop that! - OG}Přestaň!{- Whiskers}
+Dialogue: 50,0:13:36.88,0:13:40.47,Main-207-,,0,0,0,,{We won't allow you to cause\Nany more trouble in this town! - OG}Nenecháme tě tady dělat další problémy!{- Whiskers}
+Dialogue: 50,0:13:40.88,0:13:41.43,Main-207-,,0,0,0,,{Hey! - OG}Hej!{- Whiskers}
+Dialogue: 50,0:13:41.80,0:13:43.34,Main-207-,,0,0,0,,{You've gone too far. - OG}Už jsi zašel přiliš daleko.{- Whiskers}
+Dialogue: 50,0:13:43.34,0:13:44.85,Main-207-,,0,0,0,,{That's enough. - OG}To už stačí.{- Whiskers}
+Dialogue: 50,0:13:49.77,0:13:52.52,Main-207-,,0,0,0,,{It's very clear that you guys\Naren't crewmates! - OG}Je jasné, že nejste  členové stejné posádky!{- Whiskers}
+Dialogue: 50,0:13:52.52,0:13:55.02,Main-207-,,0,0,0,,{Now, leave this town at once! - OG}Okamžitě opusťte tohle město!{- Whiskers}
+Dialogue: 50,0:14:00.94,0:14:02.24,Thoughts-207-,,0,0,0,,{On purpose... - OG}Schválně...{- Whiskers}
+Dialogue: 50,0:14:04.20,0:14:06.28,Thoughts-207-,,0,0,0,,{He did that on purpose... - OG}Udělal to schválně...{- Whiskers}
+Dialogue: 50,0:14:10.16,0:14:12.21,Thoughts-207-,,0,0,0,,{For me... - OG}Kvůli mně...{- Whiskers}
+Dialogue: 50,0:14:12.71,0:14:15.96,Thoughts-207-,,0,0,0,,{He purposely got me riled up\Nto make me hit him. - OG}Naschvál mě naštval, abych ho praštil.{- Whiskers}
+Dialogue: 50,0:14:17.67,0:14:22.63,Thoughts-207-,,0,0,0,,{Even in the very end,\NI wound up relying on him! - OG}I na samém konci jsem se na něj spoléhal!{- Whiskers}
+Dialogue: 50,0:14:25.89,0:14:28.85,Thoughts-207-,,0,0,0,,{Nothing's changed at all! - OG}Nic se nezměnilo!{- Whiskers}
+Dialogue: 50,0:14:31.27,0:14:33.56,Thoughts-207-,,0,0,0,,{Am I an idiot?! - OG}Jsem úplně blbej?!{- Whiskers}
+Dialogue: 50,0:14:34.06,0:14:35.27,Main-207-,,0,0,0,,{Please! - OG}Prosím!{- Whiskers}
+Dialogue: 50,0:14:36.11,0:14:38.94,Main-207-,,0,0,0,,{Please... let me join the Marines! - OG}Prosím... nechte mě vstoupit do námořnictva!{- Whiskers}
+Dialogue: 50,0:14:38.94,0:14:42.07,Main-207-,,0,0,0,,{I'll gladly do chores or anything else... - OG}Klidně budu dělat podřadné práce...{- Whiskers}
+Dialogue: 50,0:14:42.07,0:14:44.49,Main-207-,,0,0,0,,{if it means I can be a Marine! - OG}pokud to znamená, že se stanu mariňákem!{- Whiskers}
+Dialogue: 50,0:14:47.74,0:14:48.74,Main-207-,,0,0,0,,{Commander! - OG}Veliteli!{- Whiskers}
+Dialogue: 50,0:14:48.74,0:14:50.45,Main-207-,,0,0,0,,{I'm against the idea! - OG}Jsem proti tomu!{- Whiskers}
+Dialogue: 50,0:14:51.37,0:14:54.00,Main-207-,,0,0,0,,{I still don't fully trust this kid! - OG}Tomu klukovi pořád úplně nevěřím!{- Whiskers}
+Dialogue: 50,0:14:54.00,0:14:57.08,Main-207-,,0,0,0,,{There have been cases of marines\Nbeing pirate spies! - OG}Byly případy, kdy byli námořníci ve skutečnosti špehové pirátů!{- Whiskers}
+Dialogue: 50,0:14:57.58,0:15:00.09,Main-207-,,0,0,0,,{We'll first need\Nto conduct a background check– - OG}Nejdřív musíme prověřit jeho minulost–{- Whiskers}
+Dialogue: 50,0:15:00.55,0:15:04.09,Main-207-,,0,0,0,,{I'm a man who will become\Na Marines officer! - OG}Já se stanu důstojníkem námořnictva!{- Whiskers}
+Dialogue: 50,0:15:11.14,0:15:14.27,Main-207-,,0,0,0,,{Countless comrades of ours\Nhave been killed by pirates. - OG}Nespočet našich druhů padlo rukou pirátů.{- Whiskers}
+Dialogue: 50,0:15:14.27,0:15:15.94,Main-207-,,0,0,0,,{Don't take the Marines lightly. - OG}Nepodceňuj námořnictvo.{- Whiskers}
+Dialogue: 50,0:15:17.19,0:15:17.90,Main-207-,,0,0,0,,{Then... - OG}Tak tedy...{- Whiskers}
+Dialogue: 50,0:15:18.27,0:15:20.15,Main-207-,,0,0,0,,{Permission to join, granted! - OG}Povolení vstoupit do služby, uděleno!{- Whiskers}
+Dialogue: 50,0:15:22.32,0:15:23.15,Main-207-,,0,0,0,,{Yes, sir! - OG}Rozkaz, pane!{- Whiskers}
+Dialogue: 50,0:15:24.78,0:15:27.11,Main-207-,,0,0,0,,{That was a pretty lame act. - OG}To divadýlko bylo fakt trapný.{- Whiskers}
+Dialogue: 50,0:15:27.11,0:15:28.87,Main-207-,,0,0,0,,{I wouldn't be shocked\Nif they saw through it. - OG}Nepřekvapilo by mě, kdyby to prokoukli.{- Whiskers}
+Dialogue: 50,0:15:29.45,0:15:32.91,Main-207-,,0,0,0,,{Koby'll handle the rest on\Nhis own now. I just know it. - OG}Teď už to Koby zvládne sám. Vím to.{- Whiskers}
+Dialogue: 50,0:15:32.91,0:15:34.66,Main-207-,,0,0,0,,{It's a nice way to leave, though. - OG}Ale je to pěkný způsob rozloučení.{- Whiskers}
+Dialogue: 50,0:15:34.66,0:15:36.87,Main-207-,,0,0,0,,{Being unable to turn back\N'cause everyone hates you– - OG}Nemůžeš se vrátit, protože tě všichni nenávidí–{- Whiskers}
+Dialogue: 50,0:15:37.12,0:15:38.63,Main-207-,,0,0,0,,{it's pirate-like! - OG}To je celkem pirátský!{- Whiskers}
+Dialogue: 50,0:15:40.09,0:15:41.13,Main-207-,,0,0,0,,{That's true! - OG}To je fakt!{- Whiskers}
+Dialogue: 50,0:15:41.13,0:15:42.55,Main-207-,,0,0,0,,{Luffy[-san]! - OG}Luffy!{- Whiskers}
+Dialogue: 50,0:15:41.88,0:15:42.55,Secondary-207-,,0,0,0,,{Huh? - OG}Hm?{- Whiskers}
+Dialogue: 50,0:15:44.55,0:15:48.89,Main-207-,,0,0,0,,{Thank you! I'll never forget\Nall you've done for me! - OG}Děkuju! Nikdy nezapomenu, co jsi pro mě udělal!{- Whiskers}
+Dialogue: 50,0:15:49.68,0:15:53.27,Main-207-,,0,0,0,,{I've never heard of a pirate\Nbeing thanked by a marine... - OG}Tohle slyším poprvé – námořník děkuje pirátovi...{- Whiskers}
+Dialogue: 50,0:15:56.39,0:15:58.85,Main-207-,,0,0,0,,{Let's meet again sometime, Koby! - OG}Tak zase někdy, Koby!{- Whiskers}
+Dialogue: 50,0:15:59.10,0:16:00.86,Main-207-,,0,0,0,,{\pos(1115,1053)}{Luffy[-san]... - OG}Luffy...{- Whiskers}
+Dialogue: 50,0:16:00.11,0:16:02.32,Main-207-,,0,0,0,,{\pos(355,1053)}{Bye! - OG}Na viděnou!{- Whiskers}
+Dialogue: 50,0:16:02.57,0:16:05.03,Main-207-,,0,0,0,,{\fad(150,150)}{All hands, salute! - OG}Pozor! Všichni vzdejte poctu!{- Whiskers}
+Dialogue: 50,0:16:07.99,0:16:10.95,Main-207-,,0,0,0,,{See ya! - OG}Mějte se!{- Whiskers}
+Dialogue: 50,0:16:11.74,0:16:13.91,Main-207-,,0,0,0,,{That's a great friend\Nyou have there. - OG}Máš skvělého přítele.{- Whiskers}
+Dialogue: 50,0:16:18.83,0:16:19.96,Main-207-,,0,0,0,,{Yes, sir! - OG}Ano, pane!{- Whiskers}
+Dialogue: 50,0:16:21.17,0:16:25.80,Main-207-,,0,0,0,,{Our salute just now is\Nin violation of naval law! - OG}Tímto salutováním jsme právě porušili předpis!{- Whiskers}
+Dialogue: 50,0:16:25.80,0:16:28.68,Main-207-,,0,0,0,,{Therefore, we will all go without\Nfood for three days! - OG}Za trest nebudeme tři dny jíst!{- Whiskers}
+Dialogue: 50,0:16:28.68,0:16:29.68,Main-207-,,0,0,0,,{Understood?! - OG}Rozumíte?!{- Whiskers}
+Dialogue: 50,0:16:29.68,0:16:30.72,Main-207-,,0,0,0,,{–Yes, sir! - OG}– Rozkaz, pane!{- Whiskers}
+Dialogue: 50,0:16:33.81,0:16:36.35,Main-207-,,0,0,0,,{Alright! Let's go! - OG}Dobrá! Jdeme!{- Whiskers}
+Dialogue: 50,0:16:36.35,0:16:40.77,Main-207-,,0,0,0,,{Set sail for the Grand Line! - OG}Vyplouváme na Velkou hráz!{- Whiskers}
 Dialogue: 0,0:02:07.57,0:02:13.28,Title-207-,,0,0,0,,{\blur0.5\fad(726,0)\3c&H1E1E1E&\c&H1E1E1E&\bord2.3\1a&HFF&\t(684,726,\1a&H00&)}První
 Dialogue: 1,0:02:07.57,0:02:13.28,Title-207-,,0,0,0,,{\blur0.5\fad(726,0)\c&HE7E6E6&\bord0\4a&HFF&}První
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=56}======================== TITLE & SIGNS ================================
-Comment: 0,0:00:00.00,0:00:00.00,Main-207-,,0,0,0,,{=38}=========================== CREDITS ==================================
 Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord3\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Editace videa
 Dialogue: 1,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(90,225)\fad(607,610)\blur0.6\bord0\4a&HFF&}Editace videa
 Dialogue: 0,0:00:01.77,0:00:04.28,Credits-207-,,0,0,0,,{\pos(130,270)\fad(607,610)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(566,607,\1a&H00&)\t(1900,1942,\1a&HFF&)}Feeso\NGalaxy 9000
@@ -329,10 +319,6 @@ Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601
 Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(90,350)\fad(606,601)\blur0.6\bord0\4a&HFF&}Časování
 Dialogue: 0,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(565,606,\1a&H00&)\t(1899,1941,\1a&HFF&)}Gab\NPhosCity
 Dialogue: 1,0:00:10.78,0:00:13.28,Credits-207-,,0,0,0,,{\pos(130,395)\fad(606,601)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Gab\NPhosCity
-Comment: 0,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord3\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}Úprava titulků
-Comment: 1,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(90,225)\fad(609,607)\blur0.6\bord0\4a&HFF&}Úprava titulků
-Comment: 0,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(130,270)\fad(609,607)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(567,609,\1a&H00&)\t(2903,2945,\1a&HFF&)}
-Comment: 1,0:00:13.28,0:00:16.79,Credits-207-,,0,0,0,,{\pos(130,270)\fad(600,600)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}
 Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord3\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Surová verze
 Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,225)\fad(602,0)\blur0.6\bord0\4a&HFF&}Surová verze
 Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,270)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Neo-Raws
@@ -341,33 +327,979 @@ Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\
 Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(90,350)\fad(602,0)\blur0.6\bord0\4a&HFF&}Překlad
 Dialogue: 0,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord3\fscx120\fscy125\c&H000000&\1a&HFF&\t(561,602,\1a&H00&)}Whiskers
 Dialogue: 1,0:00:16.79,0:00:19.25,Credits-207-,,0,0,0,,{\pos(130,395)\fad(602,0)\blur0.6\bord0\fscx120\fscy125\4a&HFF&}Whiskers
-Comment: 0,0:00:16.79,0:00:19.25,Main-207-,,0,0,0,,{=39}=========================== CREDITS ==================================
-Dialogue: 0,0:00:19.25,0:00:22.25,Main-207-,,0,0,0,,
-Dialogue: 0,0:00:01.52,0:00:03.65,OnePaceLyrics,,0,0,0,,Bohatství, moc, sláva...
-Dialogue: 0,0:00:03.65,0:00:07.82,OnePaceLyrics,,0,0,0,,Král pirátů Gold Roger, muž, který získal vše na světě.
-Dialogue: 0,0:00:07.82,0:00:11.66,OnePaceLyrics,,0,0,0,,Jeho poslední slova, byla tím, co přimělo nespočet duší vydat se na širé moře.
-Dialogue: 0,0:00:11.66,0:00:13.66,OnePaceLyrics,,0,0,0,,Tak můj poklad?
-Dialogue: 0,0:00:13.66,0:00:15.45,OnePaceLyrics,,0,0,0,,Jestli ho chcete, je váš!
-Dialogue: 0,0:00:15.45,0:00:16.66,OnePaceLyrics,,0,0,0,,Hledejte!
-Dialogue: 0,0:00:16.66,0:00:19.25,OnePaceLyrics,,0,0,0,,Nechal jsem tam všechno!
-Dialogue: 0,0:00:21.67,0:00:26.38,OnePaceLyrics,,0,0,0,,A tak se lidé vydali na Velkou hráz za svými sny!
-Dialogue: 0,0:00:26.38,0:00:29.63,OnePaceLyrics,,0,0,0,,Svět vplouvá do Velkého věku pirátů!
-Dialogue: 0,0:00:30.39,0:00:35.64,OnePaceLyrics,,0,0,0,,Vstup na palubu, vezmi své sny a naděje.
-Dialogue: 0,0:00:35.85,0:00:41.44,OnePaceLyrics,,0,0,0,,Spolu je najdeme – ať jsou kdekoliv na světě.
-Dialogue: 0,0:00:41.77,0:00:42.69,OnePaceLyrics,,0,0,0,,One Piece!
-Dialogue: 0,0:00:47.90,0:00:52.70,OnePaceLyrics,,0,0,0,,Kompas ten nech být, ten nás jen zdržuje.
-Dialogue: 0,0:00:53.58,0:00:58.50,OnePaceLyrics,,0,0,0,,Tvým průvodcem budíž srdce a vítr v plachtách.
-Dialogue: 0,0:00:59.33,0:01:04.54,OnePaceLyrics,,0,0,0,,Následuj mapu tam, kde značen poklad je.
-Dialogue: 0,0:01:04.54,0:01:09.76,OnePaceLyrics,,0,0,0,,Někdo musí dokázat, že není to jen příběh, co se vypráví.
-Dialogue: 0,0:01:11.38,0:01:13.71,OnePaceLyrics,,0,0,0,,Když přijde bouře,
-Dialogue: 0,0:01:13.71,0:01:16.85,OnePaceLyrics,,0,0,0,,spolehni se na svojí posádku, ta ti pomůže!
-Dialogue: 0,0:01:17.18,0:01:22.19,OnePaceLyrics,,0,0,0,,Jejich rytmus tě provede vším.
-Dialogue: 0,0:01:22.40,0:01:24.23,OnePaceLyrics,,0,0,0,,Vytěž z toho vše!
-Dialogue: 0,0:01:26.11,0:01:31.40,OnePaceLyrics,,0,0,0,,Vstup na palubu, vezmi své sny a naděje.
-Dialogue: 0,0:01:31.61,0:01:36.99,OnePaceLyrics,,0,0,0,,Spolu je najdeme – ať jsou kdekoliv na světě.
-Dialogue: 0,0:01:37.33,0:01:40.04,OnePaceLyrics,,0,0,0,,Pro tebe mám místo, pokud mým přítelem být chceš.
-Dialogue: 0,0:01:40.04,0:01:43.25,OnePaceLyrics,,0,0,0,,My jsme! My jsme na plavbě!
-Dialogue: 0,0:01:48.92,0:01:49.76,OnePaceLyrics,,0,0,0,,Jsme!
+Dialogue: 50,0:00:19.25,0:00:22.25,Main-207-,,0,0,0,,
+Dialogue: 0,0:00:01.52,0:00:03.65,Roger-Monologue,,0,0,0,,{\i1}Bohatství, moc, sláva...
+Dialogue: 0,0:00:03.65,0:00:07.82,Roger-Monologue,,0,0,0,,{\i1\q2}Král pirátů Gold Roger,\Nmuž, který získal vše na světě.
+Dialogue: 0,0:00:07.82,0:00:11.66,Roger-Monologue,,0,0,0,,{\i1}Jeho poslední slova, byla tím, co přimělo nespočet duší vydat se na širé moře.
+Dialogue: 0,0:00:11.66,0:00:13.66,Roger-Monologue,,0,0,0,,Tak můj poklad?
+Dialogue: 0,0:00:13.66,0:00:15.45,Roger-Monologue,,0,0,0,,Jestli ho chcete, je váš!
+Dialogue: 0,0:00:15.45,0:00:16.66,Roger-Monologue,,0,0,0,,Hledejte!
+Dialogue: 0,0:00:16.66,0:00:19.25,Roger-Monologue,,0,0,0,,Nechal jsem tam všechno!
+Dialogue: 0,0:00:21.67,0:00:26.38,Roger-Monologue,,0,0,0,,{\i1\q2}A tak se lidé vydali\Nna Velkou hráz za svými sny!
+Dialogue: 0,0:00:26.38,0:00:29.63,Roger-Monologue,,0,0,0,,Svět vplouvá\Ndo Velkého věku pirátů!
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(235,1010)\bord2.6\fad(300,200)}V
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(267,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(289,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(313,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(342,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(365,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(390,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(420,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(441,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(464,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(491,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(514,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(538,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(568,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(597,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(620,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(637,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(659,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(686,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(713,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(751,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(784,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(802,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(822,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(848,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(876,1010)\bord2.6\fad(300,200)}é
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(897,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(917,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(946,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(977,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1000,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1022,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1043,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1068,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1098,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1126,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1153,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1175,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1196,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:29.91,0:00:35.35,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1217,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(184,1010)\bord2.6\fad(300,200)}S
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(215,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(243,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(265,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(290,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(313,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(330,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(351,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(372,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(397,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(427,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(449,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(472,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(499,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(536,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(572,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(593,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(615,1010)\bord2.6\fad(300,200)}–
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(637,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(658,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(684,1010)\bord2.6\fad(300,200)}ť
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(705,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(721,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(742,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(768,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(796,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(819,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(844,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(875,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(902,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(932,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(962,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(984,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1003,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1027,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1050,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1074,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1105,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1126,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1146,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1173,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1200,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1222,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1244,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:00:35.37,0:00:41.15,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1265,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(605,1010)\bord2.6\fad(300,200)}O
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(639,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(669,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(690,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(717,1010)\bord2.6\fad(300,200)}P
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(744,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(767,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(793,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(819,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:41.29,0:00:42.40,Lyrics,,0,0,0,fx,{\an5\blur0\pos(842,1010)\bord2.6\fad(300,200)}!
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(223,1010)\bord2.6\fad(300,200)}K
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(257,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(293,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(331,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(359,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(384,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(404,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(422,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(444,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(473,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(498,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(523,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(553,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(579,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(608,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(633,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(656,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(685,1010)\bord2.6\fad(300,200)}ý
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(708,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(726,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(742,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(759,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(781,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(811,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(836,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(861,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(891,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(917,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(937,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(954,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(975,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1005,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1030,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1052,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1080,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1107,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1134,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1163,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1187,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1209,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:47.42,0:00:52.41,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1229,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(146,1010)\bord2.6\fad(300,200)}T
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(178,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(207,1010)\bord2.6\fad(300,200)}ý
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(245,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(276,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(299,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(326,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(354,1010)\bord2.6\fad(300,200)}ů
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(383,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(411,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(438,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(465,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(491,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(527,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(559,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(581,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(611,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(640,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(664,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(688,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(710,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(730,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(755,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(782,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(809,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(835,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(856,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(877,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(899,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(921,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(945,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(964,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(986,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1007,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1029,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1052,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1074,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1098,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1121,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1147,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1176,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1202,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1224,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1250,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1280,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:00:53.10,0:00:58.21,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1304,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(225,1010)\bord2.6\fad(300,200)}N
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(259,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(284,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(306,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(328,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(355,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(384,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(408,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(425,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(456,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(493,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(521,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(550,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(573,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(590,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(613,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(649,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(681,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(697,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(722,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(753,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(780,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(802,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(824,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(854,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(884,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(911,1010)\bord2.6\fad(300,200)}č
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(936,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(966,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(991,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1014,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1041,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1071,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1097,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1120,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1147,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1170,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1186,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1208,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:00:58.85,0:01:04.25,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1229,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(33,1010)\bord2.6\fad(300,200)}N
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(67,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(97,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(128,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(156,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(177,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(208,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(247,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(274,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(296,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(314,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(336,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(363,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(393,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(423,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(451,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(478,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(500,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(518,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(534,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(556,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(583,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(604,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(629,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(659,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(689,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(715,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(733,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(750,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(772,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(794,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(811,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(832,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(862,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(887,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(910,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(937,1010)\bord2.6\fad(300,200)}ř
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(959,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(984,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1011,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1041,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1066,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1082,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1103,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1129,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1151,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1171,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1196,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1217,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1240,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1269,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1298,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1325,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1351,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1379,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1403,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:04.06,0:01:09.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1420,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(511,1010)\bord2.6\fad(300,200)}K
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(546,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(574,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(603,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(625,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(648,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(675,1010)\bord2.6\fad(300,200)}ř
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(698,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(716,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(739,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(766,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(787,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(810,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(838,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(866,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(894,1010)\bord2.6\fad(300,200)}ř
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(919,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:10.90,0:01:13.42,Lyrics,,0,0,0,fx,{\an5\blur0\pos(941,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(205,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(232,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(259,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(282,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(304,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(334,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(367,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(394,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(412,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(432,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(457,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(478,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(503,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(533,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(555,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(575,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(601,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(629,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(651,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(669,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(687,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(710,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(737,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(763,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(788,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(816,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(847,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(878,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(902,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(918,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(935,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(958,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(979,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(996,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1015,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1033,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1055,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1083,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1120,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1158,1010)\bord2.6\fad(300,200)}ů
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1187,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1214,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:13.23,0:01:16.56,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1237,1010)\bord2.6\fad(300,200)}!
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(355,1010)\bord2.6\fad(300,200)}J
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(386,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(407,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(426,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(448,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(478,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(502,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(523,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(551,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(575,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(607,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(645,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(672,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(693,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(710,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(732,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(753,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(775,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(803,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(829,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(856,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(884,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(911,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(938,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(959,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(981,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1008,1010)\bord2.6\fad(300,200)}š
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1030,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1063,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:16.70,0:01:21.90,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1094,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(529,1010)\bord2.6\fad(300,200)}V
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(564,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(588,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(610,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(637,1010)\bord2.6\fad(300,200)}ž
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(659,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(681,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(703,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(720,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(742,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(772,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(802,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(823,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(846,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(872,1010)\bord2.6\fad(300,200)}š
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(898,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:21.92,0:01:23.94,Lyrics,,0,0,0,fx,{\an5\blur0\pos(921,1010)\bord2.6\fad(300,200)}!
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(235,1010)\bord2.6\fad(300,200)}V
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(267,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(289,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(313,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(342,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(365,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(390,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(420,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(441,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(464,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(491,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(514,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(538,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(568,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(597,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(620,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(637,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(659,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(686,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(713,1010)\bord2.6\fad(300,200)}z
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(751,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(784,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(802,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(822,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(848,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(876,1010)\bord2.6\fad(300,200)}é
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(897,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(917,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(946,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(977,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1000,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1022,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1043,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1068,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1098,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1126,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1153,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1175,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1196,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:25.63,0:01:31.11,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1217,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(184,1010)\bord2.6\fad(300,200)}S
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(215,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(243,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(265,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(290,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(313,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(330,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(351,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(372,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(397,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(427,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(449,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(472,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(499,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(536,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(572,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(593,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(615,1010)\bord2.6\fad(300,200)}–
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(637,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(658,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(684,1010)\bord2.6\fad(300,200)}ť
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(705,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(721,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(742,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(768,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(796,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(819,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(844,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(875,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(902,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(932,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(962,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(984,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1003,1010)\bord2.6\fad(300,200)}i
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1027,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1050,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1074,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1105,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1126,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1146,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1173,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1200,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1222,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1244,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:31.13,0:01:36.70,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1265,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(91,1010)\bord2.6\fad(300,200)}P
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(122,1010)\bord2.6\fad(300,200)}r
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(148,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(169,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(186,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(208,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(236,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(263,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(284,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(316,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(353,1010)\bord2.6\fad(300,200)}á
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(389,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(421,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(452,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(485,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(507,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(528,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(550,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(572,1010)\bord2.6\fad(300,200)},
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(588,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(611,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(639,1010)\bord2.6\fad(300,200)}o
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(669,1010)\bord2.6\fad(300,200)}k
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(700,1010)\bord2.6\fad(300,200)}u
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(730,1010)\bord2.6\fad(300,200)}d
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(752,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(783,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(821,1010)\bord2.6\fad(300,200)}ý
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(859,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(891,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(913,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(941,1010)\bord2.6\fad(300,200)}ř
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(963,1010)\bord2.6\fad(300,200)}í
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(982,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1004,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1026,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1048,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1085,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1116,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1139,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1168,1010)\bord2.6\fad(300,200)}ý
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1192,1010)\bord2.6\fad(300,200)}t
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1209,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1230,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1259,1010)\bord2.6\fad(300,200)}h
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1289,1010)\bord2.6\fad(300,200)}c
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1314,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1340,1010)\bord2.6\fad(300,200)}š
+Dialogue: 2,0:01:36.85,0:01:39.75,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1360,1010)\bord2.6\fad(300,200)}.
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(381,1010)\bord2.6\fad(300,200)}M
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(421,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(444,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(461,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(482,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(517,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(553,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(577,1010)\bord2.6\fad(300,200)}!
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(595,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(629,1010)\bord2.6\fad(300,200)}M
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(669,1010)\bord2.6\fad(300,200)}y
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(692,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(708,1010)\bord2.6\fad(300,200)}j
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(729,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(765,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(801,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(822,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(847,1010)\bord2.6\fad(300,200)}n
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(877,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(899,1010)\bord2.6\fad(300,200)} 
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(921,1010)\bord2.6\fad(300,200)}p
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(945,1010)\bord2.6\fad(300,200)}l
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(967,1010)\bord2.6\fad(300,200)}a
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(995,1010)\bord2.6\fad(300,200)}v
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1024,1010)\bord2.6\fad(300,200)}b
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1051,1010)\bord2.6\fad(300,200)}ě
+Dialogue: 2,0:01:39.56,0:01:42.96,Lyrics,,0,0,0,fx,{\an5\blur0\pos(1074,1010)\bord2.6\fad(300,200)}!
+Dialogue: 2,0:01:48.44,0:01:49.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(661,1010)\bord2.6\fad(300,200)}J
+Dialogue: 2,0:01:48.44,0:01:49.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(691,1010)\bord2.6\fad(300,200)}s
+Dialogue: 2,0:01:48.44,0:01:49.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(726,1010)\bord2.6\fad(300,200)}m
+Dialogue: 2,0:01:48.44,0:01:49.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(762,1010)\bord2.6\fad(300,200)}e
+Dialogue: 2,0:01:48.44,0:01:49.47,Lyrics,,0,0,0,fx,{\an5\blur0\pos(786,1010)\bord2.6\fad(300,200)}!
+Dialogue: 1,0:00:01.61,0:00:02.06,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(720,23)\fad(300,0)}
+Dialogue: 2,0:00:02.06,0:00:02.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,23)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:01.66,0:00:02.06,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(720,23)\fad(300,0)}
+Dialogue: 2,0:00:02.06,0:00:02.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,23)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:29.97,0:00:30.42,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(302,59)\fad(300,0)}
+Dialogue: 2,0:00:30.42,0:00:30.67,Karaoke,,0,0,0,fx,{\an5\blur0\pos(302,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:30.02,0:00:30.42,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(322,59)\fad(300,0)}A
+Dialogue: 2,0:00:30.42,0:00:30.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(322,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}A
+Dialogue: 1,0:00:30.07,0:00:30.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(365,59)\fad(300,0)}ri
+Dialogue: 2,0:00:30.51,0:00:30.85,Karaoke,,0,0,0,fx,{\an5\blur0\pos(365,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ri
+Dialogue: 1,0:00:30.12,0:00:30.60,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(419,59)\fad(300,0)}tta
+Dialogue: 2,0:00:30.60,0:00:31.04,Karaoke,,0,0,0,fx,{\an5\blur0\pos(419,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tta
+Dialogue: 1,0:00:30.17,0:00:30.79,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(480,59)\fad(300,0)}ke 
+Dialogue: 2,0:00:30.79,0:00:31.24,Karaoke,,0,0,0,fx,{\an5\blur0\pos(480,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ke 
+Dialogue: 1,0:00:30.22,0:00:30.99,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(556,59)\fad(300,0)}no 
+Dialogue: 2,0:00:30.99,0:00:31.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(556,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:30.27,0:00:31.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(632,59)\fad(300,0)}yu
+Dialogue: 2,0:00:31.51,0:00:32.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(632,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:00:30.32,0:00:31.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(698,59)\fad(300,0)}me 
+Dialogue: 2,0:00:31.85,0:00:32.30,Karaoke,,0,0,0,fx,{\an5\blur0\pos(698,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me 
+Dialogue: 1,0:00:30.37,0:00:32.05,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(786,59)\fad(300,0)}wo
+Dialogue: 2,0:00:32.05,0:00:33.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(786,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:00:30.42,0:00:33.01,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(837,59)\fad(300,0)} 
+Dialogue: 2,0:00:33.01,0:00:33.57,Karaoke,,0,0,0,fx,{\an5\blur0\pos(837,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} 
+Dialogue: 1,0:00:30.47,0:00:33.32,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(867,59)\fad(300,0)}ka
+Dialogue: 2,0:00:33.32,0:00:33.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(867,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:30.52,0:00:33.46,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(923,59)\fad(300,0)}ki 
+Dialogue: 2,0:00:33.46,0:00:33.90,Karaoke,,0,0,0,fx,{\an5\blur0\pos(923,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki 
+Dialogue: 1,0:00:30.57,0:00:33.65,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(980,59)\fad(300,0)}a
+Dialogue: 2,0:00:33.65,0:00:34.18,Karaoke,,0,0,0,fx,{\an5\blur0\pos(980,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:00:30.62,0:00:33.93,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1029,59)\fad(300,0)}tsu
+Dialogue: 2,0:00:33.93,0:00:34.40,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1029,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:00:30.67,0:00:34.15,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1101,59)\fad(300,0)}me
+Dialogue: 2,0:00:34.15,0:00:35.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1101,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:00:35.35,0:00:35.80,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(233,59)\fad(300,0)}
+Dialogue: 2,0:00:35.80,0:00:36.05,Karaoke,,0,0,0,fx,{\an5\blur0\pos(233,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.40,0:00:35.80,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(233,59)\fad(300,0)}
+Dialogue: 2,0:00:35.80,0:00:36.18,Karaoke,,0,0,0,fx,{\an5\blur0\pos(233,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:35.45,0:00:35.93,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(263,59)\fad(300,0)}Sa
+Dialogue: 2,0:00:35.93,0:00:36.40,Karaoke,,0,0,0,fx,{\an5\blur0\pos(263,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Sa
+Dialogue: 1,0:00:35.50,0:00:36.15,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(319,59)\fad(300,0)}ga
+Dialogue: 2,0:00:36.15,0:00:36.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(319,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:00:35.55,0:00:36.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(384,59)\fad(300,0)}shi 
+Dialogue: 2,0:00:36.28,0:00:36.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(384,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi 
+Dialogue: 1,0:00:35.60,0:00:36.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(475,59)\fad(300,0)}mo
+Dialogue: 2,0:00:36.51,0:00:36.98,Karaoke,,0,0,0,fx,{\an5\blur0\pos(475,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:00:35.65,0:00:36.73,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(542,59)\fad(300,0)}no 
+Dialogue: 2,0:00:36.73,0:00:37.13,Karaoke,,0,0,0,fx,{\an5\blur0\pos(542,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:35.70,0:00:36.88,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(623,59)\fad(300,0)}wo 
+Dialogue: 2,0:00:36.88,0:00:37.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(623,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo 
+Dialogue: 1,0:00:35.75,0:00:37.17,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(700,59)\fad(300,0)}sa
+Dialogue: 2,0:00:37.17,0:00:37.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(700,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:35.80,0:00:37.59,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(752,59)\fad(300,0)}ga
+Dialogue: 2,0:00:37.59,0:00:37.93,Karaoke,,0,0,0,fx,{\an5\blur0\pos(752,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:00:35.85,0:00:37.68,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(817,59)\fad(300,0)}shi 
+Dialogue: 2,0:00:37.68,0:00:38.55,Karaoke,,0,0,0,fx,{\an5\blur0\pos(817,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi 
+Dialogue: 1,0:00:35.90,0:00:38.30,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(898,59)\fad(300,0)}ni 
+Dialogue: 2,0:00:38.30,0:00:38.91,Karaoke,,0,0,0,fx,{\an5\blur0\pos(898,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni 
+Dialogue: 1,0:00:35.95,0:00:38.66,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(971,59)\fad(300,0)}yu
+Dialogue: 2,0:00:38.66,0:00:39.27,Karaoke,,0,0,0,fx,{\an5\blur0\pos(971,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:00:36.00,0:00:39.02,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1032,59)\fad(300,0)}ku 
+Dialogue: 2,0:00:39.02,0:00:39.60,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1032,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ku 
+Dialogue: 1,0:00:36.05,0:00:39.35,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1110,59)\fad(300,0)}no 
+Dialogue: 2,0:00:39.35,0:00:39.86,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1110,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:36.10,0:00:39.61,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1182,59)\fad(300,0)}sa
+Dialogue: 2,0:00:39.61,0:00:41.66,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1182,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:41.27,0:00:41.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(588,59)\fad(300,0)}
+Dialogue: 2,0:00:41.72,0:00:41.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(588,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:41.32,0:00:41.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(588,59)\fad(300,0)}
+Dialogue: 2,0:00:41.72,0:00:42.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(588,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:41.37,0:00:41.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(635,59)\fad(300,0)}One 
+Dialogue: 2,0:00:41.85,0:00:42.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(635,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}One 
+Dialogue: 1,0:00:41.42,0:00:42.20,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(775,59)\fad(300,0)}Piece!
+Dialogue: 2,0:00:42.20,0:00:42.87,Karaoke,,0,0,0,fx,{\an5\blur0\pos(775,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Piece!
+Dialogue: 1,0:00:47.40,0:00:47.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(326,59)\fad(300,0)}
+Dialogue: 2,0:00:47.85,0:00:48.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(326,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.45,0:00:47.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(326,59)\fad(300,0)}
+Dialogue: 2,0:00:47.85,0:00:48.21,Karaoke,,0,0,0,fx,{\an5\blur0\pos(326,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:47.50,0:00:47.96,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(359,59)\fad(300,0)}Ra
+Dialogue: 2,0:00:47.96,0:00:48.41,Karaoke,,0,0,0,fx,{\an5\blur0\pos(359,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ra
+Dialogue: 1,0:00:47.55,0:00:48.16,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(447,59)\fad(300,0)}shin
+Dialogue: 2,0:00:48.16,0:00:48.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(447,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shin
+Dialogue: 1,0:00:47.60,0:00:48.50,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(531,59)\fad(300,0)}ba
+Dialogue: 2,0:00:48.50,0:00:48.95,Karaoke,,0,0,0,fx,{\an5\blur0\pos(531,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ba
+Dialogue: 1,0:00:47.65,0:00:48.70,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(575,59)\fad(300,0)}n 
+Dialogue: 2,0:00:48.70,0:00:49.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(575,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}n 
+Dialogue: 1,0:00:47.70,0:00:49.01,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(655,59)\fad(300,0)}nan
+Dialogue: 2,0:00:49.01,0:00:49.62,Karaoke,,0,0,0,fx,{\an5\blur0\pos(655,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}nan
+Dialogue: 1,0:00:47.75,0:00:49.37,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(724,59)\fad(300,0)}te
+Dialogue: 2,0:00:49.37,0:00:49.86,Karaoke,,0,0,0,fx,{\an5\blur0\pos(724,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:00:47.80,0:00:49.61,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(762,59)\fad(300,0)} 
+Dialogue: 2,0:00:49.61,0:00:51.03,Karaoke,,0,0,0,fx,{\an5\blur0\pos(762,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} 
+Dialogue: 1,0:00:47.85,0:00:50.78,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(801,59)\fad(300,0)}juu
+Dialogue: 2,0:00:50.78,0:00:51.41,Karaoke,,0,0,0,fx,{\an5\blur0\pos(801,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}juu
+Dialogue: 1,0:00:47.90,0:00:51.16,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(871,59)\fad(300,0)}tai 
+Dialogue: 2,0:00:51.16,0:00:51.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(871,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tai 
+Dialogue: 1,0:00:47.95,0:00:51.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(950,59)\fad(300,0)}no 
+Dialogue: 2,0:00:51.51,0:00:52.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(950,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,350,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:48.00,0:00:51.86,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1033,59)\fad(300,0)}mo
+Dialogue: 2,0:00:51.86,0:00:52.48,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1033,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:00:48.05,0:00:52.23,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1091,59)\fad(300,0)}to
+Dialogue: 2,0:00:52.23,0:00:52.91,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1091,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to
+Dialogue: 1,0:00:53.08,0:00:53.53,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(281,59)\fad(300,0)}
+Dialogue: 2,0:00:53.53,0:00:53.78,Karaoke,,0,0,0,fx,{\an5\blur0\pos(281,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.13,0:00:53.53,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(281,59)\fad(300,0)}
+Dialogue: 2,0:00:53.53,0:00:53.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(281,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:53.18,0:00:53.63,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(315,59)\fad(300,0)}Ne
+Dialogue: 2,0:00:53.63,0:00:54.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(315,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ne
+Dialogue: 1,0:00:53.23,0:00:53.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(385,59)\fad(300,0)}tsu 
+Dialogue: 2,0:00:53.85,0:00:54.25,Karaoke,,0,0,0,fx,{\an5\blur0\pos(385,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu 
+Dialogue: 1,0:00:53.28,0:00:54.00,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(464,59)\fad(300,0)}ni 
+Dialogue: 2,0:00:54.00,0:00:54.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(464,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni 
+Dialogue: 1,0:00:53.33,0:00:54.17,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(522,59)\fad(300,0)}u
+Dialogue: 2,0:00:54.17,0:00:54.60,Karaoke,,0,0,0,fx,{\an5\blur0\pos(522,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}u
+Dialogue: 1,0:00:53.38,0:00:54.35,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(567,59)\fad(300,0)}ka
+Dialogue: 2,0:00:54.35,0:00:54.92,Karaoke,,0,0,0,fx,{\an5\blur0\pos(567,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:53.43,0:00:54.67,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(622,59)\fad(300,0)}sa
+Dialogue: 2,0:00:54.67,0:00:55.34,Karaoke,,0,0,0,fx,{\an5\blur0\pos(622,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:53.48,0:00:55.09,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(674,59)\fad(300,0)}re
+Dialogue: 2,0:00:55.09,0:00:55.57,Karaoke,,0,0,0,fx,{\an5\blur0\pos(674,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:00:53.53,0:00:55.32,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(716,59)\fad(300,0)} 
+Dialogue: 2,0:00:55.32,0:00:56.01,Karaoke,,0,0,0,fx,{\an5\blur0\pos(716,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,440,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} 
+Dialogue: 1,0:00:53.58,0:00:55.76,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(746,59)\fad(300,0)}ka
+Dialogue: 2,0:00:55.76,0:00:56.39,Karaoke,,0,0,0,fx,{\an5\blur0\pos(746,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:53.63,0:00:56.14,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(794,59)\fad(300,0)}ji 
+Dialogue: 2,0:00:56.14,0:00:56.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(794,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ji 
+Dialogue: 1,0:00:53.68,0:00:56.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(864,59)\fad(300,0)}wo 
+Dialogue: 2,0:00:56.51,0:00:57.47,Karaoke,,0,0,0,fx,{\an5\blur0\pos(864,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo 
+Dialogue: 1,0:00:53.73,0:00:57.22,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(938,59)\fad(300,0)}to
+Dialogue: 2,0:00:57.22,0:00:57.65,Karaoke,,0,0,0,fx,{\an5\blur0\pos(938,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to
+Dialogue: 1,0:00:53.78,0:00:57.40,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(988,59)\fad(300,0)}ru 
+Dialogue: 2,0:00:57.40,0:00:57.82,Karaoke,,0,0,0,fx,{\an5\blur0\pos(988,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ru 
+Dialogue: 1,0:00:53.83,0:00:57.57,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1062,59)\fad(300,0)}no 
+Dialogue: 2,0:00:57.57,0:00:57.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1062,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:53.88,0:00:57.71,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1134,59)\fad(300,0)}sa
+Dialogue: 2,0:00:57.71,0:00:58.69,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1134,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,730,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:00:58.83,0:00:59.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(268,59)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(268,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.88,0:00:59.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(268,59)\fad(300,0)}
+Dialogue: 2,0:00:59.28,0:00:59.62,Karaoke,,0,0,0,fx,{\an5\blur0\pos(268,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:58.93,0:00:59.37,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(301,59)\fad(300,0)}Ho
+Dialogue: 2,0:00:59.37,0:00:59.87,Karaoke,,0,0,0,fx,{\an5\blur0\pos(301,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,250,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ho
+Dialogue: 1,0:00:58.98,0:00:59.62,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(364,59)\fad(300,0)}ko
+Dialogue: 2,0:00:59.62,0:00:59.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(364,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,100,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ko
+Dialogue: 1,0:00:59.03,0:00:59.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(416,59)\fad(300,0)}ri 
+Dialogue: 2,0:00:59.72,0:01:00.16,Karaoke,,0,0,0,fx,{\an5\blur0\pos(416,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ri 
+Dialogue: 1,0:00:59.08,0:00:59.91,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(485,59)\fad(300,0)}ka
+Dialogue: 2,0:00:59.91,0:01:00.33,Karaoke,,0,0,0,fx,{\an5\blur0\pos(485,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:59.13,0:01:00.08,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(545,59)\fad(300,0)}bu
+Dialogue: 2,0:01:00.08,0:01:00.70,Karaoke,,0,0,0,fx,{\an5\blur0\pos(545,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}bu
+Dialogue: 1,0:00:59.18,0:01:00.45,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(605,59)\fad(300,0)}tte
+Dialogue: 2,0:01:00.45,0:01:01.02,Karaoke,,0,0,0,fx,{\an5\blur0\pos(605,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tte
+Dialogue: 1,0:00:59.23,0:01:00.77,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(659,59)\fad(300,0)}ta
+Dialogue: 2,0:01:00.77,0:01:01.28,Karaoke,,0,0,0,fx,{\an5\blur0\pos(659,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta
+Dialogue: 1,0:00:59.28,0:01:01.03,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(697,59)\fad(300,0)} 
+Dialogue: 2,0:01:01.03,0:01:02.12,Karaoke,,0,0,0,fx,{\an5\blur0\pos(697,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,840,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} 
+Dialogue: 1,0:00:59.33,0:01:01.87,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(720,59)\fad(300,0)}ta
+Dialogue: 2,0:01:01.87,0:01:02.30,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta
+Dialogue: 1,0:00:59.38,0:01:02.05,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(772,59)\fad(300,0)}ka
+Dialogue: 2,0:01:02.05,0:01:02.45,Karaoke,,0,0,0,fx,{\an5\blur0\pos(772,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:00:59.43,0:01:02.20,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(828,59)\fad(300,0)}ra 
+Dialogue: 2,0:01:02.20,0:01:02.82,Karaoke,,0,0,0,fx,{\an5\blur0\pos(828,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra 
+Dialogue: 1,0:00:59.48,0:01:02.57,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(901,59)\fad(300,0)}no 
+Dialogue: 2,0:01:02.57,0:01:03.14,Karaoke,,0,0,0,fx,{\an5\blur0\pos(901,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:00:59.53,0:01:02.89,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(986,59)\fad(300,0)}chi
+Dialogue: 2,0:01:02.89,0:01:03.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(986,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}chi
+Dialogue: 1,0:00:59.58,0:01:03.31,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1054,59)\fad(300,0)}zu 
+Dialogue: 2,0:01:03.31,0:01:03.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1054,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}zu 
+Dialogue: 1,0:00:59.63,0:01:03.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1136,59)\fad(300,0)}mo
+Dialogue: 2,0:01:03.49,0:01:04.73,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1136,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,990,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:04.04,0:01:04.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(266,59)\fad(300,0)}
+Dialogue: 2,0:01:04.49,0:01:04.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(266,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.09,0:01:04.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(266,59)\fad(300,0)}
+Dialogue: 2,0:01:04.49,0:01:04.96,Karaoke,,0,0,0,fx,{\an5\blur0\pos(266,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:04.14,0:01:04.71,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(297,59)\fad(300,0)}Ta
+Dialogue: 2,0:01:04.71,0:01:05.07,Karaoke,,0,0,0,fx,{\an5\blur0\pos(297,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ta
+Dialogue: 1,0:01:04.19,0:01:04.82,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(366,59)\fad(300,0)}shi
+Dialogue: 2,0:01:04.82,0:01:05.34,Karaoke,,0,0,0,fx,{\an5\blur0\pos(366,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,270,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi
+Dialogue: 1,0:01:04.24,0:01:05.09,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,59)\fad(300,0)}ka
+Dialogue: 2,0:01:05.09,0:01:05.70,Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:01:04.29,0:01:05.45,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(501,59)\fad(300,0)}me
+Dialogue: 2,0:01:05.45,0:01:06.01,Karaoke,,0,0,0,fx,{\an5\blur0\pos(501,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:01:04.34,0:01:05.76,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(560,59)\fad(300,0)}ta 
+Dialogue: 2,0:01:05.76,0:01:06.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(560,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ta 
+Dialogue: 1,0:01:04.39,0:01:06.17,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(629,59)\fad(300,0)}no 
+Dialogue: 2,0:01:06.17,0:01:06.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(629,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:01:04.44,0:01:06.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(705,59)\fad(300,0)}na
+Dialogue: 2,0:01:06.51,0:01:07.30,Karaoke,,0,0,0,fx,{\an5\blur0\pos(705,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:04.49,0:01:07.05,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(761,59)\fad(300,0)}ra 
+Dialogue: 2,0:01:07.05,0:01:07.85,Karaoke,,0,0,0,fx,{\an5\blur0\pos(761,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,550,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra 
+Dialogue: 1,0:01:04.54,0:01:07.60,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(847,59)\fad(300,0)}den
+Dialogue: 2,0:01:07.60,0:01:08.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(847,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}den
+Dialogue: 1,0:01:04.59,0:01:07.86,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(917,59)\fad(300,0)}se
+Dialogue: 2,0:01:07.86,0:01:08.49,Karaoke,,0,0,0,fx,{\an5\blur0\pos(917,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}se
+Dialogue: 1,0:01:04.64,0:01:08.24,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(978,59)\fad(300,0)}tsu 
+Dialogue: 2,0:01:08.24,0:01:08.90,Karaoke,,0,0,0,fx,{\an5\blur0\pos(978,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,410,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu 
+Dialogue: 1,0:01:04.69,0:01:08.65,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1052,59)\fad(300,0)}ja
+Dialogue: 2,0:01:08.65,0:01:09.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1052,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ja
+Dialogue: 1,0:01:04.74,0:01:09.01,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1104,59)\fad(300,0)}na
+Dialogue: 2,0:01:09.01,0:01:09.50,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1104,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na
+Dialogue: 1,0:01:04.79,0:01:09.25,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1154,59)\fad(300,0)}i!
+Dialogue: 2,0:01:09.25,0:01:09.99,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1154,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}i!
+Dialogue: 1,0:01:10.88,0:01:11.33,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(289,59)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.58,Karaoke,,0,0,0,fx,{\an5\blur0\pos(289,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:10.93,0:01:11.33,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(289,59)\fad(300,0)}
+Dialogue: 2,0:01:11.33,0:01:11.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(289,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:10.98,0:01:11.46,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(323,59)\fad(300,0)}Ko
+Dialogue: 2,0:01:11.46,0:01:12.08,Karaoke,,0,0,0,fx,{\an5\blur0\pos(323,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Ko
+Dialogue: 1,0:01:11.03,0:01:11.83,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(375,59)\fad(300,0)}ji
+Dialogue: 2,0:01:11.83,0:01:12.46,Karaoke,,0,0,0,fx,{\an5\blur0\pos(375,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ji
+Dialogue: 1,0:01:11.08,0:01:12.21,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(410,59)\fad(300,0)}n 
+Dialogue: 2,0:01:12.21,0:01:13.14,Karaoke,,0,0,0,fx,{\an5\blur0\pos(410,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,680,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}n 
+Dialogue: 1,0:01:11.13,0:01:12.89,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(465,59)\fad(300,0)}te
+Dialogue: 2,0:01:12.89,0:01:13.23,Karaoke,,0,0,0,fx,{\an5\blur0\pos(465,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:01:11.18,0:01:12.98,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(513,59)\fad(300,0)}ki 
+Dialogue: 2,0:01:12.98,0:01:13.72,Karaoke,,0,0,0,fx,{\an5\blur0\pos(513,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki 
+Dialogue: 1,0:01:11.23,0:01:13.47,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(586,59)\fad(300,0)}na 
+Dialogue: 2,0:01:13.47,0:01:14.43,Karaoke,,0,0,0,fx,{\an5\blur0\pos(586,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,710,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na 
+Dialogue: 1,0:01:11.28,0:01:14.18,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(646,59)\fad(300,0)}a
+Dialogue: 2,0:01:14.18,0:01:14.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(646,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:11.33,0:01:14.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(685,59)\fad(300,0)}ra
+Dialogue: 2,0:01:14.51,0:01:14.91,Karaoke,,0,0,0,fx,{\an5\blur0\pos(685,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ra
+Dialogue: 1,0:01:11.38,0:01:14.66,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(750,59)\fad(300,0)}shi 
+Dialogue: 2,0:01:14.66,0:01:15.03,Karaoke,,0,0,0,fx,{\an5\blur0\pos(750,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi 
+Dialogue: 1,0:01:11.43,0:01:14.78,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(840,59)\fad(300,0)}wa 
+Dialogue: 2,0:01:14.78,0:01:15.65,Karaoke,,0,0,0,fx,{\an5\blur0\pos(840,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wa 
+Dialogue: 1,0:01:11.48,0:01:15.40,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(919,59)\fad(300,0)}da
+Dialogue: 2,0:01:15.40,0:01:16.18,Karaoke,,0,0,0,fx,{\an5\blur0\pos(919,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}da
+Dialogue: 1,0:01:11.53,0:01:15.93,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(972,59)\fad(300,0)}re 
+Dialogue: 2,0:01:15.93,0:01:16.37,Karaoke,,0,0,0,fx,{\an5\blur0\pos(972,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re 
+Dialogue: 1,0:01:11.58,0:01:16.12,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1044,59)\fad(300,0)}ka 
+Dialogue: 2,0:01:16.12,0:01:16.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1044,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka 
+Dialogue: 1,0:01:11.63,0:01:16.31,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1121,59)\fad(300,0)}no
+Dialogue: 2,0:01:16.31,0:01:17.05,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1121,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,490,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:16.68,0:01:17.13,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,59)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.73,0:01:17.13,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(435,59)\fad(300,0)}
+Dialogue: 2,0:01:17.13,0:01:17.47,Karaoke,,0,0,0,fx,{\an5\blur0\pos(435,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:16.78,0:01:17.22,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(452,59)\fad(300,0)}B
+Dialogue: 2,0:01:17.22,0:01:17.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(452,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}B
+Dialogue: 1,0:01:16.83,0:01:17.58,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(482,59)\fad(300,0)}I
+Dialogue: 2,0:01:17.58,0:01:18.15,Karaoke,,0,0,0,fx,{\an5\blur0\pos(482,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,320,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}I
+Dialogue: 1,0:01:16.88,0:01:17.90,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(511,59)\fad(300,0)}O
+Dialogue: 2,0:01:17.90,0:01:18.89,Karaoke,,0,0,0,fx,{\an5\blur0\pos(511,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,740,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}O
+Dialogue: 1,0:01:16.93,0:01:18.64,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(588,59)\fad(300,0)}RHY
+Dialogue: 2,0:01:18.64,0:01:19.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(588,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}RHY
+Dialogue: 1,0:01:16.98,0:01:18.92,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(685,59)\fad(300,0)}TH
+Dialogue: 2,0:01:18.92,0:01:19.43,Karaoke,,0,0,0,fx,{\an5\blur0\pos(685,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}TH
+Dialogue: 1,0:01:17.03,0:01:19.18,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(748,59)\fad(300,0)}M 
+Dialogue: 2,0:01:19.18,0:01:19.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(748,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}M 
+Dialogue: 1,0:01:17.08,0:01:19.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(820,59)\fad(300,0)}no
+Dialogue: 2,0:01:19.72,0:01:20.23,Karaoke,,0,0,0,fx,{\an5\blur0\pos(820,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no
+Dialogue: 1,0:01:17.13,0:01:19.98,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(897,59)\fad(300,0)}kka
+Dialogue: 2,0:01:19.98,0:01:20.51,Karaoke,,0,0,0,fx,{\an5\blur0\pos(897,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}kka
+Dialogue: 1,0:01:17.18,0:01:20.26,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(952,59)\fad(300,0)}t
+Dialogue: 2,0:01:20.26,0:01:20.85,Karaoke,,0,0,0,fx,{\an5\blur0\pos(952,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}t
+Dialogue: 1,0:01:17.23,0:01:20.60,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(983,59)\fad(300,0)}te
+Dialogue: 2,0:01:20.60,0:01:22.39,Karaoke,,0,0,0,fx,{\an5\blur0\pos(983,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}te
+Dialogue: 1,0:01:21.90,0:01:22.35,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(504,59)\fad(300,0)}
+Dialogue: 2,0:01:22.35,0:01:22.60,Karaoke,,0,0,0,fx,{\an5\blur0\pos(504,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:21.95,0:01:22.35,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(504,59)\fad(300,0)}
+Dialogue: 2,0:01:22.35,0:01:22.67,Karaoke,,0,0,0,fx,{\an5\blur0\pos(504,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:22.00,0:01:22.42,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(521,59)\fad(300,0)}O
+Dialogue: 2,0:01:22.42,0:01:22.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(521,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}O
+Dialogue: 1,0:01:22.05,0:01:22.59,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(575,59)\fad(300,0)}mo
+Dialogue: 2,0:01:22.59,0:01:23.00,Karaoke,,0,0,0,fx,{\an5\blur0\pos(575,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:22.10,0:01:22.75,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(622,59)\fad(300,0)}i 
+Dialogue: 2,0:01:22.75,0:01:23.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(622,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}i 
+Dialogue: 1,0:01:22.15,0:01:22.86,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(675,59)\fad(300,0)}su
+Dialogue: 2,0:01:22.86,0:01:23.37,Karaoke,,0,0,0,fx,{\an5\blur0\pos(675,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}su
+Dialogue: 1,0:01:22.20,0:01:23.12,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(728,59)\fad(300,0)}go
+Dialogue: 2,0:01:23.12,0:01:23.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(728,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,160,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}go
+Dialogue: 1,0:01:22.25,0:01:23.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(779,59)\fad(300,0)}se
+Dialogue: 2,0:01:23.28,0:01:23.76,Karaoke,,0,0,0,fx,{\an5\blur0\pos(779,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}se
+Dialogue: 1,0:01:22.30,0:01:23.51,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(832,59)\fad(300,0)}ba 
+Dialogue: 2,0:01:23.51,0:01:23.93,Karaoke,,0,0,0,fx,{\an5\blur0\pos(832,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ba 
+Dialogue: 1,0:01:22.35,0:01:23.68,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(906,59)\fad(300,0)}ii!
+Dialogue: 2,0:01:23.68,0:01:24.44,Karaoke,,0,0,0,fx,{\an5\blur0\pos(906,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,510,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ii!
+Dialogue: 1,0:01:25.61,0:01:26.06,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(302,59)\fad(300,0)}
+Dialogue: 2,0:01:26.06,0:01:26.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(302,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.66,0:01:26.06,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(302,59)\fad(300,0)}
+Dialogue: 2,0:01:26.06,0:01:26.38,Karaoke,,0,0,0,fx,{\an5\blur0\pos(302,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:25.71,0:01:26.13,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(322,59)\fad(300,0)}A
+Dialogue: 2,0:01:26.13,0:01:26.47,Karaoke,,0,0,0,fx,{\an5\blur0\pos(322,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}A
+Dialogue: 1,0:01:25.76,0:01:26.22,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(365,59)\fad(300,0)}ri
+Dialogue: 2,0:01:26.22,0:01:26.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(365,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ri
+Dialogue: 1,0:01:25.81,0:01:26.31,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(419,59)\fad(300,0)}tta
+Dialogue: 2,0:01:26.31,0:01:26.75,Karaoke,,0,0,0,fx,{\an5\blur0\pos(419,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tta
+Dialogue: 1,0:01:25.86,0:01:26.50,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(480,59)\fad(300,0)}ke 
+Dialogue: 2,0:01:26.50,0:01:26.95,Karaoke,,0,0,0,fx,{\an5\blur0\pos(480,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ke 
+Dialogue: 1,0:01:25.91,0:01:26.70,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(556,59)\fad(300,0)}no 
+Dialogue: 2,0:01:26.70,0:01:27.47,Karaoke,,0,0,0,fx,{\an5\blur0\pos(556,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:01:25.96,0:01:27.22,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(632,59)\fad(300,0)}yu
+Dialogue: 2,0:01:27.22,0:01:27.81,Karaoke,,0,0,0,fx,{\an5\blur0\pos(632,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,340,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:01:26.01,0:01:27.56,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(698,59)\fad(300,0)}me 
+Dialogue: 2,0:01:27.56,0:01:28.01,Karaoke,,0,0,0,fx,{\an5\blur0\pos(698,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me 
+Dialogue: 1,0:01:26.06,0:01:27.76,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(786,59)\fad(300,0)}wo
+Dialogue: 2,0:01:27.76,0:01:28.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(786,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,960,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo
+Dialogue: 1,0:01:26.11,0:01:28.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(837,59)\fad(300,0)} 
+Dialogue: 2,0:01:28.72,0:01:29.28,Karaoke,,0,0,0,fx,{\an5\blur0\pos(837,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,310,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)} 
+Dialogue: 1,0:01:26.16,0:01:29.03,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(867,59)\fad(300,0)}ka
+Dialogue: 2,0:01:29.03,0:01:29.42,Karaoke,,0,0,0,fx,{\an5\blur0\pos(867,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ka
+Dialogue: 1,0:01:26.21,0:01:29.17,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(923,59)\fad(300,0)}ki 
+Dialogue: 2,0:01:29.17,0:01:29.61,Karaoke,,0,0,0,fx,{\an5\blur0\pos(923,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ki 
+Dialogue: 1,0:01:26.26,0:01:29.36,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(980,59)\fad(300,0)}a
+Dialogue: 2,0:01:29.36,0:01:29.89,Karaoke,,0,0,0,fx,{\an5\blur0\pos(980,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}a
+Dialogue: 1,0:01:26.31,0:01:29.64,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1029,59)\fad(300,0)}tsu
+Dialogue: 2,0:01:29.64,0:01:30.11,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1029,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}tsu
+Dialogue: 1,0:01:26.36,0:01:29.86,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1101,59)\fad(300,0)}me
+Dialogue: 2,0:01:29.86,0:01:31.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1101,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1430,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}me
+Dialogue: 1,0:01:31.11,0:01:31.56,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(233,59)\fad(300,0)}
+Dialogue: 2,0:01:31.56,0:01:31.81,Karaoke,,0,0,0,fx,{\an5\blur0\pos(233,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.16,0:01:31.56,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(233,59)\fad(300,0)}
+Dialogue: 2,0:01:31.56,0:01:31.88,Karaoke,,0,0,0,fx,{\an5\blur0\pos(233,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,70,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:31.21,0:01:31.63,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(263,59)\fad(300,0)}Sa
+Dialogue: 2,0:01:31.63,0:01:32.10,Karaoke,,0,0,0,fx,{\an5\blur0\pos(263,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Sa
+Dialogue: 1,0:01:31.26,0:01:31.85,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(319,59)\fad(300,0)}ga
+Dialogue: 2,0:01:31.85,0:01:32.23,Karaoke,,0,0,0,fx,{\an5\blur0\pos(319,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,130,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:01:31.31,0:01:31.98,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(384,59)\fad(300,0)}shi 
+Dialogue: 2,0:01:31.98,0:01:32.46,Karaoke,,0,0,0,fx,{\an5\blur0\pos(384,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,230,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi 
+Dialogue: 1,0:01:31.36,0:01:32.21,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(475,59)\fad(300,0)}mo
+Dialogue: 2,0:01:32.21,0:01:32.68,Karaoke,,0,0,0,fx,{\an5\blur0\pos(475,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,220,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}mo
+Dialogue: 1,0:01:31.41,0:01:32.43,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(542,59)\fad(300,0)}no 
+Dialogue: 2,0:01:32.43,0:01:32.83,Karaoke,,0,0,0,fx,{\an5\blur0\pos(542,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,150,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:01:31.46,0:01:32.58,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(623,59)\fad(300,0)}wo 
+Dialogue: 2,0:01:32.58,0:01:33.12,Karaoke,,0,0,0,fx,{\an5\blur0\pos(623,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,290,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wo 
+Dialogue: 1,0:01:31.51,0:01:32.87,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(700,59)\fad(300,0)}sa
+Dialogue: 2,0:01:32.87,0:01:33.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(700,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,420,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:01:31.56,0:01:33.29,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(752,59)\fad(300,0)}ga
+Dialogue: 2,0:01:33.29,0:01:33.63,Karaoke,,0,0,0,fx,{\an5\blur0\pos(752,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ga
+Dialogue: 1,0:01:31.61,0:01:33.38,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(817,59)\fad(300,0)}shi 
+Dialogue: 2,0:01:33.38,0:01:34.25,Karaoke,,0,0,0,fx,{\an5\blur0\pos(817,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,620,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}shi 
+Dialogue: 1,0:01:31.66,0:01:34.00,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(898,59)\fad(300,0)}ni 
+Dialogue: 2,0:01:34.00,0:01:34.61,Karaoke,,0,0,0,fx,{\an5\blur0\pos(898,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ni 
+Dialogue: 1,0:01:31.71,0:01:34.36,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(971,59)\fad(300,0)}yu
+Dialogue: 2,0:01:34.36,0:01:34.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(971,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}yu
+Dialogue: 1,0:01:31.76,0:01:34.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1032,59)\fad(300,0)}ku 
+Dialogue: 2,0:01:34.72,0:01:35.30,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1032,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,330,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ku 
+Dialogue: 1,0:01:31.81,0:01:35.05,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1110,59)\fad(300,0)}no 
+Dialogue: 2,0:01:35.05,0:01:35.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1110,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:01:31.86,0:01:35.31,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1182,59)\fad(300,0)}sa
+Dialogue: 2,0:01:35.31,0:01:37.36,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1182,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1800,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}sa
+Dialogue: 1,0:01:36.83,0:01:37.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(501,59)\fad(300,0)}
+Dialogue: 2,0:01:37.28,0:01:37.53,Karaoke,,0,0,0,fx,{\an5\blur0\pos(501,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.88,0:01:37.28,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(501,59)\fad(300,0)}
+Dialogue: 2,0:01:37.28,0:01:37.62,Karaoke,,0,0,0,fx,{\an5\blur0\pos(501,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,90,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:36.93,0:01:37.37,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(552,59)\fad(300,0)}POC
+Dialogue: 2,0:01:37.37,0:01:37.80,Karaoke,,0,0,0,fx,{\an5\blur0\pos(552,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}POC
+Dialogue: 1,0:01:36.98,0:01:37.55,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(641,59)\fad(300,0)}KE
+Dialogue: 2,0:01:37.55,0:01:38.17,Karaoke,,0,0,0,fx,{\an5\blur0\pos(641,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,370,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}KE
+Dialogue: 1,0:01:37.03,0:01:37.92,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(696,59)\fad(300,0)}T 
+Dialogue: 2,0:01:37.92,0:01:38.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(696,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,570,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}T 
+Dialogue: 1,0:01:37.08,0:01:38.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(760,59)\fad(300,0)}no 
+Dialogue: 2,0:01:38.49,0:01:39.26,Karaoke,,0,0,0,fx,{\an5\blur0\pos(760,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,520,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}no 
+Dialogue: 1,0:01:37.13,0:01:39.01,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(839,59)\fad(300,0)}CO
+Dialogue: 2,0:01:39.01,0:01:39.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(839,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,280,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}CO
+Dialogue: 1,0:01:37.18,0:01:39.29,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(906,59)\fad(300,0)}IN
+Dialogue: 2,0:01:39.29,0:01:40.24,Karaoke,,0,0,0,fx,{\an5\blur0\pos(906,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,700,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}IN
+Dialogue: 1,0:01:39.54,0:01:39.99,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(306,59)\fad(300,0)}
+Dialogue: 2,0:01:39.99,0:01:40.24,Karaoke,,0,0,0,fx,{\an5\blur0\pos(306,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.59,0:01:39.99,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(306,59)\fad(300,0)}
+Dialogue: 2,0:01:39.99,0:01:40.44,Karaoke,,0,0,0,fx,{\an5\blur0\pos(306,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:39.64,0:01:40.19,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(336,59)\fad(300,0)}So
+Dialogue: 2,0:01:40.19,0:01:40.68,Karaoke,,0,0,0,fx,{\an5\blur0\pos(336,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,240,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}So
+Dialogue: 1,0:01:39.69,0:01:40.43,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(392,59)\fad(300,0)}re
+Dialogue: 2,0:01:40.43,0:01:40.86,Karaoke,,0,0,0,fx,{\an5\blur0\pos(392,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,180,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}re
+Dialogue: 1,0:01:39.74,0:01:40.61,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(440,59)\fad(300,0)}to 
+Dialogue: 2,0:01:40.61,0:01:40.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(440,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,110,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}to 
+Dialogue: 1,0:01:39.79,0:01:40.72,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(527,59)\fad(300,0)}You 
+Dialogue: 2,0:01:40.72,0:01:41.23,Karaoke,,0,0,0,fx,{\an5\blur0\pos(527,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,260,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}You 
+Dialogue: 1,0:01:39.84,0:01:40.98,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(643,59)\fad(300,0)}wan
+Dialogue: 2,0:01:40.98,0:01:41.37,Karaoke,,0,0,0,fx,{\an5\blur0\pos(643,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,140,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}wan
+Dialogue: 1,0:01:39.89,0:01:41.12,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(725,59)\fad(300,0)}na 
+Dialogue: 2,0:01:41.12,0:01:41.56,Karaoke,,0,0,0,fx,{\an5\blur0\pos(725,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,190,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}na 
+Dialogue: 1,0:01:39.94,0:01:41.31,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(799,59)\fad(300,0)}be 
+Dialogue: 2,0:01:41.31,0:01:41.92,Karaoke,,0,0,0,fx,{\an5\blur0\pos(799,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,360,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}be 
+Dialogue: 1,0:01:39.99,0:01:41.67,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(881,59)\fad(300,0)}my 
+Dialogue: 2,0:01:41.67,0:01:42.22,Karaoke,,0,0,0,fx,{\an5\blur0\pos(881,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}my 
+Dialogue: 1,0:01:40.04,0:01:41.97,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1034,59)\fad(300,0)}Friend?
+Dialogue: 2,0:01:41.97,0:01:43.43,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1034,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1210,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}Friend?
+Dialogue: 1,0:01:43.04,0:01:43.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(348,59)\fad(300,0)}
+Dialogue: 2,0:01:43.49,0:01:43.74,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:43.09,0:01:43.49,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(348,59)\fad(300,0)}
+Dialogue: 2,0:01:43.49,0:01:43.86,Karaoke,,0,0,0,fx,{\an5\blur0\pos(348,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,120,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:43.14,0:01:43.61,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(389,59)\fad(300,0)}We 
+Dialogue: 2,0:01:43.61,0:01:44.40,Karaoke,,0,0,0,fx,{\an5\blur0\pos(389,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,540,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We 
+Dialogue: 1,0:01:43.19,0:01:44.15,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(494,59)\fad(300,0)}are, 
+Dialogue: 2,0:01:44.15,0:01:45.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(494,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,910,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are, 
+Dialogue: 1,0:01:43.24,0:01:45.06,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(599,59)\fad(300,0)}We 
+Dialogue: 2,0:01:45.06,0:01:45.84,Karaoke,,0,0,0,fx,{\an5\blur0\pos(599,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,530,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}We 
+Dialogue: 1,0:01:43.29,0:01:45.59,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(696,59)\fad(300,0)}are 
+Dialogue: 2,0:01:45.59,0:01:46.34,Karaoke,,0,0,0,fx,{\an5\blur0\pos(696,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,500,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}are 
+Dialogue: 1,0:01:43.34,0:01:46.09,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(781,59)\fad(300,0)}on 
+Dialogue: 2,0:01:46.09,0:01:46.54,Karaoke,,0,0,0,fx,{\an5\blur0\pos(781,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,200,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}on 
+Dialogue: 1,0:01:43.39,0:01:46.29,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(866,59)\fad(300,0)}the 
+Dialogue: 2,0:01:46.29,0:01:46.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(866,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}the 
+Dialogue: 1,0:01:43.44,0:01:46.46,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(1007,59)\fad(300,0)}cruise!
+Dialogue: 2,0:01:46.46,0:01:48.31,Karaoke,,0,0,0,fx,{\an5\blur0\pos(1007,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,1600,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}cruise!
+Dialogue: 1,0:01:48.42,0:01:48.87,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(600,59)\fad(300,0)}
+Dialogue: 2,0:01:48.87,0:01:49.12,Karaoke,,0,0,0,fx,{\an5\blur0\pos(600,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:48.47,0:01:48.87,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(600,59)\fad(300,0)}
+Dialogue: 2,0:01:48.87,0:01:49.29,Karaoke,,0,0,0,fx,{\an5\blur0\pos(600,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,170,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:01:48.52,0:01:49.04,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(645,59)\fad(300,0)}WE 
+Dialogue: 2,0:01:49.04,0:01:49.59,Karaoke,,0,0,0,fx,{\an5\blur0\pos(645,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,300,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}WE 
+Dialogue: 1,0:01:48.57,0:01:49.34,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(773,59)\fad(300,0)}ARE!
+Dialogue: 2,0:01:49.34,0:01:49.97,Karaoke,,0,0,0,fx,{\an5\blur0\pos(773,59)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,380,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}ARE!
+Dialogue: 1,0:00:30.01,0:00:30.46,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(720,23)\fad(300,0)}
+Dialogue: 2,0:00:30.46,0:00:30.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,23)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
+Dialogue: 1,0:00:30.06,0:00:30.46,Karaoke,,0,0,0,fx,{\an5\bord2.6\blur0\pos(720,23)\fad(300,0)}
+Dialogue: 2,0:00:30.46,0:00:30.71,Karaoke,,0,0,0,fx,{\an5\blur0\pos(720,23)\bord3\t(0,100,\1c&HF8D4A1&\3c&HFFFFFF&\fscx130\fscy130)\t(100,0,\fscx100\fscy100\3c&H00FFFFFF&)\fad(0,200)}
 
 [Aegisub Extradata]
 Data: 24,_aegi_folddata,e0;0;2
