@@ -4,6 +4,7 @@ import time
 import pysubs2
 import urllib.request
 import urllib.parse
+from .convert.theme import Theme
 from .convert.common import _KARAOKE_PATTERN, _X_POS_PATTERN, _Y_POS_PATTERN, _is_op_ed_garbage
 from .lang import BIDI_MARKS_RE, RTL_LANGS, RTL_SCRIPT_RE, SCRIPT_RE_FOR_LANG, fix_rtl_visual_typing, wrap_rtl
 from .paths import RAW_ASS_BASE_URL
@@ -194,15 +195,21 @@ def process_op_ed_file(ass_content: str, offset_ms: int, lang_code: str,
 
     return final_dialogues
 
-def get_op_ed_paths(arc_key: str, ep_num: int, lang_code: str, rules: list):
+def get_op_ed_paths(arc_key: str, ep_num: int, lang_code: str, rules: list,
+                    dub: bool = False):
     op_path, ed_path = None, None
+    # a dubbed track has its own themes where upstream made them
+    wanted = ["endub", lang_code] if dub and lang_code == "eng" else [lang_code]
     for op_type in ["OP", "ED"]:
         best_path = None
-        for rule in rules:
-            if rule["type"] == op_type and rule["lang"] == lang_code:
-                if match_rule(arc_key, ep_num, rule["pattern"]):
-                    best_path = rule["path"]
-                    break
+        for lang in wanted:
+            for rule in rules:
+                if rule["type"] == op_type and rule["lang"] == lang:
+                    if match_rule(arc_key, ep_num, rule["pattern"]):
+                        best_path = rule["path"]
+                        break
+            if best_path:
+                break
         if op_type == "OP": op_path = best_path
         else: ed_path = best_path
     return op_path, ed_path
@@ -213,6 +220,29 @@ _OP_ED_CACHE = {}
 # sub.properties occasionally has the wrong case (e.g. "We can ar.ass" vs the real
 # "We Can ar.ass"); GitHub raw is case-sensitive, so we correct the case before fetching.
 _ASS_PATH_INDEX = {}
+
+def theme_path(path: str):
+    """The theme's real path in the upstream tree, or None if it is not there."""
+    real = _ASS_PATH_INDEX.get((path or "").lower())
+    return "main/" + real if real else None
+
+
+_THEMES = {}
+
+def load_theme(path: str, lang_code: str):
+    """The parsed theme, or None if upstream has no such file. Raises if it exists
+    but could not be read, so the episode is retried rather than built without it."""
+    if not theme_path(path):
+        return None
+    key = (path.lower(), lang_code)
+    if key not in _THEMES:
+        content = fetch_op_ed(path)
+        if not content:
+            raise RuntimeError(f"theme {path} could not be read")
+        _THEMES[key] = Theme(
+            content, lambda: process_op_ed_file(content, 0, lang_code, False))
+    return _THEMES[key]
+
 
 def fetch_op_ed(path: str):
     """Fetches the OP/ED template directly into memory and caches it."""

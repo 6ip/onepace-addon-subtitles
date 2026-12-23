@@ -207,7 +207,8 @@ if sizes:
     print("  largest:")
     for s, p in sizes[-5:][::-1]:
         print(f"    {s/1024:8.0f} KiB  {os.path.relpath(p, SUBS)}")
-(ok if tot < 900*2**20 else bad)(f"under the 1 GB Pages limit ({tot/2**20:.0f} MiB)")
+over = [os.path.relpath(p, SUBS) for s, p in sizes if s > 95 * 2**20]
+(ok if not over else bad)(f"every file under GitHub's 100 MB limit: {len(over)} too big" + (f" e.g. {over[0]}" if over else ""))
 
 # 7. coverage against the committed json
 try:

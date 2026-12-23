@@ -7,7 +7,7 @@ REPO_API_URL = "https://api.github.com/repos/one-pace/one-pace-public-subtitles/
 #RAW_ASS_BASE_URL = "https://cdn.jsdelivr.net/gh/one-pace/one-pace-public-subtitles@main/"
 RAW_ASS_BASE_URL = "https://raw.githubusercontent.com/one-pace/one-pace-public-subtitles/main/"
 
-CDN_SRT_BASE_URL = "https://6ip.github.io/onepace-addon-subtitles/meta/subs/"
+CDN_SRT_BASE_URL = "https://raw.githubusercontent.com/6ip/onepace-addon-subtitles/main/meta/subs/"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -17,8 +17,8 @@ HASHES_FILE = os.path.join(BASE_DIR, "hashes.json")
 # Internal family name -> upstream font path. libass matches a font by the name
 # inside the file, which an 8.3 or edited filename does not carry.
 FONT_NAMES_FILE = os.path.join(BASE_DIR, "meta", "fonts", "font_names.json")
-# Fonts we host ourselves, for families upstream does not publish. Served from
-# Pages next to the subtitles; the resolver falls back to these last.
+# Fonts we host ourselves, for families upstream does not publish; the resolver
+# falls back to these last.
 LOCAL_FONTS_DIR = os.path.join(BASE_DIR, "meta", "fonts")
 LOCAL_FONTS_PREFIX = "meta/fonts/"
 LOCAL_FONTS_URL = "https://raw.githubusercontent.com/6ip/onepace-addon-subtitles/main/meta/fonts/"
@@ -34,7 +34,7 @@ EXTERNAL_INDEX = os.path.join(EXTERNAL_DIR, "index.json")
 EXTERNAL_STATE = os.path.join(BASE_DIR, "meta", "external.json")
 
 # Bump when the converter changes: forces one full rebuild so old files cannot stay stale.
-CONVERTER_VERSION = 12
+CONVERTER_VERSION = 13
 
 CONFIG_URL = "https://raw.githubusercontent.com/6ip/onepace-streams/refs/heads/main/config.json"
 

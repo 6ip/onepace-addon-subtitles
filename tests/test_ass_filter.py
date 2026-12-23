@@ -4,6 +4,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.convert.ass_filter import filter_ass, BRAND_FONT, BRAND_TEXT
+from src.convert.theme import Theme
 
 HEAD = """[Script Info]
 ScriptType: v4.00+
@@ -34,21 +35,31 @@ def families(fonts):
     return {f for f, _, _ in fonts}
 
 
-def test_drops_the_bulk_keeps_dialogue():
-    out, fonts, st = run([
+def test_nothing_drawable_is_dropped():
+    lines = [
         "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Real line\n",
         "Dialogue: 0,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,{\\k25}ka\n",
-        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,fx,Effector junk\n",
-        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,mask,0,0,0,,Layer junk\n",
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,fx,Effector line\n",
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,mask,0,0,0,,Layer line\n",
         "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,{\\p1}m 0 0 l 9 9\n",
+    ]
+    out, _, _ = run(lines)
+    for line in lines:
+        assert line in out
+
+
+def test_comments_are_left_out():
+    out, _, st = run([
+        "Comment: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,a note to the editor\n",
+        "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Real line\n",
     ])
-    assert "Real line" in out
-    assert "Effector junk" not in out
-    assert "Layer junk" not in out
-    assert "m 0 0 l 9 9" not in out
-    assert st["dropped"]["effector"] == 1
-    assert st["dropped"]["effect-layer"] == 1
-    assert st["dropped"]["drawing"] == 1
+    assert "a note to the editor" not in out
+    assert st["comments"] == 1
+
+
+def test_an_odd_line_separator_does_not_split_a_line():
+    out, _, _ = run(["Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,one\u2028two\n"])
+    assert "one\u2028two\n" in out
 
 
 def test_prunes_unused_styles_and_their_fonts():
@@ -129,57 +140,107 @@ def test_inline_fn_is_collected():
 
 OP_MARKER = "Comment: 0,0:00:30.00,0:00:30.05,Main,op,0,0,0,,{OP}\n"
 ED_MARKER = "Comment: 0,0:20:00.00,0:20:00.05,Main,ed,0,0,0,,{ED}\n"
-LYR = [{"start_ms": 0, "end_ms": 2000, "text": "first line"},
-       {"start_ms": 2000, "end_ms": 4000, "text": "second\nline"}]
+HI = "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"
 
 
-def test_lyrics_need_a_marker():
-    out, _, st = filter_ass(build(["Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
-                            op_dialogues=LYR)
-    assert st["lyrics"] == 0
-    assert "OnePaceLyrics" not in out
+def theme(events, res=("1920", "1080"), styles="", plain=None):
+    """A theme whose sync line sits at ten seconds."""
+    head = HEAD.replace("PlayResX: 1920", "PlayResX: " + res[0]).replace(
+        "PlayResY: 1080", "PlayResY: " + res[1]).replace("[Events]", styles + "[Events]")
+    return Theme(head + "Comment: 0,0:00:10.00,0:00:10.05,Main,sync,0,0,0,,\n"
+                 + "".join(events), plain)
 
 
-def test_lyrics_are_offset_from_the_marker():
-    out, _, st = filter_ass(build([OP_MARKER,
-                                   "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
-                            op_dialogues=LYR)
-    assert st["lyrics"] == 2
-    assert "Style: OnePaceLyrics," in out
-    assert "Dialogue: 0,0:00:30.00,0:00:32.00,OnePaceLyrics,,0,0,0,,first line" in out
+SONG = "Dialogue: 3,0:00:11.00,0:00:13.50,Karaoke,,0,0,0,fx,{\\k25}ka\n"
+SHAPE = "Dialogue: 4,0:00:12.00,0:00:13.00,Karaoke,,0,0,0,fx,{\\p1}m 0 0 l 9 9\n"
 
 
-def test_ed_marker_offsets_the_ending():
-    out, _, st = filter_ass(build([ED_MARKER,
-                                   "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
-                            ed_dialogues=LYR)
-    assert st["lyrics"] == 2
-    assert "0:20:00.00,0:20:02.00,OnePaceLyrics" in out
+def test_a_theme_needs_a_marker():
+    out, _, st = filter_ass(build([HI]), op=theme([SONG]))
+    assert st["merged"] == 0
+    assert "}ka" not in out
 
 
-def test_lyric_newlines_become_ass_breaks():
-    out, _, _ = filter_ass(build([OP_MARKER,
-                                  "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
-                           op_dialogues=LYR)
-    assert "second\\Nline" in out
-    assert "second\nline" not in out
+def test_a_theme_is_merged_whole_at_the_marker():
+    out, _, st = filter_ass(build([OP_MARKER, HI]), op=theme([SONG, SHAPE]))
+    assert st["merged"] == 1
+    assert "Dialogue: 3,0:00:31.00,0:00:33.50,Karaoke,,0,0,0,fx,{\\k25}ka\n" in out
+    assert "Dialogue: 4,0:00:32.00,0:00:33.00,Karaoke,,0,0,0,fx,{\\p1}m 0 0 l 9 9\n" in out
+    assert out.count("Style: Karaoke,") == 1
 
 
-def test_lyric_braces_cannot_become_override_tags():
-    out, _, _ = filter_ass(build([OP_MARKER,
-                                  "Dialogue: 0,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n"]),
-                           op_dialogues=[{"start_ms": 0, "end_ms": 1000, "text": "{\\fs200}big"}])
-    assert "{\\fs200}big" not in out
-    assert "(\\fs200)big" in out
+def test_an_ending_uses_its_own_marker():
+    out, _, st = filter_ass(build([ED_MARKER, HI]), ed=theme([SONG]))
+    assert st["merged"] == 1
+    assert "Dialogue: 3,0:20:01.00,0:20:03.50,Karaoke" in out
 
 
-def test_brand_steps_aside_for_lyrics_in_its_window():
-    early = [{"start_ms": 0, "end_ms": 4000, "text": "sings"}]
+def test_a_theme_style_that_clashes_is_renamed():
+    src = build([OP_MARKER, HI,
+                 "Dialogue: 0,0:02:00.00,0:02:01.00,Karaoke,,0,0,0,,sign\n"])
+    clash = theme([SONG, "Dialogue: 0,0:00:11.00,0:00:12.00,Karaoke,,0,0,0,,"
+                         "a{\\rKaraoke}b\n"])
+    clash.styles["Karaoke"] = clash.styles["Karaoke"].replace("Duality,80", "Duality,99")
+    out, _, _ = filter_ass(src, op=clash)
+    assert "Style: Karaoke,Duality,80" in out
+    assert "Style: Karaoke OP,Duality,99" in out
+    assert "0:00:31.00,0:00:33.50,Karaoke OP," in out
+    assert "a{\\rKaraoke OP}b" in out
+    assert "0:02:00.00,0:02:01.00,Karaoke," in out
+
+
+def test_an_episode_that_draws_its_own_song_gets_no_theme():
+    own = "Dialogue: 0,0:00:32.00,0:00:33.00,Opening-Karaoke,,0,0,0,,own\n"
+    out, _, st = filter_ass(build([OP_MARKER, own, HI]), op=theme([SONG]))
+    assert st["merged"] == 0
+    assert "own" in out and "}ka" not in out
+
+
+def test_an_ending_the_episode_draws_itself_gets_no_theme():
+    own = "Dialogue: 0,0:20:02.00,0:20:03.00,Ending-Fish,,0,0,0,,own\n"
+    _, _, st = filter_ass(build([ED_MARKER, own, HI]), ed=theme([SONG]))
+    assert st["merged"] == 0
+
+
+def test_a_line_in_both_the_episode_and_the_theme_is_shown_once():
+    here = "Dialogue: 0,0:00:31.10,0:00:33.50,Main,,0,0,0,,These ideals shall not vanish\n"
+    line = "Dialogue: 0,0:00:11.00,0:00:13.50,Karaoke,,0,0,0,,{\\b1}These ideals shall not vanish\n"
+    later = line.replace("0:00:11.00,0:00:13.50", "0:00:21.00,0:00:23.50")
+    out, _, st = filter_ass(build([OP_MARKER, here, HI]), op=theme([line, SONG, later]))
+    assert st["merged"] == 1
+    assert out.count("These ideals shall not vanish") == 2
+    assert "0:00:41.00,0:00:43.50,Karaoke" in out
+
+
+def test_a_sign_during_the_opening_does_not_block_the_theme():
+    sign = "Dialogue: 0,0:00:32.00,0:00:33.00,Main,,0,0,0,fx,{\\k9}credit\n"
+    _, _, st = filter_ass(build([OP_MARKER, sign, HI]), op=theme([SONG]))
+    assert st["merged"] == 1
+
+
+def test_a_theme_drawn_for_another_canvas_falls_back_to_text():
+    plain = lambda: [{"start_ms": 0, "end_ms": 2000, "text": "first\nline {x}"}]
+    out, _, st = filter_ass(build([OP_MARKER, HI]),
+                            op=theme([SONG], res=("640", "480"), plain=plain))
+    assert st["merged"] == 0 and st["lyrics"] == 1
+    assert ("Dialogue: 0,0:00:30.00,0:00:32.00,OnePaceLyrics,,0,0,0,,"
+            "first\\Nline (x)\n") in out
+
+
+def test_dialogue_is_raised_above_the_typesetting():
+    lines = ["Dialogue: 2,0:01:00.00,0:01:02.00,Main,,0,0,0,,Hi\n",
+             "Dialogue: 2,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,sign\n"]
+    out, _, _ = filter_ass(build(lines), raise_dialogue=True)
+    assert "Dialogue: 52,0:01:00.00,0:01:02.00,Main" in out
+    assert "Dialogue: 2,0:01:00.00,0:01:02.00,Karaoke" in out
+    out, _, _ = filter_ass(build(lines))
+    assert "Dialogue: 2,0:01:00.00,0:01:02.00,Main" in out
+
+
+def test_brand_steps_aside_for_a_theme_in_its_window():
     marker = "Comment: 0,0:00:02.00,0:00:02.05,Main,op,0,0,0,,{OP}\n"
-    _, _, st = filter_ass(build([marker,
-                                 "Dialogue: 0,0:05:00.00,0:05:02.00,Main,,0,0,0,,Hi\n"]),
-                          op_dialogues=early)
-    assert st["lyrics"] == 1
+    top = SONG.replace("{\\k25}", "{\\an8}")
+    _, _, st = filter_ass(build([marker, HI]), op=theme([top]))
     assert st["slot"] == 9
 
 
@@ -250,56 +311,6 @@ def test_a_repeated_section_header_is_not_emitted_twice():
                if l.startswith("Dialogue:") and l.endswith("Only")) == 1
 
 
-def _with_font_index(entries):
-    """Point the shared font index at a known set, and restore it afterwards."""
-    from src.convert import fonts
-    saved = dict(fonts._INDEX)
-    fonts._INDEX.clear()
-    fonts.build_index([{"type": "blob", "path": e, "sha": "x"} for e in entries])
-    return fonts, saved
-
-
-def test_karaoke_is_kept_when_its_font_is_published():
-    fonts, saved = _with_font_index(["main/Other/Common Fonts/Duality.ttf"])
-    try:
-        out, _, st = run([
-            "Dialogue: 0,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,{\\k25}ka\n",
-        ])
-        assert "{\\k25}ka" in out
-        assert "k-tag" not in st["dropped"]
-        assert st["karaoke"] == 1
-    finally:
-        fonts._INDEX.clear(); fonts._INDEX.update(saved)
-
-
-def test_karaoke_is_dropped_when_its_font_is_missing():
-    fonts, saved = _with_font_index(["main/Other/Common Fonts/Something Else.ttf"])
-    try:
-        out, _, st = run([
-            "Dialogue: 0,0:01:00.00,0:01:02.00,Karaoke,,0,0,0,,{\\k25}ka\n",
-        ])
-        assert "{\\k25}ka" not in out
-        assert st["dropped"]["k-tag"] == 1
-        assert st["karaoke"] == 0
-    finally:
-        fonts._INDEX.clear(); fonts._INDEX.update(saved)
-
-
-def test_kept_karaoke_suppresses_the_template_lyrics():
-    fonts, saved = _with_font_index(["main/Other/Common Fonts/Duality.ttf"])
-    try:
-        src = (HEAD
-               + "Comment: 0,0:01:00.00,0:01:00.00,Main,op,0,0,0,,\n"
-               + "Dialogue: 0,0:01:01.00,0:01:03.00,Karaoke,,0,0,0,,{\\k25}ka\n")
-        out, _, st = filter_ass(src, op_dialogues=[{"text": "Template lyric",
-                                                   "start": 0, "end": 2000}])
-        assert st["karaoke"] == 1
-        assert st["lyrics"] == 0
-        assert "Template lyric" not in out
-    finally:
-        fonts._INDEX.clear(); fonts._INDEX.update(saved)
-
-
 # --- promoting the song lines upstream left as comments -----------------
 
 PROMO_HEAD = HEAD.replace(
@@ -340,7 +351,7 @@ def test_a_tiled_song_comment_is_left_alone():
         "{\\pos(940,20)}ALL\n",
     ])
     assert st["promoted"] == 0
-    assert "Comment: 0,0:03:12.14" in out
+    assert "}ALL" not in out
 
 
 def test_a_line_reference_is_left_alone():
@@ -375,16 +386,16 @@ def test_a_song_comment_under_real_dialogue_is_left_alone():
     assert st["promoted"] == 0
 
 
-def test_the_templaters_own_dialogue_does_not_block_promotion():
-    # the per-character fx covers the whole song but is dropped a moment later
+def test_kept_karaoke_blocks_promotion():
+    # the generated syllables are drawn now, so the whole line would double them
     out, _, st = promo([
         "Dialogue: 0,0:03:12.00,0:03:16.00,Karaoke,,0,0,0,fx,"
         "{\\pos(100,20)\\t(0,100,\\fscx120)}H\n",
         "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
         "{\\k34}Hashiridase\n",
     ])
-    assert st["promoted"] == 1
-    assert "Hashiridase" in out
+    assert st["promoted"] == 0
+    assert "Hashiridase" not in out
 
 
 def test_a_repeated_song_comment_is_promoted_once():
@@ -403,7 +414,7 @@ def test_colour_layers_of_one_lyric_are_promoted_once():
         "Comment: 0,0:02:15.02,0:02:23.83,Translation Red,,0,0,0,karaoke,grow much stronger\n",
     ])
     assert st["promoted"] == 1
-    assert out.count("grow much stronger") == 3
+    assert out.count("grow much stronger") == 1
     assert out.count("Dialogue: 0,0:02:13.14") == 1
 
 
@@ -415,30 +426,13 @@ def test_a_refrain_sung_twice_is_promoted_twice():
     assert st["promoted"] == 2
 
 
-def test_promotion_is_skipped_when_the_font_is_unservable():
-    out, _, st = promo([
-        "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,{\\k34}Ha\n",
-    ], index=("main/Other/Common Fonts/Something Else.ttf",))
-    assert st["promoted"] == 0
-    assert "Dialogue: 0,0:03:12.14" not in out
-
-
-def test_a_promoted_line_suppresses_the_template_lyrics():
-    from src.convert import fonts
-    saved = dict(fonts._INDEX)
-    fonts.build_index([{"path": "main/Other/Common Fonts/Duality.ttf"}])
-    try:
-        src = (PROMO_HEAD
-               + "Comment: 0,0:03:10.00,0:03:10.00,Main,op,0,0,0,,\n"
-               + "Comment: 0,0:03:12.14,0:03:15.14,Karaoke,,0,0,0,karaoke,"
-                 "{\\k34}Hashiridase\n")
-        out, _, st = filter_ass(src, op_dialogues=[{"text": "Template lyric",
-                                                   "start": 0, "end": 2000}])
-        assert st["promoted"] == 1
-        assert st["lyrics"] == 0
-        assert "Template lyric" not in out
-    finally:
-        fonts._INDEX.clear(); fonts._INDEX.update(saved)
+def test_a_merged_theme_blocks_promotion_under_it():
+    out, _, st = filter_ass(build([
+        OP_MARKER, HI,
+        "Comment: 0,0:00:31.50,0:00:33.00,Karaoke,,0,0,0,karaoke,{\\k34}Hashiridase\n",
+    ]), op=theme([SONG]))
+    assert st["merged"] == 1 and st["promoted"] == 0
+    assert "Hashiridase" not in out
 
 
 def test_a_templater_directive_is_never_promoted():

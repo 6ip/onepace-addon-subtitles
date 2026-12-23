@@ -10,7 +10,7 @@ from src.convert.ass_filter import build as build_ass, font_urls_for_file
 from src.dedupe import VARIANT_ID, dedup_and_label, subtitle_sort_key
 from src.external import run_external_pass
 from src.lang import LANG_MAP
-from src.opening import _ASS_PATH_INDEX, fetch_op_ed, get_op_ed_paths, process_op_ed_file
+from src.opening import _ASS_PATH_INDEX, get_op_ed_paths, load_theme, theme_path
 from src.paths import CDN_SRT_BASE_URL, CONFIG_URL, CONVERTER_VERSION, HASHES_FILE, META_FILES, META_URL_BASE, OUTPUT_JSON, OUTPUT_SUBS_DIR, RAW_ASS_BASE_URL, REPO_API_URL
 from src import source
 from src.properties import EP_NUMBER, clean_string, episode_token, pad_episode, parse_arc_folders, parse_folder_prefixes, parse_properties_rules
@@ -111,11 +111,13 @@ def main():
 
     # Build a case-insensitive index of every .ass path (stored as sub.properties sees
     # them, i.e. without the leading "main/") so fetch_op_ed can correct wrong-case paths.
+    tree_sha = {}
     for item in tree_data.get("tree", []):
         p = item.get("path", "")
         if p.endswith(".ass") and p.startswith("main/"):
             rel = p[len("main/"):]
             _ASS_PATH_INDEX[rel.lower()] = rel
+            tree_sha[p] = item.get("sha", "")
 
     mirrored = source.index_tree(tree_data.get("tree", []))
     if mirrored:
@@ -268,7 +270,13 @@ def main():
         cdn_url = CDN_SRT_BASE_URL + urllib.parse.quote(rel_path, safe='/')
 
         # OP/ED rules are keyed by whole numbers; a .5 shares its neighbour's era.
-        op_path, ed_path = get_op_ed_paths(op_ed_key, int(float(ep_num)), lang_code, op_ed_rules)
+        is_dub = "dub" in raw_lang_str.lower().split()
+        op_path, ed_path = get_op_ed_paths(op_ed_key, int(float(ep_num)), lang_code,
+                                           op_ed_rules, is_dub)
+        # A changed theme rebuilds the episodes that use it, and only those.
+        for theme in (op_path, ed_path):
+            if theme_path(theme):
+                file_sha += "+" + tree_sha[theme_path(theme)][:10]
         file_exists = os.path.exists(local_ass_path)
         
         if file_exists and path not in local_hashes and not full_rebuild:
@@ -290,17 +298,9 @@ def main():
                         with urllib.request.urlopen(dl_req) as dl_resp:
                             ass_text = dl_resp.read().decode('utf-8-sig', errors='ignore')
                         
-                    # Fetch, Parse, and Inject OP/ED
-                    # libass reorders RTL itself, so the visual pass stays off here.
-                    op_dialogues, ed_dialogues = None, None
-                    if op_path:
-                        op_content = fetch_op_ed(op_path)
-                        if op_content: op_dialogues = process_op_ed_file(op_content, 0, lang_code, False)
-                    if ed_path:
-                        ed_content = fetch_op_ed(ed_path)
-                        if ed_content: ed_dialogues = process_op_ed_file(ed_content, 0, lang_code, False)
-
-                    ass_out, _, st = build_ass(ass_text, op_dialogues, ed_dialogues)
+                    ass_out, _, st = build_ass(ass_text, load_theme(op_path, lang_code),
+                                               load_theme(ed_path, lang_code),
+                                               raise_dialogue=True)
                     for fam in st.get("fonts_missing", ()):
                         missing_fonts[fam] = missing_fonts.get(fam, 0) + 1
                     if st.get("promoted"):
@@ -330,7 +330,9 @@ def main():
             
             if not success:
                 print(f"[-] Giving up on {filename} after 5 retries.")
-                continue
+                if not file_exists:
+                    continue
+                local_hashes[path] = ""  # keep the old track, rebuild it next run
 
         entry = {
             "id": unique_sub_id,

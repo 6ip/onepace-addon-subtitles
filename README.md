@@ -8,7 +8,7 @@ The subtitles come from the [One Pace subtitles repo](https://github.com/one-pac
 
 A GitHub Action runs every 6 hours to check for new or updated subtitles. Only changed files are processed.
 
-Some animation and drawing data is removed to reduce file sizes, while dialogue, signs and styling are kept.
+Nothing is filtered out: signs, drawings and full opening and ending karaoke are all kept.
 
 The generated subtitles are stored in `meta/subs/`, and `meta/subtitles.json` is used by the addon to find them.
 
