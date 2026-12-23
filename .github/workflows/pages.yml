@@ -1,0 +1,45 @@
+name: Publish subtitles.json
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [meta/subtitles.json]
+  workflow_run: # the bot's own push does not trigger the one above
+    workflows: [Update One Pace Subtitles]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          sparse-checkout: meta/subtitles.json
+          sparse-checkout-cone-mode: false
+
+      - name: Keep only the index
+        run: |
+          python3 -c "import json; assert len(json.load(open('meta/subtitles.json', encoding='utf-8'))) > 400"
+          mkdir -p site/meta
+          cp meta/subtitles.json site/meta/
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
