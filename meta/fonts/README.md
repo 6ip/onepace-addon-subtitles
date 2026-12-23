@@ -1,6 +1,6 @@
 # Self-hosted fonts
 
-Fonts for families not included in the One Pace repo. Files here are served from `https://6ip.github.io/onepace-addon-subtitles/meta/fonts/` as fallbacks for subtitle tracks.
+Fonts for families not included in the One Pace repo. Files here are served from `https://raw.githubusercontent.com/6ip/onepace-addon-subtitles/main/meta/fonts/` as fallbacks for subtitle tracks.
 
 The resolver checks upstream fonts first, so files here never override them.
 
