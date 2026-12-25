@@ -498,14 +498,19 @@ def main():
 
     if all_font_urls:
         print(f"\n[?] Checking {len(all_font_urls)} distinct font URLs...")
-        bad = fonts.check(sorted(all_font_urls))
-        if bad:
-            print(f"[-] {len(bad)} font URL(s) did not answer 200 - subtitles would "
+        gone, unanswered = fonts.check(sorted(all_font_urls))
+        if unanswered:
+            print(f"[!] {len(unanswered)} font URL(s) did not answer; carrying on:")
+            for url, why in unanswered[:10]:
+                print(f"      {why}  {url}")
+        if gone:
+            print(f"[-] {len(gone)} font URL(s) are gone - subtitles would "
                   f"render as boxes:")
-            for url, why in bad[:10]:
+            for url, why in gone[:10]:
                 print(f"      {why}  {url}")
             raise SystemExit(1)
-        print("[+] Every font URL answers 200.")
+        if not unanswered:
+            print("[+] Every font URL answers 200.")
 
     for uncited in fonts.local_files_uncited(all_font_urls):
         print(f"[!] meta/fonts/{uncited} is not requested by any track - either it "

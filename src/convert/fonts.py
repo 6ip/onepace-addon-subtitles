@@ -3,9 +3,12 @@ import io
 import json
 import os
 import re
+import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from ..paths import (FONT_ALIASES_FILE, FONT_NAMES_FILE, LOCAL_FONTS_DIR,
                      LOCAL_FONTS_PREFIX, LOCAL_FONTS_URL)
@@ -221,23 +224,38 @@ def urls_for(families, baseline=True):
     return urls, unresolved
 
 
-def check(urls, timeout=20):
-    """Font URLs that do not answer 200. An upstream move fails silently in a
-    player, so the build should notice it instead."""
-    bad = []
-    for url in urls:
-        # our own fonts are checked on disk: over HTTP they 404 until the push
-        if url.startswith(LOCAL_FONTS_URL):
-            name = urllib.parse.unquote(url[len(LOCAL_FONTS_URL):])
-            if not os.path.exists(os.path.join(LOCAL_FONTS_DIR, name)):
-                bad.append((url, "not in meta/fonts"))
-            continue
-        req = urllib.request.Request(url, method="HEAD",
-                                     headers={"User-Agent": "Mozilla/5.0"})
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                if resp.status != 200:
-                    bad.append((url, resp.status))
-        except Exception as exc:
-            bad.append((url, str(exc)))
-    return bad
+def _probe(url, timeout):
+    """None when the font is there, else why not."""
+    # our own fonts are checked on disk: over HTTP they 404 until the push
+    if url.startswith(LOCAL_FONTS_URL):
+        name = urllib.parse.unquote(url[len(LOCAL_FONTS_URL):])
+        return None if os.path.exists(os.path.join(LOCAL_FONTS_DIR, name)) else 404
+    req = urllib.request.Request(url, method="HEAD",
+                                 headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return None if resp.status == 200 else resp.status
+    except urllib.error.HTTPError as exc:
+        return exc.code
+    except Exception as exc:
+        return str(exc) or type(exc).__name__
+
+
+def check(urls, timeout=10, pauses=(0, 5, 15), budget=180):
+    """(gone, unanswered) as (url, why) lists. Only a 404 proves a font is gone;
+    anything else is the network, so it is retried and never fails the build."""
+    deadline = time.monotonic() + budget
+
+    def again(url):
+        return failed[url] if time.monotonic() > deadline else _probe(url, timeout)
+
+    failed = dict.fromkeys(urls, "not checked, out of time")
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for pause in pauses:
+            if not failed or time.monotonic() + pause > deadline:
+                break
+            time.sleep(pause)
+            whys = list(pool.map(again, failed))
+            failed = {url: why for url, why in zip(failed, whys) if why is not None}
+    gone = [(u, w) for u, w in failed.items() if w in (404, 410)]
+    return gone, [(u, w) for u, w in failed.items() if w not in (404, 410)]

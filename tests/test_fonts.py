@@ -1,5 +1,7 @@
 import os
 import sys
+import urllib.error
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -264,5 +266,46 @@ def test_check_reads_local_fonts_off_disk():
     with _with_local(["Open Sans Semibold.ttf"]):
         good = fonts.url_for("meta/fonts/Open Sans Semibold.ttf")
         gone = fonts.url_for("meta/fonts/Nope.ttf")
-        assert fonts.check([good]) == []
-        assert len(fonts.check([gone])) == 1
+        assert fonts.check([good], pauses=(0,)) == ([], [])
+        assert fonts.check([gone], pauses=(0,)) == ([(gone, 404)], [])
+
+
+def _check(answers, tries=3, **kw):
+    """Run check() on one URL against scripted answers: a status or an exception."""
+    url, calls = fonts.RAW_BASE + "a.ttf", iter(answers)
+
+    def urlopen(req, timeout):
+        answer = next(calls)
+        if isinstance(answer, Exception):
+            raise answer
+        if answer >= 400:
+            raise urllib.error.HTTPError(url, answer, "", {}, None)
+        return mock.MagicMock(__enter__=lambda s: mock.Mock(status=answer))
+
+    with mock.patch.object(fonts.urllib.request, "urlopen", urlopen):
+        gone, unanswered = fonts.check([url], pauses=(0,) * tries, **kw)
+    return [w for _, w in gone], [w for _, w in unanswered], list(calls)
+
+
+def test_check_forgives_a_link_that_recovers():
+    assert _check([TimeoutError("timed out"), 200]) == ([], [], [])
+
+
+def test_check_only_warns_when_a_link_never_answers():
+    assert _check([TimeoutError("timed out")] * 3) == ([], ["timed out"], [])
+    assert _check([429, 503, 503]) == ([], [503], [])
+
+
+def test_check_reports_a_404_as_gone():
+    assert _check([404] * 3) == ([404], [], [])
+
+
+def test_check_out_of_time_is_not_gone():
+    gone, unanswered, unused = _check([200], budget=-1)
+    assert gone == [] and len(unanswered) == 1 and unused == [200]
+
+
+def test_check_keeps_a_404_when_time_runs_out():
+    clock = mock.Mock(side_effect=[0, 0, 0, 0, 999])
+    with mock.patch.object(fonts.time, "monotonic", clock):
+        assert _check([404, 200], tries=2) == ([404], [], [200])
