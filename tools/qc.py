@@ -46,7 +46,15 @@ on_disk_ass, on_disk_vtt = set(), set()
 for root, _, files in os.walk(SUBS):
     for f in files:
         (on_disk_ass if f.endswith(".ass") else on_disk_vtt if f.endswith(".vtt") else set()).add(os.path.join(root, f))
-orphan = sorted(on_disk_ass - set(paths))
+def is_copy(p):
+    here = os.path.dirname(p)
+    body = open(p, "rb").read()
+    return any(os.path.dirname(q) == here and os.path.exists(q)
+               and os.path.getsize(q) == len(body) and open(q, "rb").read() == body
+               for q in paths)
+unlisted = sorted(on_disk_ass - set(paths))
+orphan = [p for p in unlisted if not is_copy(p)]
+print(f"  [info]  {len(unlisted) - len(orphan)} unlisted duplicate(s) kept on disk")
 (ok if not orphan else bad)(f"orphan .ass on disk: {len(orphan)}" + (f" e.g. {os.path.relpath(orphan[0], SUBS)}" if orphan else ""))
 (ok if not on_disk_vtt else bad)(f"no stale .vtt left: {len(on_disk_vtt)} remain")
 

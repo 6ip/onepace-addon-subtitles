@@ -154,12 +154,16 @@ def refonted(before, after, touched):
 
 def describe(files, before, after, versions):
     """The commit message for one staged change."""
-    added, modified, renamed, deleted = files
+    added, rewritten, renamed, deleted = files
     gained, lost = missing_from(after, before), missing_from(before, after)
     new_eps = set(after) - set(before)
     tracks = path_tracks(before, after)
+    listed_in = [path_tracks(before), path_tracks(after)]
+    # A duplicate is stored but not listed, so its changes are invisible.
+    modified = [p for p in rewritten
+                if not all(listed_in) or all(p in index for index in listed_in)]
     changed = [tracks.get(p, {}) for p in modified]
-    fonts = refonted(before, after, set(modified))
+    fonts = refonted(before, after, set(rewritten))
     rebuilt = versions[1] is not None and versions[0] != versions[1]
 
     def listed(change):
@@ -169,7 +173,7 @@ def describe(files, before, after, versions):
 
     body = []
     if rebuilt:
-        title = f"converter rebuild - {len(added) + len(modified)} subtitles rewritten"
+        title = f"converter rebuild - {len(added) + len(rewritten)} subtitles rewritten"
         body.append(f"Converter:   version {versions[1]}")
     elif renamed and not (added or modified or gained or lost):
         title = f"renamed {count(len(renamed), 'subtitle file')}"
@@ -198,6 +202,8 @@ def describe(files, before, after, versions):
             head.append(f"{n if head else count(n, 'subtitle')} removed")
         if fonts and not head:
             head.append(f"font links updated for {count(fonts, 'track')}")
+        if not head and (added or rewritten):
+            head.append(f"{count(len(added) + len(rewritten), 'hidden duplicate')} saved")
         if not head:
             head.append("refreshed source hashes" if not deleted else "removed stale files")
         title = ", ".join(head)

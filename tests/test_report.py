@@ -25,12 +25,12 @@ BEFORE = {
 }
 
 
-def say(change=None, modified=(), renamed=(), deleted=(), versions=(13, 13)):
+def say(change=None, modified=(), renamed=(), deleted=(), versions=(13, 13), hidden=(), added=()):
     after = copy.deepcopy(BEFORE)
     if change:
         change(after)
     paths = {e["id"]: p for p, e in report.path_tracks(BEFORE, after).items()}
-    files = ([], [paths[m] for m in modified], list(renamed), list(deleted))
+    files = (list(added), [paths[m] for m in modified] + list(hidden), list(renamed), list(deleted))
     return report.describe(files, BEFORE, after, versions).splitlines()
 
 
@@ -86,6 +86,20 @@ def test_font_links_are_reported():
 def test_nothing_visible_is_a_hash_refresh():
     assert say() == ["[auto] refreshed source hashes"]
     assert say(deleted=["meta/subs/x.ass"]) == ["[auto] removed stale files"]
+
+
+def test_hidden_duplicates_are_not_called_updates():
+    twin = "meta/subs/32 Wano/01/WA_1_en_dub.ass"
+    assert say(added=[twin]) == ["[auto] 1 hidden duplicate saved"]
+    assert say(hidden=[twin]) == ["[auto] 1 hidden duplicate saved"]
+    assert say(modified=["WA_1_en"], hidden=[twin])[0] == "[auto] 1 English subtitle updated"
+
+
+def test_a_duplicate_that_changed_is_only_called_added():
+    out = say(lambda ix: ix["WA_1"].append(
+        track("WA_1_en_dub", "eng", "32 Wano/01", "English (DUB)")), modified=["WA_1_en_dub"])
+    assert out[0] == "[auto] English (DUB) added for Wano 1"
+    assert len(out) == 3
 
 
 def test_a_rebuild_does_not_name_every_file():
