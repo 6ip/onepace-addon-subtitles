@@ -90,24 +90,10 @@ def report_orphan_ids(subtitles_dict):
 
 def main():
     print("[?] Fetching config.json from GitHub...")
-    try:
-        config_req = urllib.request.Request(CONFIG_URL, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(config_req) as response:
-            CONFIG = json.loads(response.read().decode('utf-8'))
-        ARC_MAP = CONFIG["ARC_MAP"]
-    except Exception as e:
-        print(f"[-] Fatal Error: Could not load config.json from GitHub: {e}")
-        return
+    ARC_MAP = json.loads(source.fetch(CONFIG_URL))["ARC_MAP"]
 
     print("[?] Fetching subtitle repository tree from GitHub...")
-    req = urllib.request.Request(REPO_API_URL, headers={'User-Agent': 'Mozilla/5.0'})
-    
-    try:
-        with urllib.request.urlopen(req) as response:
-            tree_data = json.loads(response.read().decode())
-    except Exception as e:
-        print(f"[-] Failed to fetch from GitHub API: {e}")
-        return
+    tree_data = json.loads(source.fetch(REPO_API_URL))
 
     # Build a case-insensitive index of every .ass path (stored as sub.properties sees
     # them, i.e. without the leading "main/") so fetch_op_ed can correct wrong-case paths.
@@ -133,20 +119,12 @@ def main():
 
 
     print("[?] Fetching sub.properties for OP/ED mapping...")
-    try:
-        prop_text = source.local_text("main/sub.properties")
-        if prop_text is None:
-            prop_req = urllib.request.Request(RAW_ASS_BASE_URL + "main/sub.properties", headers={'User-Agent': 'Mozilla/5.0'})
-            with urllib.request.urlopen(prop_req) as response:
-                prop_text = response.read().decode('utf-8')
-        op_ed_rules = parse_properties_rules(prop_text)
-        folder_prefixes = parse_folder_prefixes(prop_text)
-        arc_folders = parse_arc_folders(prop_text)
-    except Exception as e:
-        print(f"[-] Failed to fetch sub.properties: {e}")
-        op_ed_rules = []
-        folder_prefixes = {}
-        arc_folders = {}
+    prop_text = source.local_text("main/sub.properties")
+    if prop_text is None:
+        prop_text = source.fetch(RAW_ASS_BASE_URL + "main/sub.properties")
+    op_ed_rules = parse_properties_rules(prop_text)
+    folder_prefixes = parse_folder_prefixes(prop_text)
+    arc_folders = parse_arc_folders(prop_text)
 
     local_hashes = {}
     if os.path.exists(HASHES_FILE):

@@ -27,6 +27,8 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
       - name: Run Metadata and Subtitle Scripts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python -u subs.py
 

@@ -6,10 +6,30 @@ see exactly the bytes CI would have downloaded.
 """
 import os
 import subprocess
+import time
+import urllib.request
 
 LOCAL_REPO = os.environ.get("ONEPACE_SUBS_REPO", "")
 _TREE_SHA = {}
 _BATCH = None
+
+
+def fetch(url, timeout=30, pauses=(0, 5, 20, 60)):
+    """Text at `url`, retried. Stops the run if it never arrives."""
+    headers = {"User-Agent": "Mozilla/5.0"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+    for pause in pauses:
+        time.sleep(pause)
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8")
+        except Exception as e:
+            print(f"[-] Could not fetch {url}: {e}")
+    print(f"[-] Gave up after {len(pauses)} tries; nothing was changed.")
+    raise SystemExit(1)
 
 
 def index_tree(items):
